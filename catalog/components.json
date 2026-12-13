@@ -361,5 +361,1090 @@
     "evidence_confidence": "high",
     "acquired_at": "2026-12-13",
     "test_record": null
+  },
+  {
+    "id": "candidate-011",
+    "name": "coffee loader",
+    "category": "Loaders",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/esraaabdel-kareem/bad-dragonfly-54",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/esraaabdel-kareem/bad-dragonfly-54",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution requirements.",
+    "preview_url": "https://uiverse.io/esraaabdel-kareem/bad-dragonfly-54",
+    "implementation_prompt": "Implement the Uiverse coffee loader as a self-contained HTML/CSS loading state, preserving its cup-shaped .loader markup and animation; keep the animation decorative and expose an accessible loading label to assistive technology.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-012",
+    "name": "Loader",
+    "category": "Loaders",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/Nawsome/cowardly-squid-50",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/Nawsome/cowardly-squid-50",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution requirements.",
+    "preview_url": "https://uiverse.io/Nawsome/cowardly-squid-50",
+    "implementation_prompt": "Recreate this HTML/CSS Loader with its SVG path-based circular visual and cyan accent, isolating the styles under a component class and adding an accessible loading status.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-013",
+    "name": "Loader",
+    "category": "Loaders",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/alexruix/tame-fly-42",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/alexruix/tame-fly-42",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution requirements.",
+    "preview_url": "https://uiverse.io/alexruix/tame-fly-42",
+    "implementation_prompt": "Build the minimal HTML/CSS Loader from a single .loader element plus its :before pseudo-element, retaining the animated ring effect while supporting reduced-motion users.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-014",
+    "name": "Loader",
+    "category": "Loaders",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/Nawsome/ancient-yak-42",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/Nawsome/ancient-yak-42",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution requirements.",
+    "preview_url": "https://uiverse.io/Nawsome/ancient-yak-42",
+    "implementation_prompt": "Integrate this HTML/CSS Loader into a centered loading state, copying the component's supplied markup and animation rules and adding a visually hidden 'Loading' message.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-015",
+    "name": "Loader",
+    "category": "Loaders",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/Nawsome/curly-goose-54",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/Nawsome/curly-goose-54",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution requirements.",
+    "preview_url": "https://uiverse.io/Nawsome/curly-goose-54",
+    "implementation_prompt": "Use the provided HTML/CSS Loader as an inline or full-panel loading indicator, preserving its animated appearance and scoping its CSS so it cannot collide with other .loader components.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-016",
+    "name": "Loader",
+    "category": "Loaders",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/NlghtM4re/jolly-newt-35",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/NlghtM4re/jolly-newt-35",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution requirements.",
+    "preview_url": "https://uiverse.io/NlghtM4re/jolly-newt-35",
+    "implementation_prompt": "Implement this HTML/CSS Loader in a button or data-fetch placeholder, retaining the supplied animation and adding an aria-live loading status without changing the visual footprint.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-017",
+    "name": "Loader",
+    "category": "Loaders",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/Z4drus/horrible-cow-36",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/Z4drus/horrible-cow-36",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution requirements.",
+    "preview_url": "https://uiverse.io/Z4drus/horrible-cow-36",
+    "implementation_prompt": "Create the multi-element HTML/CSS Loader using .loader__inner, .loader__orbit, and four .loader__dot elements; animate the orbit and dots while honoring prefers-reduced-motion.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-018",
+    "name": "Loader",
+    "category": "Loaders",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/Juanes200122/fresh-yak-92",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/Juanes200122/fresh-yak-92",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution requirements.",
+    "preview_url": "https://uiverse.io/Juanes200122/fresh-yak-92",
+    "implementation_prompt": "Drop this HTML/CSS Loader into an asynchronous page transition, using the page's supplied animation code and wrapping it in a semantic status region with a clear loading announcement.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-019",
+    "name": "Button",
+    "category": "Button",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/cssbuttons-io/evil-monkey-41",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/cssbuttons-io/evil-monkey-41",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "MIT notice: retain the copyright and permission notice in copies or substantial portions of the software.",
+    "preview_url": "https://uiverse.io/cssbuttons-io/evil-monkey-41",
+    "implementation_prompt": "Implement this CSS button as a reusable semantic button, preserving its hover/focus/active styling and adding a visible keyboard focus state.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-020",
+    "name": "Button",
+    "category": "Button",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/catraco/short-starfish-66",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/catraco/short-starfish-66",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "MIT notice: retain the copyright and permission notice in copies or substantial portions of the software.",
+    "preview_url": "https://uiverse.io/catraco/short-starfish-66",
+    "implementation_prompt": "Turn the provided .btn-class-name HTML/CSS button into a reusable component with configurable label, disabled state, and preserved visual transitions.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-021",
+    "name": "Button",
+    "category": "Button",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/ilkhoeri/foolish-shrimp-59",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/ilkhoeri/foolish-shrimp-59",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "MIT notice: retain the copyright and permission notice in copies or substantial portions of the software.",
+    "preview_url": "https://uiverse.io/ilkhoeri/foolish-shrimp-59",
+    "implementation_prompt": "Wrap the supplied .button styles in a reusable action-button component, supporting text and click handling while keeping the original hover and press animation.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-022",
+    "name": "Button",
+    "category": "Button",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/Surush0098/curvy-cat-31",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/Surush0098/curvy-cat-31",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML + Tailwind CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "MIT notice: retain the copyright and permission notice in copies or substantial portions of the software.",
+    "preview_url": "https://uiverse.io/Surush0098/curvy-cat-31",
+    "implementation_prompt": "Recreate this compact Tailwind-styled button as an accessible icon/action control with configurable size, label, and focus-visible treatment.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-023",
+    "name": "Button",
+    "category": "Button",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/SmookyDev/sharp-stingray-58",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/SmookyDev/sharp-stingray-58",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML + Tailwind CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "MIT notice: retain the copyright and permission notice in copies or substantial portions of the software.",
+    "preview_url": "https://uiverse.io/SmookyDev/sharp-stingray-58",
+    "implementation_prompt": "Build this gradient Tailwind button with its layered text treatment and reflective effect, exposing label and click props and respecting reduced-motion preferences.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-024",
+    "name": "Button",
+    "category": "Button",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/TimTrayler/big-crab-49",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/TimTrayler/big-crab-49",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "MIT notice: retain the copyright and permission notice in copies or substantial portions of the software.",
+    "preview_url": "https://uiverse.io/TimTrayler/big-crab-49",
+    "implementation_prompt": "Convert the supplied Click me HTML/CSS treatment into a reusable button with configurable text, loading state, and accessible hover/focus behavior.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-025",
+    "name": "Send Button",
+    "category": "Button",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/marcelodolza/fat-zebra-11",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/marcelodolza/fat-zebra-11",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "MIT notice: retain the copyright and permission notice in copies or substantial portions of the software.",
+    "preview_url": "https://uiverse.io/marcelodolza/fat-zebra-11",
+    "implementation_prompt": "Implement the Send Button as a form-submit control with a success/loading transition, preserving the supplied CSS animation and providing an accessible status label.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-026",
+    "name": "Button",
+    "category": "Button",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/adamgiebl/new-bird-34",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/adamgiebl/new-bird-34",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "MIT notice: retain the copyright and permission notice in copies or substantial portions of the software.",
+    "preview_url": "https://uiverse.io/adamgiebl/new-bird-34",
+    "implementation_prompt": "Package the Get started button and its icon into a reusable CTA component with configurable destination/action, disabled state, and keyboard-accessible focus styling.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-027",
+    "name": "Button",
+    "category": "Button",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/Mike11jr/warm-zebra-80",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/Mike11jr/warm-zebra-80",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "MIT notice: retain the copyright and permission notice in copies or substantial portions of the software.",
+    "preview_url": "https://uiverse.io/Mike11jr/warm-zebra-80",
+    "implementation_prompt": "Create a reusable Shop now CTA from the supplied .btn HTML/CSS, with configurable label and click handler plus responsive sizing and focus-visible accessibility.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-028",
+    "name": "Card",
+    "category": "card",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/gharsh11032000/selfish-owl-57",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/gharsh11032000/selfish-owl-57",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution requirements.",
+    "preview_url": "https://uiverse.io/gharsh11032000/selfish-owl-57",
+    "implementation_prompt": "Recreate this CSS card as a responsive content card, preserving its rounded visual treatment and making the internal content and spacing easy to customize.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-029",
+    "name": "Card",
+    "category": "card",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/WattoRex/odd-fish-37",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/WattoRex/odd-fish-37",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution requirements.",
+    "preview_url": "https://uiverse.io/WattoRex/odd-fish-37",
+    "implementation_prompt": "Build a product card from the provided HTML/CSS, with editable Product Name, Product Description, and price content and a clean responsive layout.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-030",
+    "name": "Card",
+    "category": "card / hover microinteraction",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/solid-metal/modern-lizard-75",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/solid-metal/modern-lizard-75",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution requirements.",
+    "preview_url": "https://uiverse.io/solid-metal/modern-lizard-75",
+    "implementation_prompt": "Implement the CSS card with a prominent 'Hover me!' interaction and a visible 3D-style hover treatment, while keeping the card content slot reusable.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-031",
+    "name": "Apple's Innovative Glass Card UI",
+    "category": "glassmorphism card",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/narmesh_sah/purple-quail-14",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/narmesh_sah/purple-quail-14",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution requirements.",
+    "preview_url": "https://uiverse.io/narmesh_sah/purple-quail-14",
+    "implementation_prompt": "Create a glassmorphism card inspired by the supplied Apple-style design, with translucent layered surfaces, strong contrast, and responsive sizing for a modern landing page.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-032",
+    "name": "Form",
+    "category": "form",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/ammarsaa/chatty-firefox-25",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/ammarsaa/chatty-firefox-25",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution requirements.",
+    "preview_url": "https://uiverse.io/ammarsaa/chatty-firefox-25",
+    "implementation_prompt": "Implement the sign-up form with Firstname, Lastname, Email, Password, Confirm password, Submit, and a Welcome Back state; add accessible labels and validation without changing the visual structure.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-033",
+    "name": "Form",
+    "category": "registration form",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/gharsh11032000/bitter-cow-59",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/gharsh11032000/bitter-cow-59",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution requirements.",
+    "preview_url": "https://uiverse.io/gharsh11032000/bitter-cow-59",
+    "implementation_prompt": "Build a responsive registration form containing date of birth, gender choices, Google and Apple sign-up options, and a sign-up action, with keyboard-accessible controls.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-034",
+    "name": "Form",
+    "category": "login form",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/santhosh_2608/happy-quail-17",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/santhosh_2608/happy-quail-17",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution requirements.",
+    "preview_url": "https://uiverse.io/santhosh_2608/happy-quail-17",
+    "implementation_prompt": "Implement the login form with Email, Password, a Forget your password link, LOG IN action, Sign Up link, and the displayed social sign-in icons, adding semantic form behavior.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-035",
+    "name": "Input",
+    "category": "input",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/LightAndy1/tidy-pig-67",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/LightAndy1/tidy-pig-67",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution requirements.",
+    "preview_url": "https://uiverse.io/LightAndy1/tidy-pig-67",
+    "implementation_prompt": "Turn this CSS input into a reusable accessible field component with a clear focus state, configurable placeholder, and responsive width while retaining the supplied visual styling.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-036",
+    "name": "Input",
+    "category": "search input",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/TemRevil/wise-treefrog-32",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/TemRevil/wise-treefrog-32",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution requirements.",
+    "preview_url": "https://uiverse.io/TemRevil/wise-treefrog-32",
+    "implementation_prompt": "Create the dark search input from the supplied CSS, including its search icon, 300px minimum width, large readable text, and responsive behavior below desktop widths.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-037",
+    "name": "Switch",
+    "category": "toggle / UI microinteraction",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://uiverse.io/RiccardoRapelli/jolly-chicken-91",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://uiverse.io/RiccardoRapelli/jolly-chicken-91",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML/CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported MIT on component page; independent license evidence not yet verified. Metadata only.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution requirements.",
+    "preview_url": "https://uiverse.io/RiccardoRapelli/jolly-chicken-91",
+    "implementation_prompt": "Implement the checked dark-theme switch with its sun-and-moon visuals as a keyboard-accessible checkbox, and expose a change callback for toggling the application theme.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-038",
+    "name": "Button",
+    "category": "button",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://shoelace.style/components/button",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/shoelace-style/shoelace",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "Web Components (custom elements), JavaScript/TypeScript"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shoelace-style/shoelace",
+      "notes": "Research agent reported: MIT. Independent review pending.",
+      "redistribution_allowed": null
+    },
+    "attribution": "The fetched Shoelace repository page states it is available under the MIT license; preserve the MIT license and copyright notice when redistributing.",
+    "preview_url": "https://shoelace.style/components/button#examples",
+    "implementation_prompt": "Build a reusable accessible web-component button with primary, outline, pill, circle, text, link, icon, loading, disabled, size, and caret variants; expose prefix/suffix slots and allow a custom width.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-039",
+    "name": "Spinner",
+    "category": "loader / progress indicator",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://shoelace.style/components/spinner",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/shoelace-style/shoelace",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "Web Components (custom elements), JavaScript/TypeScript"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shoelace-style/shoelace",
+      "notes": "Research agent reported: MIT. Independent review pending.",
+      "redistribution_allowed": null
+    },
+    "attribution": "The fetched Shoelace repository page states it is available under the MIT license; preserve the MIT license and copyright notice when redistributing.",
+    "preview_url": "https://shoelace.style/components/spinner#examples",
+    "implementation_prompt": "Add a lightweight inline loading spinner whose size follows font size, with CSS custom-property controls for track width and color so it can be placed inside buttons or standalone status regions.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-040",
+    "name": "Icon Button",
+    "category": "button / microinteraction",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://shoelace.style/components/icon-button",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/shoelace-style/shoelace",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "Web Components (custom elements), JavaScript/TypeScript"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shoelace-style/shoelace",
+      "notes": "Research agent reported: MIT. Independent review pending.",
+      "redistribution_allowed": null
+    },
+    "attribution": "The fetched Shoelace repository page states it is available under the MIT license; preserve the MIT license and copyright notice when redistributing.",
+    "preview_url": "https://shoelace.style/components/icon-button#examples",
+    "implementation_prompt": "Create an icon-only action control with explicit accessible label support, size and color variants, link and disabled states, and an optional tooltip wrapper for discoverability.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-041",
+    "name": "Tailwind CSS Buttons",
+    "category": "button",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://preline.co/docs/components/buttons.html",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/htmlstreamofficial/preline",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML and Tailwind CSS (with Preline UI JavaScript where needed)"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://preline.co/docs/license.html",
+      "notes": "Research agent reported: MIT and Preline UI Fair Use License. Independent review pending.",
+      "redistribution_allowed": null
+    },
+    "attribution": "The fetched Preline license page requires preservation of the MIT notice; under its Fair Use License, redistribution must include that license and clear attribution naming Preline UI with a link to the original repository.",
+    "preview_url": "https://preline.co/docs/components/buttons.html#types",
+    "implementation_prompt": "Implement a button set using utility classes with solid, outline, ghost, soft, white, and link color variants plus small/medium/large sizes, pill and full-width shapes, icon and loading states.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-042",
+    "name": "Tailwind CSS Input Number",
+    "category": "form control",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://preline.co/docs/components/input-number.html",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/htmlstreamofficial/preline",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML and Tailwind CSS with Preline UI JavaScript plugin"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://preline.co/docs/license.html",
+      "notes": "Research agent reported: MIT and Preline UI Fair Use License. Independent review pending.",
+      "redistribution_allowed": null
+    },
+    "attribution": "The fetched Preline license page requires preservation of the MIT notice; under its Fair Use License, redistribution must include that license and clear attribution naming Preline UI with a link to the original repository.",
+    "preview_url": "https://preline.co/docs/components/input-number.html#default-input-number",
+    "implementation_prompt": "Build a quantity input with increment/decrement controls, vertical and horizontal layouts, disabled and validation states, configurable step size, negative-value support, and a maximum limit.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-043",
+    "name": "Tailwind CSS Button Group",
+    "category": "button group / toolbar",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://preline.co/docs/components/button-group.html",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/htmlstreamofficial/preline",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML and Tailwind CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://preline.co/docs/license.html",
+      "notes": "Research agent reported: MIT and Preline UI Fair Use License. Independent review pending.",
+      "redistribution_allowed": null
+    },
+    "attribution": "The fetched Preline license page requires preservation of the MIT notice; under its Fair Use License, redistribution must include that license and clear attribution naming Preline UI with a link to the original repository.",
+    "preview_url": "https://preline.co/docs/components/button-group.html#default-button-group",
+    "implementation_prompt": "Compose related actions into a responsive button group supporting small, medium, and large sizing, horizontal and vertical stacks, responsive stacking, and toolbar layouts.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-044",
+    "name": "Tailwind CSS Collapse",
+    "category": "disclosure / microinteraction",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://preline.co/docs/components/collapse.html",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/htmlstreamofficial/preline",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML and Tailwind CSS with Preline UI JavaScript plugin"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://preline.co/docs/license.html",
+      "notes": "Research agent reported: MIT and Preline UI Fair Use License. Independent review pending.",
+      "redistribution_allowed": null
+    },
+    "attribution": "The fetched Preline license page requires preservation of the MIT notice; under its Fair Use License, redistribution must include that license and clear attribution naming Preline UI with a link to the original repository.",
+    "preview_url": "https://preline.co/docs/components/collapse.html#default-collapse",
+    "implementation_prompt": "Create an accessible show/hide disclosure with an aria-expanded trigger, controlled region, height transition, and a read-more/read-less label that swaps when expanded.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-045",
+    "name": "Tailwind CSS Range Slider Plugin",
+    "category": "form control / range slider",
+    "description": "Candidate from community component source; source-level verification pending.",
+    "source": {
+      "canonical_url": "https://preline.co/docs/components/advanced-range-slider.html",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/htmlstreamofficial/preline",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "HTML, Tailwind CSS, and JavaScript with noUiSlider"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://preline.co/docs/license.html",
+      "notes": "Research agent reported: MIT and Preline UI Fair Use License. Independent review pending.",
+      "redistribution_allowed": null
+    },
+    "attribution": "The fetched Preline license page requires preservation of the MIT notice; under its Fair Use License, redistribution must include that license and clear attribution naming Preline UI with a link to the original repository.",
+    "preview_url": "https://preline.co/docs/components/advanced-range-slider.html#basic-slider",
+    "implementation_prompt": "Implement a styled slider supporting single and multi-handle ranges, disabled state, stepped values, gradient track, tooltips, pips, formatted values, and output binding to HTML elements or inputs.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
   }
 ]
