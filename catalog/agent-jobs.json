@@ -1,0 +1,27 @@
+{
+  "objective": "Find and qualify reusable UI components to lower MBMApps development cost.",
+  "agents": [
+    {
+      "role": "CSS and community component researcher",
+      "job_id": "01a271bd-f235-7066-8433-7171722715d8",
+      "status": "completed",
+      "raw_results": 35,
+      "unique_catalog_additions": 35
+    },
+    {
+      "role": "React and animation component researcher",
+      "job_id": "01a271bd-f2d9-731f-8b06-da16a1abe9da",
+      "status": "completed",
+      "raw_results": 35,
+      "unique_catalog_additions": 35
+    },
+    {
+      "role": "Business application component researcher",
+      "job_id": "01a271bd-f282-7019-a975-065b86d1d460",
+      "status": "completed",
+      "raw_results": 30,
+      "unique_catalog_additions": 28
+    }
+  ],
+  "note": "Independent research agents returned 100 raw candidate records; two duplicate canonical URLs were removed, leaving 98 unique metadata candidates. Research results are not source checkouts or license approvals."
+}
