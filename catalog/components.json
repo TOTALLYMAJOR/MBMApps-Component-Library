@@ -1,5 +1,79 @@
 [
   {
+    "id": "shadcn-card",
+    "name": "Card",
+    "category": "content",
+    "description": "Composable card, header, title, description, action, content and footer primitives.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/card",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/card.tsx",
+      "revision": null,
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/main/apps/v4/registry/new-york-v4/ui/card.tsx",
+      "upstream_blob_sha": "6aebd4cf612dfa24d40ffdf357c6f6363e144d6a"
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "project-specific cn utility"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md",
+      "notes": "Upstream LICENSE.md retrieved.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Retain MIT copyright and license notice.",
+    "preview_url": "https://ui.shadcn.com/docs/components/card",
+    "implementation_prompt": "Integrate shadcn Card primitives; adapt cn utility and preserve semantic composition.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "shadcn-button",
+    "name": "Button",
+    "category": "actions",
+    "description": "Variant-based button with size and style variants.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/button",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/button.tsx",
+      "revision": null,
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/main/apps/v4/registry/new-york-v4/ui/button.tsx",
+      "upstream_blob_sha": "e3345d985d14c33e3cb9d8c45cf973807326c944"
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "class-variance-authority",
+      "radix-ui",
+      "project-specific cn utility"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md",
+      "notes": "Upstream LICENSE.md retrieved.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Retain MIT copyright and license notice.",
+    "preview_url": "https://ui.shadcn.com/docs/components/button",
+    "implementation_prompt": "Integrate shadcn Button variants and sizes; preserve focus-visible, disabled states and keyboard activation.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
     "id": "shadcn-input",
     "name": "Input",
     "category": "form",
