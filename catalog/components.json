@@ -8452,5 +8452,3269 @@
     "evidence_confidence": "high",
     "acquired_at": "2026-12-13",
     "test_record": null
+  },
+  {
+    "id": "mui-accordion",
+    "name": "Accordion",
+    "category": "disclosure",
+    "description": "Accordion component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Accordion/Accordion.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Accordion/Accordion.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Accordion/Accordion.js",
+      "upstream_blob_sha": "ba19bb7059ff5c37bcd3c003fd5c9bcdad79a2a6"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-accordion/",
+    "implementation_prompt": "Integrate Material UI Accordion into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-accordionactions",
+    "name": "AccordionActions",
+    "category": "application UI",
+    "description": "AccordionActions component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/AccordionActions/AccordionActions.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/AccordionActions/AccordionActions.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/AccordionActions/AccordionActions.js",
+      "upstream_blob_sha": "fc139a877a44c7c58299b1bc994bcae20718c2e6"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-accordion-actions/",
+    "implementation_prompt": "Integrate Material UI AccordionActions into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-accordiondetails",
+    "name": "AccordionDetails",
+    "category": "application UI",
+    "description": "AccordionDetails component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/AccordionDetails/AccordionDetails.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/AccordionDetails/AccordionDetails.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/AccordionDetails/AccordionDetails.js",
+      "upstream_blob_sha": "4c779f5d1c5856ed44dbc61f11f34c512afb8017"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-accordion-details/",
+    "implementation_prompt": "Integrate Material UI AccordionDetails into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-accordionsummary",
+    "name": "AccordionSummary",
+    "category": "application UI",
+    "description": "AccordionSummary component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/AccordionSummary/AccordionSummary.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/AccordionSummary/AccordionSummary.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/AccordionSummary/AccordionSummary.js",
+      "upstream_blob_sha": "628843891924554d86a5db63d51c2a23675fd063"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-accordion-summary/",
+    "implementation_prompt": "Integrate Material UI AccordionSummary into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-alert",
+    "name": "Alert",
+    "category": "feedback",
+    "description": "Alert component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Alert/Alert.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Alert/Alert.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Alert/Alert.js",
+      "upstream_blob_sha": "0420c7fd4f636acc39dbd4ab4daba12134908ba4"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-alert/",
+    "implementation_prompt": "Integrate Material UI Alert into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-alerttitle",
+    "name": "AlertTitle",
+    "category": "application UI",
+    "description": "AlertTitle component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/AlertTitle/AlertTitle.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/AlertTitle/AlertTitle.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/AlertTitle/AlertTitle.js",
+      "upstream_blob_sha": "b99d7541c425f29aa1802f6864c8549743d41f42"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-alert-title/",
+    "implementation_prompt": "Integrate Material UI AlertTitle into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-appbar",
+    "name": "AppBar",
+    "category": "navigation",
+    "description": "AppBar component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/AppBar/AppBar.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/AppBar/AppBar.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/AppBar/AppBar.js",
+      "upstream_blob_sha": "473a5df6a194975c722f3bf00c998aa5bdd80989"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-app-bar/",
+    "implementation_prompt": "Integrate Material UI AppBar into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-autocomplete",
+    "name": "Autocomplete",
+    "category": "search and selection",
+    "description": "Autocomplete component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Autocomplete/Autocomplete.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Autocomplete/Autocomplete.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Autocomplete/Autocomplete.js",
+      "upstream_blob_sha": "5e48cd51eec0a7e6387609b8721ae243fd4b28a1"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-autocomplete/",
+    "implementation_prompt": "Integrate Material UI Autocomplete into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-avatar",
+    "name": "Avatar",
+    "category": "identity",
+    "description": "Avatar component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Avatar/Avatar.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Avatar/Avatar.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Avatar/Avatar.js",
+      "upstream_blob_sha": "41281cc4228bc9dec00bafb8c869dc6e9b77e792"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-avatar/",
+    "implementation_prompt": "Integrate Material UI Avatar into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-avatargroup",
+    "name": "AvatarGroup",
+    "category": "application UI",
+    "description": "AvatarGroup component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/AvatarGroup/AvatarGroup.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/AvatarGroup/AvatarGroup.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/AvatarGroup/AvatarGroup.js",
+      "upstream_blob_sha": "323da6deb63e2394ad07e4a1a5ddffd1970cbeb8"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-avatar-group/",
+    "implementation_prompt": "Integrate Material UI AvatarGroup into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-backdrop",
+    "name": "Backdrop",
+    "category": "application UI",
+    "description": "Backdrop component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Backdrop/Backdrop.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Backdrop/Backdrop.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Backdrop/Backdrop.js",
+      "upstream_blob_sha": "c297a06150ffc3a30d861419e71f64e6fec6ebd0"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-backdrop/",
+    "implementation_prompt": "Integrate Material UI Backdrop into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-badge",
+    "name": "Badge",
+    "category": "status",
+    "description": "Badge component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Badge/Badge.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Badge/Badge.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Badge/Badge.js",
+      "upstream_blob_sha": "1c573cb3732b6803560a893af4d740d512f48ef5"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-badge/",
+    "implementation_prompt": "Integrate Material UI Badge into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-bottomnavigation",
+    "name": "BottomNavigation",
+    "category": "application UI",
+    "description": "BottomNavigation component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/BottomNavigation/BottomNavigation.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/BottomNavigation/BottomNavigation.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/BottomNavigation/BottomNavigation.js",
+      "upstream_blob_sha": "1f36c7b47b680a4dbfc4f4990e80345b3d97d7d7"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-bottom-navigation/",
+    "implementation_prompt": "Integrate Material UI BottomNavigation into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-bottomnavigationaction",
+    "name": "BottomNavigationAction",
+    "category": "application UI",
+    "description": "BottomNavigationAction component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/BottomNavigationAction/BottomNavigationAction.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/BottomNavigationAction/BottomNavigationAction.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/BottomNavigationAction/BottomNavigationAction.js",
+      "upstream_blob_sha": "823c7cf671f7ef9a5457ef0036d6aed1f3aab789"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-bottom-navigation-action/",
+    "implementation_prompt": "Integrate Material UI BottomNavigationAction into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-box",
+    "name": "Box",
+    "category": "application UI",
+    "description": "Box component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Box/Box.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Box/Box.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Box/Box.js",
+      "upstream_blob_sha": "f5a7aa6a7de1b4a3bd9e4258fc402c16acedd02d"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-box/",
+    "implementation_prompt": "Integrate Material UI Box into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-breadcrumbs",
+    "name": "Breadcrumbs",
+    "category": "navigation",
+    "description": "Breadcrumbs component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Breadcrumbs/Breadcrumbs.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Breadcrumbs/Breadcrumbs.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Breadcrumbs/Breadcrumbs.js",
+      "upstream_blob_sha": "bf5ac77ee458921cc6b5327556cf4c18182d7798"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-breadcrumbs/",
+    "implementation_prompt": "Integrate Material UI Breadcrumbs into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-button",
+    "name": "Button",
+    "category": "actions",
+    "description": "Button component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Button/Button.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Button/Button.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Button/Button.js",
+      "upstream_blob_sha": "93cd7dee4897aac951a86ccf6145d0db413217f8"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-button/",
+    "implementation_prompt": "Integrate Material UI Button into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-buttonbase",
+    "name": "ButtonBase",
+    "category": "application UI",
+    "description": "ButtonBase component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ButtonBase/ButtonBase.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/ButtonBase/ButtonBase.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ButtonBase/ButtonBase.js",
+      "upstream_blob_sha": "2debb6287c9cd6e85863f4a87e2cad79fa7acc39"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-button-base/",
+    "implementation_prompt": "Integrate Material UI ButtonBase into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-buttongroup",
+    "name": "ButtonGroup",
+    "category": "actions",
+    "description": "ButtonGroup component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ButtonGroup/ButtonGroup.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/ButtonGroup/ButtonGroup.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ButtonGroup/ButtonGroup.js",
+      "upstream_blob_sha": "7f2475b549084f3ecf075c4aef4053641762f287"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-button-group/",
+    "implementation_prompt": "Integrate Material UI ButtonGroup into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-card",
+    "name": "Card",
+    "category": "content",
+    "description": "Card component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Card/Card.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Card/Card.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Card/Card.js",
+      "upstream_blob_sha": "b8d19527bcc8ec03a58ddeb1cedd47ead57e036b"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-card/",
+    "implementation_prompt": "Integrate Material UI Card into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-cardactionarea",
+    "name": "CardActionArea",
+    "category": "application UI",
+    "description": "CardActionArea component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/CardActionArea/CardActionArea.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/CardActionArea/CardActionArea.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/CardActionArea/CardActionArea.js",
+      "upstream_blob_sha": "5d5165bc19744462a085c7f31e024c56501b5c51"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-card-action-area/",
+    "implementation_prompt": "Integrate Material UI CardActionArea into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-cardactions",
+    "name": "CardActions",
+    "category": "application UI",
+    "description": "CardActions component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/CardActions/CardActions.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/CardActions/CardActions.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/CardActions/CardActions.js",
+      "upstream_blob_sha": "e876954bd571c2c69090dbaf8dc0b1a31eaa5b24"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-card-actions/",
+    "implementation_prompt": "Integrate Material UI CardActions into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-cardcontent",
+    "name": "CardContent",
+    "category": "application UI",
+    "description": "CardContent component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/CardContent/CardContent.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/CardContent/CardContent.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/CardContent/CardContent.js",
+      "upstream_blob_sha": "5d3c13a48255d8ce7916fdfff326ec515230dc01"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-card-content/",
+    "implementation_prompt": "Integrate Material UI CardContent into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-cardheader",
+    "name": "CardHeader",
+    "category": "application UI",
+    "description": "CardHeader component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/CardHeader/CardHeader.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/CardHeader/CardHeader.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/CardHeader/CardHeader.js",
+      "upstream_blob_sha": "05ac33caede251a839cf312a3ef0d66e23911046"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-card-header/",
+    "implementation_prompt": "Integrate Material UI CardHeader into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-cardmedia",
+    "name": "CardMedia",
+    "category": "application UI",
+    "description": "CardMedia component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/CardMedia/CardMedia.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/CardMedia/CardMedia.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/CardMedia/CardMedia.js",
+      "upstream_blob_sha": "941f49465c6c49760d4fc945b08f3e6799e820e5"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-card-media/",
+    "implementation_prompt": "Integrate Material UI CardMedia into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-checkbox",
+    "name": "Checkbox",
+    "category": "form input",
+    "description": "Checkbox component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Checkbox/Checkbox.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Checkbox/Checkbox.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Checkbox/Checkbox.js",
+      "upstream_blob_sha": "b392c1e557886175953c5580fbe63e76edcde179"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-checkbox/",
+    "implementation_prompt": "Integrate Material UI Checkbox into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-chip",
+    "name": "Chip",
+    "category": "tags",
+    "description": "Chip component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Chip/Chip.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Chip/Chip.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Chip/Chip.js",
+      "upstream_blob_sha": "a87878d68fe3c442cd5bd3f064d305d76459b1a3"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-chip/",
+    "implementation_prompt": "Integrate Material UI Chip into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-circularprogress",
+    "name": "CircularProgress",
+    "category": "application UI",
+    "description": "CircularProgress component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/CircularProgress/CircularProgress.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/CircularProgress/CircularProgress.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/CircularProgress/CircularProgress.js",
+      "upstream_blob_sha": "b29028df57681f9f44140fe1100f67e2bffe0ca8"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-circular-progress/",
+    "implementation_prompt": "Integrate Material UI CircularProgress into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-collapse",
+    "name": "Collapse",
+    "category": "application UI",
+    "description": "Collapse component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Collapse/Collapse.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Collapse/Collapse.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Collapse/Collapse.js",
+      "upstream_blob_sha": "752ca014ede8bc8f9f8f75e0cc41b9f06fb3d635"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-collapse/",
+    "implementation_prompt": "Integrate Material UI Collapse into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-container",
+    "name": "Container",
+    "category": "application UI",
+    "description": "Container component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Container/Container.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Container/Container.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Container/Container.js",
+      "upstream_blob_sha": "d50f6811cc9fe3433fdc66f160ce123ca9e0dcc5"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-container/",
+    "implementation_prompt": "Integrate Material UI Container into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-cssbaseline",
+    "name": "CssBaseline",
+    "category": "application UI",
+    "description": "CssBaseline component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/CssBaseline/CssBaseline.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/CssBaseline/CssBaseline.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/CssBaseline/CssBaseline.js",
+      "upstream_blob_sha": "c5d23c3c77665a0b0101b9f71f6590569798fe32"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-css-baseline/",
+    "implementation_prompt": "Integrate Material UI CssBaseline into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-dialog",
+    "name": "Dialog",
+    "category": "dialog",
+    "description": "Dialog component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Dialog/Dialog.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Dialog/Dialog.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Dialog/Dialog.js",
+      "upstream_blob_sha": "6837a1eb74e4eac7b138a9f54ede3888ff393204"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-dialog/",
+    "implementation_prompt": "Integrate Material UI Dialog into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-dialogactions",
+    "name": "DialogActions",
+    "category": "application UI",
+    "description": "DialogActions component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/DialogActions/DialogActions.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/DialogActions/DialogActions.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/DialogActions/DialogActions.js",
+      "upstream_blob_sha": "2af93f4b9751b092759a98ed381530b1f87fbdf4"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-dialog-actions/",
+    "implementation_prompt": "Integrate Material UI DialogActions into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-dialogcontent",
+    "name": "DialogContent",
+    "category": "application UI",
+    "description": "DialogContent component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/DialogContent/DialogContent.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/DialogContent/DialogContent.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/DialogContent/DialogContent.js",
+      "upstream_blob_sha": "3fbd8917e5663efbd8b55c2bec32d77287ce1d9e"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-dialog-content/",
+    "implementation_prompt": "Integrate Material UI DialogContent into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-dialogcontenttext",
+    "name": "DialogContentText",
+    "category": "application UI",
+    "description": "DialogContentText component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/DialogContentText/DialogContentText.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/DialogContentText/DialogContentText.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/DialogContentText/DialogContentText.js",
+      "upstream_blob_sha": "630af03ea95cab222cf7c27060f382457237a236"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-dialog-content-text/",
+    "implementation_prompt": "Integrate Material UI DialogContentText into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-dialogtitle",
+    "name": "DialogTitle",
+    "category": "application UI",
+    "description": "DialogTitle component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/DialogTitle/DialogTitle.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/DialogTitle/DialogTitle.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/DialogTitle/DialogTitle.js",
+      "upstream_blob_sha": "2f8c6b0e21c8a6afc325cd6f0ef5dd999bca8013"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-dialog-title/",
+    "implementation_prompt": "Integrate Material UI DialogTitle into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-divider",
+    "name": "Divider",
+    "category": "application UI",
+    "description": "Divider component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Divider/Divider.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Divider/Divider.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Divider/Divider.js",
+      "upstream_blob_sha": "cf7802d83422ff42c4ad235340476e5c3e7af257"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-divider/",
+    "implementation_prompt": "Integrate Material UI Divider into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-drawer",
+    "name": "Drawer",
+    "category": "navigation",
+    "description": "Drawer component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Drawer/Drawer.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Drawer/Drawer.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Drawer/Drawer.js",
+      "upstream_blob_sha": "d1406917dfecbe90cafa8ef34b36e027eec51263"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-drawer/",
+    "implementation_prompt": "Integrate Material UI Drawer into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-fab",
+    "name": "Fab",
+    "category": "application UI",
+    "description": "Fab component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Fab/Fab.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Fab/Fab.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Fab/Fab.js",
+      "upstream_blob_sha": "e0c23f420afee880d4d6271157dac4dc5360aff5"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-fab/",
+    "implementation_prompt": "Integrate Material UI Fab into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-fade",
+    "name": "Fade",
+    "category": "application UI",
+    "description": "Fade component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Fade/Fade.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Fade/Fade.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Fade/Fade.js",
+      "upstream_blob_sha": "cca42050af04f3fc8f7bbb88859264348976c326"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-fade/",
+    "implementation_prompt": "Integrate Material UI Fade into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-filledinput",
+    "name": "FilledInput",
+    "category": "application UI",
+    "description": "FilledInput component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/FilledInput/FilledInput.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/FilledInput/FilledInput.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/FilledInput/FilledInput.js",
+      "upstream_blob_sha": "78a3cdc3f7abb17f00d7567b49287d8923ff9940"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-filled-input/",
+    "implementation_prompt": "Integrate Material UI FilledInput into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-formcontrol",
+    "name": "FormControl",
+    "category": "forms",
+    "description": "FormControl component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/FormControl/FormControl.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/FormControl/FormControl.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/FormControl/FormControl.js",
+      "upstream_blob_sha": "a633bcc0ea8391327706673a54cf4c63710a9b80"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-form-control/",
+    "implementation_prompt": "Integrate Material UI FormControl into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-formcontrollabel",
+    "name": "FormControlLabel",
+    "category": "application UI",
+    "description": "FormControlLabel component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/FormControlLabel/FormControlLabel.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/FormControlLabel/FormControlLabel.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/FormControlLabel/FormControlLabel.js",
+      "upstream_blob_sha": "ca683484970f5cf03a5006e24fed5dac287f634c"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-form-control-label/",
+    "implementation_prompt": "Integrate Material UI FormControlLabel into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-formgroup",
+    "name": "FormGroup",
+    "category": "application UI",
+    "description": "FormGroup component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/FormGroup/FormGroup.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/FormGroup/FormGroup.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/FormGroup/FormGroup.js",
+      "upstream_blob_sha": "6e42498a988307772a7e3c289bb411373a71639f"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-form-group/",
+    "implementation_prompt": "Integrate Material UI FormGroup into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-formhelpertext",
+    "name": "FormHelperText",
+    "category": "application UI",
+    "description": "FormHelperText component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/FormHelperText/FormHelperText.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/FormHelperText/FormHelperText.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/FormHelperText/FormHelperText.js",
+      "upstream_blob_sha": "f8aca83ace1bfbe1e1603320b5a23ac7693da06a"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-form-helper-text/",
+    "implementation_prompt": "Integrate Material UI FormHelperText into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-formlabel",
+    "name": "FormLabel",
+    "category": "application UI",
+    "description": "FormLabel component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/FormLabel/FormLabel.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/FormLabel/FormLabel.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/FormLabel/FormLabel.js",
+      "upstream_blob_sha": "1175c10ec7d87e6d863fd44ae3039dcbd5fd494d"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-form-label/",
+    "implementation_prompt": "Integrate Material UI FormLabel into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-globalstyles",
+    "name": "GlobalStyles",
+    "category": "application UI",
+    "description": "GlobalStyles component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/GlobalStyles/GlobalStyles.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/GlobalStyles/GlobalStyles.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/GlobalStyles/GlobalStyles.js",
+      "upstream_blob_sha": "fdc3d72f9115f238c021e9d7b583892c4891fdfb"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-global-styles/",
+    "implementation_prompt": "Integrate Material UI GlobalStyles into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-grow",
+    "name": "Grow",
+    "category": "application UI",
+    "description": "Grow component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Grow/Grow.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Grow/Grow.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Grow/Grow.js",
+      "upstream_blob_sha": "487ddbb591cdd4167c826d3107acbe08c126e8c9"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-grow/",
+    "implementation_prompt": "Integrate Material UI Grow into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-icon",
+    "name": "Icon",
+    "category": "application UI",
+    "description": "Icon component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Icon/Icon.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Icon/Icon.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Icon/Icon.js",
+      "upstream_blob_sha": "65c3ec436f8d2b79338ef79a5e5b84b43413e73a"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-icon/",
+    "implementation_prompt": "Integrate Material UI Icon into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-iconbutton",
+    "name": "IconButton",
+    "category": "actions",
+    "description": "IconButton component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/IconButton/IconButton.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/IconButton/IconButton.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/IconButton/IconButton.js",
+      "upstream_blob_sha": "d34397fde46bbf64b58ce10405f657a23f1f79ad"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-icon-button/",
+    "implementation_prompt": "Integrate Material UI IconButton into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-imagelist",
+    "name": "ImageList",
+    "category": "application UI",
+    "description": "ImageList component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ImageList/ImageList.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/ImageList/ImageList.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ImageList/ImageList.js",
+      "upstream_blob_sha": "7f23316ae7835965b28a38ccd0cf9bfcfaae14ce"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-image-list/",
+    "implementation_prompt": "Integrate Material UI ImageList into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-imagelistitem",
+    "name": "ImageListItem",
+    "category": "application UI",
+    "description": "ImageListItem component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ImageListItem/ImageListItem.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/ImageListItem/ImageListItem.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ImageListItem/ImageListItem.js",
+      "upstream_blob_sha": "aeac6e4e7949b187ddad1815fc0bfff4973ba50c"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-image-list-item/",
+    "implementation_prompt": "Integrate Material UI ImageListItem into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-imagelistitembar",
+    "name": "ImageListItemBar",
+    "category": "application UI",
+    "description": "ImageListItemBar component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ImageListItemBar/ImageListItemBar.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/ImageListItemBar/ImageListItemBar.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ImageListItemBar/ImageListItemBar.js",
+      "upstream_blob_sha": "de17798daa1e0cb9cb471aa416e8ce7624f8ca6a"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-image-list-item-bar/",
+    "implementation_prompt": "Integrate Material UI ImageListItemBar into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-input",
+    "name": "Input",
+    "category": "forms",
+    "description": "Input component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Input/Input.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Input/Input.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Input/Input.js",
+      "upstream_blob_sha": "ebecdb246ea45fd1d97d9571e7bac08207d2a9e8"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-input/",
+    "implementation_prompt": "Integrate Material UI Input into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-inputadornment",
+    "name": "InputAdornment",
+    "category": "application UI",
+    "description": "InputAdornment component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/InputAdornment/InputAdornment.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/InputAdornment/InputAdornment.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/InputAdornment/InputAdornment.js",
+      "upstream_blob_sha": "1926a1394f047652ea06c792daee8a260f023e80"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-input-adornment/",
+    "implementation_prompt": "Integrate Material UI InputAdornment into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-inputbase",
+    "name": "InputBase",
+    "category": "application UI",
+    "description": "InputBase component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/InputBase/InputBase.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/InputBase/InputBase.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/InputBase/InputBase.js",
+      "upstream_blob_sha": "1b69aedd02377e13c6baeae1ad1514c23066cd54"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-input-base/",
+    "implementation_prompt": "Integrate Material UI InputBase into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-inputlabel",
+    "name": "InputLabel",
+    "category": "application UI",
+    "description": "InputLabel component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/InputLabel/InputLabel.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/InputLabel/InputLabel.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/InputLabel/InputLabel.js",
+      "upstream_blob_sha": "c0858a11d51f5dbb92e1198623b0176f0a425867"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-input-label/",
+    "implementation_prompt": "Integrate Material UI InputLabel into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-linearprogress",
+    "name": "LinearProgress",
+    "category": "application UI",
+    "description": "LinearProgress component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/LinearProgress/LinearProgress.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/LinearProgress/LinearProgress.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/LinearProgress/LinearProgress.js",
+      "upstream_blob_sha": "efd9d8bb588b7391d9f28e922f90bb7caa185e03"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-linear-progress/",
+    "implementation_prompt": "Integrate Material UI LinearProgress into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-link",
+    "name": "Link",
+    "category": "navigation",
+    "description": "Link component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Link/Link.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Link/Link.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Link/Link.js",
+      "upstream_blob_sha": "da5fa1d48940fc617e997958b9317f4486092135"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-link/",
+    "implementation_prompt": "Integrate Material UI Link into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-list",
+    "name": "List",
+    "category": "data presentation",
+    "description": "List component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/List/List.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/List/List.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/List/List.js",
+      "upstream_blob_sha": "319ff408b30b88226d92448ac33c9adcded3df5e"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-list/",
+    "implementation_prompt": "Integrate Material UI List into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-listitem",
+    "name": "ListItem",
+    "category": "application UI",
+    "description": "ListItem component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ListItem/ListItem.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/ListItem/ListItem.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ListItem/ListItem.js",
+      "upstream_blob_sha": "d9d9bf18ce9fda73c58a0a5e11130f3df3104f62"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-list-item/",
+    "implementation_prompt": "Integrate Material UI ListItem into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-listitemavatar",
+    "name": "ListItemAvatar",
+    "category": "application UI",
+    "description": "ListItemAvatar component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ListItemAvatar/ListItemAvatar.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/ListItemAvatar/ListItemAvatar.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ListItemAvatar/ListItemAvatar.js",
+      "upstream_blob_sha": "8b9386d1b90331a7aacccd98f31a092004672a4a"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-list-item-avatar/",
+    "implementation_prompt": "Integrate Material UI ListItemAvatar into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-listitembutton",
+    "name": "ListItemButton",
+    "category": "application UI",
+    "description": "ListItemButton component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ListItemButton/ListItemButton.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/ListItemButton/ListItemButton.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ListItemButton/ListItemButton.js",
+      "upstream_blob_sha": "d3cc288d19307a82b8f41d34a9f9631757113dda"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-list-item-button/",
+    "implementation_prompt": "Integrate Material UI ListItemButton into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-listitemicon",
+    "name": "ListItemIcon",
+    "category": "application UI",
+    "description": "ListItemIcon component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ListItemIcon/ListItemIcon.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/ListItemIcon/ListItemIcon.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ListItemIcon/ListItemIcon.js",
+      "upstream_blob_sha": "86c6fbe43192c23c47d7a14d044dbff33880606c"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-list-item-icon/",
+    "implementation_prompt": "Integrate Material UI ListItemIcon into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-listitemsecondaryaction",
+    "name": "ListItemSecondaryAction",
+    "category": "application UI",
+    "description": "ListItemSecondaryAction component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ListItemSecondaryAction/ListItemSecondaryAction.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/ListItemSecondaryAction/ListItemSecondaryAction.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ListItemSecondaryAction/ListItemSecondaryAction.js",
+      "upstream_blob_sha": "fe563924769dd380329b84a401c03c0c981d6e73"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-list-item-secondary-action/",
+    "implementation_prompt": "Integrate Material UI ListItemSecondaryAction into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-listitemtext",
+    "name": "ListItemText",
+    "category": "application UI",
+    "description": "ListItemText component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ListItemText/ListItemText.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/ListItemText/ListItemText.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ListItemText/ListItemText.js",
+      "upstream_blob_sha": "6703b7408c09f283d55edb6e572d16c5cc16f681"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-list-item-text/",
+    "implementation_prompt": "Integrate Material UI ListItemText into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-listsubheader",
+    "name": "ListSubheader",
+    "category": "application UI",
+    "description": "ListSubheader component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ListSubheader/ListSubheader.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/ListSubheader/ListSubheader.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ListSubheader/ListSubheader.js",
+      "upstream_blob_sha": "287b60ad8f953357be32faa933f9b22a8a3f2c6c"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-list-subheader/",
+    "implementation_prompt": "Integrate Material UI ListSubheader into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-menu",
+    "name": "Menu",
+    "category": "navigation",
+    "description": "Menu component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Menu/Menu.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Menu/Menu.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Menu/Menu.js",
+      "upstream_blob_sha": "3593bc4bc697d691d00efacdd1298ea5f2ddeb42"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-menu/",
+    "implementation_prompt": "Integrate Material UI Menu into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-menuitem",
+    "name": "MenuItem",
+    "category": "application UI",
+    "description": "MenuItem component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/MenuItem/MenuItem.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/MenuItem/MenuItem.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/MenuItem/MenuItem.js",
+      "upstream_blob_sha": "49ff429d238ecd26e74d94b2efa665b8bfe8a47d"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-menu-item/",
+    "implementation_prompt": "Integrate Material UI MenuItem into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-menulist",
+    "name": "MenuList",
+    "category": "application UI",
+    "description": "MenuList component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/MenuList/MenuList.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/MenuList/MenuList.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/MenuList/MenuList.js",
+      "upstream_blob_sha": "0807c1e15969f5cebe209d84d33956486073078e"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-menu-list/",
+    "implementation_prompt": "Integrate Material UI MenuList into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-mobilestepper",
+    "name": "MobileStepper",
+    "category": "application UI",
+    "description": "MobileStepper component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/MobileStepper/MobileStepper.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/MobileStepper/MobileStepper.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/MobileStepper/MobileStepper.js",
+      "upstream_blob_sha": "8159d6da683a7cbabbc333451177811710909027"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-mobile-stepper/",
+    "implementation_prompt": "Integrate Material UI MobileStepper into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-modal",
+    "name": "Modal",
+    "category": "application UI",
+    "description": "Modal component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Modal/Modal.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Modal/Modal.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Modal/Modal.js",
+      "upstream_blob_sha": "75c9ad36da8671948ae00cfc1eea1398a31f21cb"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-modal/",
+    "implementation_prompt": "Integrate Material UI Modal into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-nativeselect",
+    "name": "NativeSelect",
+    "category": "application UI",
+    "description": "NativeSelect component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/NativeSelect/NativeSelect.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/NativeSelect/NativeSelect.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/NativeSelect/NativeSelect.js",
+      "upstream_blob_sha": "61a4ea2f6975394ed73a3732d0d0df9994d8ca39"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-native-select/",
+    "implementation_prompt": "Integrate Material UI NativeSelect into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-outlinedinput",
+    "name": "OutlinedInput",
+    "category": "application UI",
+    "description": "OutlinedInput component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/OutlinedInput/OutlinedInput.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/OutlinedInput/OutlinedInput.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/OutlinedInput/OutlinedInput.js",
+      "upstream_blob_sha": "6b33b29f358db2b91c7fdd318162dc399209cd87"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-outlined-input/",
+    "implementation_prompt": "Integrate Material UI OutlinedInput into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-pagination",
+    "name": "Pagination",
+    "category": "data navigation",
+    "description": "Pagination component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Pagination/Pagination.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Pagination/Pagination.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Pagination/Pagination.js",
+      "upstream_blob_sha": "d9551fee1b9df61ed41bfae80d7ab0df4169a86e"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-pagination/",
+    "implementation_prompt": "Integrate Material UI Pagination into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-paginationitem",
+    "name": "PaginationItem",
+    "category": "application UI",
+    "description": "PaginationItem component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/PaginationItem/PaginationItem.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/PaginationItem/PaginationItem.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/PaginationItem/PaginationItem.js",
+      "upstream_blob_sha": "f898757de410d30e94c4baeac91686bece5c2a37"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-pagination-item/",
+    "implementation_prompt": "Integrate Material UI PaginationItem into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-paper",
+    "name": "Paper",
+    "category": "application UI",
+    "description": "Paper component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Paper/Paper.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Paper/Paper.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Paper/Paper.js",
+      "upstream_blob_sha": "ac7ab3888de661f5165ebd92f1baf720270c12c1"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-paper/",
+    "implementation_prompt": "Integrate Material UI Paper into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-popover",
+    "name": "Popover",
+    "category": "contextual UI",
+    "description": "Popover component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Popover/Popover.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Popover/Popover.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Popover/Popover.js",
+      "upstream_blob_sha": "15ca6d4a59147d168cc86744bb5c2b2595551ecb"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-popover/",
+    "implementation_prompt": "Integrate Material UI Popover into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-radio",
+    "name": "Radio",
+    "category": "forms",
+    "description": "Radio component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Radio/Radio.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Radio/Radio.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Radio/Radio.js",
+      "upstream_blob_sha": "cd3c8505ce0fc588774afe234430c5cc79f1bc58"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-radio/",
+    "implementation_prompt": "Integrate Material UI Radio into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-radiogroup",
+    "name": "RadioGroup",
+    "category": "application UI",
+    "description": "RadioGroup component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/RadioGroup/RadioGroup.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/RadioGroup/RadioGroup.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/RadioGroup/RadioGroup.js",
+      "upstream_blob_sha": "d9c415f03493c049596bcdc94215d19b56949d25"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-radio-group/",
+    "implementation_prompt": "Integrate Material UI RadioGroup into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-rating",
+    "name": "Rating",
+    "category": "feedback",
+    "description": "Rating component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Rating/Rating.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Rating/Rating.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Rating/Rating.js",
+      "upstream_blob_sha": "21dc00cbca8664fb4c8487e148dd55e7817a11d8"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-rating/",
+    "implementation_prompt": "Integrate Material UI Rating into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-scopedcssbaseline",
+    "name": "ScopedCssBaseline",
+    "category": "application UI",
+    "description": "ScopedCssBaseline component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ScopedCssBaseline/ScopedCssBaseline.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/ScopedCssBaseline/ScopedCssBaseline.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/ScopedCssBaseline/ScopedCssBaseline.js",
+      "upstream_blob_sha": "6c8c1f5b253cd5d9a5aee32c26cc16dabd913b97"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-scoped-css-baseline/",
+    "implementation_prompt": "Integrate Material UI ScopedCssBaseline into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-select",
+    "name": "Select",
+    "category": "forms",
+    "description": "Select component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Select/Select.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Select/Select.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Select/Select.js",
+      "upstream_blob_sha": "93ed7c19b14599e61c16de6dd78cf00ea274071f"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-select/",
+    "implementation_prompt": "Integrate Material UI Select into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-skeleton",
+    "name": "Skeleton",
+    "category": "application UI",
+    "description": "Skeleton component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Skeleton/Skeleton.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Skeleton/Skeleton.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Skeleton/Skeleton.js",
+      "upstream_blob_sha": "34f8dc8fd371eb36abfe25fdd8af920030913874"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-skeleton/",
+    "implementation_prompt": "Integrate Material UI Skeleton into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-slide",
+    "name": "Slide",
+    "category": "application UI",
+    "description": "Slide component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Slide/Slide.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Slide/Slide.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Slide/Slide.js",
+      "upstream_blob_sha": "8513c5aef6924a2ffa25b11b870bd575001b6cb3"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-slide/",
+    "implementation_prompt": "Integrate Material UI Slide into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-slider",
+    "name": "Slider",
+    "category": "forms",
+    "description": "Slider component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Slider/Slider.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Slider/Slider.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Slider/Slider.js",
+      "upstream_blob_sha": "08f1c2c49117f1b6f952382697f30777deec024e"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-slider/",
+    "implementation_prompt": "Integrate Material UI Slider into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-snackbar",
+    "name": "Snackbar",
+    "category": "notifications",
+    "description": "Snackbar component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Snackbar/Snackbar.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Snackbar/Snackbar.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Snackbar/Snackbar.js",
+      "upstream_blob_sha": "3415a9bffc3bead7f179ec759ff08b6083112d26"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-snackbar/",
+    "implementation_prompt": "Integrate Material UI Snackbar into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-snackbarcontent",
+    "name": "SnackbarContent",
+    "category": "application UI",
+    "description": "SnackbarContent component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/SnackbarContent/SnackbarContent.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/SnackbarContent/SnackbarContent.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/SnackbarContent/SnackbarContent.js",
+      "upstream_blob_sha": "b524d9a5c4baa8dda2da7b9c7714c77bd860e53f"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-snackbar-content/",
+    "implementation_prompt": "Integrate Material UI SnackbarContent into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-speeddial",
+    "name": "SpeedDial",
+    "category": "application UI",
+    "description": "SpeedDial component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/SpeedDial/SpeedDial.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/SpeedDial/SpeedDial.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/SpeedDial/SpeedDial.js",
+      "upstream_blob_sha": "71e580ad04ce7421c8b0382c67308f88e946d546"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-speed-dial/",
+    "implementation_prompt": "Integrate Material UI SpeedDial into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-speeddialaction",
+    "name": "SpeedDialAction",
+    "category": "application UI",
+    "description": "SpeedDialAction component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/SpeedDialAction/SpeedDialAction.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/SpeedDialAction/SpeedDialAction.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/SpeedDialAction/SpeedDialAction.js",
+      "upstream_blob_sha": "c53b47b1af2ae405edc31a34cb2183af3745b075"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-speed-dial-action/",
+    "implementation_prompt": "Integrate Material UI SpeedDialAction into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-speeddialicon",
+    "name": "SpeedDialIcon",
+    "category": "application UI",
+    "description": "SpeedDialIcon component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/SpeedDialIcon/SpeedDialIcon.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/SpeedDialIcon/SpeedDialIcon.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/SpeedDialIcon/SpeedDialIcon.js",
+      "upstream_blob_sha": "eff069dece8b2725928bdc5b55b5f60987414b46"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-speed-dial-icon/",
+    "implementation_prompt": "Integrate Material UI SpeedDialIcon into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-stack",
+    "name": "Stack",
+    "category": "application UI",
+    "description": "Stack component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Stack/Stack.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Stack/Stack.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Stack/Stack.js",
+      "upstream_blob_sha": "d1ac706c46ff1e00be432018ad7b53d1a2c9233b"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-stack/",
+    "implementation_prompt": "Integrate Material UI Stack into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-step",
+    "name": "Step",
+    "category": "application UI",
+    "description": "Step component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Step/Step.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/Step/Step.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/Step/Step.js",
+      "upstream_blob_sha": "9de9d42243b6e54a6c6de033c522b553641cf3ef"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-step/",
+    "implementation_prompt": "Integrate Material UI Step into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-stepbutton",
+    "name": "StepButton",
+    "category": "application UI",
+    "description": "StepButton component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/StepButton/StepButton.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/StepButton/StepButton.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/StepButton/StepButton.js",
+      "upstream_blob_sha": "5bd8d73b22763d32c219db479e91aa676ee46af3"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-step-button/",
+    "implementation_prompt": "Integrate Material UI StepButton into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-stepconnector",
+    "name": "StepConnector",
+    "category": "application UI",
+    "description": "StepConnector component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/StepConnector/StepConnector.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/StepConnector/StepConnector.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/StepConnector/StepConnector.js",
+      "upstream_blob_sha": "4df2d1b86510341f5bc6194d6845351eaab98928"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-step-connector/",
+    "implementation_prompt": "Integrate Material UI StepConnector into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mui-stepcontent",
+    "name": "StepContent",
+    "category": "application UI",
+    "description": "StepContent component from Material UI's open-source React component package.",
+    "source": {
+      "canonical_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/StepContent/StepContent.js",
+      "repository": "mui/material-ui",
+      "path": "packages/mui-material/src/StepContent/StepContent.js",
+      "revision": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+      "source_code_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/packages/mui-material/src/StepContent/StepContent.js",
+      "upstream_blob_sha": "864db662d2eb4c00d63e5d9221e1423fb9db545a"
+    },
+    "framework": [
+      "React",
+      "JavaScript"
+    ],
+    "dependencies": [
+      "@mui/material package dependencies; inspect upstream imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mui-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mui.com/material-ui/react-step-content/",
+    "implementation_prompt": "Integrate Material UI StepContent into the existing React application. Inspect imports and peer dependencies, adapt theme tokens to the host design system, preserve keyboard/screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
   }
 ]
