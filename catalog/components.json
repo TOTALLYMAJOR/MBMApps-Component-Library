@@ -1446,5 +1446,1200 @@
     "evidence_confidence": "medium",
     "acquired_at": null,
     "test_record": null
+  },
+  {
+    "id": "candidate-046",
+    "name": "Sidebar",
+    "category": "Navigation / dashboard shell",
+    "description": "Candidate from shadcn/ui; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/base/sidebar",
+      "repository": "https://github.com/shadcn-ui/ui",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/shadcn-ui/ui",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [
+      "class-variance-authority",
+      "lucide-react",
+      "radix-ui",
+      "@/registry/new-york-v4/hooks/use-mobile",
+      "@/registry/new-york-v4/ui/button",
+      "@/registry/new-york-v4/ui/input"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "shadcn/ui; use with attribution/license notice preserved under the repository MIT license.",
+    "preview_url": "https://ui.shadcn.com/docs/components/base/sidebar#usage",
+    "implementation_prompt": "Build a responsive application shell with SidebarProvider, a collapsible Sidebar containing grouped navigation and badges, SidebarTrigger in the header, and a main content area; support mobile behavior, keyboard toggling, controlled open state, and RTL without changing the component's accessible semantics.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-047",
+    "name": "Navigation Menu",
+    "category": "Navigation",
+    "description": "Candidate from shadcn/ui; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/base/navigation-menu",
+      "repository": "https://github.com/shadcn-ui/ui",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/shadcn-ui/ui",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [
+      "class-variance-authority",
+      "lucide-react",
+      "radix-ui"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "shadcn/ui; use with attribution/license notice preserved under the repository MIT license.",
+    "preview_url": "https://ui.shadcn.com/docs/components/base/navigation-menu#usage",
+    "implementation_prompt": "Create a responsive product navigation using NavigationMenu, NavigationMenuList, trigger/content dropdowns, viewport, and links; keep keyboard navigation and focus behavior intact, use the documented link composition approach for the app router, and provide concise grouped labels for a business SaaS header.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-048",
+    "name": "Data Table",
+    "category": "Data / business workflow",
+    "description": "Candidate from shadcn/ui; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/base/data-table",
+      "repository": "https://github.com/shadcn-ui/ui",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/shadcn-ui/ui",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React (the official guide says its Next.js example works with any other React framework)"
+    ],
+    "dependencies": [
+      "@tanstack/react-table"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "shadcn/ui; the guide combines the Table component with TanStack Table and is distributed by the repository under MIT.",
+    "preview_url": "https://ui.shadcn.com/docs/components/base/data-table#basic-table",
+    "implementation_prompt": "Implement a typed payments or orders DataTable using the documented Table component and TanStack Table: add sortable columns, filterable status/email, pagination, column visibility, row selection, formatted cells, and row actions; keep table state explicit and make toolbar controls keyboard accessible.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-049",
+    "name": "Chart",
+    "category": "Data visualization / dashboard",
+    "description": "Candidate from shadcn/ui; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/base/chart",
+      "repository": "https://github.com/shadcn-ui/ui",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/shadcn-ui/ui",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [
+      "recharts"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "shadcn/ui; chart primitives use Recharts under the hood.",
+    "preview_url": "https://ui.shadcn.com/docs/components/base/chart#your-first-chart",
+    "implementation_prompt": "Build an accessible analytics card with ChartContainer, a typed chartConfig, and a Recharts bar or area chart; add CartesianGrid, axis, ChartTooltip/ChartTooltipContent, and ChartLegend/ChartLegendContent, use theme CSS variables, and provide a useful empty/loading state.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-050",
+    "name": "Card",
+    "category": "Dashboard / workflow surface",
+    "description": "Candidate from shadcn/ui; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/base/card",
+      "repository": "https://github.com/shadcn-ui/ui",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/shadcn-ui/ui",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "shadcn/ui; use with attribution/license notice preserved under the repository MIT license.",
+    "preview_url": "https://ui.shadcn.com/docs/components/base/card#usage",
+    "implementation_prompt": "Compose a dashboard KPI and workflow surface with Card, CardHeader, CardTitle, CardDescription, CardAction, CardContent, and CardFooter; include a concise metric, trend/status badge, primary action, and responsive grid, while keeping heading hierarchy and action affordances clear.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-051",
+    "name": "Dock",
+    "category": "Navigation / interactive hero navigation",
+    "description": "Candidate from Magic UI; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/dock",
+      "repository": "https://github.com/magicuidesign/magicui",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/magicuidesign/magicui",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React + TypeScript + Tailwind CSS; client component"
+    ],
+    "dependencies": [
+      "react",
+      "motion/react",
+      "class-variance-authority",
+      "@/lib/utils (cn)"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Magic UI documents credits to Build UI for the magnified dock and to Ritesh Bucha for finding and improving it.",
+    "preview_url": "https://magicui.design/docs/components/dock",
+    "implementation_prompt": "Implement a responsive MacOS-style bottom dock for primary product navigation using Magic UI's Dock and DockIcon primitives. Use iconSize 40, iconMagnification 60, iconDistance 140 as the starting defaults; add tooltips/labels, keyboard-focusable links, and disable magnification on touch layouts. Keep the dock fixed, visually elevated, and usable over a dark or light hero.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-052",
+    "name": "Bento Grid",
+    "category": "Bento layout / feature grid",
+    "description": "Candidate from Magic UI; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/bento-grid",
+      "repository": "https://github.com/magicuidesign/magicui",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/magicuidesign/magicui",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React + TypeScript + Tailwind CSS"
+    ],
+    "dependencies": [
+      "react",
+      "@radix-ui/react-icons",
+      "@/lib/utils (cn)",
+      "@/components/ui/button"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Magic UI",
+    "preview_url": "https://magicui.design/docs/components/bento-grid",
+    "implementation_prompt": "Create a responsive product-feature bento section using BentoGrid and BentoCard. Give the primary capability a larger grid span, keep supporting workflows in compact cards, use concise titles and descriptions, and connect each card's CTA to a real route. Preserve the component's Tailwind layout while making spans collapse cleanly to one column on small screens.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-053",
+    "name": "Animated Beam",
+    "category": "Data flow / workflow visualization",
+    "description": "Candidate from Magic UI; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/animated-beam",
+      "repository": "https://github.com/magicuidesign/magicui",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/magicuidesign/magicui",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React + TypeScript + Tailwind CSS; client component"
+    ],
+    "dependencies": [
+      "react",
+      "motion/react",
+      "@/lib/utils (cn)"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Magic UI credits @itsarghyadas for figuring out the foundation of the component.",
+    "preview_url": "https://magicui.design/docs/components/animated-beam",
+    "implementation_prompt": "Build a responsive integration/workflow diagram with AnimatedBeam connecting labeled source, processing, and destination nodes. Use refs for each node, a relative container, and separate beams for multiple inputs/outputs; choose curvature and duration to keep the flow legible. Ensure the SVG overlay is pointer-events-none and the diagram degrades gracefully when nodes stack on mobile.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-054",
+    "name": "Marquee",
+    "category": "Testimonials / continuously scrolling content",
+    "description": "Candidate from Magic UI; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/marquee",
+      "repository": "https://github.com/magicuidesign/magicui",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/magicuidesign/magicui",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React + TypeScript + Tailwind CSS"
+    ],
+    "dependencies": [
+      "react",
+      "@/lib/utils (cn)"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Magic UI",
+    "preview_url": "https://magicui.design/docs/components/marquee",
+    "implementation_prompt": "Add a horizontally scrolling testimonial/logo marquee below the hero using Marquee. Render a duplicated, curated set of cards for a seamless loop, apply a subtle gradient mask at both edges, pause on hover when appropriate, and provide a reduced-motion fallback that shows a static responsive grid. Use the documented vertical or 3D variants only where they improve hierarchy.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-055",
+    "name": "Number Ticker",
+    "category": "Metrics / animated KPI",
+    "description": "Candidate from Magic UI; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/number-ticker",
+      "repository": "https://github.com/magicuidesign/magicui",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/magicuidesign/magicui",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React + TypeScript + Tailwind CSS; client component"
+    ],
+    "dependencies": [
+      "react",
+      "motion/react",
+      "@/lib/utils (cn)"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Magic UI",
+    "preview_url": "https://magicui.design/docs/components/number-ticker",
+    "implementation_prompt": "Use NumberTicker for dashboard KPIs such as revenue, active users, conversion rate, or uptime. Start values at zero (or a meaningful prior value), choose decimalPlaces for percentages/currency, and trigger the once-only in-view animation only when the metric enters the viewport. Pair each ticker with a stable label and accessible text so motion is enhancement rather than the only information.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-056",
+    "name": "Card Nav",
+    "category": "Components / navigation",
+    "description": "Candidate from React Bits; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://reactbits.dev/components/card-nav",
+      "repository": "https://github.com/DavidHDev/react-bits",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/DavidHDev/react-bits",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [
+      "@hugeicons/react@^1.1.10",
+      "@hugeicons/core-free-icons@^4.3.3"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT + Commons Clause. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Created and maintained by David Haz.",
+    "preview_url": "https://reactbits.dev/components/card-nav",
+    "implementation_prompt": "Build a responsive React navigation bar using Card Nav: keep the bar compact by default, then spring it open into a row of cards containing grouped links. Support a centered logo, configurable inline root styles, and the documented Huge Icons dependencies; preserve keyboard-accessible links and provide a mobile-friendly collapsed state.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-057",
+    "name": "Scroll Stack",
+    "category": "Components / cards and scroll animation",
+    "description": "Candidate from React Bits; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://reactbits.dev/components/scroll-stack",
+      "repository": "https://github.com/DavidHDev/react-bits",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/DavidHDev/react-bits",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT + Commons Clause. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Created and maintained by David Haz.",
+    "preview_url": "https://reactbits.dev/components/scroll-stack",
+    "implementation_prompt": "Create a scroll-driven card section with ScrollStack. Accept React children, typically ScrollStackItem elements; pin cards as the user scrolls, stack them into a deck, and settle them into a dimmed state with smooth motion. Allow inline card styling and support a contained scrolling mode without introducing extra dependencies.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-058",
+    "name": "Logo Loop",
+    "category": "Animations / marquee",
+    "description": "Candidate from React Bits; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://reactbits.dev/animations/logo-loop",
+      "repository": "https://github.com/DavidHDev/react-bits",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/DavidHDev/react-bits",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT + Commons Clause. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Created and maintained by David Haz.",
+    "preview_url": "https://reactbits.dev/animations/logo-loop",
+    "implementation_prompt": "Add a seamless, continuously looping logo marquee for a technology or customer-proof section. Pass a logos array whose items can be image sources or arbitrary React nodes, optionally with title, href, alt, and hoverColor; pause on hover, and expose custom item rendering, direction, speed, and inline container styling.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-059",
+    "name": "Infinite Spiral",
+    "category": "Components / 3D image layout",
+    "description": "Candidate from React Bits; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://reactbits.dev/components/infinite-spiral",
+      "repository": "https://github.com/DavidHDev/react-bits",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/DavidHDev/react-bits",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT + Commons Clause. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Created and maintained by David Haz.",
+    "preview_url": "https://reactbits.dev/components/infinite-spiral",
+    "implementation_prompt": "Create a hero or gallery with Infinite Spiral: arrange supplied images in an endlessly looping 3D helix, using the documented perspective control and adjustable motion, depth, spacing, card size, and radius. Keep the stage isolated and responsive, and provide a reduced-motion fallback for accessibility.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-060",
+    "name": "Line Sidebar",
+    "category": "Components / navigation",
+    "description": "Candidate from React Bits; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://reactbits.dev/components/line-sidebar",
+      "repository": "https://github.com/DavidHDev/react-bits",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/DavidHDev/react-bits",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT + Commons Clause. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Created and maintained by David Haz.",
+    "preview_url": "https://reactbits.dev/components/line-sidebar",
+    "implementation_prompt": "Implement a vertical Line Sidebar for section navigation: render a static list with line markers, then use cursor proximity to shift nearby items and highlight the active or hovered item. Make accent color, marker length, item gap, text size, smoothing, and maximum shift themeable with CSS variables and keep links keyboard accessible.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-061",
+    "name": "TextEffect",
+    "category": "Text animation / hero headline",
+    "description": "Candidate from Motion Primitives; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://motion-primitives.com/docs/text-effect",
+      "repository": "https://github.com/ibelick/motion-primitives",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/ibelick/motion-primitives",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React with TypeScript; Motion and Tailwind CSS"
+    ],
+    "dependencies": [
+      "react",
+      "motion",
+      "clsx",
+      "tailwind-merge"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/ibelick/motion-primitives#license",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Motion Primitives by ibelick",
+    "preview_url": "https://motion-primitives.com/docs/text-effect",
+    "implementation_prompt": "Build a hero headline with TextEffect. Render the headline per character or word, choose the documented fade, blur, slide, or scale preset, and tune delay, speedReveal, speedSegment, and container/segment transitions so the reveal is readable and respects the surrounding hero hierarchy. Keep the component's text content and semantic as prop configurable.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-062",
+    "name": "AnimatedGroup",
+    "category": "Group entrance animation / cards and bento layouts",
+    "description": "Candidate from Motion Primitives; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://motion-primitives.com/docs/animated-group",
+      "repository": "https://github.com/ibelick/motion-primitives",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/ibelick/motion-primitives",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React with TypeScript; Motion and Tailwind CSS"
+    ],
+    "dependencies": [
+      "react",
+      "motion",
+      "clsx",
+      "tailwind-merge"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/ibelick/motion-primitives#license",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Motion Primitives by ibelick",
+    "preview_url": "https://motion-primitives.com/docs/animated-group",
+    "implementation_prompt": "Wrap a dashboard card grid or bento layout in AnimatedGroup. Start with a documented preset such as fade, slide, scale, blur-sm, or blur-slide; then replace or extend the container and item variants for a staggered entrance. Use the documented as/asChild options when the wrapper must preserve the layout's semantic element.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-063",
+    "name": "Magnetic",
+    "category": "Cursor interaction / navigation and calls to action",
+    "description": "Candidate from Motion Primitives; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://motion-primitives.com/docs/magnetic",
+      "repository": "https://github.com/ibelick/motion-primitives",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/ibelick/motion-primitives",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React with TypeScript; Motion and Tailwind CSS"
+    ],
+    "dependencies": [
+      "react",
+      "motion"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/ibelick/motion-primitives#license",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Motion Primitives by ibelick",
+    "preview_url": "https://motion-primitives.com/docs/magnetic",
+    "implementation_prompt": "Add Magnetic around a primary hero CTA or compact navigation action. Keep the default spring behavior initially, then tune intensity and range for the target size; use actionArea=self for isolated controls, parent for a button cluster, or global only when the interaction should respond across the page. Nest Magnetic only when a layered effect is intentional.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-064",
+    "name": "InfiniteSlider",
+    "category": "Continuous marquee / logo strip and horizontal navigation",
+    "description": "Candidate from Motion Primitives; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://motion-primitives.com/docs/infinite-slider",
+      "repository": "https://github.com/ibelick/motion-primitives",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/ibelick/motion-primitives",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React with TypeScript; Motion and Tailwind CSS"
+    ],
+    "dependencies": [
+      "react",
+      "motion",
+      "react-use-measure",
+      "clsx",
+      "tailwind-merge"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/ibelick/motion-primitives#license",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Motion Primitives by ibelick",
+    "preview_url": "https://motion-primitives.com/docs/infinite-slider",
+    "implementation_prompt": "Create a continuously moving partner-logo or feature strip with InfiniteSlider. Set gap and pixels-per-second speed for the density, use speedOnHover to slow or pause the strip when users inspect it, and choose horizontal or vertical direction plus reverse when the composition needs it. Provide repeated, uniformly sized children so the loop reads as seamless.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-065",
+    "name": "Spotlight",
+    "category": "Pointer-following highlight / cards and hero surfaces",
+    "description": "Candidate from Motion Primitives; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://motion-primitives.com/docs/spotlight",
+      "repository": "https://github.com/ibelick/motion-primitives",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/ibelick/motion-primitives",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React with TypeScript; Motion and Tailwind CSS"
+    ],
+    "dependencies": [
+      "react",
+      "motion",
+      "clsx",
+      "tailwind-merge"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/ibelick/motion-primitives#license",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Motion Primitives; docs credit the Spotlight initiation to @divyanshu-vashishth",
+    "preview_url": "https://motion-primitives.com/docs/spotlight",
+    "implementation_prompt": "Place Spotlight inside a relative hero panel or feature card to create a pointer-following light. Tune size and springOptions for a calm or responsive feel, and apply the documented Tailwind gradient color classes for the desired hue. Keep the spotlight decorative and preserve readable contrast for card content.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-066",
+    "name": "Hero Highlight",
+    "category": "hero",
+    "description": "Candidate from Aceternity UI; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://ui.aceternity.com/components/hero-highlight",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": null,
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React, Next.js, Tailwind CSS, Motion (Framer Motion), and TypeScript"
+    ],
+    "dependencies": [
+      "React",
+      "Tailwind CSS",
+      "Motion (Framer Motion)"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent license result: unknown. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Aceternity UI by Manu Arora",
+    "preview_url": "https://ui.aceternity.com/live-preview/hero-highlight-demo",
+    "implementation_prompt": "Implement the exact Aceternity UI Hero Highlight component as a React/Next.js hero section: use HeroHighlight as the container and Highlight around the key headline phrase, preserve the component's text-highlight background effect, and expose children, className, and containerClassName for composition. Install it with the documented shadcn command rather than inventing a different component.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-067",
+    "name": "Navbar Menu",
+    "category": "navigation",
+    "description": "Candidate from Aceternity UI; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://ui.aceternity.com/components/navbar-menu",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": null,
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React, Next.js, Tailwind CSS, Motion (Framer Motion), and TypeScript"
+    ],
+    "dependencies": [
+      "React",
+      "Tailwind CSS",
+      "Motion (Framer Motion)"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent license result: unknown. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Aceternity UI by Manu Arora",
+    "preview_url": "https://ui.aceternity.com/live-preview/navbar-menu-demo",
+    "implementation_prompt": "Implement the exact Aceternity UI Navbar Menu for a React/Next.js site: create a navigation bar whose children animate on hover to reveal the large menu, use the documented NavbarMenu API and className prop, and keep the interaction responsive. Install via the documented @aceternity/navbar-menu shadcn registry command.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-068",
+    "name": "Bento Grid",
+    "category": "bento layout",
+    "description": "Candidate from Aceternity UI; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://ui.aceternity.com/components/bento-grid",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": null,
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React, Next.js, Tailwind CSS, Motion (Framer Motion), and TypeScript"
+    ],
+    "dependencies": [
+      "React",
+      "Tailwind CSS",
+      "Motion (Framer Motion)"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent license result: unknown. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Aceternity UI by Manu Arora",
+    "preview_url": "https://ui.aceternity.com/live-preview/bento-grid-demo",
+    "implementation_prompt": "Implement the exact Aceternity UI Bento Grid: build a skewed grid layout with title, description, and header content; map the documented items shape (title, description, header, icon) into BentoGridItem components; and keep the layout suitable for feature or product highlights. Install with the documented @aceternity/bento-grid shadcn command.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-069",
+    "name": "Timeline",
+    "category": "timeline",
+    "description": "Candidate from Aceternity UI; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://ui.aceternity.com/components/timeline",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": null,
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React, Next.js, Tailwind CSS, Motion (Framer Motion), and TypeScript"
+    ],
+    "dependencies": [
+      "React",
+      "Tailwind CSS",
+      "Motion (Framer Motion)"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent license result: unknown. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Aceternity UI by Manu Arora",
+    "preview_url": "https://ui.aceternity.com/live-preview/timeline-demo",
+    "implementation_prompt": "Implement the exact Aceternity UI Timeline for a changelog or business workflow: render the documented data array of TimelineEntry objects (title and React content), use the sticky header and scroll-beam-follow behavior described by the docs, and support rich ReactNode content such as images or release notes. Install via @aceternity/timeline.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-070",
+    "name": "Animated Tooltip",
+    "category": "animated tooltip",
+    "description": "Candidate from Aceternity UI; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://ui.aceternity.com/components/animated-tooltip",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": null,
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React, Next.js, Tailwind CSS, Motion (Framer Motion), and TypeScript"
+    ],
+    "dependencies": [
+      "React",
+      "Tailwind CSS",
+      "Motion (Framer Motion)"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent license result: unknown. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Aceternity UI by Manu Arora",
+    "preview_url": "https://ui.aceternity.com/live-preview/animated-tooltip-demo",
+    "implementation_prompt": "Implement the exact Aceternity UI Animated Tooltip: create hoverable items whose tooltip reveals while following the mouse pointer, pass the documented items array with id, name, designation, and image, and use it for people, team, or contributor avatars. Install with the documented @aceternity/animated-tooltip shadcn command.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-071",
+    "name": "Shadcn Data Grid",
+    "category": "data table / dashboard data grid",
+    "description": "Candidate from ReUI; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://reui.io/docs/components/base/data-grid",
+      "repository": "https://github.com/keenthemes/reui",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/keenthemes/reui",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React and Tailwind CSS"
+    ],
+    "dependencies": [
+      "TanStack Table v9",
+      "TanStack Virtual v3",
+      "dnd kit v6",
+      "Base UI v1"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/keenthemes/reui/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "ReUI / keenthemes; built as a custom Shadcn Data Grid.",
+    "preview_url": "https://reui.io/components/data-grid",
+    "implementation_prompt": "Build an admin data grid for customer records using ReUI Data Grid. Keep data and columns stable for React Compiler; add sorting, filtering, pagination, row selection, column visibility, drag-and-drop row ordering, virtualization, and localized labels. Use TanStack Table v9 feature registration and persist server-side pagination and row-order changes.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-072",
+    "name": "Shadcn Event Calendar",
+    "category": "business workflow / scheduling",
+    "description": "Candidate from ReUI; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://reui.io/docs/components/base/event-calendar",
+      "repository": "https://github.com/keenthemes/reui",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/keenthemes/reui",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React and Tailwind CSS"
+    ],
+    "dependencies": [
+      "Base UI v1",
+      "date-fns v4",
+      "@date-fns/tz"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/keenthemes/reui/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "ReUI / keenthemes; custom Shadcn Event Calendar.",
+    "preview_url": "https://reui.io/components/event-calendar",
+    "implementation_prompt": "Create a resource booking calendar with ReUI Event Calendar. Use controlled events with onEventsChange, a visible month/week/day/N-day/agenda switcher, resource day-grid, drag-and-drop and resize updates, recurrence, time-zone display, and an external CRUD persistence handler that can reject or adjust proposed updates.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-073",
+    "name": "Shadcn Kanban",
+    "category": "business workflow / project management",
+    "description": "Candidate from ReUI; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://reui.io/docs/components/base/kanban",
+      "repository": "https://github.com/keenthemes/reui",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/keenthemes/reui",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React and Tailwind CSS"
+    ],
+    "dependencies": [
+      "Base UI v1",
+      "dnd kit v6"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/keenthemes/reui/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "ReUI / keenthemes; custom Shadcn Kanban.",
+    "preview_url": "https://reui.io/components/kanban",
+    "implementation_prompt": "Implement a sales pipeline Kanban with ReUI Kanban. Model columns and typed items, use accessible drag-and-drop across columns, render handles and an overlay, optimistically update the board on completed moves, and persist through onValueCommit with rollback on backend failure.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-074",
+    "name": "Shadcn Stepper",
+    "category": "business workflow / wizard navigation",
+    "description": "Candidate from ReUI; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://reui.io/docs/components/base/stepper",
+      "repository": "https://github.com/keenthemes/reui",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/keenthemes/reui",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React and Tailwind CSS"
+    ],
+    "dependencies": [
+      "Base UI v1"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/keenthemes/reui/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "ReUI / keenthemes; custom Shadcn Stepper.",
+    "preview_url": "https://reui.io/components/stepper",
+    "implementation_prompt": "Build a multi-step vendor onboarding or invoice wizard with ReUI Stepper. Keep the active step controlled, show completed/current/upcoming states, validate each step before advancing, preserve entered data, support back navigation, and finish with a review and submit state.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-075",
+    "name": "Chart",
+    "category": "charts / dashboard analytics",
+    "description": "Candidate from ReUI; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://v1.reui.io/docs/chart",
+      "repository": "https://github.com/keenthemes/reui",
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/keenthemes/reui",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React and Tailwind CSS"
+    ],
+    "dependencies": [
+      "Recharts",
+      "shadcn/ui Chart"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": "https://github.com/keenthemes/reui/blob/main/LICENSE.md",
+      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "ReUI; the official page credits Recharts and shadcn/ui Chart.",
+    "preview_url": "https://v1.reui.io/docs/chart",
+    "implementation_prompt": "Create a responsive dashboard analytics panel with ReUI Chart and Recharts. Start with an interactive bar chart, provide accessible labels and a legend, support dark/light theme tokens, tooltips, and a selectable date range that updates the chart data without changing the chart container layout.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-076",
+    "name": "bento grid 01",
+    "category": "bento",
+    "description": "Candidate from 21st.dev; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://21st.dev/@avanishverma4/components/bento-grid-01",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": null,
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "Vite + React + TypeScript; React and Tailwind"
+    ],
+    "dependencies": [
+      "lucide-react",
+      "framer-motion"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent license result: unknown. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Awanish Verma; 21st.dev Community Components",
+    "preview_url": "https://cdn.21st.dev/avanishverma4/bento-grid-01/default/bundle.1765189800460.html",
+    "implementation_prompt": "Add a reusable, responsive animated bento grid for a SaaS feature section. Use React and Tailwind, with a typography card, adaptive layout cards, CDN/performance, security, and mobile-ready content; use framer-motion for animation and lucide-react for icons. Keep the layout responsive and adapt colors and copy to the host theme.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-077",
+    "name": "Bento Dashboard",
+    "category": "dashboard",
+    "description": "Candidate from 21st.dev; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://21st.dev/@daiwiikharihar/components/bento-dashboard",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": null,
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "Vite + React + TypeScript; React and Tailwind"
+    ],
+    "dependencies": [
+      "framer-motion"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent license result: unknown. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Daiwiik Harihar; 21st.dev Community Components",
+    "preview_url": "https://cdn.21st.dev/daiwiikharihar17147/bento-dashboard/default/bundle.1767862659777.html",
+    "implementation_prompt": "Build a neo-brutalist animated analytics dashboard in React and Tailwind. Include weekly traffic, a system-health radar/metrics area, system-load visualization, and interactive KPI cards for speed, uptime, security, UX, SEO, CPU, memory, I/O, and latency. Use framer-motion for the documented animation style and make the dashboard responsive.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-078",
+    "name": "Acme Hero",
+    "category": "hero with navigation",
+    "description": "Candidate from 21st.dev; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://21st.dev/@bankkroll/components/acme-hero",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": null,
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "Vite + React + TypeScript; React and Tailwind"
+    ],
+    "dependencies": [
+      "motion",
+      "lucide-react"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent license result: unknown. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Bankk roll; 21st.dev Community Components",
+    "preview_url": "https://cdn.21st.dev/bankkroll/acme-hero/default/bundle.1754170766325.html",
+    "implementation_prompt": "Implement an animated SaaS landing-page hero with a navigation bar. Use React and Tailwind, add the headline 'Websites, Redefined', primary Explore Components and Buy Now actions, utility-framework messaging, and a dashboard-preview visual. Use motion for animation and lucide-react for interface icons; preserve responsive behavior and adapt branding to the product.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-079",
+    "name": "Hero Section",
+    "category": "hero",
+    "description": "Candidate from 21st.dev; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://21st.dev/@prebuiltui/components/hero-section",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": null,
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "Vite + React + TypeScript; React and Tailwind"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent license result: unknown. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "prebuiltui; 21st.dev Community Components",
+    "preview_url": "https://cdn.21st.dev/larsen66/hero-section/default/bundle.1757573862504.html",
+    "implementation_prompt": "Create a polished responsive product hero in React and Tailwind. Include an announcement strip with a Read more link, the headline 'Build apps faster with ui components', supporting copy about consistent UIs and design systems, and Get Started/Learn More actions. Keep the component self-contained and adapt typography, spacing, and colors to the host theme.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-080",
+    "name": "Bento Grid",
+    "category": "bento and business workflow",
+    "description": "Candidate from 21st.dev; exact source checkout and license audit pending.",
+    "source": {
+      "canonical_url": "https://21st.dev/@kokonutd/components/bento-grid",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": null,
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React App; React and Tailwind"
+    ],
+    "dependencies": [
+      "lucide-react"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent license result: unknown. Source-level license and redistribution scope must be independently verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Kokonut UI; 21st.dev Community Components",
+    "preview_url": "https://cdn.21st.dev/bundled/622.html",
+    "implementation_prompt": "Implement a responsive bento workspace overview in React and Tailwind with hover states and shadows. Use configurable item data for Analytics Dashboard, Task Manager, Media Library, and Global Network cards; show status, metadata, descriptions, tags, icons, and explore actions. Model the task card as an automated workflow with priority scheduling, and keep col-span and persistent-hover behavior configurable.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
   }
 ]
