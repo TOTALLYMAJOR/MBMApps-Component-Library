@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Uiverse",
+    "url": "https://uiverse.io/",
+    "type": "community component gallery",
+    "license_policy": "verify each item independently"
+  },
+  {
+    "name": "shadcn/ui",
+    "url": "https://github.com/shadcn-ui/ui",
+    "type": "copy-and-own React components",
+    "license_policy": "verify repository and component notices"
+  },
+  {
+    "name": "Magic UI",
+    "url": "https://magicui.design/",
+    "type": "React/Tailwind component library",
+    "license_policy": "verify upstream license and component source"
+  },
+  {
+    "name": "React Bits",
+    "url": "https://github.com/DavidHDev/react-bits",
+    "type": "animated React components",
+    "license_policy": "verify repository license"
+  },
+  {
+    "name": "Motion Primitives",
+    "url": "https://github.com/ibelick/motion-primitives",
+    "type": "motion components",
+    "license_policy": "verify repository license"
+  },
+  {
+    "name": "Tremor",
+    "url": "https://github.com/tremorlabs/tremor",
+    "type": "dashboard components",
+    "license_policy": "verify repository license"
+  },
+  {
+    "name": "Aceternity UI",
+    "url": "https://ui.aceternity.com/",
+    "type": "animated UI components",
+    "license_policy": "verify per-component terms"
+  },
+  {
+    "name": "Cult UI",
+    "url": "https://www.cult-ui.com/",
+    "type": "React UI components",
+    "license_policy": "verify upstream license"
+  },
+  {
+    "name": "21st.dev",
+    "url": "https://21st.dev/",
+    "type": "community component marketplace",
+    "license_policy": "verify each item independently"
+  },
+  {
+    "name": "ReUI",
+    "url": "https://reui.io/",
+    "type": "React UI components",
+    "license_policy": "verify upstream license"
+  },
+  {
+    "name": "Radix UI",
+    "url": "https://github.com/radix-ui/primitives",
+    "type": "accessible unstyled primitives",
+    "license_policy": "verify repository license"
+  }
+]
