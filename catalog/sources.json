@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Uiverse",
+    "url": "https://uiverse.io/",
+    "policy": "verify each item independently; component page labels alone are not sufficient for redistribution approval"
+  },
+  {
+    "name": "shadcn/ui",
+    "url": "https://github.com/shadcn-ui/ui",
+    "policy": "MIT LICENSE.md retrieved and retained"
+  },
+  {
+    "name": "Magic UI",
+    "url": "https://magicui.design/",
+    "policy": "verify source and license per component"
+  },
+  {
+    "name": "React Bits",
+    "url": "https://github.com/DavidHDev/react-bits",
+    "policy": "verify source and license per component"
+  },
+  {
+    "name": "Motion Primitives",
+    "url": "https://github.com/ibelick/motion-primitives",
+    "policy": "verify source and license per component"
+  },
+  {
+    "name": "Tremor",
+    "url": "https://github.com/tremorlabs/tremor",
+    "policy": "verify source and license per component"
+  },
+  {
+    "name": "Aceternity UI",
+    "url": "https://ui.aceternity.com/",
+    "policy": "unknown license candidates are metadata-only"
+  },
+  {
+    "name": "ReUI",
+    "url": "https://reui.io/",
+    "policy": "verify repository license and path before checkout"
+  },
+  {
+    "name": "21st.dev",
+    "url": "https://21st.dev/",
+    "policy": "verify individual author license; metadata-only until then"
+  },
+  {
+    "name": "Shoelace",
+    "url": "https://github.com/shoelace-style/shoelace",
+    "policy": "research candidate; license evidence needs independent review"
+  },
+  {
+    "name": "Preline",
+    "url": "https://preline.co/",
+    "policy": "MIT plus Fair Use terms reported; assess terms before reuse"
+  }
+]
