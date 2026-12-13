@@ -4916,5 +4916,3541 @@
     "evidence_confidence": "high",
     "acquired_at": "2026-12-13",
     "test_record": null
+  },
+  {
+    "id": "mantine-accordion",
+    "name": "Accordion",
+    "category": "application UI",
+    "description": "Accordion is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Accordion/Accordion.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Accordion/Accordion.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Accordion/Accordion.tsx",
+      "upstream_blob_sha": "91a72ac0527a6e0e4b41ef445ca7fce571554bd0"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/accordion/",
+    "implementation_prompt": "Integrate Mantine Accordion into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-actionbar",
+    "name": "ActionBar",
+    "category": "application UI",
+    "description": "ActionBar is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/ActionBar/ActionBar.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/ActionBar/ActionBar.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/ActionBar/ActionBar.tsx",
+      "upstream_blob_sha": "e06be7c874ffe962e9f037fff85df884a3d942e4"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/actionbar/",
+    "implementation_prompt": "Integrate Mantine ActionBar into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-actionicon",
+    "name": "ActionIcon",
+    "category": "application UI",
+    "description": "ActionIcon is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/ActionIcon/ActionIcon.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/ActionIcon/ActionIcon.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/ActionIcon/ActionIcon.tsx",
+      "upstream_blob_sha": "1fefe720285dae9eb36ac2c02f0582b39b589aa5"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/actionicon/",
+    "implementation_prompt": "Integrate Mantine ActionIcon into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-affix",
+    "name": "Affix",
+    "category": "application UI",
+    "description": "Affix is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Affix/Affix.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Affix/Affix.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Affix/Affix.tsx",
+      "upstream_blob_sha": "202be485a90dd2130d4f4058f82af7ba0b878d3c"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/affix/",
+    "implementation_prompt": "Integrate Mantine Affix into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-alert",
+    "name": "Alert",
+    "category": "application UI",
+    "description": "Alert is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Alert/Alert.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Alert/Alert.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Alert/Alert.tsx",
+      "upstream_blob_sha": "b689d6ef2704a6477a08b002f705e02a956a8e2c"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/alert/",
+    "implementation_prompt": "Integrate Mantine Alert into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-anchor",
+    "name": "Anchor",
+    "category": "application UI",
+    "description": "Anchor is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Anchor/Anchor.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Anchor/Anchor.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Anchor/Anchor.tsx",
+      "upstream_blob_sha": "49223f62efb9fae98c93779be22dc8fccbcbdae0"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/anchor/",
+    "implementation_prompt": "Integrate Mantine Anchor into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-angleslider",
+    "name": "AngleSlider",
+    "category": "application UI",
+    "description": "AngleSlider is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/AngleSlider/AngleSlider.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/AngleSlider/AngleSlider.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/AngleSlider/AngleSlider.tsx",
+      "upstream_blob_sha": "ef635e4a27283c9e1026e48a0174bd19ea3005fb"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/angleslider/",
+    "implementation_prompt": "Integrate Mantine AngleSlider into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-appshell",
+    "name": "AppShell",
+    "category": "application layout",
+    "description": "AppShell is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/AppShell/AppShell.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/AppShell/AppShell.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/AppShell/AppShell.tsx",
+      "upstream_blob_sha": "0105014a40cb395d91fcf4977e457d640e87b9a9"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/appshell/",
+    "implementation_prompt": "Integrate Mantine AppShell into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-aspectratio",
+    "name": "AspectRatio",
+    "category": "application UI",
+    "description": "AspectRatio is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/AspectRatio/AspectRatio.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/AspectRatio/AspectRatio.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/AspectRatio/AspectRatio.tsx",
+      "upstream_blob_sha": "37b345ae8a1bc5706779631afcb8d3728f16b8fa"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/aspectratio/",
+    "implementation_prompt": "Integrate Mantine AspectRatio into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-autocomplete",
+    "name": "Autocomplete",
+    "category": "search input",
+    "description": "Autocomplete is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Autocomplete/Autocomplete.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Autocomplete/Autocomplete.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Autocomplete/Autocomplete.tsx",
+      "upstream_blob_sha": "9ee5a0c52f7440db418bdf99df855b8348bffe19"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/autocomplete/",
+    "implementation_prompt": "Integrate Mantine Autocomplete into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-avatar",
+    "name": "Avatar",
+    "category": "application UI",
+    "description": "Avatar is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Avatar/Avatar.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Avatar/Avatar.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Avatar/Avatar.tsx",
+      "upstream_blob_sha": "837aaa5c518c606f22b637b72605c2a9ce9bc1e8"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/avatar/",
+    "implementation_prompt": "Integrate Mantine Avatar into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-backgroundimage",
+    "name": "BackgroundImage",
+    "category": "application UI",
+    "description": "BackgroundImage is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/BackgroundImage/BackgroundImage.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/BackgroundImage/BackgroundImage.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/BackgroundImage/BackgroundImage.tsx",
+      "upstream_blob_sha": "47b71d5dda203d1c21eeec7215f01ab6af8bb9d4"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/backgroundimage/",
+    "implementation_prompt": "Integrate Mantine BackgroundImage into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-badge",
+    "name": "Badge",
+    "category": "application UI",
+    "description": "Badge is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Badge/Badge.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Badge/Badge.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Badge/Badge.tsx",
+      "upstream_blob_sha": "ee50e7cb651418d6275e89257d277f694025d4a2"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/badge/",
+    "implementation_prompt": "Integrate Mantine Badge into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-blockquote",
+    "name": "Blockquote",
+    "category": "application UI",
+    "description": "Blockquote is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Blockquote/Blockquote.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Blockquote/Blockquote.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Blockquote/Blockquote.tsx",
+      "upstream_blob_sha": "34ab48c46e01c3c92f266349f0c169fe6cf4a970"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/blockquote/",
+    "implementation_prompt": "Integrate Mantine Blockquote into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-breadcrumbs",
+    "name": "Breadcrumbs",
+    "category": "application UI",
+    "description": "Breadcrumbs is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Breadcrumbs/Breadcrumbs.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Breadcrumbs/Breadcrumbs.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Breadcrumbs/Breadcrumbs.tsx",
+      "upstream_blob_sha": "4aba9ca1914f47f1b6a392ba5bd593eeb29e1d19"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/breadcrumbs/",
+    "implementation_prompt": "Integrate Mantine Breadcrumbs into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-burger",
+    "name": "Burger",
+    "category": "application UI",
+    "description": "Burger is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Burger/Burger.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Burger/Burger.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Burger/Burger.tsx",
+      "upstream_blob_sha": "b052ee3a1bc14cce8622dd68487e9089dda713ad"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/burger/",
+    "implementation_prompt": "Integrate Mantine Burger into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-button",
+    "name": "Button",
+    "category": "application UI",
+    "description": "Button is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Button/Button.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Button/Button.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Button/Button.tsx",
+      "upstream_blob_sha": "e64c503c9aee0c10fcf0c6dd5822bd0f1f650187"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/button/",
+    "implementation_prompt": "Integrate Mantine Button into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-card",
+    "name": "Card",
+    "category": "application UI",
+    "description": "Card is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Card/Card.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Card/Card.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Card/Card.tsx",
+      "upstream_blob_sha": "fee1e0c5cf706ce977da4a8a3fb8b4e9451f5022"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/card/",
+    "implementation_prompt": "Integrate Mantine Card into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-cascader",
+    "name": "Cascader",
+    "category": "hierarchical selection",
+    "description": "Cascader is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Cascader/Cascader.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Cascader/Cascader.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Cascader/Cascader.tsx",
+      "upstream_blob_sha": "ebb9fde6a4b0fece08521ee971b271e3a7c4a72c"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/cascader/",
+    "implementation_prompt": "Integrate Mantine Cascader into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-center",
+    "name": "Center",
+    "category": "application UI",
+    "description": "Center is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Center/Center.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Center/Center.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Center/Center.tsx",
+      "upstream_blob_sha": "7d656fdcc2eb6667097ba21866f75f3b89e05270"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/center/",
+    "implementation_prompt": "Integrate Mantine Center into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-checkbox",
+    "name": "Checkbox",
+    "category": "application UI",
+    "description": "Checkbox is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Checkbox/Checkbox.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Checkbox/Checkbox.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Checkbox/Checkbox.tsx",
+      "upstream_blob_sha": "bd86144a40c1a5ac56ae6366466d93cda580169c"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/checkbox/",
+    "implementation_prompt": "Integrate Mantine Checkbox into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-chip",
+    "name": "Chip",
+    "category": "application UI",
+    "description": "Chip is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Chip/Chip.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Chip/Chip.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Chip/Chip.tsx",
+      "upstream_blob_sha": "ce0418a1c92a1623967cbefe241d0dbeb003f74c"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/chip/",
+    "implementation_prompt": "Integrate Mantine Chip into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-closebutton",
+    "name": "CloseButton",
+    "category": "application UI",
+    "description": "CloseButton is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/CloseButton/CloseButton.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/CloseButton/CloseButton.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/CloseButton/CloseButton.tsx",
+      "upstream_blob_sha": "fc32d3b38b875b7ea66766bc6e485df118f5bc08"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/closebutton/",
+    "implementation_prompt": "Integrate Mantine CloseButton into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-code",
+    "name": "Code",
+    "category": "application UI",
+    "description": "Code is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Code/Code.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Code/Code.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Code/Code.tsx",
+      "upstream_blob_sha": "858a44f9e34b0d36efca8e4391cb3e3698f0673d"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/code/",
+    "implementation_prompt": "Integrate Mantine Code into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-collapse",
+    "name": "Collapse",
+    "category": "application UI",
+    "description": "Collapse is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Collapse/Collapse.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Collapse/Collapse.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Collapse/Collapse.tsx",
+      "upstream_blob_sha": "9ca3ebbefd3dce118fb1c42f3f4882ace60c375c"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/collapse/",
+    "implementation_prompt": "Integrate Mantine Collapse into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-colorinput",
+    "name": "ColorInput",
+    "category": "form input",
+    "description": "ColorInput is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/ColorInput/ColorInput.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/ColorInput/ColorInput.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/ColorInput/ColorInput.tsx",
+      "upstream_blob_sha": "a64fdc572f28d9fb18a8f831d8dcaae95ac65e8c"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/colorinput/",
+    "implementation_prompt": "Integrate Mantine ColorInput into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-colorpicker",
+    "name": "ColorPicker",
+    "category": "color selection",
+    "description": "ColorPicker is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/ColorPicker/ColorPicker.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/ColorPicker/ColorPicker.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/ColorPicker/ColorPicker.tsx",
+      "upstream_blob_sha": "e68fe29b9f755f44eeeeeafcd4485381c40f1b05"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/colorpicker/",
+    "implementation_prompt": "Integrate Mantine ColorPicker into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-colorswatch",
+    "name": "ColorSwatch",
+    "category": "application UI",
+    "description": "ColorSwatch is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/ColorSwatch/ColorSwatch.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/ColorSwatch/ColorSwatch.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/ColorSwatch/ColorSwatch.tsx",
+      "upstream_blob_sha": "cc031c59d3209e425404f7b35b5a697bb634bc39"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/colorswatch/",
+    "implementation_prompt": "Integrate Mantine ColorSwatch into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-colorwheel",
+    "name": "ColorWheel",
+    "category": "application UI",
+    "description": "ColorWheel is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/ColorWheel/ColorWheel.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/ColorWheel/ColorWheel.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/ColorWheel/ColorWheel.tsx",
+      "upstream_blob_sha": "de9e2533505445646031635ccfd270d241339bc7"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/colorwheel/",
+    "implementation_prompt": "Integrate Mantine ColorWheel into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-combobox",
+    "name": "Combobox",
+    "category": "search and selection",
+    "description": "Combobox is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Combobox/Combobox.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Combobox/Combobox.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Combobox/Combobox.tsx",
+      "upstream_blob_sha": "eff50e2828c8f4f73f4536642f55f53e681474f2"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/combobox/",
+    "implementation_prompt": "Integrate Mantine Combobox into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-comboboxpopover",
+    "name": "ComboboxPopover",
+    "category": "application UI",
+    "description": "ComboboxPopover is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/ComboboxPopover/ComboboxPopover.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/ComboboxPopover/ComboboxPopover.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/ComboboxPopover/ComboboxPopover.tsx",
+      "upstream_blob_sha": "45228806084e604f4a3fcbdeceace23174c11b2a"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/comboboxpopover/",
+    "implementation_prompt": "Integrate Mantine ComboboxPopover into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-compareslider",
+    "name": "CompareSlider",
+    "category": "application UI",
+    "description": "CompareSlider is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/CompareSlider/CompareSlider.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/CompareSlider/CompareSlider.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/CompareSlider/CompareSlider.tsx",
+      "upstream_blob_sha": "48f417e2607685b24f9a032d05eac2e73f03c563"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/compareslider/",
+    "implementation_prompt": "Integrate Mantine CompareSlider into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-container",
+    "name": "Container",
+    "category": "application UI",
+    "description": "Container is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Container/Container.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Container/Container.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Container/Container.tsx",
+      "upstream_blob_sha": "7f78df218f0e4ce90d3596fdaf1bb0ea0d1a683e"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/container/",
+    "implementation_prompt": "Integrate Mantine Container into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-copybutton",
+    "name": "CopyButton",
+    "category": "utility action",
+    "description": "CopyButton is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/CopyButton/CopyButton.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/CopyButton/CopyButton.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/CopyButton/CopyButton.tsx",
+      "upstream_blob_sha": "075066e5363c299df65b6654888fda469cb05139"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/copybutton/",
+    "implementation_prompt": "Integrate Mantine CopyButton into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-datalist",
+    "name": "DataList",
+    "category": "data presentation",
+    "description": "DataList is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/DataList/DataList.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/DataList/DataList.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/DataList/DataList.tsx",
+      "upstream_blob_sha": "efab9744523634a097292f2b05dfd48a91569c58"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/datalist/",
+    "implementation_prompt": "Integrate Mantine DataList into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-dialog",
+    "name": "Dialog",
+    "category": "dialog",
+    "description": "Dialog is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Dialog/Dialog.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Dialog/Dialog.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Dialog/Dialog.tsx",
+      "upstream_blob_sha": "9c105f326b47f9c8d26102f8a75cfe0844b61040"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/dialog/",
+    "implementation_prompt": "Integrate Mantine Dialog into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-divider",
+    "name": "Divider",
+    "category": "application UI",
+    "description": "Divider is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Divider/Divider.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Divider/Divider.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Divider/Divider.tsx",
+      "upstream_blob_sha": "06ab1c735669f580c9d9bb4855081737b36a4140"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/divider/",
+    "implementation_prompt": "Integrate Mantine Divider into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-downloadtrigger",
+    "name": "DownloadTrigger",
+    "category": "application UI",
+    "description": "DownloadTrigger is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/DownloadTrigger/DownloadTrigger.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/DownloadTrigger/DownloadTrigger.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/DownloadTrigger/DownloadTrigger.tsx",
+      "upstream_blob_sha": "499fc4cd8e9c87bc912951c5670ba5c5fe6683d0"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/downloadtrigger/",
+    "implementation_prompt": "Integrate Mantine DownloadTrigger into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-drawer",
+    "name": "Drawer",
+    "category": "drawer",
+    "description": "Drawer is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Drawer/Drawer.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Drawer/Drawer.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Drawer/Drawer.tsx",
+      "upstream_blob_sha": "27d1caf5c855214fc8721b740b9d6afaf37886cf"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/drawer/",
+    "implementation_prompt": "Integrate Mantine Drawer into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-emptystate",
+    "name": "EmptyState",
+    "category": "empty state",
+    "description": "EmptyState is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/EmptyState/EmptyState.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/EmptyState/EmptyState.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/EmptyState/EmptyState.tsx",
+      "upstream_blob_sha": "0510c9fb7e6c10d0aaff5117013253048ff981a9"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/emptystate/",
+    "implementation_prompt": "Integrate Mantine EmptyState into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-fieldset",
+    "name": "Fieldset",
+    "category": "application UI",
+    "description": "Fieldset is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Fieldset/Fieldset.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Fieldset/Fieldset.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Fieldset/Fieldset.tsx",
+      "upstream_blob_sha": "a66bbdc827ea5c022eff8a74a237219a7ce5b9d2"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/fieldset/",
+    "implementation_prompt": "Integrate Mantine Fieldset into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-filebutton",
+    "name": "FileButton",
+    "category": "application UI",
+    "description": "FileButton is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/FileButton/FileButton.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/FileButton/FileButton.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/FileButton/FileButton.tsx",
+      "upstream_blob_sha": "539674e0e505c8b7d971b9b753adb20f6f831e23"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/filebutton/",
+    "implementation_prompt": "Integrate Mantine FileButton into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-fileinput",
+    "name": "FileInput",
+    "category": "file upload",
+    "description": "FileInput is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/FileInput/FileInput.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/FileInput/FileInput.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/FileInput/FileInput.tsx",
+      "upstream_blob_sha": "22ab1a7b6835ad2bd556eb6a34253e7de181b201"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/fileinput/",
+    "implementation_prompt": "Integrate Mantine FileInput into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-flex",
+    "name": "Flex",
+    "category": "application UI",
+    "description": "Flex is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Flex/Flex.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Flex/Flex.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Flex/Flex.tsx",
+      "upstream_blob_sha": "5ceea434e309a00d61644931277f01b745b4322e"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/flex/",
+    "implementation_prompt": "Integrate Mantine Flex into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-floatingindicator",
+    "name": "FloatingIndicator",
+    "category": "application UI",
+    "description": "FloatingIndicator is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/FloatingIndicator/FloatingIndicator.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/FloatingIndicator/FloatingIndicator.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/FloatingIndicator/FloatingIndicator.tsx",
+      "upstream_blob_sha": "4b4f513f282a97350115eec9c762b78905e25a9f"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/floatingindicator/",
+    "implementation_prompt": "Integrate Mantine FloatingIndicator into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-floatingwindow",
+    "name": "FloatingWindow",
+    "category": "workspace window",
+    "description": "FloatingWindow is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/FloatingWindow/FloatingWindow.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/FloatingWindow/FloatingWindow.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/FloatingWindow/FloatingWindow.tsx",
+      "upstream_blob_sha": "1bbc1bb5bb09fa07512f41206ec01564d68760dd"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/floatingwindow/",
+    "implementation_prompt": "Integrate Mantine FloatingWindow into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-focustrap",
+    "name": "FocusTrap",
+    "category": "application UI",
+    "description": "FocusTrap is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/FocusTrap/FocusTrap.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/FocusTrap/FocusTrap.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/FocusTrap/FocusTrap.tsx",
+      "upstream_blob_sha": "d29ad0a97732a7dba985ed998d12865d97ce5dc2"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/focustrap/",
+    "implementation_prompt": "Integrate Mantine FocusTrap into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-grid",
+    "name": "Grid",
+    "category": "application UI",
+    "description": "Grid is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Grid/Grid.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Grid/Grid.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Grid/Grid.tsx",
+      "upstream_blob_sha": "6d9a0aaeadc529a0fd5df056f8408a9f42d8a0e0"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/grid/",
+    "implementation_prompt": "Integrate Mantine Grid into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-group",
+    "name": "Group",
+    "category": "application UI",
+    "description": "Group is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Group/Group.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Group/Group.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Group/Group.tsx",
+      "upstream_blob_sha": "91c522adc3e8ea582152f6fbb50f1ec8458e40b3"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/group/",
+    "implementation_prompt": "Integrate Mantine Group into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-highlight",
+    "name": "Highlight",
+    "category": "application UI",
+    "description": "Highlight is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Highlight/Highlight.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Highlight/Highlight.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Highlight/Highlight.tsx",
+      "upstream_blob_sha": "ff26d04fc5d176d5163be9867136fee7874f58ab"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/highlight/",
+    "implementation_prompt": "Integrate Mantine Highlight into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-hovercard",
+    "name": "HoverCard",
+    "category": "application UI",
+    "description": "HoverCard is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/HoverCard/HoverCard.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/HoverCard/HoverCard.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/HoverCard/HoverCard.tsx",
+      "upstream_blob_sha": "d9969dba40485f2af50099493ce27b49b0a7b096"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/hovercard/",
+    "implementation_prompt": "Integrate Mantine HoverCard into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-image",
+    "name": "Image",
+    "category": "application UI",
+    "description": "Image is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Image/Image.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Image/Image.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Image/Image.tsx",
+      "upstream_blob_sha": "b45cd8bacc64bb6deb2b4f1e5dc89614f4a3ef20"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/image/",
+    "implementation_prompt": "Integrate Mantine Image into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-indicator",
+    "name": "Indicator",
+    "category": "application UI",
+    "description": "Indicator is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Indicator/Indicator.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Indicator/Indicator.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Indicator/Indicator.tsx",
+      "upstream_blob_sha": "f08993fb58f599b572ab70f83b4ae383823fa16b"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/indicator/",
+    "implementation_prompt": "Integrate Mantine Indicator into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-input",
+    "name": "Input",
+    "category": "application UI",
+    "description": "Input is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Input/Input.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Input/Input.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Input/Input.tsx",
+      "upstream_blob_sha": "645293260ec2085df04f378eed87da459b7925f4"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/input/",
+    "implementation_prompt": "Integrate Mantine Input into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-inputbase",
+    "name": "InputBase",
+    "category": "application UI",
+    "description": "InputBase is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/InputBase/InputBase.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/InputBase/InputBase.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/InputBase/InputBase.tsx",
+      "upstream_blob_sha": "4902d3ec0d01b7289c942fed1e70dcaf28b0c501"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/inputbase/",
+    "implementation_prompt": "Integrate Mantine InputBase into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-jsoninput",
+    "name": "JsonInput",
+    "category": "structured data input",
+    "description": "JsonInput is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/JsonInput/JsonInput.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/JsonInput/JsonInput.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/JsonInput/JsonInput.tsx",
+      "upstream_blob_sha": "711972b8715b932713d6af2e794e11b124a1a3ad"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/jsoninput/",
+    "implementation_prompt": "Integrate Mantine JsonInput into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-kbd",
+    "name": "Kbd",
+    "category": "application UI",
+    "description": "Kbd is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Kbd/Kbd.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Kbd/Kbd.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Kbd/Kbd.tsx",
+      "upstream_blob_sha": "1f797ea8e548eab7092ad840219a86d045da4e53"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/kbd/",
+    "implementation_prompt": "Integrate Mantine Kbd into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-list",
+    "name": "List",
+    "category": "application UI",
+    "description": "List is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/List/List.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/List/List.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/List/List.tsx",
+      "upstream_blob_sha": "99eaff83776d3d9c47dfe7ed2aab6008cdc734eb"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/list/",
+    "implementation_prompt": "Integrate Mantine List into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-loader",
+    "name": "Loader",
+    "category": "loading state",
+    "description": "Loader is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Loader/Loader.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Loader/Loader.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Loader/Loader.tsx",
+      "upstream_blob_sha": "ee24f18d75d043e806892af1ddfb9c5abfee6676"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/loader/",
+    "implementation_prompt": "Integrate Mantine Loader into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-loadingoverlay",
+    "name": "LoadingOverlay",
+    "category": "loading state",
+    "description": "LoadingOverlay is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/LoadingOverlay/LoadingOverlay.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/LoadingOverlay/LoadingOverlay.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/LoadingOverlay/LoadingOverlay.tsx",
+      "upstream_blob_sha": "ba156d45a2ea14995dbfb0d1e0881bc807e662ab"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/loadingoverlay/",
+    "implementation_prompt": "Integrate Mantine LoadingOverlay into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-mark",
+    "name": "Mark",
+    "category": "application UI",
+    "description": "Mark is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Mark/Mark.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Mark/Mark.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Mark/Mark.tsx",
+      "upstream_blob_sha": "c6f86fba8741c12a5bbae2f88baac2d3270aab86"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/mark/",
+    "implementation_prompt": "Integrate Mantine Mark into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-marquee",
+    "name": "Marquee",
+    "category": "motion",
+    "description": "Marquee is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Marquee/Marquee.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Marquee/Marquee.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Marquee/Marquee.tsx",
+      "upstream_blob_sha": "87faeca9e2678a883e028156d490559869a04fd4"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/marquee/",
+    "implementation_prompt": "Integrate Mantine Marquee into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-maskinput",
+    "name": "MaskInput",
+    "category": "application UI",
+    "description": "MaskInput is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/MaskInput/MaskInput.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/MaskInput/MaskInput.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/MaskInput/MaskInput.tsx",
+      "upstream_blob_sha": "84c4258ee8f57cbec0f6ca8f0c34ddc04164e10a"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/maskinput/",
+    "implementation_prompt": "Integrate Mantine MaskInput into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-mentions",
+    "name": "Mentions",
+    "category": "application UI",
+    "description": "Mentions is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Mentions/Mentions.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Mentions/Mentions.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Mentions/Mentions.tsx",
+      "upstream_blob_sha": "a2a0a40938e59b0147c7bac0537d89d0b0cb823b"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/mentions/",
+    "implementation_prompt": "Integrate Mantine Mentions into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-menu",
+    "name": "Menu",
+    "category": "navigation and actions",
+    "description": "Menu is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Menu/Menu.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Menu/Menu.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Menu/Menu.tsx",
+      "upstream_blob_sha": "55a30507ac9516a08cfe00d159fa037c48c74748"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/menu/",
+    "implementation_prompt": "Integrate Mantine Menu into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-menubar",
+    "name": "Menubar",
+    "category": "navigation",
+    "description": "Menubar is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Menubar/Menubar.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Menubar/Menubar.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Menubar/Menubar.tsx",
+      "upstream_blob_sha": "d1c3066c16db2d2bfc18194a3b1566ac43fd7659"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/menubar/",
+    "implementation_prompt": "Integrate Mantine Menubar into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-modal",
+    "name": "Modal",
+    "category": "modal",
+    "description": "Modal is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Modal/Modal.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Modal/Modal.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Modal/Modal.tsx",
+      "upstream_blob_sha": "349f2eebc0e3371dc492d2a5ed8c2d1cf7d8aff2"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/modal/",
+    "implementation_prompt": "Integrate Mantine Modal into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-modalbase",
+    "name": "ModalBase",
+    "category": "application UI",
+    "description": "ModalBase is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/ModalBase/ModalBase.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/ModalBase/ModalBase.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/ModalBase/ModalBase.tsx",
+      "upstream_blob_sha": "f62bfcbd2215b4bfe54d5e77e4911b56934a80c4"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/modalbase/",
+    "implementation_prompt": "Integrate Mantine ModalBase into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-multiselect",
+    "name": "MultiSelect",
+    "category": "multi-select",
+    "description": "MultiSelect is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/MultiSelect/MultiSelect.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/MultiSelect/MultiSelect.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/MultiSelect/MultiSelect.tsx",
+      "upstream_blob_sha": "0b504331c1f04729a772fd942b8b2439e2404f0b"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/multiselect/",
+    "implementation_prompt": "Integrate Mantine MultiSelect into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-nativeselect",
+    "name": "NativeSelect",
+    "category": "application UI",
+    "description": "NativeSelect is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/NativeSelect/NativeSelect.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/NativeSelect/NativeSelect.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/NativeSelect/NativeSelect.tsx",
+      "upstream_blob_sha": "1383618075781f44018fa6a80199a3dedf17e97f"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/nativeselect/",
+    "implementation_prompt": "Integrate Mantine NativeSelect into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-navlink",
+    "name": "NavLink",
+    "category": "navigation",
+    "description": "NavLink is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/NavLink/NavLink.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/NavLink/NavLink.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/NavLink/NavLink.tsx",
+      "upstream_blob_sha": "3395a1c4f901ae0f7f0b6e48bff9a96d2fcfbbbd"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/navlink/",
+    "implementation_prompt": "Integrate Mantine NavLink into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-notification",
+    "name": "Notification",
+    "category": "notifications",
+    "description": "Notification is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Notification/Notification.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Notification/Notification.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Notification/Notification.tsx",
+      "upstream_blob_sha": "90c3a1a5a9b46c14706cd4418391b66cd32bdd2d"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/notification/",
+    "implementation_prompt": "Integrate Mantine Notification into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-numberformatter",
+    "name": "NumberFormatter",
+    "category": "application UI",
+    "description": "NumberFormatter is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/NumberFormatter/NumberFormatter.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/NumberFormatter/NumberFormatter.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/NumberFormatter/NumberFormatter.tsx",
+      "upstream_blob_sha": "668c6d8e3f11e09aa9ab449152828c2244dde293"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/numberformatter/",
+    "implementation_prompt": "Integrate Mantine NumberFormatter into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-numberinput",
+    "name": "NumberInput",
+    "category": "numeric input",
+    "description": "NumberInput is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/NumberInput/NumberInput.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/NumberInput/NumberInput.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/NumberInput/NumberInput.tsx",
+      "upstream_blob_sha": "1ffd917f1a96cd45cc27a24927b9bf8d50f5153e"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/numberinput/",
+    "implementation_prompt": "Integrate Mantine NumberInput into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-overflowlist",
+    "name": "OverflowList",
+    "category": "application UI",
+    "description": "OverflowList is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/OverflowList/OverflowList.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/OverflowList/OverflowList.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/OverflowList/OverflowList.tsx",
+      "upstream_blob_sha": "846a6ceaacabfdc574a9b6058da1782428b74179"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/overflowlist/",
+    "implementation_prompt": "Integrate Mantine OverflowList into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-overlay",
+    "name": "Overlay",
+    "category": "application UI",
+    "description": "Overlay is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Overlay/Overlay.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Overlay/Overlay.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Overlay/Overlay.tsx",
+      "upstream_blob_sha": "07055101ecd0b50c4db5ee6585477593c8fddc6a"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/overlay/",
+    "implementation_prompt": "Integrate Mantine Overlay into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-pagination",
+    "name": "Pagination",
+    "category": "pagination",
+    "description": "Pagination is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Pagination/Pagination.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Pagination/Pagination.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Pagination/Pagination.tsx",
+      "upstream_blob_sha": "44d9ac80c0c1857c6144610c4f4f0b167fc66932"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/pagination/",
+    "implementation_prompt": "Integrate Mantine Pagination into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-paper",
+    "name": "Paper",
+    "category": "application UI",
+    "description": "Paper is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Paper/Paper.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Paper/Paper.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Paper/Paper.tsx",
+      "upstream_blob_sha": "9c4d156657a2aad679ffb67d1ab4fb7708fb458f"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/paper/",
+    "implementation_prompt": "Integrate Mantine Paper into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-passwordinput",
+    "name": "PasswordInput",
+    "category": "secure form input",
+    "description": "PasswordInput is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/PasswordInput/PasswordInput.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/PasswordInput/PasswordInput.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/PasswordInput/PasswordInput.tsx",
+      "upstream_blob_sha": "99b384bbd7502a090d6e2d23ecb4ac3f52de8ce9"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/passwordinput/",
+    "implementation_prompt": "Integrate Mantine PasswordInput into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-persona",
+    "name": "Persona",
+    "category": "application UI",
+    "description": "Persona is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Persona/Persona.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Persona/Persona.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Persona/Persona.tsx",
+      "upstream_blob_sha": "8548607eebde0568ece2f5f67f8ac67ab7b03421"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/persona/",
+    "implementation_prompt": "Integrate Mantine Persona into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-phoneinput",
+    "name": "PhoneInput",
+    "category": "contact form input",
+    "description": "PhoneInput is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/PhoneInput/PhoneInput.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/PhoneInput/PhoneInput.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/PhoneInput/PhoneInput.tsx",
+      "upstream_blob_sha": "bf3699e2e644acfa45b4b6f0b5cd4406ae803b76"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/phoneinput/",
+    "implementation_prompt": "Integrate Mantine PhoneInput into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-pill",
+    "name": "Pill",
+    "category": "tag",
+    "description": "Pill is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Pill/Pill.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Pill/Pill.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Pill/Pill.tsx",
+      "upstream_blob_sha": "e5c6c85dfd59ad5d7254815ed82f891beea234cb"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/pill/",
+    "implementation_prompt": "Integrate Mantine Pill into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-pillsinput",
+    "name": "PillsInput",
+    "category": "tag input",
+    "description": "PillsInput is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/PillsInput/PillsInput.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/PillsInput/PillsInput.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/PillsInput/PillsInput.tsx",
+      "upstream_blob_sha": "29f6baac9c11f70cc741eacc0b46b9d012eb3cfb"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/pillsinput/",
+    "implementation_prompt": "Integrate Mantine PillsInput into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-pininput",
+    "name": "PinInput",
+    "category": "verification input",
+    "description": "PinInput is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/PinInput/PinInput.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/PinInput/PinInput.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/PinInput/PinInput.tsx",
+      "upstream_blob_sha": "01a941f8597c5df64604f201860962f98ae39a03"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/pininput/",
+    "implementation_prompt": "Integrate Mantine PinInput into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-popover",
+    "name": "Popover",
+    "category": "popover",
+    "description": "Popover is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Popover/Popover.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Popover/Popover.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Popover/Popover.tsx",
+      "upstream_blob_sha": "e16700436db75f71f62f718c81f62081a7a02a90"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/popover/",
+    "implementation_prompt": "Integrate Mantine Popover into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-portal",
+    "name": "Portal",
+    "category": "application UI",
+    "description": "Portal is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Portal/Portal.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Portal/Portal.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Portal/Portal.tsx",
+      "upstream_blob_sha": "a2f7e1b3944b2f214e5982e0cd473955d748855b"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/portal/",
+    "implementation_prompt": "Integrate Mantine Portal into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-progress",
+    "name": "Progress",
+    "category": "progress indicator",
+    "description": "Progress is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Progress/Progress.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Progress/Progress.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Progress/Progress.tsx",
+      "upstream_blob_sha": "eedd85fb5b62caba325de818b451b30ae1d77957"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/progress/",
+    "implementation_prompt": "Integrate Mantine Progress into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-qrcode",
+    "name": "QRCode",
+    "category": "QR display",
+    "description": "QRCode is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/QRCode/QRCode.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/QRCode/QRCode.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/QRCode/QRCode.tsx",
+      "upstream_blob_sha": "0abf6d8254740b3ac31213621e73ffb7fb8e73a0"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/qrcode/",
+    "implementation_prompt": "Integrate Mantine QRCode into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-radio",
+    "name": "Radio",
+    "category": "selection",
+    "description": "Radio is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Radio/Radio.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Radio/Radio.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Radio/Radio.tsx",
+      "upstream_blob_sha": "099fd33fed66cc0657493a91575810955815cdfe"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/radio/",
+    "implementation_prompt": "Integrate Mantine Radio into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-rating",
+    "name": "Rating",
+    "category": "rating",
+    "description": "Rating is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Rating/Rating.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Rating/Rating.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Rating/Rating.tsx",
+      "upstream_blob_sha": "bc1e8d78cd46658bb2a507b92b8534a2206d0389"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/rating/",
+    "implementation_prompt": "Integrate Mantine Rating into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-ringprogress",
+    "name": "RingProgress",
+    "category": "progress visualization",
+    "description": "RingProgress is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/RingProgress/RingProgress.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/RingProgress/RingProgress.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/RingProgress/RingProgress.tsx",
+      "upstream_blob_sha": "7eb27ca362f7b35e94710421ffa1aafc25bdf35e"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/ringprogress/",
+    "implementation_prompt": "Integrate Mantine RingProgress into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-rollingnumber",
+    "name": "RollingNumber",
+    "category": "application UI",
+    "description": "RollingNumber is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/RollingNumber/RollingNumber.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/RollingNumber/RollingNumber.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/RollingNumber/RollingNumber.tsx",
+      "upstream_blob_sha": "ae6ebfea5e1e7937d16a795e5497f22b39e0aaf4"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/rollingnumber/",
+    "implementation_prompt": "Integrate Mantine RollingNumber into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-scrollarea",
+    "name": "ScrollArea",
+    "category": "scroll container",
+    "description": "ScrollArea is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/ScrollArea/ScrollArea.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/ScrollArea/ScrollArea.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/ScrollArea/ScrollArea.tsx",
+      "upstream_blob_sha": "ea3808ae20fe131dff5c8f7b3098513b07109cec"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/scrollarea/",
+    "implementation_prompt": "Integrate Mantine ScrollArea into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-scroller",
+    "name": "Scroller",
+    "category": "application UI",
+    "description": "Scroller is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Scroller/Scroller.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Scroller/Scroller.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Scroller/Scroller.tsx",
+      "upstream_blob_sha": "f8b4b70ed1953e7c85aa9dcf221ef39d32b4b5ed"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/scroller/",
+    "implementation_prompt": "Integrate Mantine Scroller into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-segmentedcontrol",
+    "name": "SegmentedControl",
+    "category": "segmented selection",
+    "description": "SegmentedControl is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/SegmentedControl/SegmentedControl.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/SegmentedControl/SegmentedControl.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/SegmentedControl/SegmentedControl.tsx",
+      "upstream_blob_sha": "37aa8e68ef1347b120547cc3847e2750d44b2e18"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/segmentedcontrol/",
+    "implementation_prompt": "Integrate Mantine SegmentedControl into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-select",
+    "name": "Select",
+    "category": "selection",
+    "description": "Select is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Select/Select.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Select/Select.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Select/Select.tsx",
+      "upstream_blob_sha": "b6d014e4086598b71d7501207423b0cbfdc19d6d"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/select/",
+    "implementation_prompt": "Integrate Mantine Select into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-semicircleprogress",
+    "name": "SemiCircleProgress",
+    "category": "application UI",
+    "description": "SemiCircleProgress is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/SemiCircleProgress/SemiCircleProgress.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/SemiCircleProgress/SemiCircleProgress.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/SemiCircleProgress/SemiCircleProgress.tsx",
+      "upstream_blob_sha": "fbba4cea15b8a9f738a71ed4fb635c338027dc99"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/semicircleprogress/",
+    "implementation_prompt": "Integrate Mantine SemiCircleProgress into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-simplegrid",
+    "name": "SimpleGrid",
+    "category": "application UI",
+    "description": "SimpleGrid is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/SimpleGrid/SimpleGrid.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/SimpleGrid/SimpleGrid.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/SimpleGrid/SimpleGrid.tsx",
+      "upstream_blob_sha": "cd8e81b95595d26077fd6d54c33cfecc32d9a9d9"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/simplegrid/",
+    "implementation_prompt": "Integrate Mantine SimpleGrid into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-skeleton",
+    "name": "Skeleton",
+    "category": "loading placeholder",
+    "description": "Skeleton is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Skeleton/Skeleton.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Skeleton/Skeleton.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Skeleton/Skeleton.tsx",
+      "upstream_blob_sha": "509d2984f333fa164497df0085813738e685a2a5"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/skeleton/",
+    "implementation_prompt": "Integrate Mantine Skeleton into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-space",
+    "name": "Space",
+    "category": "application UI",
+    "description": "Space is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Space/Space.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Space/Space.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Space/Space.tsx",
+      "upstream_blob_sha": "d2837056aa772b723a5a7598e97d416c9d5d0f93"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/space/",
+    "implementation_prompt": "Integrate Mantine Space into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-splitter",
+    "name": "Splitter",
+    "category": "resizable layout",
+    "description": "Splitter is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Splitter/Splitter.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Splitter/Splitter.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Splitter/Splitter.tsx",
+      "upstream_blob_sha": "9fd8fd3814cd6e49cdde2a65f2fd59bee457e9f0"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/splitter/",
+    "implementation_prompt": "Integrate Mantine Splitter into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-spoiler",
+    "name": "Spoiler",
+    "category": "disclosure",
+    "description": "Spoiler is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Spoiler/Spoiler.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Spoiler/Spoiler.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Spoiler/Spoiler.tsx",
+      "upstream_blob_sha": "509e3cdda3120328353ae53368bb29747a9fca6b"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/spoiler/",
+    "implementation_prompt": "Integrate Mantine Spoiler into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-stack",
+    "name": "Stack",
+    "category": "application UI",
+    "description": "Stack is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Stack/Stack.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Stack/Stack.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Stack/Stack.tsx",
+      "upstream_blob_sha": "b8633c88c06939771db1dbf87e79e5701ffae14d"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/stack/",
+    "implementation_prompt": "Integrate Mantine Stack into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "mantine-stat",
+    "name": "Stat",
+    "category": "metric display",
+    "description": "Stat is an upstream Mantine React component from the core component package.",
+    "source": {
+      "canonical_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Stat/Stat.tsx",
+      "repository": "mantinedev/mantine",
+      "path": "packages/@mantine/core/src/components/Stat/Stat.tsx",
+      "revision": "3639dd5d42c884b403c141c34ac2e1418b7da37f",
+      "source_code_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/packages/@mantine/core/src/components/Stat/Stat.tsx",
+      "upstream_blob_sha": "bfccc539460846ba80af75d46e0478d7e581c1b3"
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "@mantine/core package dependencies; inspect imports and package manifest before integration"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/mantinedev/mantine/blob/3639dd5d42c884b403c141c34ac2e1418b7da37f/LICENSE",
+      "notes": "MIT license text retrieved and retained in licenses/mantine-MIT.txt. Verify third-party dependency licenses separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve MIT copyright and permission notice.",
+    "preview_url": "https://mantine.dev/core/stat/",
+    "implementation_prompt": "Integrate Mantine Stat into the existing React/TypeScript project. Inspect exact upstream imports and peer dependencies, adapt theme tokens and responsive behavior, preserve keyboard and screen-reader semantics, and add an interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
   }
 ]
