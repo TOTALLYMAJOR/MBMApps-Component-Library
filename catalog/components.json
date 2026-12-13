@@ -2641,5 +2641,920 @@
     "evidence_confidence": "medium",
     "acquired_at": null,
     "test_record": null
+  },
+  {
+    "id": "candidate-081",
+    "name": "command",
+    "category": "command palette",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/base/command",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://ui.shadcn.com/docs/components/base/command",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React/Next.js"
+    ],
+    "dependencies": [
+      "cmdk"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license MIT; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://ui.shadcn.com/docs/components/base/command",
+    "implementation_prompt": "Create a keyboard-first command palette with grouped commands, fuzzy search, shortcuts, scrollable results, and an accessible dialog trigger.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-082",
+    "name": "forms",
+    "category": "forms",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/forms",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://ui.shadcn.com/docs/forms",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React/Next.js"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license MIT; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://ui.shadcn.com/docs/forms",
+    "implementation_prompt": "Implement a validated business form with typed fields, accessible labels and errors, controlled submission state, server-error mapping, and a reusable field wrapper.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-083",
+    "name": "combobox",
+    "category": "filter/search input",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/base/combobox",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://ui.shadcn.com/docs/components/base/combobox",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React/Next.js"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license MIT; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://ui.shadcn.com/docs/components/base/combobox",
+    "implementation_prompt": "Build a searchable combobox that supports grouped results, custom items, single or multiple selection, chips, clear, disabled and invalid states, with keyboard navigation.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-084",
+    "name": "table",
+    "category": "data table primitive",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/base/table",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://ui.shadcn.com/docs/components/base/table",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React/Next.js"
+    ],
+    "dependencies": [
+      "@tanstack/react-table"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license MIT; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://ui.shadcn.com/docs/components/base/table",
+    "implementation_prompt": "Compose a semantic table with header, body, footer, actions, responsive overflow, and an optional TanStack layer for sorting, filtering, and pagination.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-085",
+    "name": "empty",
+    "category": "empty state",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/base/empty",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://ui.shadcn.com/docs/components/base/empty",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React/Next.js"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license MIT; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://ui.shadcn.com/docs/components/base/empty",
+    "implementation_prompt": "Create an empty state with optional media/avatar, clear title and description, primary recovery CTA, secondary action, and an RTL-safe responsive layout.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-086",
+    "name": "calendar",
+    "category": "calendar/date picker",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/base/calendar",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://ui.shadcn.com/docs/components/base/calendar",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React/Next.js"
+    ],
+    "dependencies": [
+      "react-day-picker"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license MIT; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://ui.shadcn.com/docs/components/base/calendar",
+    "implementation_prompt": "Implement a date and date-range picker using React DayPicker with timezone-safe selected values, disabled/booked dates, month/year navigation, presets, locale and RTL support.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-087",
+    "name": "select",
+    "category": "select input",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/base/select",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://ui.shadcn.com/docs/components/base/select",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React/Next.js"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license MIT; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://ui.shadcn.com/docs/components/base/select",
+    "implementation_prompt": "Build an accessible select with grouped and scrollable options, controlled value, disabled and invalid states, keyboard navigation, and form error messaging.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-088",
+    "name": "toast",
+    "category": "notifications",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/base/toast",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://ui.shadcn.com/docs/components/base/toast",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React/Next.js"
+    ],
+    "dependencies": [
+      "sonner"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license MIT; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://ui.shadcn.com/docs/components/base/toast",
+    "implementation_prompt": "Create a toast notification service with success/error/loading/promise states, optional action, deduplication, and a single mounted toaster.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-089",
+    "name": "bar chart",
+    "category": "charts",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://www.tremor.so/docs/visualizations/bar-chart",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://www.tremor.so/docs/visualizations/bar-chart",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [
+      "recharts"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license Apache-2.0; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://www.tremor.so/docs/visualizations/bar-chart",
+    "implementation_prompt": "Build a responsive business bar chart with grouped or stacked series, axis labels, tooltip, legend, pagination for long time ranges, and an onValueChange handler.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-090",
+    "name": "area chart",
+    "category": "charts",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://www.tremor.so/docs/visualizations/area-chart",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://www.tremor.so/docs/visualizations/area-chart",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [
+      "recharts"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license Apache-2.0; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://www.tremor.so/docs/visualizations/area-chart",
+    "implementation_prompt": "Build a responsive area chart with default, stacked, and percent modes, optional axis labels, tooltip callback, custom tooltip, legend toggle, and start/end-only labels.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-091",
+    "name": "line chart",
+    "category": "charts",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://www.tremor.so/docs/visualizations/line-chart",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://www.tremor.so/docs/visualizations/line-chart",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [
+      "recharts"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license Apache-2.0; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://www.tremor.so/docs/visualizations/line-chart",
+    "implementation_prompt": "Implement a multi-series line chart with axis labels, tooltip callback, custom tooltip, responsive resizing, optional legend/tooltip, and selection callback.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-092",
+    "name": "donut chart",
+    "category": "charts",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://www.tremor.so/docs/visualizations/donut-chart",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://www.tremor.so/docs/visualizations/donut-chart",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [
+      "recharts"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license Apache-2.0; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://www.tremor.so/docs/visualizations/donut-chart",
+    "implementation_prompt": "Create an interactive donut chart with a centered label, color-mapped categories, tooltip callback, active slice, click-to-clear selection, and responsive container.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-093",
+    "name": "tracker",
+    "category": "status timeline/monitoring",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://www.tremor.so/docs/visualizations/tracker",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://www.tremor.so/docs/visualizations/tracker",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [
+      "@radix-ui/react-hover-card"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license Apache-2.0; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://www.tremor.so/docs/visualizations/tracker",
+    "implementation_prompt": "Build a compact status tracker for monitoring or deployment history with color-coded states, hover details, optional hover effect, and accessible labels for each period.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-094",
+    "name": "barlist",
+    "category": "ranked list",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://www.tremor.so/docs/visualizations/barlist",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://www.tremor.so/docs/visualizations/barlist",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license Apache-2.0; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://www.tremor.so/docs/visualizations/barlist",
+    "implementation_prompt": "Render a ranked horizontal bar list with sorting, href per row, valueFormatter, onValueChange, and empty/loading states for business metrics.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-095",
+    "name": "category bar",
+    "category": "segmented status/metric bar",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://www.tremor.so/docs/visualizations/category-bar",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://www.tremor.so/docs/visualizations/category-bar",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license Apache-2.0; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://www.tremor.so/docs/visualizations/category-bar",
+    "implementation_prompt": "Build a segmented category bar for thresholded KPIs with labels, values, active state, color variants, and responsive wrapping.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-096",
+    "name": "table",
+    "category": "data table",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://www.tremor.so/docs/ui/table",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://www.tremor.so/docs/ui/table",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license Apache-2.0; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://www.tremor.so/docs/ui/table",
+    "implementation_prompt": "Implement a semantic business table with caption, head, body, footer, row states, badges, workspace-style columns, and responsive overflow.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-097",
+    "name": "calendar",
+    "category": "calendar/date range",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://www.tremor.so/docs/inputs/calendar",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://www.tremor.so/docs/inputs/calendar",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [
+      "react-day-picker@8.10.1",
+      "date-fns",
+      "@remixicon/react"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license Apache-2.0; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://www.tremor.so/docs/inputs/calendar",
+    "implementation_prompt": "Build a single-date and date-range calendar with two-month view, year navigation, disabled dates, locale support, and date-fns formatting.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-098",
+    "name": "tabs",
+    "category": "navigation/layout",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://www.tremor.so/docs/ui/tabs",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://www.tremor.so/docs/ui/tabs",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [
+      "@radix-ui/react-tabs"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license Apache-2.0; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://www.tremor.so/docs/ui/tabs",
+    "implementation_prompt": "Create accessible solid or underline tabs with icons, disabled triggers, controlled active value, responsive overflow, and panel persistence.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-099",
+    "name": "dialog",
+    "category": "modal/dialog",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://www.radix-ui.com/primitives/docs/components/dialog",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://www.radix-ui.com/primitives/docs/components/dialog",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [
+      "@radix-ui/react-dialog"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license MIT; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://www.radix-ui.com/primitives/docs/components/dialog",
+    "implementation_prompt": "open a focused edit/create modal with title, description, async submit, close controls, portal and scrollable overlay",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-100",
+    "name": "dropdown menu",
+    "category": "menus/actions",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://www.radix-ui.com/primitives/docs/components/dropdown-menu",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://www.radix-ui.com/primitives/docs/components/dropdown-menu",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [
+      "@radix-ui/react-dropdown-menu"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license MIT; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://www.radix-ui.com/primitives/docs/components/dropdown-menu",
+    "implementation_prompt": "build an action menu with groups, labels, separators, checkbox and radio items, submenus, keyboard navigation, and disabled actions",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-101",
+    "name": "popover",
+    "category": "popover/filters",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://www.radix-ui.com/primitives/docs/components/popover",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://www.radix-ui.com/primitives/docs/components/popover",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [
+      "@radix-ui/react-popover"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license MIT; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://www.radix-ui.com/primitives/docs/components/popover",
+    "implementation_prompt": "build an anchored filter popover with collision-aware positioning, constrained content, custom anchor, close action, and keyboard behavior",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-102",
+    "name": "tabs",
+    "category": "navigation/layout",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://www.radix-ui.com/primitives/docs/components/tabs",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://www.radix-ui.com/primitives/docs/components/tabs",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [
+      "@radix-ui/react-tabs"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license MIT; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://www.radix-ui.com/primitives/docs/components/tabs",
+    "implementation_prompt": "create accessible controlled tabs with list, triggers, panels, keyboard navigation, disabled tab, and responsive overflow",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-103",
+    "name": "accordion",
+    "category": "disclosure",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://www.radix-ui.com/primitives/docs/components/accordion",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://www.radix-ui.com/primitives/docs/components/accordion",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [
+      "@radix-ui/react-accordion"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license MIT; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://www.radix-ui.com/primitives/docs/components/accordion",
+    "implementation_prompt": "build a single- or multi-open FAQ/details accordion with animated content, collapsible items, orientation support, and keyboard navigation",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-104",
+    "name": "scroll area",
+    "category": "scrolling/layout",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://www.radix-ui.com/primitives/docs/components/scroll-area",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://www.radix-ui.com/primitives/docs/components/scroll-area",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [
+      "@radix-ui/react-scroll-area"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license MIT; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://www.radix-ui.com/primitives/docs/components/scroll-area",
+    "implementation_prompt": "wrap a long activity feed or table in a styled scroll area with viewport, scrollbar, thumb, corner, and accessible keyboard scrolling",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-105",
+    "name": "tooltip",
+    "category": "contextual help",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://www.radix-ui.com/primitives/docs/components/tooltip",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://www.radix-ui.com/primitives/docs/components/tooltip",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React"
+    ],
+    "dependencies": [
+      "@radix-ui/react-tooltip"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license MIT; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://www.radix-ui.com/primitives/docs/components/tooltip",
+    "implementation_prompt": "add accessible hover/focus tooltips to dense business controls with delay, collision handling, keyboard behavior, and touch-safe fallback",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-106",
+    "name": "shadcn timeline",
+    "category": "status timeline/activity feed",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://github.com/timDeHof/shadcn-timeline",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://github.com/timDeHof/shadcn-timeline",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React/Next.js"
+    ],
+    "dependencies": [
+      "shadcn/ui",
+      "Tailwind CSS"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license MIT; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://github.com/timDeHof/shadcn-timeline",
+    "implementation_prompt": "Implement a reusable vertical activity/status timeline with Timeline, TimelineItem and TimelineTime, custom icons, loading/error states, timestamps, status badges, and SSR-safe date formatting.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-107",
+    "name": "basic",
+    "category": "commerce/product options",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://ui.stackzero.co/docs/components/variant-selector/basic",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://ui.stackzero.co/docs/components/variant-selector/basic",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React/Next.js"
+    ],
+    "dependencies": [
+      "@radix-ui/react-radio-group",
+      "shadcn/ui",
+      "Tailwind CSS"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license MIT; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://ui.stackzero.co/docs/components/variant-selector/basic",
+    "implementation_prompt": "Build a commerce variant selector for product options with accessible radio semantics, custom grid layouts, colors, shapes, outlines, focus styles, and controlled selection.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "candidate-108",
+    "name": "introduction",
+    "category": "virtualized lists/grids",
+    "description": "Business application component candidate; source checkout and license evidence review pending.",
+    "source": {
+      "canonical_url": "https://tanstack.com/virtual/latest/docs/introduction",
+      "repository": null,
+      "path": null,
+      "revision": null,
+      "source_code_url": "https://tanstack.com/virtual/latest/docs/introduction",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React, Vue, Svelte, Solid, Lit, Angular"
+    ],
+    "dependencies": [
+      "@tanstack/react-virtual"
+    ],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "Research agent reported license MIT; source-level license text and redistribution scope require independent verification.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Verify upstream attribution and notices.",
+    "preview_url": "https://tanstack.com/virtual/latest/docs/introduction",
+    "implementation_prompt": "Implement a headless virtualized list or grid for large datasets with vertical/horizontal orientation, measured item sizes, overscan, keyboard-accessible rows, and full control over markup and styles.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
   }
 ]
