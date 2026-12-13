@@ -3556,5 +3556,1365 @@
     "evidence_confidence": "medium",
     "acquired_at": null,
     "test_record": null
+  },
+  {
+    "id": "tremor-accordion",
+    "name": "Accordion",
+    "category": "application UI",
+    "description": "Accordion component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Accordion/Accordion.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Accordion/Accordion.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Accordion/Accordion.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/accordion",
+    "implementation_prompt": "Integrate Tremor Accordion into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-areachart",
+    "name": "AreaChart",
+    "category": "data visualization",
+    "description": "AreaChart component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/AreaChart/AreaChart.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/AreaChart/AreaChart.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/AreaChart/AreaChart.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/areachart",
+    "implementation_prompt": "Integrate Tremor AreaChart into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-badge",
+    "name": "Badge",
+    "category": "application UI",
+    "description": "Badge component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Badge/Badge.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Badge/Badge.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Badge/Badge.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/badge",
+    "implementation_prompt": "Integrate Tremor Badge into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-barchart",
+    "name": "BarChart",
+    "category": "data visualization",
+    "description": "BarChart component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/BarChart/BarChart.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/BarChart/BarChart.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/BarChart/BarChart.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/barchart",
+    "implementation_prompt": "Integrate Tremor BarChart into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-barlist",
+    "name": "BarList",
+    "category": "ranked metrics",
+    "description": "BarList component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/BarList/BarList.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/BarList/BarList.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/BarList/BarList.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/barlist",
+    "implementation_prompt": "Integrate Tremor BarList into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-button",
+    "name": "Button",
+    "category": "application UI",
+    "description": "Button component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Button/Button.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Button/Button.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Button/Button.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/button",
+    "implementation_prompt": "Integrate Tremor Button into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-calendar",
+    "name": "Calendar",
+    "category": "application UI",
+    "description": "Calendar component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Calendar/Calendar.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Calendar/Calendar.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Calendar/Calendar.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/calendar",
+    "implementation_prompt": "Integrate Tremor Calendar into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-callout",
+    "name": "Callout",
+    "category": "application UI",
+    "description": "Callout component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Callout/Callout.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Callout/Callout.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Callout/Callout.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/callout",
+    "implementation_prompt": "Integrate Tremor Callout into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-card",
+    "name": "Card",
+    "category": "application UI",
+    "description": "Card component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Card/Card.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Card/Card.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Card/Card.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/card",
+    "implementation_prompt": "Integrate Tremor Card into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-categorybar",
+    "name": "CategoryBar",
+    "category": "metrics",
+    "description": "CategoryBar component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/CategoryBar/CategoryBar.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/CategoryBar/CategoryBar.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/CategoryBar/CategoryBar.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/categorybar",
+    "implementation_prompt": "Integrate Tremor CategoryBar into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-checkbox",
+    "name": "Checkbox",
+    "category": "application UI",
+    "description": "Checkbox component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Checkbox/Checkbox.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Checkbox/Checkbox.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Checkbox/Checkbox.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/checkbox",
+    "implementation_prompt": "Integrate Tremor Checkbox into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-combochart",
+    "name": "ComboChart",
+    "category": "data visualization",
+    "description": "ComboChart component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/ComboChart/ComboChart.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/ComboChart/ComboChart.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/ComboChart/ComboChart.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/combochart",
+    "implementation_prompt": "Integrate Tremor ComboChart into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-datepicker",
+    "name": "DatePicker",
+    "category": "date input",
+    "description": "DatePicker component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/DatePicker/DatePicker.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/DatePicker/DatePicker.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/DatePicker/DatePicker.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/datepicker",
+    "implementation_prompt": "Integrate Tremor DatePicker into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-dialog",
+    "name": "Dialog",
+    "category": "application UI",
+    "description": "Dialog component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Dialog/Dialog.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Dialog/Dialog.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Dialog/Dialog.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/dialog",
+    "implementation_prompt": "Integrate Tremor Dialog into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-divider",
+    "name": "Divider",
+    "category": "application UI",
+    "description": "Divider component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Divider/Divider.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Divider/Divider.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Divider/Divider.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/divider",
+    "implementation_prompt": "Integrate Tremor Divider into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-donutchart",
+    "name": "DonutChart",
+    "category": "data visualization",
+    "description": "DonutChart component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/DonutChart/DonutChart.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/DonutChart/DonutChart.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/DonutChart/DonutChart.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/donutchart",
+    "implementation_prompt": "Integrate Tremor DonutChart into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-drawer",
+    "name": "Drawer",
+    "category": "application UI",
+    "description": "Drawer component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Drawer/Drawer.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Drawer/Drawer.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Drawer/Drawer.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/drawer",
+    "implementation_prompt": "Integrate Tremor Drawer into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-dropdownmenu",
+    "name": "DropdownMenu",
+    "category": "application UI",
+    "description": "DropdownMenu component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/DropdownMenu/DropdownMenu.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/DropdownMenu/DropdownMenu.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/DropdownMenu/DropdownMenu.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/dropdownmenu",
+    "implementation_prompt": "Integrate Tremor DropdownMenu into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-input",
+    "name": "Input",
+    "category": "application UI",
+    "description": "Input component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Input/Input.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Input/Input.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Input/Input.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/input",
+    "implementation_prompt": "Integrate Tremor Input into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-label",
+    "name": "Label",
+    "category": "application UI",
+    "description": "Label component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Label/Label.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Label/Label.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Label/Label.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/label",
+    "implementation_prompt": "Integrate Tremor Label into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-linechart",
+    "name": "LineChart",
+    "category": "data visualization",
+    "description": "LineChart component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/LineChart/LineChart.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/LineChart/LineChart.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/LineChart/LineChart.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/linechart",
+    "implementation_prompt": "Integrate Tremor LineChart into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-popover",
+    "name": "Popover",
+    "category": "application UI",
+    "description": "Popover component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Popover/Popover.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Popover/Popover.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Popover/Popover.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/popover",
+    "implementation_prompt": "Integrate Tremor Popover into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-progressbar",
+    "name": "ProgressBar",
+    "category": "application UI",
+    "description": "ProgressBar component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/ProgressBar/ProgressBar.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/ProgressBar/ProgressBar.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/ProgressBar/ProgressBar.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/progressbar",
+    "implementation_prompt": "Integrate Tremor ProgressBar into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-progresscircle",
+    "name": "ProgressCircle",
+    "category": "application UI",
+    "description": "ProgressCircle component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/ProgressCircle/ProgressCircle.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/ProgressCircle/ProgressCircle.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/ProgressCircle/ProgressCircle.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/progresscircle",
+    "implementation_prompt": "Integrate Tremor ProgressCircle into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-radiocardgroup",
+    "name": "RadioCardGroup",
+    "category": "selection",
+    "description": "RadioCardGroup component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/RadioCardGroup/RadioCardGroup.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/RadioCardGroup/RadioCardGroup.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/RadioCardGroup/RadioCardGroup.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/radiocardgroup",
+    "implementation_prompt": "Integrate Tremor RadioCardGroup into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-radiogroup",
+    "name": "RadioGroup",
+    "category": "selection",
+    "description": "RadioGroup component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/RadioGroup/RadioGroup.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/RadioGroup/RadioGroup.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/RadioGroup/RadioGroup.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/radiogroup",
+    "implementation_prompt": "Integrate Tremor RadioGroup into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-select",
+    "name": "Select",
+    "category": "selection",
+    "description": "Select component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Select/Select.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Select/Select.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Select/Select.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/select",
+    "implementation_prompt": "Integrate Tremor Select into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-selectnative",
+    "name": "SelectNative",
+    "category": "selection",
+    "description": "SelectNative component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/SelectNative/SelectNative.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/SelectNative/SelectNative.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/SelectNative/SelectNative.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/selectnative",
+    "implementation_prompt": "Integrate Tremor SelectNative into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-slider",
+    "name": "Slider",
+    "category": "application UI",
+    "description": "Slider component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Slider/Slider.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Slider/Slider.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Slider/Slider.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/slider",
+    "implementation_prompt": "Integrate Tremor Slider into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-sparkchart",
+    "name": "SparkChart",
+    "category": "data visualization",
+    "description": "SparkChart component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/SparkChart/SparkChart.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/SparkChart/SparkChart.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/SparkChart/SparkChart.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/sparkchart",
+    "implementation_prompt": "Integrate Tremor SparkChart into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-switch",
+    "name": "Switch",
+    "category": "application UI",
+    "description": "Switch component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Switch/Switch.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Switch/Switch.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Switch/Switch.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/switch",
+    "implementation_prompt": "Integrate Tremor Switch into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-tabnavigation",
+    "name": "TabNavigation",
+    "category": "application UI",
+    "description": "TabNavigation component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/TabNavigation/TabNavigation.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/TabNavigation/TabNavigation.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/TabNavigation/TabNavigation.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/tabnavigation",
+    "implementation_prompt": "Integrate Tremor TabNavigation into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-table",
+    "name": "Table",
+    "category": "data table",
+    "description": "Table component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Table/Table.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Table/Table.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Table/Table.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/table",
+    "implementation_prompt": "Integrate Tremor Table into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-tabs",
+    "name": "Tabs",
+    "category": "application UI",
+    "description": "Tabs component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Tabs/Tabs.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Tabs/Tabs.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Tabs/Tabs.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/tabs",
+    "implementation_prompt": "Integrate Tremor Tabs into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-textarea",
+    "name": "Textarea",
+    "category": "application UI",
+    "description": "Textarea component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Textarea/Textarea.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Textarea/Textarea.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Textarea/Textarea.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/textarea",
+    "implementation_prompt": "Integrate Tremor Textarea into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-toast",
+    "name": "Toast",
+    "category": "notifications",
+    "description": "Toast component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Toast/Toast.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Toast/Toast.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Toast/Toast.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/toast",
+    "implementation_prompt": "Integrate Tremor Toast into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-toaster",
+    "name": "Toaster",
+    "category": "notifications",
+    "description": "Toaster component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Toaster/Toaster.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Toaster/Toaster.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Toaster/Toaster.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/toaster",
+    "implementation_prompt": "Integrate Tremor Toaster into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-toggle",
+    "name": "Toggle",
+    "category": "application UI",
+    "description": "Toggle component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Toggle/Toggle.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Toggle/Toggle.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Toggle/Toggle.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/toggle",
+    "implementation_prompt": "Integrate Tremor Toggle into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-tooltip",
+    "name": "Tooltip",
+    "category": "application UI",
+    "description": "Tooltip component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Tooltip/Tooltip.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Tooltip/Tooltip.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Tooltip/Tooltip.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/tooltip",
+    "implementation_prompt": "Integrate Tremor Tooltip into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "tremor-tracker",
+    "name": "Tracker",
+    "category": "status tracking",
+    "description": "Tracker component from Tremor's open-source React component library.",
+    "source": {
+      "canonical_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Tracker/Tracker.tsx",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Tracker/Tracker.tsx",
+      "revision": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "source_code_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/Tracker/Tracker.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "dependencies": [
+      "Tremor package dependencies; inspect source imports and package.json before integrating"
+    ],
+    "license": {
+      "spdx": "Apache-2.0",
+      "evidence_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "notes": "Upstream Apache-2.0 license text retrieved and retained. Check third-party dependencies separately.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Preserve Apache-2.0 license and any applicable NOTICE file.",
+    "preview_url": "https://www.tremor.so/docs/tracker",
+    "implementation_prompt": "Integrate Tremor Tracker into the existing React/TypeScript application. Inspect and satisfy exact peer dependencies from the upstream package, adapt styling tokens to the host design system, preserve accessibility and responsive behavior, and add a focused interaction test.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-13",
+    "test_record": null
   }
 ]
