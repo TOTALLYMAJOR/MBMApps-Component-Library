@@ -1,0 +1,2 @@
+# Integration QA agent
+Assess React/TypeScript/Tailwind compatibility. Record dependencies, styling assumptions, accessibility semantics, keyboard behavior, reduced-motion behavior, responsiveness, SSR/client constraints and effort. Only mark tested after executing reproducible tests against a pinned source revision.
