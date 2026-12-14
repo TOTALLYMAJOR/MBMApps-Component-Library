@@ -1620,34 +1620,34 @@
   {
     "id": "candidate-051",
     "name": "Dock",
-    "category": "Navigation / interactive hero navigation",
-    "description": "Candidate from Magic UI; exact source checkout and license audit pending.",
+    "category": "navigation-and-overlays",
+    "description": "An implementation of the MacOS dock using react + tailwindcss + motion",
     "source": {
       "canonical_url": "https://magicui.design/docs/components/dock",
-      "repository": "https://github.com/magicuidesign/magicui",
-      "path": null,
-      "revision": null,
-      "source_code_url": "https://github.com/magicuidesign/magicui",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/dock.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/dock.tsx",
       "upstream_blob_sha": null
     },
     "framework": [
-      "React + TypeScript + Tailwind CSS; client component"
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
     ],
     "dependencies": [
-      "react",
-      "motion/react",
-      "class-variance-authority",
-      "@/lib/utils (cn)"
+      "React",
+      "motion"
     ],
     "license": {
-      "spdx": null,
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
-      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
       "redistribution_allowed": null
     },
-    "attribution": "Magic UI documents credits to Build UI for the magnified dock and to Ritesh Bucha for finding and improving it.",
+    "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/dock",
-    "implementation_prompt": "Implement a responsive MacOS-style bottom dock for primary product navigation using Magic UI's Dock and DockIcon primitives. Use iconSize 40, iconMagnification 60, iconDistance 140 as the starting defaults; add tooltips/labels, keyboard-focusable links, and disable magnification on touch layouts. Keep the dock fixed, visually elevated, and usable over a dark or light hero.",
+    "implementation_prompt": "Evaluate Dock for the target interface. An implementation of the MacOS dock using react + tailwindcss + motion Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
     "status": "discovered",
     "evidence_confidence": "medium",
     "acquired_at": null,
@@ -1656,34 +1656,35 @@
   {
     "id": "candidate-052",
     "name": "Bento Grid",
-    "category": "Bento layout / feature grid",
-    "description": "Candidate from Magic UI; exact source checkout and license audit pending.",
+    "category": "backgrounds",
+    "description": "Bento grid is a layout used to showcase the features of a product in a simple and elegant way.",
     "source": {
       "canonical_url": "https://magicui.design/docs/components/bento-grid",
-      "repository": "https://github.com/magicuidesign/magicui",
-      "path": null,
-      "revision": null,
-      "source_code_url": "https://github.com/magicuidesign/magicui",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/bento-grid.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/bento-grid.tsx",
       "upstream_blob_sha": null
     },
     "framework": [
-      "React + TypeScript + Tailwind CSS"
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
     ],
     "dependencies": [
-      "react",
+      "React",
       "@radix-ui/react-icons",
-      "@/lib/utils (cn)",
-      "@/components/ui/button"
+      "registry:button"
     ],
     "license": {
-      "spdx": null,
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
-      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
       "redistribution_allowed": null
     },
-    "attribution": "Magic UI",
+    "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/bento-grid",
-    "implementation_prompt": "Create a responsive product-feature bento section using BentoGrid and BentoCard. Give the primary capability a larger grid span, keep supporting workflows in compact cards, use concise titles and descriptions, and connect each card's CTA to a real route. Preserve the component's Tailwind layout while making spans collapse cleanly to one column on small screens.",
+    "implementation_prompt": "Evaluate Bento Grid for the target interface. Bento grid is a layout used to showcase the features of a product in a simple and elegant way. Retrieve the pinned source, resolve React, @radix-ui/react-icons, registry:button and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
     "status": "discovered",
     "evidence_confidence": "medium",
     "acquired_at": null,
@@ -1692,33 +1693,34 @@
   {
     "id": "candidate-053",
     "name": "Animated Beam",
-    "category": "Data flow / workflow visualization",
-    "description": "Candidate from Magic UI; exact source checkout and license audit pending.",
+    "category": "motion-and-feedback",
+    "description": "An animated beam of light which travels along a path. Useful for showcasing the integration features of a website.",
     "source": {
       "canonical_url": "https://magicui.design/docs/components/animated-beam",
-      "repository": "https://github.com/magicuidesign/magicui",
-      "path": null,
-      "revision": null,
-      "source_code_url": "https://github.com/magicuidesign/magicui",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/animated-beam.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/animated-beam.tsx",
       "upstream_blob_sha": null
     },
     "framework": [
-      "React + TypeScript + Tailwind CSS; client component"
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
     ],
     "dependencies": [
-      "react",
-      "motion/react",
-      "@/lib/utils (cn)"
+      "React",
+      "motion"
     ],
     "license": {
-      "spdx": null,
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
-      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
       "redistribution_allowed": null
     },
-    "attribution": "Magic UI credits @itsarghyadas for figuring out the foundation of the component.",
+    "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/animated-beam",
-    "implementation_prompt": "Build a responsive integration/workflow diagram with AnimatedBeam connecting labeled source, processing, and destination nodes. Use refs for each node, a relative container, and separate beams for multiple inputs/outputs; choose curvature and duration to keep the flow legible. Ensure the SVG overlay is pointer-events-none and the diagram degrades gracefully when nodes stack on mobile.",
+    "implementation_prompt": "Evaluate Animated Beam for the target interface. An animated beam of light which travels along a path. Useful for showcasing the integration features of a website. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
     "status": "discovered",
     "evidence_confidence": "medium",
     "acquired_at": null,
@@ -1727,32 +1729,33 @@
   {
     "id": "candidate-054",
     "name": "Marquee",
-    "category": "Testimonials / continuously scrolling content",
-    "description": "Candidate from Magic UI; exact source checkout and license audit pending.",
+    "category": "motion-and-feedback",
+    "description": "An infinite scrolling component that can be used to display text, images, or videos.",
     "source": {
       "canonical_url": "https://magicui.design/docs/components/marquee",
-      "repository": "https://github.com/magicuidesign/magicui",
-      "path": null,
-      "revision": null,
-      "source_code_url": "https://github.com/magicuidesign/magicui",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/marquee.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/marquee.tsx",
       "upstream_blob_sha": null
     },
     "framework": [
-      "React + TypeScript + Tailwind CSS"
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
     ],
     "dependencies": [
-      "react",
-      "@/lib/utils (cn)"
+      "React"
     ],
     "license": {
-      "spdx": null,
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
-      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
       "redistribution_allowed": null
     },
-    "attribution": "Magic UI",
+    "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/marquee",
-    "implementation_prompt": "Add a horizontally scrolling testimonial/logo marquee below the hero using Marquee. Render a duplicated, curated set of cards for a seamless loop, apply a subtle gradient mask at both edges, pause on hover when appropriate, and provide a reduced-motion fallback that shows a static responsive grid. Use the documented vertical or 3D variants only where they improve hierarchy.",
+    "implementation_prompt": "Evaluate Marquee for the target interface. An infinite scrolling component that can be used to display text, images, or videos. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
     "status": "discovered",
     "evidence_confidence": "medium",
     "acquired_at": null,
@@ -1761,33 +1764,34 @@
   {
     "id": "candidate-055",
     "name": "Number Ticker",
-    "category": "Metrics / animated KPI",
-    "description": "Candidate from Magic UI; exact source checkout and license audit pending.",
+    "category": "typography",
+    "description": "Animate numbers to count up or down to a target number",
     "source": {
       "canonical_url": "https://magicui.design/docs/components/number-ticker",
-      "repository": "https://github.com/magicuidesign/magicui",
-      "path": null,
-      "revision": null,
-      "source_code_url": "https://github.com/magicuidesign/magicui",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/number-ticker.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/number-ticker.tsx",
       "upstream_blob_sha": null
     },
     "framework": [
-      "React + TypeScript + Tailwind CSS; client component"
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
     ],
     "dependencies": [
-      "react",
-      "motion/react",
-      "@/lib/utils (cn)"
+      "React",
+      "motion"
     ],
     "license": {
-      "spdx": null,
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
-      "notes": "Research agent license result: MIT. Source-level license and redistribution scope must be independently verified.",
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
       "redistribution_allowed": null
     },
-    "attribution": "Magic UI",
+    "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/number-ticker",
-    "implementation_prompt": "Use NumberTicker for dashboard KPIs such as revenue, active users, conversion rate, or uptime. Start values at zero (or a meaningful prior value), choose decimalPlaces for percentages/currency, and trigger the once-only in-view animation only when the metric enters the viewport. Pair each ticker with a stable label and accessible text so motion is enhancement rather than the only information.",
+    "implementation_prompt": "Evaluate Number Ticker for the target interface. Animate numbers to count up or down to a target number Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
     "status": "discovered",
     "evidence_confidence": "medium",
     "acquired_at": null,
@@ -11715,6 +11719,3579 @@
     "status": "acquired",
     "evidence_confidence": "high",
     "acquired_at": "2026-12-13",
+    "test_record": null
+  },
+  {
+    "id": "magicui-magic-card",
+    "name": "Magic Card",
+    "category": "content-and-showcase",
+    "description": "A spotlight effect that follows your mouse cursor and highlights borders on hover.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/magic-card",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/magic-card.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/magic-card.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/magic-card",
+    "implementation_prompt": "Evaluate Magic Card for the target interface. A spotlight effect that follows your mouse cursor and highlights borders on hover. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-android",
+    "name": "Android",
+    "category": "content-and-showcase",
+    "description": "A mockup of an Android device.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/android",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/android.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/android.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/android",
+    "implementation_prompt": "Evaluate Android for the target interface. A mockup of an Android device. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-warp-background",
+    "name": "Warp Background",
+    "category": "backgrounds",
+    "description": "A card with a time warping background effect.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/warp-background",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/warp-background.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/warp-background.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/warp-background",
+    "implementation_prompt": "Evaluate Warp Background for the target interface. A card with a time warping background effect. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-line-shadow-text",
+    "name": "Line Shadow Text",
+    "category": "typography",
+    "description": "A text component with a moving line shadow.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/line-shadow-text",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/line-shadow-text.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/line-shadow-text.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/line-shadow-text",
+    "implementation_prompt": "Evaluate Line Shadow Text for the target interface. A text component with a moving line shadow. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-aurora-text",
+    "name": "Aurora Text",
+    "category": "typography",
+    "description": "A beautiful aurora text effect",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/aurora-text",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/aurora-text.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/aurora-text.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/aurora-text",
+    "implementation_prompt": "Evaluate Aurora Text for the target interface. A beautiful aurora text effect Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-morphing-text",
+    "name": "Morphing Text",
+    "category": "typography",
+    "description": "A dynamic text morphing component for Magic UI.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/morphing-text",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/morphing-text.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/morphing-text.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/morphing-text",
+    "implementation_prompt": "Evaluate Morphing Text for the target interface. A dynamic text morphing component for Magic UI. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-scroll-progress",
+    "name": "Scroll Progress",
+    "category": "navigation-and-overlays",
+    "description": "Animated Scroll Progress for your pages",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/scroll-progress",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/scroll-progress.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/scroll-progress.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/scroll-progress",
+    "implementation_prompt": "Evaluate Scroll Progress for the target interface. Animated Scroll Progress for your pages Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-lens",
+    "name": "Lens",
+    "category": "content-and-showcase",
+    "description": "A interactive component that enables zooming into images, videos and other elements.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/lens",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/lens.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/lens.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/lens",
+    "implementation_prompt": "Evaluate Lens for the target interface. A interactive component that enables zooming into images, videos and other elements. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-pointer",
+    "name": "Pointer",
+    "category": "motion-and-feedback",
+    "description": "A component that displays a pointer when hovering over an element",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/pointer",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/pointer.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/pointer.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/pointer",
+    "implementation_prompt": "Evaluate Pointer for the target interface. A component that displays a pointer when hovering over an element Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-smooth-cursor",
+    "name": "Smooth Cursor",
+    "category": "motion-and-feedback",
+    "description": "A customizable, physics-based smooth cursor animation component with spring animations and rotation effects",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/smooth-cursor",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/smooth-cursor.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/smooth-cursor.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/smooth-cursor",
+    "implementation_prompt": "Evaluate Smooth Cursor for the target interface. A customizable, physics-based smooth cursor animation component with spring animations and rotation effects Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-progressive-blur",
+    "name": "Progressive Blur",
+    "category": "motion-and-feedback",
+    "description": "The Progressive Blur component adds a smooth blur gradient effect to scrollable content, indicating more content below or above.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/progressive-blur",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/progressive-blur.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/progressive-blur.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/progressive-blur",
+    "implementation_prompt": "Evaluate Progressive Blur for the target interface. The Progressive Blur component adds a smooth blur gradient effect to scrollable content, indicating more content below or above. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-neon-gradient-card",
+    "name": "Neon Gradient Card",
+    "category": "content-and-showcase",
+    "description": "A beautiful neon card effect",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/neon-gradient-card",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/neon-gradient-card.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/neon-gradient-card.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/neon-gradient-card",
+    "implementation_prompt": "Evaluate Neon Gradient Card for the target interface. A beautiful neon card effect Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-noise-texture",
+    "name": "Noise Texture",
+    "category": "typography",
+    "description": "An SVG fractal noise layer using feTurbulence, desaturation, and contrast controls for subtle texture overlays.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/noise-texture",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/noise-texture.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/noise-texture.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/noise-texture",
+    "implementation_prompt": "Evaluate Noise Texture for the target interface. An SVG fractal noise layer using feTurbulence, desaturation, and contrast controls for subtle texture overlays. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-meteors",
+    "name": "Meteors",
+    "category": "backgrounds",
+    "description": "A meteor shower effect.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/meteors",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/meteors.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/meteors.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/meteors",
+    "implementation_prompt": "Evaluate Meteors for the target interface. A meteor shower effect. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-grid-pattern",
+    "name": "Grid Pattern",
+    "category": "backgrounds",
+    "description": "A background grid pattern made with SVGs, fully customizable using Tailwind CSS.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/grid-pattern",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/grid-pattern.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/grid-pattern.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/grid-pattern",
+    "implementation_prompt": "Evaluate Grid Pattern for the target interface. A background grid pattern made with SVGs, fully customizable using Tailwind CSS. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-hexagon-pattern",
+    "name": "Hexagon Pattern",
+    "category": "backgrounds",
+    "description": "A background hexagon pattern made with SVGs, fully customizable using Tailwind CSS.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/hexagon-pattern",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/hexagon-pattern.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/hexagon-pattern.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/hexagon-pattern",
+    "implementation_prompt": "Evaluate Hexagon Pattern for the target interface. A background hexagon pattern made with SVGs, fully customizable using Tailwind CSS. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-striped-pattern",
+    "name": "Striped Pattern",
+    "category": "backgrounds",
+    "description": "A background striped pattern made with SVGs, fully customizable using Tailwind CSS.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/striped-pattern",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/striped-pattern.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/striped-pattern.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/striped-pattern",
+    "implementation_prompt": "Evaluate Striped Pattern for the target interface. A background striped pattern made with SVGs, fully customizable using Tailwind CSS. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-interactive-grid-pattern",
+    "name": "Interactive Grid Pattern",
+    "category": "backgrounds",
+    "description": "A interactive background grid pattern made with SVGs, fully customizable using Tailwind CSS.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/interactive-grid-pattern",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/interactive-grid-pattern.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/interactive-grid-pattern.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/interactive-grid-pattern",
+    "implementation_prompt": "Evaluate Interactive Grid Pattern for the target interface. A interactive background grid pattern made with SVGs, fully customizable using Tailwind CSS. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-dot-pattern",
+    "name": "Dot Pattern",
+    "category": "backgrounds",
+    "description": "A background dot pattern made with SVGs, fully customizable using Tailwind CSS.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/dot-pattern",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/dot-pattern.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/dot-pattern.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/dot-pattern",
+    "implementation_prompt": "Evaluate Dot Pattern for the target interface. A background dot pattern made with SVGs, fully customizable using Tailwind CSS. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-flickering-grid",
+    "name": "Flickering Grid",
+    "category": "backgrounds",
+    "description": "A flickering grid background made with SVGs, fully customizable using Tailwind CSS.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/flickering-grid",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/flickering-grid.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/flickering-grid.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/flickering-grid",
+    "implementation_prompt": "Evaluate Flickering Grid for the target interface. A flickering grid background made with SVGs, fully customizable using Tailwind CSS. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-hero-video-dialog",
+    "name": "Hero Video Dialog",
+    "category": "navigation-and-overlays",
+    "description": "A hero video dialog component.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/hero-video-dialog",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/hero-video-dialog.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/hero-video-dialog.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/hero-video-dialog",
+    "implementation_prompt": "Evaluate Hero Video Dialog for the target interface. A hero video dialog component. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-code-comparison",
+    "name": "Code Comparison",
+    "category": "content-and-showcase",
+    "description": "A component which compares two code snippets.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/code-comparison",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/code-comparison.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/code-comparison.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "shiki",
+      "@shikijs/transformers"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/code-comparison",
+    "implementation_prompt": "Evaluate Code Comparison for the target interface. A component which compares two code snippets. Retrieve the pinned source, resolve React, shiki, @shikijs/transformers and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-globe",
+    "name": "Globe",
+    "category": "content-and-showcase",
+    "description": "An autorotating, interactive, and highly performant globe made using WebGL.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/globe",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/globe.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/globe.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "cobe@^0.6.4",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/globe",
+    "implementation_prompt": "Evaluate Globe for the target interface. An autorotating, interactive, and highly performant globe made using WebGL. Retrieve the pinned source, resolve React, cobe@^0.6.4, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-glyph-matrix",
+    "name": "Glyph Matrix",
+    "category": "motion-and-feedback",
+    "description": "An animated grid of subtly shifting glyphs with fade effect and theme support.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/glyph-matrix",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/glyph-matrix.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/glyph-matrix.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/glyph-matrix",
+    "implementation_prompt": "Evaluate Glyph Matrix for the target interface. An animated grid of subtly shifting glyphs with fade effect and theme support. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-glare-hover",
+    "name": "Glare Hover",
+    "category": "motion-and-feedback",
+    "description": "A diagonal glare on hover using a ::before gradient and CSS variables (angle, size, duration, color).",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/glare-hover",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/glare-hover.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/glare-hover.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/glare-hover",
+    "implementation_prompt": "Evaluate Glare Hover for the target interface. A diagonal glare on hover using a ::before gradient and CSS variables (angle, size, duration, color). Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-shimmer-button",
+    "name": "Shimmer Button",
+    "category": "actions-and-forms",
+    "description": "A button with a shimmering light which travels around the perimeter.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/shimmer-button",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/shimmer-button.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/shimmer-button.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/shimmer-button",
+    "implementation_prompt": "Evaluate Shimmer Button for the target interface. A button with a shimmering light which travels around the perimeter. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-tweet-card",
+    "name": "Tweet Card",
+    "category": "content-and-showcase",
+    "description": "A card that displays a tweet with the author's name, handle, and profile picture.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/tweet-card",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/tweet-card.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/tweet-card.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "react-tweet"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/tweet-card",
+    "implementation_prompt": "Evaluate Tweet Card for the target interface. A card that displays a tweet with the author's name, handle, and profile picture. Retrieve the pinned source, resolve React, react-tweet and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-client-tweet-card",
+    "name": "Client Tweet Card",
+    "category": "content-and-showcase",
+    "description": "A client-side version of the tweet card that displays a tweet with the author's name, handle, and profile picture.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/client-tweet-card",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/client-tweet-card.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/client-tweet-card.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "react-tweet"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/client-tweet-card",
+    "implementation_prompt": "Evaluate Client Tweet Card for the target interface. A client-side version of the tweet card that displays a tweet with the author's name, handle, and profile picture. Retrieve the pinned source, resolve React, react-tweet and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-particles",
+    "name": "Particles",
+    "category": "backgrounds",
+    "description": "Particles are a fun way to add some visual flair to your website. They can be used to create a sense of depth, movement, and interactivity.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/particles",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/particles.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/particles.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/particles",
+    "implementation_prompt": "Evaluate Particles for the target interface. Particles are a fun way to add some visual flair to your website. They can be used to create a sense of depth, movement, and interactivity. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-ripple",
+    "name": "Ripple",
+    "category": "backgrounds",
+    "description": "An animated ripple effect typically used behind elements to emphasize them.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/ripple",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/ripple.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/ripple.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/ripple",
+    "implementation_prompt": "Evaluate Ripple for the target interface. An animated ripple effect typically used behind elements to emphasize them. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-retro-grid",
+    "name": "Retro Grid",
+    "category": "backgrounds",
+    "description": "An animated scrolling retro grid effect",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/retro-grid",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/retro-grid.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/retro-grid.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/retro-grid",
+    "implementation_prompt": "Evaluate Retro Grid for the target interface. An animated scrolling retro grid effect Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-animated-list",
+    "name": "Animated List",
+    "category": "content-and-showcase",
+    "description": "A list that animates each item in sequence with a delay. Used to showcase notifications or events on your landing page.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/animated-list",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/animated-list.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/animated-list.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/animated-list",
+    "implementation_prompt": "Evaluate Animated List for the target interface. A list that animates each item in sequence with a delay. Used to showcase notifications or events on your landing page. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-animated-shiny-text",
+    "name": "Animated Shiny Text",
+    "category": "typography",
+    "description": "A light glare effect which pans across text making it appear as if it is shimmering.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/animated-shiny-text",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/animated-shiny-text.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/animated-shiny-text.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/animated-shiny-text",
+    "implementation_prompt": "Evaluate Animated Shiny Text for the target interface. A light glare effect which pans across text making it appear as if it is shimmering. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-animated-grid-pattern",
+    "name": "Animated Grid Pattern",
+    "category": "backgrounds",
+    "description": "A animated background grid pattern made with SVGs, fully customizable using Tailwind CSS.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/animated-grid-pattern",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/animated-grid-pattern.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/animated-grid-pattern.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/animated-grid-pattern",
+    "implementation_prompt": "Evaluate Animated Grid Pattern for the target interface. A animated background grid pattern made with SVGs, fully customizable using Tailwind CSS. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-border-beam",
+    "name": "Border Beam",
+    "category": "motion-and-feedback",
+    "description": "An animated beam of light which travels along the border of its container.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/border-beam",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/border-beam.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/border-beam.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/border-beam",
+    "implementation_prompt": "Evaluate Border Beam for the target interface. An animated beam of light which travels along the border of its container. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-text-reveal",
+    "name": "Text Reveal",
+    "category": "typography",
+    "description": "Fade in text as you scroll down the page.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/text-reveal",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/text-reveal.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/text-reveal.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/text-reveal",
+    "implementation_prompt": "Evaluate Text Reveal for the target interface. Fade in text as you scroll down the page. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-dia-text-reveal",
+    "name": "Dia Text Reveal",
+    "category": "typography",
+    "description": "A horizontal color band sweeps across text, revealing a gradient shine before settling on the base color.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/dia-text-reveal",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/dia-text-reveal.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/dia-text-reveal.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/dia-text-reveal",
+    "implementation_prompt": "Evaluate Dia Text Reveal for the target interface. A horizontal color band sweeps across text, revealing a gradient shine before settling on the base color. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-hyper-text",
+    "name": "Hyper Text",
+    "category": "typography",
+    "description": "A text animation that scrambles letters before revealing the final text.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/hyper-text",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/hyper-text.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/hyper-text.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/hyper-text",
+    "implementation_prompt": "Evaluate Hyper Text for the target interface. A text animation that scrambles letters before revealing the final text. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-animated-gradient-text",
+    "name": "Animated Gradient Text",
+    "category": "typography",
+    "description": "An animated gradient background which transitions between colors for text.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/animated-gradient-text",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/animated-gradient-text.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/animated-gradient-text.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/animated-gradient-text",
+    "implementation_prompt": "Evaluate Animated Gradient Text for the target interface. An animated gradient background which transitions between colors for text. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-orbiting-circles",
+    "name": "Orbiting Circles",
+    "category": "content-and-showcase",
+    "description": "A collection of circles which move in orbit along a circular path",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/orbiting-circles",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/orbiting-circles.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/orbiting-circles.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/orbiting-circles",
+    "implementation_prompt": "Evaluate Orbiting Circles for the target interface. A collection of circles which move in orbit along a circular path Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-word-rotate",
+    "name": "Word Rotate",
+    "category": "typography",
+    "description": "A vertical rotation of words",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/word-rotate",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/word-rotate.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/word-rotate.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/word-rotate",
+    "implementation_prompt": "Evaluate Word Rotate for the target interface. A vertical rotation of words Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-avatar-circles",
+    "name": "Avatar Circles",
+    "category": "content-and-showcase",
+    "description": "Overlapping circles of avatars.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/avatar-circles",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/avatar-circles.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/avatar-circles.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/avatar-circles",
+    "implementation_prompt": "Evaluate Avatar Circles for the target interface. Overlapping circles of avatars. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-typing-animation",
+    "name": "Typing Animation",
+    "category": "typography",
+    "description": "Characters appearing in typed animation",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/typing-animation",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/typing-animation.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/typing-animation.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/typing-animation",
+    "implementation_prompt": "Evaluate Typing Animation for the target interface. Characters appearing in typed animation Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-sparkles-text",
+    "name": "Sparkles Text",
+    "category": "typography",
+    "description": "A dynamic text that generates continuous sparkles with smooth transitions, perfect for highlighting text with animated stars.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/sparkles-text",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/sparkles-text.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/sparkles-text.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/sparkles-text",
+    "implementation_prompt": "Evaluate Sparkles Text for the target interface. A dynamic text that generates continuous sparkles with smooth transitions, perfect for highlighting text with animated stars. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-spinning-text",
+    "name": "Spinning Text",
+    "category": "typography",
+    "description": "The Spinning Text component animates text in a circular motion with customizable speed, direction, color, and transitions for dynamic and engaging effects.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/spinning-text",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/spinning-text.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/spinning-text.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/spinning-text",
+    "implementation_prompt": "Evaluate Spinning Text for the target interface. The Spinning Text component animates text in a circular motion with customizable speed, direction, color, and transitions for dynamic and engaging effects. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-comic-text",
+    "name": "Comic Text",
+    "category": "typography",
+    "description": "Comic text animation",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/comic-text",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/comic-text.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/comic-text.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/comic-text",
+    "implementation_prompt": "Evaluate Comic Text for the target interface. Comic text animation Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-icon-cloud",
+    "name": "Icon Cloud",
+    "category": "content-and-showcase",
+    "description": "An interactive 3D tag cloud component",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/icon-cloud",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/icon-cloud.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/icon-cloud.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "lucide-react",
+      "registry:button"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/icon-cloud",
+    "implementation_prompt": "Evaluate Icon Cloud for the target interface. An interactive 3D tag cloud component Retrieve the pinned source, resolve React, lucide-react, registry:button and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-text-animate",
+    "name": "Text Animate",
+    "category": "typography",
+    "description": "A text animation component that animates text using a variety of different animations.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/text-animate",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/text-animate.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/text-animate.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/text-animate",
+    "implementation_prompt": "Evaluate Text Animate for the target interface. A text animation component that animates text using a variety of different animations. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-scroll-based-velocity",
+    "name": "Scroll Based Velocity",
+    "category": "navigation-and-overlays",
+    "description": "Scrolling text whose speed changes based on scroll speed",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/scroll-based-velocity",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/scroll-based-velocity.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/scroll-based-velocity.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/scroll-based-velocity",
+    "implementation_prompt": "Evaluate Scroll Based Velocity for the target interface. Scrolling text whose speed changes based on scroll speed Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-shiny-button",
+    "name": "Shiny Button",
+    "category": "actions-and-forms",
+    "description": "A shiny button component with dynamic styles in the dark mode or light mode.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/shiny-button",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/shiny-button.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/shiny-button.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/shiny-button",
+    "implementation_prompt": "Evaluate Shiny Button for the target interface. A shiny button component with dynamic styles in the dark mode or light mode. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-shine-border",
+    "name": "Shine Border",
+    "category": "motion-and-feedback",
+    "description": "Shine border is an animated background border effect.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/shine-border",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/shine-border.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/shine-border.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/shine-border",
+    "implementation_prompt": "Evaluate Shine Border for the target interface. Shine border is an animated background border effect. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-animated-circular-progress-bar",
+    "name": "Animated Circular Progress Bar",
+    "category": "motion-and-feedback",
+    "description": "Animated Circular Progress Bar is a component that displays a circular gauge with a percentage value.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/animated-circular-progress-bar",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/animated-circular-progress-bar.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/animated-circular-progress-bar.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/animated-circular-progress-bar",
+    "implementation_prompt": "Evaluate Animated Circular Progress Bar for the target interface. Animated Circular Progress Bar is a component that displays a circular gauge with a percentage value. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-confetti",
+    "name": "Confetti",
+    "category": "motion-and-feedback",
+    "description": "Confetti animations are best used to delight your users when something special happens",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/confetti",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/confetti.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/confetti.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "canvas-confetti",
+      "@types/canvas-confetti",
+      "registry:button"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/confetti",
+    "implementation_prompt": "Evaluate Confetti for the target interface. Confetti animations are best used to delight your users when something special happens Retrieve the pinned source, resolve React, canvas-confetti, @types/canvas-confetti, registry:button and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-cool-mode",
+    "name": "Cool Mode",
+    "category": "motion-and-feedback",
+    "description": "Cool mode effect for buttons, links, and other DOMs",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/cool-mode",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/cool-mode.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/cool-mode.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/cool-mode",
+    "implementation_prompt": "Evaluate Cool Mode for the target interface. Cool mode effect for buttons, links, and other DOMs Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-pulsating-button",
+    "name": "Pulsating Button",
+    "category": "actions-and-forms",
+    "description": "An animated pulsating button useful for capturing attention of users.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/pulsating-button",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/pulsating-button.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/pulsating-button.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/pulsating-button",
+    "implementation_prompt": "Evaluate Pulsating Button for the target interface. An animated pulsating button useful for capturing attention of users. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-ripple-button",
+    "name": "Ripple Button",
+    "category": "actions-and-forms",
+    "description": "An animated button with ripple useful for user engagement.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/ripple-button",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/ripple-button.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/ripple-button.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/ripple-button",
+    "implementation_prompt": "Evaluate Ripple Button for the target interface. An animated button with ripple useful for user engagement. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-file-tree",
+    "name": "File Tree",
+    "category": "content-and-showcase",
+    "description": "A component used to showcase the folder and file structure of a directory.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/file-tree",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/file-tree.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/file-tree.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/file-tree",
+    "implementation_prompt": "Evaluate File Tree for the target interface. A component used to showcase the folder and file structure of a directory. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-blur-fade",
+    "name": "Blur Fade",
+    "category": "motion-and-feedback",
+    "description": "Blur fade in and out animation. Used to smoothly fade in and out content.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/blur-fade",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/blur-fade.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/blur-fade.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/blur-fade",
+    "implementation_prompt": "Evaluate Blur Fade for the target interface. Blur fade in and out animation. Used to smoothly fade in and out content. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-safari",
+    "name": "Safari",
+    "category": "content-and-showcase",
+    "description": "A safari browser mockup to showcase your website.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/safari",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/safari.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/safari.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/safari",
+    "implementation_prompt": "Evaluate Safari for the target interface. A safari browser mockup to showcase your website. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-iphone",
+    "name": "iPhone",
+    "category": "content-and-showcase",
+    "description": "A mockup of the iPhone",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/iphone",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/iphone.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/iphone.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/iphone",
+    "implementation_prompt": "Evaluate iPhone for the target interface. A mockup of the iPhone Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-rainbow-button",
+    "name": "Rainbow Button",
+    "category": "actions-and-forms",
+    "description": "An animated button with a rainbow effect.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/rainbow-button",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/rainbow-button.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/rainbow-button.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/rainbow-button",
+    "implementation_prompt": "Evaluate Rainbow Button for the target interface. An animated button with a rainbow effect. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-interactive-hover-button",
+    "name": "Interactive Hover Button",
+    "category": "actions-and-forms",
+    "description": "Interactive Hover Button interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/interactive-hover-button",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/interactive-hover-button.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/interactive-hover-button.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/interactive-hover-button",
+    "implementation_prompt": "Evaluate Interactive Hover Button for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-terminal",
+    "name": "Terminal",
+    "category": "content-and-showcase",
+    "description": "A terminal component",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/terminal",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/terminal.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/terminal.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/terminal",
+    "implementation_prompt": "Evaluate Terminal for the target interface. A terminal component Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-video-text",
+    "name": "Video Text",
+    "category": "typography",
+    "description": "A component that displays text with a video playing in the background.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/video-text",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/video-text.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/video-text.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/video-text",
+    "implementation_prompt": "Evaluate Video Text for the target interface. A component that displays text with a video playing in the background. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-pixel-image",
+    "name": "Pixel Image",
+    "category": "content-and-showcase",
+    "description": "A component that displays an image with a pixelated effect, creating a retro aesthetic.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/pixel-image",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/pixel-image.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/pixel-image.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/pixel-image",
+    "implementation_prompt": "Evaluate Pixel Image for the target interface. A component that displays an image with a pixelated effect, creating a retro aesthetic. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-highlighter",
+    "name": "Highlighter",
+    "category": "typography",
+    "description": "A text highlighter that mimics the effect of a human-drawn marker stroke.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/highlighter",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/highlighter.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/highlighter.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion",
+      "rough-notation"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/highlighter",
+    "implementation_prompt": "Evaluate Highlighter for the target interface. A text highlighter that mimics the effect of a human-drawn marker stroke. Retrieve the pinned source, resolve React, motion, rough-notation and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-animated-theme-toggler",
+    "name": "Theme Toggler",
+    "category": "actions-and-forms",
+    "description": "Theme toggle with View Transitions and animated clip-path masks (circle, polygons, star), optional viewport-centered origin.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/animated-theme-toggler",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/animated-theme-toggler.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/animated-theme-toggler.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "lucide-react"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/animated-theme-toggler",
+    "implementation_prompt": "Evaluate Theme Toggler for the target interface. Theme toggle with View Transitions and animated clip-path masks (circle, polygons, star), optional viewport-centered origin. Retrieve the pinned source, resolve React, lucide-react and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-light-rays",
+    "name": "Light Rays",
+    "category": "backgrounds",
+    "description": "A component with animated light rays which shine down from above.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/light-rays",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/light-rays.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/light-rays.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/light-rays",
+    "implementation_prompt": "Evaluate Light Rays for the target interface. A component with animated light rays which shine down from above. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-dotted-map",
+    "name": "Dotted Map",
+    "category": "content-and-showcase",
+    "description": "A component with a dotted map.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/dotted-map",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/dotted-map.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/dotted-map.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "svg-dotted-map"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/dotted-map",
+    "implementation_prompt": "Evaluate Dotted Map for the target interface. A component with a dotted map. Retrieve the pinned source, resolve React, svg-dotted-map and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-backlight",
+    "name": "Backlight",
+    "category": "backgrounds",
+    "description": "A backlight glow effect for videos, images, and SVGs.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/backlight",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/backlight.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/backlight.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/backlight",
+    "implementation_prompt": "Evaluate Backlight for the target interface. A backlight glow effect for videos, images, and SVGs. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-kinetic-text",
+    "name": "Kinetic Text",
+    "category": "typography",
+    "description": "A text component that animates font weight of characters on hover.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/kinetic-text",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/kinetic-text.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/kinetic-text.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/kinetic-text",
+    "implementation_prompt": "Evaluate Kinetic Text for the target interface. A text component that animates font weight of characters on hover. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-text-3d-flip",
+    "name": "Text 3D Flip",
+    "category": "typography",
+    "description": "A text effect that flips each letter in 3D with a staggered animation on hover.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/text-3d-flip",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/text-3d-flip.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/text-3d-flip.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "motion"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/text-3d-flip",
+    "implementation_prompt": "Evaluate Text 3D Flip for the target interface. A text effect that flips each letter in 3D with a staggered animation on hover. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-floating-3d-particles",
+    "name": "Floating 3D Particles",
+    "category": "backgrounds",
+    "description": "A canvas-based pseudo-3D particle field with perspective projection, continuous rotation and buoyant drift.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/floating-3d-particles",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/floating-3d-particles.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/floating-3d-particles.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/floating-3d-particles",
+    "implementation_prompt": "Evaluate Floating 3D Particles for the target interface. A canvas-based pseudo-3D particle field with perspective projection, continuous rotation and buoyant drift. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "magicui-dither",
+    "name": "Dither",
+    "category": "backgrounds",
+    "description": "An animated WebGL2 layer of Bayer-dithered square dots that fills its parent. Pick one of 17 patterns, dither an image or a video, or write your own GLSL field. Set `colors` to one color or a list of stops, and `interactive` to brighten the dots under the pointer.",
+    "source": {
+      "canonical_url": "https://magicui.design/docs/components/dither",
+      "repository": "magicuidesign/magicui",
+      "path": "registry/magicui/dither.tsx",
+      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/dither.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) Magic UI",
+    "preview_url": "https://magicui.design/docs/components/dither",
+    "implementation_prompt": "Evaluate Dither for the target interface. An animated WebGL2 layer of Bayer-dithered square dots that fills its parent. Pick one of 17 patterns, dither an image or a video, or write your own GLSL field. Set `colors` to one color or a list of stops, and `interactive` to brighten the dots under the pointer. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-accordion",
+    "name": "Accordion",
+    "category": "motion-and-feedback",
+    "description": "Accordion interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/accordion",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/accordion.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/accordion.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "radix-ui"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/accordion",
+    "implementation_prompt": "Evaluate Accordion for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-alert-dialog",
+    "name": "Alert Dialog",
+    "category": "navigation-and-overlays",
+    "description": "Alert Dialog interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/alert-dialog",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/alert-dialog.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/alert-dialog.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "radix-ui",
+      "registry:button"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/alert-dialog",
+    "implementation_prompt": "Evaluate Alert Dialog for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui, registry:button and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-avatar",
+    "name": "Avatar",
+    "category": "content-and-showcase",
+    "description": "Avatar interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/avatar",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/avatar.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/avatar.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "radix-ui"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/avatar",
+    "implementation_prompt": "Evaluate Avatar for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-breadcrumb",
+    "name": "Breadcrumb",
+    "category": "navigation-and-overlays",
+    "description": "Breadcrumb interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/breadcrumb",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/breadcrumb.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/breadcrumb.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "radix-ui"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/breadcrumb",
+    "implementation_prompt": "Evaluate Breadcrumb for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-button-group",
+    "name": "Button Group",
+    "category": "actions-and-forms",
+    "description": "Button Group interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/button-group",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/button-group.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/button-group.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "registry:button",
+      "registry:separator"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/button-group",
+    "implementation_prompt": "Evaluate Button Group for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, registry:button, registry:separator and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-carousel",
+    "name": "Carousel",
+    "category": "content-and-showcase",
+    "description": "Carousel interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/carousel",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/carousel.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/carousel.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "embla-carousel-react",
+      "registry:button"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/carousel",
+    "implementation_prompt": "Evaluate Carousel for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, embla-carousel-react, registry:button and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-collapsible",
+    "name": "Collapsible",
+    "category": "motion-and-feedback",
+    "description": "Collapsible interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/collapsible",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/collapsible.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/collapsible.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "radix-ui"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/collapsible",
+    "implementation_prompt": "Evaluate Collapsible for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-context-menu",
+    "name": "Context Menu",
+    "category": "typography",
+    "description": "Context Menu interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/context-menu",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/context-menu.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/context-menu.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "radix-ui"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/context-menu",
+    "implementation_prompt": "Evaluate Context Menu for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-dialog",
+    "name": "Dialog",
+    "category": "navigation-and-overlays",
+    "description": "Dialog interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/dialog",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/dialog.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/dialog.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "radix-ui"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/dialog",
+    "implementation_prompt": "Evaluate Dialog for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-drawer",
+    "name": "Drawer",
+    "category": "navigation-and-overlays",
+    "description": "Drawer interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/drawer",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/drawer.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/drawer.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "vaul"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/drawer",
+    "implementation_prompt": "Evaluate Drawer for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, vaul and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-dropdown-menu",
+    "name": "Dropdown Menu",
+    "category": "navigation-and-overlays",
+    "description": "Dropdown Menu interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/dropdown-menu",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/dropdown-menu.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/dropdown-menu.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "radix-ui"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/dropdown-menu",
+    "implementation_prompt": "Evaluate Dropdown Menu for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-field",
+    "name": "Field",
+    "category": "actions-and-forms",
+    "description": "Field interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/field",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/field.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/field.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "registry:label",
+      "registry:separator"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/field",
+    "implementation_prompt": "Evaluate Field for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, registry:label, registry:separator and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-hover-card",
+    "name": "Hover Card",
+    "category": "content-and-showcase",
+    "description": "Hover Card interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/hover-card",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/hover-card.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/hover-card.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "radix-ui"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/hover-card",
+    "implementation_prompt": "Evaluate Hover Card for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-input-group",
+    "name": "Input Group",
+    "category": "actions-and-forms",
+    "description": "Input Group interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/input-group",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/input-group.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/input-group.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "registry:button",
+      "registry:input",
+      "registry:textarea"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/input-group",
+    "implementation_prompt": "Evaluate Input Group for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, registry:button, registry:input, registry:textarea and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-input-otp",
+    "name": "Input Otp",
+    "category": "actions-and-forms",
+    "description": "Input Otp interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/input-otp",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/input-otp.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/input-otp.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "input-otp"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/input-otp",
+    "implementation_prompt": "Evaluate Input Otp for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, input-otp and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-item",
+    "name": "Item",
+    "category": "motion-and-feedback",
+    "description": "Item interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/item",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/item.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/item.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "radix-ui",
+      "registry:separator"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/item",
+    "implementation_prompt": "Evaluate Item for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui, registry:separator and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-label",
+    "name": "Label",
+    "category": "motion-and-feedback",
+    "description": "Label interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/label",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/label.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/label.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "radix-ui"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/label",
+    "implementation_prompt": "Evaluate Label for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-menubar",
+    "name": "Menubar",
+    "category": "navigation-and-overlays",
+    "description": "Menubar interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/menubar",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/menubar.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/menubar.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "radix-ui"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/menubar",
+    "implementation_prompt": "Evaluate Menubar for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-pagination",
+    "name": "Pagination",
+    "category": "navigation-and-overlays",
+    "description": "Pagination interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/pagination",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/pagination.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/pagination.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "registry:button"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/pagination",
+    "implementation_prompt": "Evaluate Pagination for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, registry:button and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-popover",
+    "name": "Popover",
+    "category": "navigation-and-overlays",
+    "description": "Popover interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/popover",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/popover.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/popover.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "radix-ui"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/popover",
+    "implementation_prompt": "Evaluate Popover for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-progress",
+    "name": "Progress",
+    "category": "motion-and-feedback",
+    "description": "Progress interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/progress",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/progress.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/progress.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "radix-ui"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/progress",
+    "implementation_prompt": "Evaluate Progress for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-radio-group",
+    "name": "Radio Group",
+    "category": "actions-and-forms",
+    "description": "Radio Group interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/radio-group",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/radio-group.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/radio-group.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "radix-ui"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/radio-group",
+    "implementation_prompt": "Evaluate Radio Group for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-resizable",
+    "name": "Resizable",
+    "category": "motion-and-feedback",
+    "description": "Resizable interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/resizable",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/resizable.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/resizable.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "react-resizable-panels@^4"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/resizable",
+    "implementation_prompt": "Evaluate Resizable for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, react-resizable-panels@^4 and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-scroll-area",
+    "name": "Scroll Area",
+    "category": "navigation-and-overlays",
+    "description": "Scroll Area interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/scroll-area",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/scroll-area.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/scroll-area.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "radix-ui"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/scroll-area",
+    "implementation_prompt": "Evaluate Scroll Area for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-sheet",
+    "name": "Sheet",
+    "category": "navigation-and-overlays",
+    "description": "Sheet interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/sheet",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/sheet.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/sheet.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "radix-ui"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/sheet",
+    "implementation_prompt": "Evaluate Sheet for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
+    "test_record": null
+  },
+  {
+    "id": "shadcn-slider",
+    "name": "Slider",
+    "category": "actions-and-forms",
+    "description": "Slider interface component listed in the pinned upstream registry.",
+    "source": {
+      "canonical_url": "https://ui.shadcn.com/docs/components/slider",
+      "repository": "shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/ui/slider.tsx",
+      "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/slider.tsx",
+      "upstream_blob_sha": null
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "React",
+      "radix-ui"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
+      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
+      "redistribution_allowed": null
+    },
+    "attribution": "Copyright (c) 2023 shadcn",
+    "preview_url": "https://ui.shadcn.com/docs/components/slider",
+    "implementation_prompt": "Evaluate Slider for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
+    "status": "discovered",
+    "evidence_confidence": "medium",
+    "acquired_at": null,
     "test_record": null
   }
 ]
