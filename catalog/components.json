@@ -15151,7 +15151,7 @@
       "path": "apps/v4/registry/new-york-v4/ui/progress.tsx",
       "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
       "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/progress.tsx",
-      "upstream_blob_sha": null
+      "upstream_blob_sha": "ac48e2e5e25d507fcc68df5f95717b8a3df71867"
     },
     "framework": [
       "React",
@@ -15160,20 +15160,22 @@
     ],
     "dependencies": [
       "React",
-      "radix-ui"
+      "radix-ui",
+      "react",
+      "cn"
     ],
     "license": {
       "spdx": "MIT",
       "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "notes": "Pinned MIT root license and source retrieved; component and transitive dependency audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) 2023 shadcn",
     "preview_url": "https://ui.shadcn.com/docs/components/progress",
-    "implementation_prompt": "Evaluate Progress for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Progress using the pinned TypeScript source and existing shadcn tokens. Resolve imports: React, radix-ui, react, cn. Preserve semantic behavior, keyboard and focus handling, responsive layout, and MIT notices; test in target app. Review registry dependency metadata before installation.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-14",
     "test_record": null
   },
   {
@@ -15187,7 +15189,7 @@
       "path": "apps/v4/registry/new-york-v4/ui/radio-group.tsx",
       "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
       "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/radio-group.tsx",
-      "upstream_blob_sha": null
+      "upstream_blob_sha": "2dc7ec59fa0af08a9274410db47b03cb78f629eb"
     },
     "framework": [
       "React",
@@ -15196,20 +15198,23 @@
     ],
     "dependencies": [
       "React",
-      "radix-ui"
+      "radix-ui",
+      "react",
+      "cn",
+      "lucide-react"
     ],
     "license": {
       "spdx": "MIT",
       "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "notes": "Pinned MIT root license and source retrieved; component and transitive dependency audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) 2023 shadcn",
     "preview_url": "https://ui.shadcn.com/docs/components/radio-group",
-    "implementation_prompt": "Evaluate Radio Group for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Radio Group using the pinned TypeScript source and existing shadcn tokens. Resolve imports: React, radix-ui, react, cn, lucide-react. Preserve semantic behavior, keyboard and focus handling, responsive layout, and MIT notices; test in target app. Review registry dependency metadata before installation.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-14",
     "test_record": null
   },
   {
@@ -15223,7 +15228,7 @@
       "path": "apps/v4/registry/new-york-v4/ui/resizable.tsx",
       "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
       "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/resizable.tsx",
-      "upstream_blob_sha": null
+      "upstream_blob_sha": "709e5fd2f97527364ca1ebf1e8fe82b3f9ca8417"
     },
     "framework": [
       "React",
@@ -15232,20 +15237,23 @@
     ],
     "dependencies": [
       "React",
-      "react-resizable-panels@^4"
+      "react-resizable-panels@^4",
+      "cn",
+      "lucide-react",
+      "react-resizable-panels"
     ],
     "license": {
       "spdx": "MIT",
       "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "notes": "Pinned MIT root license and source retrieved; component and transitive dependency audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) 2023 shadcn",
     "preview_url": "https://ui.shadcn.com/docs/components/resizable",
-    "implementation_prompt": "Evaluate Resizable for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, react-resizable-panels@^4 and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Resizable using the pinned TypeScript source and existing shadcn tokens. Resolve imports: React, react-resizable-panels@^4, cn, lucide-react, react-resizable-panels. Preserve semantic behavior, keyboard and focus handling, responsive layout, and MIT notices; test in target app. Review registry dependency metadata before installation.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-14",
     "test_record": null
   },
   {
@@ -15259,7 +15267,7 @@
       "path": "apps/v4/registry/new-york-v4/ui/scroll-area.tsx",
       "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
       "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/scroll-area.tsx",
-      "upstream_blob_sha": null
+      "upstream_blob_sha": "4542a3e26d68a524dc5e504156eb09dd3440a3f5"
     },
     "framework": [
       "React",
@@ -15268,20 +15276,22 @@
     ],
     "dependencies": [
       "React",
-      "radix-ui"
+      "radix-ui",
+      "react",
+      "cn"
     ],
     "license": {
       "spdx": "MIT",
       "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "notes": "Pinned MIT root license and source retrieved; component and transitive dependency audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) 2023 shadcn",
     "preview_url": "https://ui.shadcn.com/docs/components/scroll-area",
-    "implementation_prompt": "Evaluate Scroll Area for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Scroll Area using the pinned TypeScript source and existing shadcn tokens. Resolve imports: React, radix-ui, react, cn. Preserve semantic behavior, keyboard and focus handling, responsive layout, and MIT notices; test in target app. Review registry dependency metadata before installation.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-14",
     "test_record": null
   },
   {
@@ -15295,7 +15305,7 @@
       "path": "apps/v4/registry/new-york-v4/ui/sheet.tsx",
       "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
       "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/sheet.tsx",
-      "upstream_blob_sha": null
+      "upstream_blob_sha": "9f7ae5fed9763e9ddbe38692fbf5b3f67224b731"
     },
     "framework": [
       "React",
@@ -15304,20 +15314,23 @@
     ],
     "dependencies": [
       "React",
-      "radix-ui"
+      "radix-ui",
+      "react",
+      "cn",
+      "lucide-react"
     ],
     "license": {
       "spdx": "MIT",
       "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "notes": "Pinned MIT root license and source retrieved; component and transitive dependency audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) 2023 shadcn",
     "preview_url": "https://ui.shadcn.com/docs/components/sheet",
-    "implementation_prompt": "Evaluate Sheet for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Sheet using the pinned TypeScript source and existing shadcn tokens. Resolve imports: React, radix-ui, react, cn, lucide-react. Preserve semantic behavior, keyboard and focus handling, responsive layout, and MIT notices; test in target app. Review registry dependency metadata before installation.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-14",
     "test_record": null
   },
   {
@@ -15331,7 +15344,7 @@
       "path": "apps/v4/registry/new-york-v4/ui/slider.tsx",
       "revision": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
       "source_code_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/slider.tsx",
-      "upstream_blob_sha": null
+      "upstream_blob_sha": "f1a421ef3f90344dac8b53d92e58ba7d2ae0cd13"
     },
     "framework": [
       "React",
@@ -15340,20 +15353,22 @@
     ],
     "dependencies": [
       "React",
-      "radix-ui"
+      "radix-ui",
+      "react",
+      "cn"
     ],
     "license": {
       "spdx": "MIT",
       "evidence_url": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "notes": "Pinned MIT root license and source retrieved; component and transitive dependency audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) 2023 shadcn",
     "preview_url": "https://ui.shadcn.com/docs/components/slider",
-    "implementation_prompt": "Evaluate Slider for the target interface. Use only where it reduces implementation effort and meets the intended interaction. Retrieve the pinned source, resolve React, radix-ui and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Slider using the pinned TypeScript source and existing shadcn tokens. Resolve imports: React, radix-ui, react, cn. Preserve semantic behavior, keyboard and focus handling, responsive layout, and MIT notices; test in target app. Review registry dependency metadata before installation.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-14",
     "test_record": null
   }
 ]

@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-14",
+  "part": "04",
+  "acquired": 6,
+  "tested": 0,
+  "qualified": 0,
+  "items": [
+    {
+      "id": "shadcn-progress",
+      "name": "Progress",
+      "local_path": "components/shadcn/progress/progress.tsx",
+      "upstream_blob_sha": "ac48e2e5e25d507fcc68df5f95717b8a3df71867",
+      "imports": [
+        "react",
+        "cn",
+        "radix-ui"
+      ]
+    },
+    {
+      "id": "shadcn-radio-group",
+      "name": "Radio Group",
+      "local_path": "components/shadcn/radio-group/radio-group.tsx",
+      "upstream_blob_sha": "2dc7ec59fa0af08a9274410db47b03cb78f629eb",
+      "imports": [
+        "react",
+        "cn",
+        "lucide-react",
+        "radix-ui"
+      ]
+    },
+    {
+      "id": "shadcn-resizable",
+      "name": "Resizable",
+      "local_path": "components/shadcn/resizable/resizable.tsx",
+      "upstream_blob_sha": "709e5fd2f97527364ca1ebf1e8fe82b3f9ca8417",
+      "imports": [
+        "cn",
+        "lucide-react",
+        "react-resizable-panels"
+      ]
+    },
+    {
+      "id": "shadcn-scroll-area",
+      "name": "Scroll Area",
+      "local_path": "components/shadcn/scroll-area/scroll-area.tsx",
+      "upstream_blob_sha": "4542a3e26d68a524dc5e504156eb09dd3440a3f5",
+      "imports": [
+        "react",
+        "cn",
+        "radix-ui"
+      ]
+    },
+    {
+      "id": "shadcn-sheet",
+      "name": "Sheet",
+      "local_path": "components/shadcn/sheet/sheet.tsx",
+      "upstream_blob_sha": "9f7ae5fed9763e9ddbe38692fbf5b3f67224b731",
+      "imports": [
+        "react",
+        "cn",
+        "lucide-react",
+        "radix-ui"
+      ]
+    },
+    {
+      "id": "shadcn-slider",
+      "name": "Slider",
+      "local_path": "components/shadcn/slider/slider.tsx",
+      "upstream_blob_sha": "f1a421ef3f90344dac8b53d92e58ba7d2ae0cd13",
+      "imports": [
+        "react",
+        "cn",
+        "radix-ui"
+      ]
+    }
+  ],
+  "failures": []
+}
