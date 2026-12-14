@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-14",
+  "part": "03",
+  "acquired": 10,
+  "tested": 0,
+  "qualified": 0,
+  "items": [
+    {
+      "id": "shadcn-dropdown-menu",
+      "name": "Dropdown Menu",
+      "local_path": "components/shadcn/dropdown-menu/dropdown-menu.tsx",
+      "upstream_blob_sha": "1f9742d6783223126a3b91e91b7a230243ddf23d",
+      "imports": [
+        "react",
+        "cn",
+        "lucide-react",
+        "radix-ui"
+      ]
+    },
+    {
+      "id": "shadcn-field",
+      "name": "Field",
+      "local_path": "components/shadcn/field/field.tsx",
+      "upstream_blob_sha": "9107ef025c35eb5b19c023688743e27e3825e70d",
+      "imports": [
+        "react",
+        "class-variance-authority",
+        "cn",
+        "@/registry/new-york-v4/ui/label",
+        "@/registry/new-york-v4/ui/separator"
+      ]
+    },
+    {
+      "id": "shadcn-hover-card",
+      "name": "Hover Card",
+      "local_path": "components/shadcn/hover-card/hover-card.tsx",
+      "upstream_blob_sha": "e1ffdb54ce6aeb5473648f219bb3bdd84e13f821",
+      "imports": [
+        "react",
+        "cn",
+        "radix-ui"
+      ]
+    },
+    {
+      "id": "shadcn-input-group",
+      "name": "Input Group",
+      "local_path": "components/shadcn/input-group/input-group.tsx",
+      "upstream_blob_sha": "a457945603c5e2fd52190135520fb67ccb6af388",
+      "imports": [
+        "react",
+        "class-variance-authority",
+        "cn",
+        "@/registry/new-york-v4/ui/button",
+        "@/registry/new-york-v4/ui/input",
+        "@/registry/new-york-v4/ui/textarea"
+      ]
+    },
+    {
+      "id": "shadcn-input-otp",
+      "name": "Input Otp",
+      "local_path": "components/shadcn/input-otp/input-otp.tsx",
+      "upstream_blob_sha": "9a71a837dfe4805a21dfa9b3747e4d7296d4ec72",
+      "imports": [
+        "react",
+        "cn",
+        "input-otp",
+        "lucide-react"
+      ]
+    },
+    {
+      "id": "shadcn-item",
+      "name": "Item",
+      "local_path": "components/shadcn/item/item.tsx",
+      "upstream_blob_sha": "22bc2521ad4fa762b0de948f3f9d53bc217f1069",
+      "imports": [
+        "react",
+        "class-variance-authority",
+        "cn",
+        "radix-ui",
+        "@/registry/new-york-v4/ui/separator"
+      ]
+    },
+    {
+      "id": "shadcn-label",
+      "name": "Label",
+      "local_path": "components/shadcn/label/label.tsx",
+      "upstream_blob_sha": "5aff7469c384001a3f1b49cc5cf8871b10f10386",
+      "imports": [
+        "react",
+        "cn",
+        "radix-ui"
+      ]
+    },
+    {
+      "id": "shadcn-menubar",
+      "name": "Menubar",
+      "local_path": "components/shadcn/menubar/menubar.tsx",
+      "upstream_blob_sha": "9143baeb5a07224bc4224241d51a00d3c539eb5f",
+      "imports": [
+        "react",
+        "cn",
+        "lucide-react",
+        "radix-ui"
+      ]
+    },
+    {
+      "id": "shadcn-pagination",
+      "name": "Pagination",
+      "local_path": "components/shadcn/pagination/pagination.tsx",
+      "upstream_blob_sha": "0e5980373355daf65200d8070ed99ffb839fbf8d",
+      "imports": [
+        "react",
+        "cn",
+        "lucide-react",
+        "@/registry/new-york-v4/ui/button"
+      ]
+    },
+    {
+      "id": "shadcn-popover",
+      "name": "Popover",
+      "local_path": "components/shadcn/popover/popover.tsx",
+      "upstream_blob_sha": "b62cf5d7c9d0688eb4d6a38de5e6a13bb7a9b317",
+      "imports": [
+        "react",
+        "cn",
+        "radix-ui"
+      ]
+    }
+  ],
+  "failures": []
+}
