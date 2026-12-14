@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-14",
+  "part": "02",
+  "acquired": 10,
+  "tested": 0,
+  "qualified": 0,
+  "items": [
+    {
+      "id": "shadcn-accordion",
+      "name": "Accordion",
+      "local_path": "components/shadcn/accordion/accordion.tsx",
+      "upstream_blob_sha": "b83c53e5e3502eb57bbba1cfc4c6fdaeba163339",
+      "imports": [
+        "react",
+        "cn",
+        "lucide-react",
+        "radix-ui"
+      ]
+    },
+    {
+      "id": "shadcn-alert-dialog",
+      "name": "Alert Dialog",
+      "local_path": "components/shadcn/alert-dialog/alert-dialog.tsx",
+      "upstream_blob_sha": "566c463a61b48c79ad544bfdd80434174107c9d5",
+      "imports": [
+        "react",
+        "cn",
+        "radix-ui",
+        "@/registry/new-york-v4/ui/button"
+      ]
+    },
+    {
+      "id": "shadcn-avatar",
+      "name": "Avatar",
+      "local_path": "components/shadcn/avatar/avatar.tsx",
+      "upstream_blob_sha": "561f04be186f94896ec31e618fee6818c7fcc6c8",
+      "imports": [
+        "react",
+        "cn",
+        "radix-ui"
+      ]
+    },
+    {
+      "id": "shadcn-breadcrumb",
+      "name": "Breadcrumb",
+      "local_path": "components/shadcn/breadcrumb/breadcrumb.tsx",
+      "upstream_blob_sha": "12aa08af155d76bf3335b41ba9b92a593b6354d1",
+      "imports": [
+        "react",
+        "cn",
+        "lucide-react",
+        "radix-ui"
+      ]
+    },
+    {
+      "id": "shadcn-button-group",
+      "name": "Button Group",
+      "local_path": "components/shadcn/button-group/button-group.tsx",
+      "upstream_blob_sha": "965285725a0a5d3af5d512537846455b808602fe",
+      "imports": [
+        "class-variance-authority",
+        "cn",
+        "radix-ui",
+        "@/registry/new-york-v4/ui/separator"
+      ]
+    },
+    {
+      "id": "shadcn-carousel",
+      "name": "Carousel",
+      "local_path": "components/shadcn/carousel/carousel.tsx",
+      "upstream_blob_sha": "25134a12616e729ae8c5a1a1f2eec062f8c94109",
+      "imports": [
+        "react",
+        "cn",
+        "embla-carousel-react",
+        "lucide-react",
+        "@/registry/new-york-v4/ui/button"
+      ]
+    },
+    {
+      "id": "shadcn-collapsible",
+      "name": "Collapsible",
+      "local_path": "components/shadcn/collapsible/collapsible.tsx",
+      "upstream_blob_sha": "2f7a4e7fc64a8874373c1584646a63f28cd63c47",
+      "imports": [
+        "radix-ui"
+      ]
+    },
+    {
+      "id": "shadcn-context-menu",
+      "name": "Context Menu",
+      "local_path": "components/shadcn/context-menu/context-menu.tsx",
+      "upstream_blob_sha": "188f89f5b45e4a24d45c1924a35e4d44abed9070",
+      "imports": [
+        "react",
+        "cn",
+        "lucide-react",
+        "radix-ui"
+      ]
+    },
+    {
+      "id": "shadcn-dialog",
+      "name": "Dialog",
+      "local_path": "components/shadcn/dialog/dialog.tsx",
+      "upstream_blob_sha": "ccadf4a85bf6398d52314b112600f796fc97db97",
+      "imports": [
+        "react",
+        "cn",
+        "lucide-react",
+        "radix-ui",
+        "@/registry/new-york-v4/ui/button"
+      ]
+    },
+    {
+      "id": "shadcn-drawer",
+      "name": "Drawer",
+      "local_path": "components/shadcn/drawer/drawer.tsx",
+      "upstream_blob_sha": "4e416683964bdef2c52c5dcd597ab0cb8f4c015b",
+      "imports": [
+        "react",
+        "cn",
+        "vaul"
+      ]
+    }
+  ],
+  "failures": []
+}
