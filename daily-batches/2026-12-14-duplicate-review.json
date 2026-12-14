@@ -1,53 +1,210 @@
 {
   "date": "2026-12-14",
-  "acquired_records": 276,
-  "distinct_blob_hashes": 237,
-  "duplicate_groups": [
+  "acquired_status_records": 276,
+  "valid_upstream_sha_records": 236,
+  "distinct_non_null_upstream_blob_hashes": 236,
+  "duplicate_non_null_groups": [],
+  "missing_valid_sha_records": [
     {
-      "sha": "null",
-      "ids": [
-        "tremor-accordion",
-        "tremor-areachart",
-        "tremor-badge",
-        "tremor-barchart",
-        "tremor-barlist",
-        "tremor-button",
-        "tremor-calendar",
-        "tremor-callout",
-        "tremor-card",
-        "tremor-categorybar",
-        "tremor-checkbox",
-        "tremor-combochart",
-        "tremor-datepicker",
-        "tremor-dialog",
-        "tremor-divider",
-        "tremor-donutchart",
-        "tremor-drawer",
-        "tremor-dropdownmenu",
-        "tremor-input",
-        "tremor-label",
-        "tremor-linechart",
-        "tremor-popover",
-        "tremor-progressbar",
-        "tremor-progresscircle",
-        "tremor-radiocardgroup",
-        "tremor-radiogroup",
-        "tremor-select",
-        "tremor-selectnative",
-        "tremor-slider",
-        "tremor-sparkchart",
-        "tremor-switch",
-        "tremor-tabnavigation",
-        "tremor-table",
-        "tremor-tabs",
-        "tremor-textarea",
-        "tremor-toast",
-        "tremor-toaster",
-        "tremor-toggle",
-        "tremor-tooltip",
-        "tremor-tracker"
-      ]
+      "id": "tremor-accordion",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Accordion/Accordion.tsx"
+    },
+    {
+      "id": "tremor-areachart",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/AreaChart/AreaChart.tsx"
+    },
+    {
+      "id": "tremor-badge",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Badge/Badge.tsx"
+    },
+    {
+      "id": "tremor-barchart",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/BarChart/BarChart.tsx"
+    },
+    {
+      "id": "tremor-barlist",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/BarList/BarList.tsx"
+    },
+    {
+      "id": "tremor-button",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Button/Button.tsx"
+    },
+    {
+      "id": "tremor-calendar",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Calendar/Calendar.tsx"
+    },
+    {
+      "id": "tremor-callout",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Callout/Callout.tsx"
+    },
+    {
+      "id": "tremor-card",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Card/Card.tsx"
+    },
+    {
+      "id": "tremor-categorybar",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/CategoryBar/CategoryBar.tsx"
+    },
+    {
+      "id": "tremor-checkbox",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Checkbox/Checkbox.tsx"
+    },
+    {
+      "id": "tremor-combochart",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/ComboChart/ComboChart.tsx"
+    },
+    {
+      "id": "tremor-datepicker",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/DatePicker/DatePicker.tsx"
+    },
+    {
+      "id": "tremor-dialog",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Dialog/Dialog.tsx"
+    },
+    {
+      "id": "tremor-divider",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Divider/Divider.tsx"
+    },
+    {
+      "id": "tremor-donutchart",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/DonutChart/DonutChart.tsx"
+    },
+    {
+      "id": "tremor-drawer",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Drawer/Drawer.tsx"
+    },
+    {
+      "id": "tremor-dropdownmenu",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/DropdownMenu/DropdownMenu.tsx"
+    },
+    {
+      "id": "tremor-input",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Input/Input.tsx"
+    },
+    {
+      "id": "tremor-label",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Label/Label.tsx"
+    },
+    {
+      "id": "tremor-linechart",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/LineChart/LineChart.tsx"
+    },
+    {
+      "id": "tremor-popover",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Popover/Popover.tsx"
+    },
+    {
+      "id": "tremor-progressbar",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/ProgressBar/ProgressBar.tsx"
+    },
+    {
+      "id": "tremor-progresscircle",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/ProgressCircle/ProgressCircle.tsx"
+    },
+    {
+      "id": "tremor-radiocardgroup",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/RadioCardGroup/RadioCardGroup.tsx"
+    },
+    {
+      "id": "tremor-radiogroup",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/RadioGroup/RadioGroup.tsx"
+    },
+    {
+      "id": "tremor-select",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Select/Select.tsx"
+    },
+    {
+      "id": "tremor-selectnative",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/SelectNative/SelectNative.tsx"
+    },
+    {
+      "id": "tremor-slider",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Slider/Slider.tsx"
+    },
+    {
+      "id": "tremor-sparkchart",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/SparkChart/SparkChart.tsx"
+    },
+    {
+      "id": "tremor-switch",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Switch/Switch.tsx"
+    },
+    {
+      "id": "tremor-tabnavigation",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/TabNavigation/TabNavigation.tsx"
+    },
+    {
+      "id": "tremor-table",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Table/Table.tsx"
+    },
+    {
+      "id": "tremor-tabs",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Tabs/Tabs.tsx"
+    },
+    {
+      "id": "tremor-textarea",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Textarea/Textarea.tsx"
+    },
+    {
+      "id": "tremor-toast",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Toast/Toast.tsx"
+    },
+    {
+      "id": "tremor-toaster",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Toaster/Toaster.tsx"
+    },
+    {
+      "id": "tremor-toggle",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Toggle/Toggle.tsx"
+    },
+    {
+      "id": "tremor-tooltip",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Tooltip/Tooltip.tsx"
+    },
+    {
+      "id": "tremor-tracker",
+      "repository": "tremorlabs/tremor",
+      "path": "src/components/Tracker/Tracker.tsx"
     }
   ],
-  "decision": "Review aliases and redundancy; no records deleted."
+  "decision": "Repair missing provenance; do not interpret null hashes as duplicates. No records deleted or reclassified."
 }
