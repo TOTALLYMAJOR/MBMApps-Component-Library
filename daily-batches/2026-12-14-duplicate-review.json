@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-14",
+  "acquired_records": 276,
+  "distinct_blob_hashes": 237,
+  "duplicate_groups": [
+    {
+      "sha": "null",
+      "ids": [
+        "tremor-accordion",
+        "tremor-areachart",
+        "tremor-badge",
+        "tremor-barchart",
+        "tremor-barlist",
+        "tremor-button",
+        "tremor-calendar",
+        "tremor-callout",
+        "tremor-card",
+        "tremor-categorybar",
+        "tremor-checkbox",
+        "tremor-combochart",
+        "tremor-datepicker",
+        "tremor-dialog",
+        "tremor-divider",
+        "tremor-donutchart",
+        "tremor-drawer",
+        "tremor-dropdownmenu",
+        "tremor-input",
+        "tremor-label",
+        "tremor-linechart",
+        "tremor-popover",
+        "tremor-progressbar",
+        "tremor-progresscircle",
+        "tremor-radiocardgroup",
+        "tremor-radiogroup",
+        "tremor-select",
+        "tremor-selectnative",
+        "tremor-slider",
+        "tremor-sparkchart",
+        "tremor-switch",
+        "tremor-tabnavigation",
+        "tremor-table",
+        "tremor-tabs",
+        "tremor-textarea",
+        "tremor-toast",
+        "tremor-toaster",
+        "tremor-toggle",
+        "tremor-tooltip",
+        "tremor-tracker"
+      ]
+    }
+  ],
+  "decision": "Review aliases and redundancy; no records deleted."
+}
