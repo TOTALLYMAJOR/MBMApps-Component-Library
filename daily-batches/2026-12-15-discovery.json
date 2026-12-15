@@ -1,0 +1,3558 @@
+{
+  "date": "2026-12-15",
+  "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+  "license_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+  "count": 100,
+  "records": [
+    {
+      "id": "reactbits-count-up",
+      "name": "Count Up",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/count-up",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/CountUp-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/CountUp-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "motion@^12.23.12"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/count-up",
+      "implementation_prompt": "Integrate Count Up only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/CountUp-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-gradient-text",
+      "name": "Gradient Text",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/gradient-text",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/GradientText-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/GradientText-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/gradient-text",
+      "implementation_prompt": "Integrate Gradient Text only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/GradientText-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-masked-heading",
+      "name": "Masked Heading",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/masked-heading",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/MaskedHeading-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/MaskedHeading-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "gsap@^3.13.0"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/masked-heading",
+      "implementation_prompt": "Integrate Masked Heading only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/MaskedHeading-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-rotating-text",
+      "name": "Rotating Text",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/rotating-text",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/RotatingText-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/RotatingText-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "motion@^12.23.12"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/rotating-text",
+      "implementation_prompt": "Integrate Rotating Text only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/RotatingText-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-scroll-float",
+      "name": "Scroll Float",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/scroll-float",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/ScrollFloat-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/ScrollFloat-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "gsap@^3.13.0"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/scroll-float",
+      "implementation_prompt": "Integrate Scroll Float only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/ScrollFloat-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-scroll-reveal",
+      "name": "Scroll Reveal",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/scroll-reveal",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/ScrollReveal-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/ScrollReveal-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "gsap@^3.13.0"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/scroll-reveal",
+      "implementation_prompt": "Integrate Scroll Reveal only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/ScrollReveal-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-scroll-velocity",
+      "name": "Scroll Velocity",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/scroll-velocity",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/ScrollVelocity-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/ScrollVelocity-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "motion@^12.23.12"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/scroll-velocity",
+      "implementation_prompt": "Integrate Scroll Velocity only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/ScrollVelocity-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-split-flap-text",
+      "name": "Split Flap Text",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/split-flap-text",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/SplitFlapText-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/SplitFlapText-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/split-flap-text",
+      "implementation_prompt": "Integrate Split Flap Text only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/SplitFlapText-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-split-text",
+      "name": "Split Text",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/split-text",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/SplitText-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/SplitText-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "gsap@^3.13.0",
+        "@gsap/react@^2.1.2"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/split-text",
+      "implementation_prompt": "Integrate Split Text only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/SplitText-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-stroke-text",
+      "name": "Stroke Text",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/stroke-text",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/StrokeText-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/StrokeText-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "gsap@^3.13.0"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/stroke-text",
+      "implementation_prompt": "Integrate Stroke Text only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/StrokeText-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-text-type",
+      "name": "Text Type",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/text-type",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/TextType-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/TextType-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "gsap@^3.13.0"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/text-type",
+      "implementation_prompt": "Integrate Text Type only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/TextType-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-true-focus",
+      "name": "True Focus",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/true-focus",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/TrueFocus-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/TrueFocus-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "motion@^12.23.12"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/true-focus",
+      "implementation_prompt": "Integrate True Focus only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/TrueFocus-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-ascii-text",
+      "name": "ASCII Text",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/ascii-text",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/ASCIIText-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/ASCIIText-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/ascii-text",
+      "implementation_prompt": "Integrate ASCII Text only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/ASCIIText-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-blur-text",
+      "name": "Blur Text",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/blur-text",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/BlurText-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/BlurText-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "motion@^12.23.12"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/blur-text",
+      "implementation_prompt": "Integrate Blur Text only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/BlurText-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-circular-text",
+      "name": "Circular Text",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/circular-text",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/CircularText-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/CircularText-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "motion@^12.23.12"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/circular-text",
+      "implementation_prompt": "Integrate Circular Text only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/CircularText-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-curved-loop",
+      "name": "Curved Loop",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/curved-loop",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/CurvedLoop-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/CurvedLoop-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/curved-loop",
+      "implementation_prompt": "Integrate Curved Loop only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/CurvedLoop-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-decrypted-text",
+      "name": "Decrypted Text",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/decrypted-text",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/DecryptedText-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/DecryptedText-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "motion@^12.23.12"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/decrypted-text",
+      "implementation_prompt": "Integrate Decrypted Text only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/DecryptedText-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-depth-text",
+      "name": "Depth Text",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/depth-text",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/DepthText-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/DepthText-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/depth-text",
+      "implementation_prompt": "Integrate Depth Text only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/DepthText-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-echo-text",
+      "name": "Echo Text",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/echo-text",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/EchoText-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/EchoText-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/echo-text",
+      "implementation_prompt": "Integrate Echo Text only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/EchoText-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-falling-text",
+      "name": "Falling Text",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/falling-text",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/FallingText-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/FallingText-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "matter-js@^0.20.0"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/falling-text",
+      "implementation_prompt": "Integrate Falling Text only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/FallingText-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-fold-text",
+      "name": "Fold Text",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/fold-text",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/FoldText-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/FoldText-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "gsap@^3.13.0"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/fold-text",
+      "implementation_prompt": "Integrate Fold Text only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/FoldText-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-fuzzy-text",
+      "name": "Fuzzy Text",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/fuzzy-text",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/FuzzyText-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/FuzzyText-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/fuzzy-text",
+      "implementation_prompt": "Integrate Fuzzy Text only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/FuzzyText-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-glitch-text",
+      "name": "Glitch Text",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/glitch-text",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/GlitchText-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/GlitchText-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/glitch-text",
+      "implementation_prompt": "Integrate Glitch Text only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/GlitchText-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-particle-text",
+      "name": "Particle Text",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/particle-text",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/ParticleText-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/ParticleText-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/particle-text",
+      "implementation_prompt": "Integrate Particle Text only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/ParticleText-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-scrambled-text",
+      "name": "Scrambled Text",
+      "category": "text-animations",
+      "description": "React Bits text animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/text-animations/scrambled-text",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/ScrambledText-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/ScrambledText-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "gsap@^3.13.0"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/text-animations/scrambled-text",
+      "implementation_prompt": "Integrate Scrambled Text only in a permitted destination app. Retain readable static text and reduced-motion fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/ScrambledText-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-accordion-gallery",
+      "name": "Accordion Gallery",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/accordion-gallery",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/AccordionGallery-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/AccordionGallery-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "gsap@^3.13.0"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/accordion-gallery",
+      "implementation_prompt": "Integrate Accordion Gallery only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/AccordionGallery-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-animated-list",
+      "name": "Animated List",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/animated-list",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/AnimatedList-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/AnimatedList-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/animated-list",
+      "implementation_prompt": "Integrate Animated List only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/AnimatedList-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-bounce-cards",
+      "name": "Bounce Cards",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/bounce-cards",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/BounceCards-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/BounceCards-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/bounce-cards",
+      "implementation_prompt": "Integrate Bounce Cards only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/BounceCards-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-bubble-menu",
+      "name": "Bubble Menu",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/bubble-menu",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/BubbleMenu-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/BubbleMenu-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "gsap@^3.13.0"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/bubble-menu",
+      "implementation_prompt": "Integrate Bubble Menu only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/BubbleMenu-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-card-swap",
+      "name": "Card Swap",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/card-swap",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/CardSwap-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/CardSwap-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/card-swap",
+      "implementation_prompt": "Integrate Card Swap only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/CardSwap-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-carousel",
+      "name": "Carousel",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/carousel",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/Carousel-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/Carousel-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/carousel",
+      "implementation_prompt": "Integrate Carousel only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/Carousel-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-chroma-grid",
+      "name": "Chroma Grid",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/chroma-grid",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/ChromaGrid-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/ChromaGrid-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/chroma-grid",
+      "implementation_prompt": "Integrate Chroma Grid only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/ChromaGrid-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-circular-carousel",
+      "name": "Circular Carousel",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/circular-carousel",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/CircularCarousel-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/CircularCarousel-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/circular-carousel",
+      "implementation_prompt": "Integrate Circular Carousel only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/CircularCarousel-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-circular-gallery",
+      "name": "Circular Gallery",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/circular-gallery",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/CircularGallery-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/CircularGallery-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/circular-gallery",
+      "implementation_prompt": "Integrate Circular Gallery only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/CircularGallery-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-counter",
+      "name": "Counter",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/counter",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/Counter-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/Counter-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/counter",
+      "implementation_prompt": "Integrate Counter only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/Counter-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-decay-card",
+      "name": "Decay Card",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/decay-card",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/DecayCard-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/DecayCard-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/decay-card",
+      "implementation_prompt": "Integrate Decay Card only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/DecayCard-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-depth-carousel",
+      "name": "Depth Carousel",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/depth-carousel",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/DepthCarousel-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/DepthCarousel-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "gsap@^3.13.0"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/depth-carousel",
+      "implementation_prompt": "Integrate Depth Carousel only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/DepthCarousel-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-dock",
+      "name": "Dock",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/dock",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/Dock-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/Dock-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "react-dom@^19.0.0"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/dock",
+      "implementation_prompt": "Integrate Dock only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/Dock-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-dome-gallery",
+      "name": "Dome Gallery",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/dome-gallery",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/DomeGallery-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/DomeGallery-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "@use-gesture/react@^10.2.27"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/dome-gallery",
+      "implementation_prompt": "Integrate Dome Gallery only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/DomeGallery-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-elastic-slider",
+      "name": "Elastic Slider",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/elastic-slider",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/ElasticSlider-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/ElasticSlider-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/elastic-slider",
+      "implementation_prompt": "Integrate Elastic Slider only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/ElasticSlider-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-flex-carousel",
+      "name": "Flex Carousel",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/flex-carousel",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/FlexCarousel-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/FlexCarousel-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "ogl@^1.0.11"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/flex-carousel",
+      "implementation_prompt": "Integrate Flex Carousel only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/FlexCarousel-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-flowing-menu",
+      "name": "Flowing Menu",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/flowing-menu",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/FlowingMenu-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/FlowingMenu-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/flowing-menu",
+      "implementation_prompt": "Integrate Flowing Menu only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/FlowingMenu-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-folder",
+      "name": "Folder",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/folder",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/Folder-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/Folder-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/folder",
+      "implementation_prompt": "Integrate Folder only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/Folder-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-gooey-nav",
+      "name": "Gooey Nav",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/gooey-nav",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/GooeyNav-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/GooeyNav-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/gooey-nav",
+      "implementation_prompt": "Integrate Gooey Nav only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/GooeyNav-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-holo-card",
+      "name": "Holo Card",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/holo-card",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/HoloCard-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/HoloCard-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/holo-card",
+      "implementation_prompt": "Integrate Holo Card only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/HoloCard-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-infinite-menu",
+      "name": "Infinite Menu",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/infinite-menu",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/InfiniteMenu-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/InfiniteMenu-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/infinite-menu",
+      "implementation_prompt": "Integrate Infinite Menu only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/InfiniteMenu-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-morph-slider",
+      "name": "Morph Slider",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/morph-slider",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/MorphSlider-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/MorphSlider-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "ogl@^1.0.11",
+        "gsap@^3.13.0"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/morph-slider",
+      "implementation_prompt": "Integrate Morph Slider only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/MorphSlider-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-pill-nav",
+      "name": "Pill Nav",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/pill-nav",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/PillNav-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/PillNav-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/pill-nav",
+      "implementation_prompt": "Integrate Pill Nav only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/PillNav-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-pixel-card",
+      "name": "Pixel Card",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/pixel-card",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/PixelCard-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/PixelCard-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/pixel-card",
+      "implementation_prompt": "Integrate Pixel Card only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/PixelCard-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-profile-card",
+      "name": "Profile Card",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/profile-card",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/ProfileCard-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/ProfileCard-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/profile-card",
+      "implementation_prompt": "Integrate Profile Card only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/ProfileCard-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-reflective-card",
+      "name": "Reflective Card",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/reflective-card",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/ReflectiveCard-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/ReflectiveCard-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/reflective-card",
+      "implementation_prompt": "Integrate Reflective Card only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/ReflectiveCard-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-spotlight-card",
+      "name": "Spotlight Card",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/spotlight-card",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/SpotlightCard-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/SpotlightCard-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/spotlight-card",
+      "implementation_prompt": "Integrate Spotlight Card only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/SpotlightCard-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-stack",
+      "name": "Stack",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/stack",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/Stack-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/Stack-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "motion@^12.23.12"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/stack",
+      "implementation_prompt": "Integrate Stack only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/Stack-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-staggered-menu",
+      "name": "Staggered Menu",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/staggered-menu",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/StaggeredMenu-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/StaggeredMenu-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "gsap@^3.13.0"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/staggered-menu",
+      "implementation_prompt": "Integrate Staggered Menu only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/StaggeredMenu-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-stepper",
+      "name": "Stepper",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/stepper",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/Stepper-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/Stepper-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/stepper",
+      "implementation_prompt": "Integrate Stepper only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/Stepper-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-tilted-card",
+      "name": "Tilted Card",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/tilted-card",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/TiltedCard-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/TiltedCard-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/tilted-card",
+      "implementation_prompt": "Integrate Tilted Card only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/TiltedCard-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-border-glow",
+      "name": "Border Glow",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/border-glow",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/BorderGlow-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/BorderGlow-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/border-glow",
+      "implementation_prompt": "Integrate Border Glow only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/BorderGlow-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-curved-input",
+      "name": "Curved Input",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/curved-input",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/CurvedInput-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/CurvedInput-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/curved-input",
+      "implementation_prompt": "Integrate Curved Input only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/CurvedInput-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-drift-wall",
+      "name": "Drift Wall",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/drift-wall",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/DriftWall-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/DriftWall-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/drift-wall",
+      "implementation_prompt": "Integrate Drift Wall only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/DriftWall-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-fluid-glass",
+      "name": "Fluid Glass",
+      "category": "components",
+      "description": "React Bits components candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/components/fluid-glass",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/FluidGlass-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/FluidGlass-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/components/fluid-glass",
+      "implementation_prompt": "Integrate Fluid Glass only in a permitted destination app. Preserve keyboard interaction, focus and responsive layout. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/FluidGlass-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-animated-content",
+      "name": "Animated Content",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/animated-content",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/AnimatedContent-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/AnimatedContent-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "gsap@^3.13.0"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/animated-content",
+      "implementation_prompt": "Integrate Animated Content only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/AnimatedContent-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-electric-border",
+      "name": "Electric Border",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/electric-border",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/ElectricBorder-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/ElectricBorder-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/electric-border",
+      "implementation_prompt": "Integrate Electric Border only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/ElectricBorder-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-electric-logo",
+      "name": "Electric Logo",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/electric-logo",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/ElectricLogo-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/ElectricLogo-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "ogl@^1.0.11"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/electric-logo",
+      "implementation_prompt": "Integrate Electric Logo only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/ElectricLogo-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-fade-content",
+      "name": "Fade Content",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/fade-content",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/FadeContent-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/FadeContent-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "gsap@^3.13.0"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/fade-content",
+      "implementation_prompt": "Integrate Fade Content only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/FadeContent-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-glare-hover",
+      "name": "Glare Hover",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/glare-hover",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/GlareHover-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/GlareHover-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/glare-hover",
+      "implementation_prompt": "Integrate Glare Hover only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/GlareHover-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-gradual-blur",
+      "name": "Gradual Blur",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/gradual-blur",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/GradualBlur-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/GradualBlur-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/gradual-blur",
+      "implementation_prompt": "Integrate Gradual Blur only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/GradualBlur-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-halftone-reveal",
+      "name": "Halftone Reveal",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/halftone-reveal",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/HalftoneReveal-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/HalftoneReveal-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/halftone-reveal",
+      "implementation_prompt": "Integrate Halftone Reveal only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/HalftoneReveal-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-magnet",
+      "name": "Magnet",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/magnet",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/Magnet-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/Magnet-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/magnet",
+      "implementation_prompt": "Integrate Magnet only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/Magnet-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-neon-logo",
+      "name": "Neon Logo",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/neon-logo",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/NeonLogo-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/NeonLogo-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/neon-logo",
+      "implementation_prompt": "Integrate Neon Logo only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/NeonLogo-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-pixel-transition",
+      "name": "Pixel Transition",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/pixel-transition",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/PixelTransition-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/PixelTransition-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/pixel-transition",
+      "implementation_prompt": "Integrate Pixel Transition only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/PixelTransition-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-scroll-expand",
+      "name": "Scroll Expand",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/scroll-expand",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/ScrollExpand-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/ScrollExpand-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/scroll-expand",
+      "implementation_prompt": "Integrate Scroll Expand only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/ScrollExpand-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-shape-blur",
+      "name": "Shape Blur",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/shape-blur",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/ShapeBlur-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/ShapeBlur-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/shape-blur",
+      "implementation_prompt": "Integrate Shape Blur only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/ShapeBlur-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-star-border",
+      "name": "Star Border",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/star-border",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/StarBorder-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/StarBorder-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/star-border",
+      "implementation_prompt": "Integrate Star Border only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/StarBorder-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-blob-cursor",
+      "name": "Blob Cursor",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/blob-cursor",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/BlobCursor-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/BlobCursor-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "three@^0.180.0"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/blob-cursor",
+      "implementation_prompt": "Integrate Blob Cursor only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/BlobCursor-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-click-spark",
+      "name": "Click Spark",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/click-spark",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/ClickSpark-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/ClickSpark-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/click-spark",
+      "implementation_prompt": "Integrate Click Spark only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/ClickSpark-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-crosshair",
+      "name": "Crosshair",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/crosshair",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/Crosshair-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/Crosshair-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/crosshair",
+      "implementation_prompt": "Integrate Crosshair only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/Crosshair-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-crystalized-ball",
+      "name": "Crystalized Ball",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/crystalized-ball",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/CrystalizedBall-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/CrystalizedBall-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "ogl@^1.0.11"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/crystalized-ball",
+      "implementation_prompt": "Integrate Crystalized Ball only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/CrystalizedBall-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-cubes",
+      "name": "Cubes",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/cubes",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/Cubes-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/Cubes-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/cubes",
+      "implementation_prompt": "Integrate Cubes only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/Cubes-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-cursor-grid",
+      "name": "Cursor Grid",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/cursor-grid",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/CursorGrid-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/CursorGrid-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/cursor-grid",
+      "implementation_prompt": "Integrate Cursor Grid only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/CursorGrid-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-dither-veil",
+      "name": "Dither Veil",
+      "category": "animations",
+      "description": "React Bits animations candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/animations/dither-veil",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/DitherVeil-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/DitherVeil-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "ogl@^1.0.11"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/animations/dither-veil",
+      "implementation_prompt": "Integrate Dither Veil only in a permitted destination app. Preserve state, focus and reduced-motion behavior. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/DitherVeil-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-aurora",
+      "name": "Aurora",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/aurora",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/Aurora-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/Aurora-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/aurora",
+      "implementation_prompt": "Integrate Aurora only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/Aurora-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-beams",
+      "name": "Beams",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/beams",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/Beams-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/Beams-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/beams",
+      "implementation_prompt": "Integrate Beams only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/Beams-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-dot-grid",
+      "name": "Dot Grid",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/dot-grid",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/DotGrid-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/DotGrid-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/dot-grid",
+      "implementation_prompt": "Integrate Dot Grid only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/DotGrid-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-gradient-ascii",
+      "name": "Gradient ASCII",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/gradient-ascii",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/GradientASCII-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/GradientASCII-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/gradient-ascii",
+      "implementation_prompt": "Integrate Gradient ASCII only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/GradientASCII-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-gradient-blinds",
+      "name": "Gradient Blinds",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/gradient-blinds",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/GradientBlinds-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/GradientBlinds-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/gradient-blinds",
+      "implementation_prompt": "Integrate Gradient Blinds only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/GradientBlinds-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-gradient-waves",
+      "name": "Gradient Waves",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/gradient-waves",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/GradientWaves-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/GradientWaves-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/gradient-waves",
+      "implementation_prompt": "Integrate Gradient Waves only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/GradientWaves-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-grid-distortion",
+      "name": "Grid Distortion",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/grid-distortion",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/GridDistortion-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/GridDistortion-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/grid-distortion",
+      "implementation_prompt": "Integrate Grid Distortion only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/GridDistortion-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-grid-motion",
+      "name": "Grid Motion",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/grid-motion",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/GridMotion-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/GridMotion-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/grid-motion",
+      "implementation_prompt": "Integrate Grid Motion only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/GridMotion-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-grid-scan",
+      "name": "Grid Scan",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/grid-scan",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/GridScan-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/GridScan-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/grid-scan",
+      "implementation_prompt": "Integrate Grid Scan only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/GridScan-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-heatwave",
+      "name": "Heatwave",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/heatwave",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/Heatwave-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/Heatwave-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/heatwave",
+      "implementation_prompt": "Integrate Heatwave only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/Heatwave-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-lightfall",
+      "name": "Lightfall",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/lightfall",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/Lightfall-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/Lightfall-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/lightfall",
+      "implementation_prompt": "Integrate Lightfall only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/Lightfall-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-lightning",
+      "name": "Lightning",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/lightning",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/Lightning-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/Lightning-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/lightning",
+      "implementation_prompt": "Integrate Lightning only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/Lightning-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-light-pillar",
+      "name": "Light Pillar",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/light-pillar",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/LightPillar-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/LightPillar-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/light-pillar",
+      "implementation_prompt": "Integrate Light Pillar only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/LightPillar-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-light-rays",
+      "name": "Light Rays",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/light-rays",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/LightRays-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/LightRays-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/light-rays",
+      "implementation_prompt": "Integrate Light Rays only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/LightRays-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-light-tunnel",
+      "name": "Light Tunnel",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/light-tunnel",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/LightTunnel-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/LightTunnel-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/light-tunnel",
+      "implementation_prompt": "Integrate Light Tunnel only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/LightTunnel-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-line-waves",
+      "name": "Line Waves",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/line-waves",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/LineWaves-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/LineWaves-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/line-waves",
+      "implementation_prompt": "Integrate Line Waves only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/LineWaves-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-particles",
+      "name": "Particles",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/particles",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/Particles-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/Particles-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/particles",
+      "implementation_prompt": "Integrate Particles only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/Particles-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-pattern-waves",
+      "name": "Pattern Waves",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/pattern-waves",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/PatternWaves-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/PatternWaves-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React",
+        "ogl@^1.0.11"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/pattern-waves",
+      "implementation_prompt": "Integrate Pattern Waves only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/PatternWaves-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-plasma",
+      "name": "Plasma",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/plasma",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/Plasma-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/Plasma-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/plasma",
+      "implementation_prompt": "Integrate Plasma only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/Plasma-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    },
+    {
+      "id": "reactbits-plasma-wave",
+      "name": "Plasma Wave",
+      "category": "backgrounds",
+      "description": "React Bits backgrounds candidate for adaptable frontend design.",
+      "source": {
+        "canonical_url": "https://www.reactbits.dev/backgrounds/plasma-wave",
+        "repository": "DavidHDev/react-bits",
+        "path": "public/r/PlasmaWave-TS-TW.json",
+        "revision": "77c60058c1bb89ede0742aea107e04b33e3c125a",
+        "source_code_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/public/r/PlasmaWave-TS-TW.json",
+        "upstream_blob_sha": null
+      },
+      "framework": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "dependencies": [
+        "React"
+      ],
+      "license": {
+        "spdx": null,
+        "evidence_url": "https://github.com/DavidHDev/react-bits/blob/77c60058c1bb89ede0742aea107e04b33e3c125a/LICENSE.md",
+        "notes": "MIT + Commons Clause; upstream terms prohibit redistribution of components themselves. Reference only; install in destination application.",
+        "redistribution_allowed": false
+      },
+      "attribution": "Copyright (c) 2026 David Haz; retain upstream notices.",
+      "preview_url": "https://www.reactbits.dev/backgrounds/plasma-wave",
+      "implementation_prompt": "Integrate Plasma Wave only in a permitted destination app. Maintain content contrast and interaction, constrain animation cost, pause offscreen and provide static fallback. Review pinned registry reference and dependencies, then use npx shadcn@latest add https://reactbits.dev/r/PlasmaWave-TS-TW (live registry; confirm against pinned reference). Adapt tokens and test. Do not redistribute source in the component library.",
+      "status": "discovered",
+      "evidence_confidence": "medium",
+      "acquired_at": null,
+      "test_record": null
+    }
+  ]
+}
