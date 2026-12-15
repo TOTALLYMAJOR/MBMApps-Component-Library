@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-15",
+  "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+  "results": [
+    {
+      "id": "magicui-hyper-text",
+      "name": "Hyper Text",
+      "path": "components/magicui/hyper-text/hyper-text.tsx",
+      "sha": "045e992d3a2ee8d3887b58a7f70f324cc8f44c9a"
+    },
+    {
+      "id": "magicui-border-beam",
+      "name": "Border Beam",
+      "path": "components/magicui/border-beam/border-beam.tsx",
+      "sha": "f35bb34ccbeb836013f4b3b4b4bebe1084a8482d"
+    },
+    {
+      "id": "magicui-animated-gradient-text",
+      "name": "Animated Gradient Text",
+      "path": "components/magicui/animated-gradient-text/animated-gradient-text.tsx",
+      "sha": "39c66904804dc053332fb92c0b5d9691f2ac7df1"
+    },
+    {
+      "id": "magicui-orbiting-circles",
+      "name": "Orbiting Circles",
+      "path": "components/magicui/orbiting-circles/orbiting-circles.tsx",
+      "sha": "3334cd68d4e2c7430edddc03a0fbee3812ffce5a"
+    },
+    {
+      "id": "magicui-word-rotate",
+      "name": "Word Rotate",
+      "path": "components/magicui/word-rotate/word-rotate.tsx",
+      "sha": "dac091ceffabccfcc929ccbbda703073eca7b1a5"
+    },
+    {
+      "id": "magicui-avatar-circles",
+      "name": "Avatar Circles",
+      "path": "components/magicui/avatar-circles/avatar-circles.tsx",
+      "sha": "d4a3ccc76d20be566ba71a5c2893c1207f21ebd8"
+    },
+    {
+      "id": "magicui-typing-animation",
+      "name": "Typing Animation",
+      "path": "components/magicui/typing-animation/typing-animation.tsx",
+      "sha": "bc3ef8b45ceca32ddfa18396ca6710d5ceb1e997"
+    },
+    {
+      "id": "magicui-spinning-text",
+      "name": "Spinning Text",
+      "path": "components/magicui/spinning-text/spinning-text.tsx",
+      "sha": "bf0ae578730ce1165911e6a0e7740da9612f405f"
+    },
+    {
+      "id": "magicui-sparkles-text",
+      "name": "Sparkles Text",
+      "path": "components/magicui/sparkles-text/sparkles-text.tsx",
+      "sha": "01bc9113c9bab49a64d37694fd2415039e839b6f"
+    },
+    {
+      "id": "magicui-comic-text",
+      "name": "Comic Text",
+      "path": "components/magicui/comic-text/comic-text.tsx",
+      "sha": "12c9b4a0ce0dd518346b882e6c31929ebf1aca28"
+    },
+    {
+      "id": "magicui-icon-cloud",
+      "name": "Icon Cloud",
+      "path": "components/magicui/icon-cloud/icon-cloud.tsx",
+      "sha": "ada6311dc09a8d021f80c06073e3a6f8d3176a8d"
+    },
+    {
+      "id": "magicui-text-animate",
+      "name": "Text Animate",
+      "path": "components/magicui/text-animate/text-animate.tsx",
+      "sha": "6b470f1edc333114d18ffb30422573d51433760c"
+    },
+    {
+      "id": "magicui-shine-border",
+      "name": "Shine Border",
+      "path": "components/magicui/shine-border/shine-border.tsx",
+      "sha": "1a55bfc86be5e80c7e2ee7820469946bcb5bc45c"
+    },
+    {
+      "id": "magicui-shiny-button",
+      "name": "Shiny Button",
+      "path": "components/magicui/shiny-button/shiny-button.tsx",
+      "sha": "191108a0eb9a5315c348d7c5264dd4ba1210c215"
+    },
+    {
+      "id": "magicui-scroll-based-velocity",
+      "name": "Scroll Based Velocity",
+      "path": "components/magicui/scroll-based-velocity/scroll-based-velocity.tsx",
+      "sha": "4b86e4bf2d6254c0805f0052284706d5efb10f6c"
+    }
+  ],
+  "failures": [],
+  "readback": "pending",
+  "runtime_tests": "not run"
+}

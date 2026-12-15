@@ -12935,10 +12935,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/border-beam",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/border-beam.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/border-beam.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/border-beam.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/border-beam.tsx",
+      "upstream_blob_sha": "f35bb34ccbeb836013f4b3b4b4bebe1084a8482d"
     },
     "framework": [
       "React",
@@ -12951,16 +12951,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/border-beam",
-    "implementation_prompt": "Evaluate Border Beam for the target interface. An animated beam of light which travels along the border of its container. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Border Beam from components/magicui/border-beam/border-beam.tsx. An animated beam of light which travels along the border of its container. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -13043,10 +13043,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/hyper-text",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/hyper-text.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/hyper-text.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/hyper-text.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/hyper-text.tsx",
+      "upstream_blob_sha": "045e992d3a2ee8d3887b58a7f70f324cc8f44c9a"
     },
     "framework": [
       "React",
@@ -13059,16 +13059,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/hyper-text",
-    "implementation_prompt": "Evaluate Hyper Text for the target interface. A text animation that scrambles letters before revealing the final text. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Hyper Text from components/magicui/hyper-text/hyper-text.tsx. A text animation that scrambles letters before revealing the final text. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -13079,10 +13079,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/animated-gradient-text",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/animated-gradient-text.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/animated-gradient-text.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/animated-gradient-text.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/animated-gradient-text.tsx",
+      "upstream_blob_sha": "39c66904804dc053332fb92c0b5d9691f2ac7df1"
     },
     "framework": [
       "React",
@@ -13094,16 +13094,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/animated-gradient-text",
-    "implementation_prompt": "Evaluate Animated Gradient Text for the target interface. An animated gradient background which transitions between colors for text. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Animated Gradient Text from components/magicui/animated-gradient-text/animated-gradient-text.tsx. An animated gradient background which transitions between colors for text. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -13114,10 +13114,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/orbiting-circles",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/orbiting-circles.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/orbiting-circles.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/orbiting-circles.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/orbiting-circles.tsx",
+      "upstream_blob_sha": "3334cd68d4e2c7430edddc03a0fbee3812ffce5a"
     },
     "framework": [
       "React",
@@ -13129,16 +13129,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/orbiting-circles",
-    "implementation_prompt": "Evaluate Orbiting Circles for the target interface. A collection of circles which move in orbit along a circular path Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Orbiting Circles from components/magicui/orbiting-circles/orbiting-circles.tsx. A collection of circles which move in orbit along a circular path Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -13149,10 +13149,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/word-rotate",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/word-rotate.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/word-rotate.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/word-rotate.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/word-rotate.tsx",
+      "upstream_blob_sha": "dac091ceffabccfcc929ccbbda703073eca7b1a5"
     },
     "framework": [
       "React",
@@ -13165,16 +13165,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/word-rotate",
-    "implementation_prompt": "Evaluate Word Rotate for the target interface. A vertical rotation of words Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Word Rotate from components/magicui/word-rotate/word-rotate.tsx. A vertical rotation of words Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -13185,10 +13185,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/avatar-circles",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/avatar-circles.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/avatar-circles.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/avatar-circles.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/avatar-circles.tsx",
+      "upstream_blob_sha": "d4a3ccc76d20be566ba71a5c2893c1207f21ebd8"
     },
     "framework": [
       "React",
@@ -13200,16 +13200,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/avatar-circles",
-    "implementation_prompt": "Evaluate Avatar Circles for the target interface. Overlapping circles of avatars. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Avatar Circles from components/magicui/avatar-circles/avatar-circles.tsx. Overlapping circles of avatars. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -13220,10 +13220,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/typing-animation",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/typing-animation.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/typing-animation.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/typing-animation.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/typing-animation.tsx",
+      "upstream_blob_sha": "bc3ef8b45ceca32ddfa18396ca6710d5ceb1e997"
     },
     "framework": [
       "React",
@@ -13236,16 +13236,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/typing-animation",
-    "implementation_prompt": "Evaluate Typing Animation for the target interface. Characters appearing in typed animation Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Typing Animation from components/magicui/typing-animation/typing-animation.tsx. Characters appearing in typed animation Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -13256,10 +13256,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/sparkles-text",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/sparkles-text.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/sparkles-text.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/sparkles-text.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/sparkles-text.tsx",
+      "upstream_blob_sha": "01bc9113c9bab49a64d37694fd2415039e839b6f"
     },
     "framework": [
       "React",
@@ -13272,16 +13272,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/sparkles-text",
-    "implementation_prompt": "Evaluate Sparkles Text for the target interface. A dynamic text that generates continuous sparkles with smooth transitions, perfect for highlighting text with animated stars. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Sparkles Text from components/magicui/sparkles-text/sparkles-text.tsx. A dynamic text that generates continuous sparkles with smooth transitions, perfect for highlighting text with animated stars. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -13292,10 +13292,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/spinning-text",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/spinning-text.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/spinning-text.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/spinning-text.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/spinning-text.tsx",
+      "upstream_blob_sha": "bf0ae578730ce1165911e6a0e7740da9612f405f"
     },
     "framework": [
       "React",
@@ -13308,16 +13308,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/spinning-text",
-    "implementation_prompt": "Evaluate Spinning Text for the target interface. The Spinning Text component animates text in a circular motion with customizable speed, direction, color, and transitions for dynamic and engaging effects. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Spinning Text from components/magicui/spinning-text/spinning-text.tsx. The Spinning Text component animates text in a circular motion with customizable speed, direction, color, and transitions for dynamic and engaging effects. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -13328,10 +13328,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/comic-text",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/comic-text.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/comic-text.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/comic-text.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/comic-text.tsx",
+      "upstream_blob_sha": "12c9b4a0ce0dd518346b882e6c31929ebf1aca28"
     },
     "framework": [
       "React",
@@ -13344,16 +13344,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/comic-text",
-    "implementation_prompt": "Evaluate Comic Text for the target interface. Comic text animation Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Comic Text from components/magicui/comic-text/comic-text.tsx. Comic text animation Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -13364,10 +13364,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/icon-cloud",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/icon-cloud.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/icon-cloud.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/icon-cloud.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/icon-cloud.tsx",
+      "upstream_blob_sha": "ada6311dc09a8d021f80c06073e3a6f8d3176a8d"
     },
     "framework": [
       "React",
@@ -13381,16 +13381,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/icon-cloud",
-    "implementation_prompt": "Evaluate Icon Cloud for the target interface. An interactive 3D tag cloud component Retrieve the pinned source, resolve React, lucide-react, registry:button and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Icon Cloud from components/magicui/icon-cloud/icon-cloud.tsx. An interactive 3D tag cloud component Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -13401,10 +13401,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/text-animate",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/text-animate.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/text-animate.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/text-animate.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/text-animate.tsx",
+      "upstream_blob_sha": "6b470f1edc333114d18ffb30422573d51433760c"
     },
     "framework": [
       "React",
@@ -13417,16 +13417,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/text-animate",
-    "implementation_prompt": "Evaluate Text Animate for the target interface. A text animation component that animates text using a variety of different animations. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Text Animate from components/magicui/text-animate/text-animate.tsx. A text animation component that animates text using a variety of different animations. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -13437,10 +13437,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/scroll-based-velocity",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/scroll-based-velocity.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/scroll-based-velocity.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/scroll-based-velocity.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/scroll-based-velocity.tsx",
+      "upstream_blob_sha": "4b86e4bf2d6254c0805f0052284706d5efb10f6c"
     },
     "framework": [
       "React",
@@ -13453,16 +13453,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/scroll-based-velocity",
-    "implementation_prompt": "Evaluate Scroll Based Velocity for the target interface. Scrolling text whose speed changes based on scroll speed Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Scroll Based Velocity from components/magicui/scroll-based-velocity/scroll-based-velocity.tsx. Scrolling text whose speed changes based on scroll speed Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -13473,10 +13473,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/shiny-button",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/shiny-button.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/shiny-button.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/shiny-button.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/shiny-button.tsx",
+      "upstream_blob_sha": "191108a0eb9a5315c348d7c5264dd4ba1210c215"
     },
     "framework": [
       "React",
@@ -13489,16 +13489,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/shiny-button",
-    "implementation_prompt": "Evaluate Shiny Button for the target interface. A shiny button component with dynamic styles in the dark mode or light mode. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Shiny Button from components/magicui/shiny-button/shiny-button.tsx. A shiny button component with dynamic styles in the dark mode or light mode. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -13509,10 +13509,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/shine-border",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/shine-border.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/shine-border.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/shine-border.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/shine-border.tsx",
+      "upstream_blob_sha": "1a55bfc86be5e80c7e2ee7820469946bcb5bc45c"
     },
     "framework": [
       "React",
@@ -13524,16 +13524,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/shine-border",
-    "implementation_prompt": "Evaluate Shine Border for the target interface. Shine border is an animated background border effect. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Shine Border from components/magicui/shine-border/shine-border.tsx. Shine border is an animated background border effect. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
