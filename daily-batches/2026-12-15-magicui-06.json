@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-15",
+  "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+  "results": [
+    {
+      "id": "magicui-light-rays",
+      "name": "Light Rays",
+      "path": "components/magicui/light-rays/light-rays.tsx",
+      "sha": "575afc579a0f31606b62ff5abf51c7bb4cb6ee15"
+    },
+    {
+      "id": "magicui-dotted-map",
+      "name": "Dotted Map",
+      "path": "components/magicui/dotted-map/dotted-map.tsx",
+      "sha": "4697010e64270634568cc97673123823265b4c4e"
+    },
+    {
+      "id": "magicui-backlight",
+      "name": "Backlight",
+      "path": "components/magicui/backlight/backlight.tsx",
+      "sha": "94fcf556395df59995a3a429db5a477025155e70"
+    },
+    {
+      "id": "magicui-kinetic-text",
+      "name": "Kinetic Text",
+      "path": "components/magicui/kinetic-text/kinetic-text.tsx",
+      "sha": "5c224a454eb03a1293e3a208fdace64d3148fa4d"
+    },
+    {
+      "id": "magicui-text-3d-flip",
+      "name": "Text 3D Flip",
+      "path": "components/magicui/text-3d-flip/text-3d-flip.tsx",
+      "sha": "9f20a6e43e4d47f39a0d0056a321ad830c7aacd4"
+    },
+    {
+      "id": "magicui-floating-3d-particles",
+      "name": "Floating 3D Particles",
+      "path": "components/magicui/floating-3d-particles/floating-3d-particles.tsx",
+      "sha": "cc587311eedcca0093d1b92f8a0b72c35660a34f"
+    },
+    {
+      "id": "magicui-dither",
+      "name": "Dither",
+      "path": "components/magicui/dither/dither.tsx",
+      "sha": "b34deb97e6ebe704bdc68ab81917e0642b8bbe1f"
+    }
+  ],
+  "failures": [],
+  "readback": "pending",
+  "runtime_tests": "not run"
+}

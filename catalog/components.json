@@ -14111,10 +14111,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/light-rays",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/light-rays.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/light-rays.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/light-rays.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/light-rays.tsx",
+      "upstream_blob_sha": "575afc579a0f31606b62ff5abf51c7bb4cb6ee15"
     },
     "framework": [
       "React",
@@ -14127,16 +14127,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/light-rays",
-    "implementation_prompt": "Evaluate Light Rays for the target interface. A component with animated light rays which shine down from above. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Light Rays from components/magicui/light-rays/light-rays.tsx. A component with animated light rays which shine down from above. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -14147,10 +14147,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/dotted-map",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/dotted-map.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/dotted-map.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/dotted-map.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/dotted-map.tsx",
+      "upstream_blob_sha": "4697010e64270634568cc97673123823265b4c4e"
     },
     "framework": [
       "React",
@@ -14163,16 +14163,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/dotted-map",
-    "implementation_prompt": "Evaluate Dotted Map for the target interface. A component with a dotted map. Retrieve the pinned source, resolve React, svg-dotted-map and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Dotted Map from components/magicui/dotted-map/dotted-map.tsx. A component with a dotted map. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -14183,10 +14183,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/backlight",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/backlight.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/backlight.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/backlight.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/backlight.tsx",
+      "upstream_blob_sha": "94fcf556395df59995a3a429db5a477025155e70"
     },
     "framework": [
       "React",
@@ -14198,16 +14198,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/backlight",
-    "implementation_prompt": "Evaluate Backlight for the target interface. A backlight glow effect for videos, images, and SVGs. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Backlight from components/magicui/backlight/backlight.tsx. A backlight glow effect for videos, images, and SVGs. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -14218,10 +14218,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/kinetic-text",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/kinetic-text.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/kinetic-text.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/kinetic-text.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/kinetic-text.tsx",
+      "upstream_blob_sha": "5c224a454eb03a1293e3a208fdace64d3148fa4d"
     },
     "framework": [
       "React",
@@ -14233,16 +14233,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/kinetic-text",
-    "implementation_prompt": "Evaluate Kinetic Text for the target interface. A text component that animates font weight of characters on hover. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Kinetic Text from components/magicui/kinetic-text/kinetic-text.tsx. A text component that animates font weight of characters on hover. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -14253,10 +14253,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/text-3d-flip",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/text-3d-flip.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/text-3d-flip.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/text-3d-flip.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/text-3d-flip.tsx",
+      "upstream_blob_sha": "9f20a6e43e4d47f39a0d0056a321ad830c7aacd4"
     },
     "framework": [
       "React",
@@ -14269,16 +14269,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/text-3d-flip",
-    "implementation_prompt": "Evaluate Text 3D Flip for the target interface. A text effect that flips each letter in 3D with a staggered animation on hover. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Text 3D Flip from components/magicui/text-3d-flip/text-3d-flip.tsx. A text effect that flips each letter in 3D with a staggered animation on hover. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -14289,10 +14289,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/floating-3d-particles",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/floating-3d-particles.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/floating-3d-particles.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/floating-3d-particles.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/floating-3d-particles.tsx",
+      "upstream_blob_sha": "cc587311eedcca0093d1b92f8a0b72c35660a34f"
     },
     "framework": [
       "React",
@@ -14304,16 +14304,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/floating-3d-particles",
-    "implementation_prompt": "Evaluate Floating 3D Particles for the target interface. A canvas-based pseudo-3D particle field with perspective projection, continuous rotation and buoyant drift. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Floating 3D Particles from components/magicui/floating-3d-particles/floating-3d-particles.tsx. A canvas-based pseudo-3D particle field with perspective projection, continuous rotation and buoyant drift. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -14324,10 +14324,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/dither",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/dither.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/dither.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/dither.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/dither.tsx",
+      "upstream_blob_sha": "b34deb97e6ebe704bdc68ab81917e0642b8bbe1f"
     },
     "framework": [
       "React",
@@ -14339,16 +14339,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/dither",
-    "implementation_prompt": "Evaluate Dither for the target interface. An animated WebGL2 layer of Bayer-dithered square dots that fills its parent. Pick one of 17 patterns, dither an image or a video, or write your own GLSL field. Set `colors` to one color or a list of stops, and `interactive` to brighten the dots under the pointer. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Dither from components/magicui/dither/dither.tsx. An animated WebGL2 layer of Bayer-dithered square dots that fills its parent. Pick one of 17 patterns, dither an image or a video, or write your own GLSL field. Set `colors` to one color or a list of stops, and `interactive` to brighten the dots under the pointer. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
