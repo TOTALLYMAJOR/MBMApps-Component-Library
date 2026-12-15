@@ -1,0 +1,413 @@
+{
+  "date": "2026-12-15",
+  "snapshot": "44b16bc8cc3b37590f3b41591303e788cd89cf49",
+  "source": "magicuidesign/magicui",
+  "checked": 79,
+  "matched": 79,
+  "groups": [
+    19,
+    19,
+    19,
+    19,
+    3
+  ],
+  "failed": 0,
+  "records": [
+    {
+      "id": "candidate-051",
+      "sha": "c62a97b100ff63abe9ac1c7013c886b94a89c990",
+      "path": "apps/www/registry/magicui/dock.tsx"
+    },
+    {
+      "id": "candidate-052",
+      "sha": "7d1062504b2562c4333106a5a9e9e2197f792fe1",
+      "path": "apps/www/registry/magicui/bento-grid.tsx"
+    },
+    {
+      "id": "candidate-053",
+      "sha": "3b2e9cb5363398f63a529ae5c2d8a2c1ecf4a55f",
+      "path": "apps/www/registry/magicui/animated-beam.tsx"
+    },
+    {
+      "id": "candidate-054",
+      "sha": "c07ffb94452bfe45d7de998c918c736e47511c00",
+      "path": "apps/www/registry/magicui/marquee.tsx"
+    },
+    {
+      "id": "candidate-055",
+      "sha": "99ef26e27af2989b1951248cd942a488e5de0feb",
+      "path": "apps/www/registry/magicui/number-ticker.tsx"
+    },
+    {
+      "id": "magicui-android",
+      "sha": "754b0655011ef874ccc480903dee6a70d9a4a37d",
+      "path": "apps/www/registry/magicui/android.tsx"
+    },
+    {
+      "id": "magicui-animated-circular-progress-bar",
+      "sha": "88a5e9cb422588a9cccffd99e09ce374de0cc9b8",
+      "path": "apps/www/registry/magicui/animated-circular-progress-bar.tsx"
+    },
+    {
+      "id": "magicui-animated-gradient-text",
+      "sha": "39c66904804dc053332fb92c0b5d9691f2ac7df1",
+      "path": "apps/www/registry/magicui/animated-gradient-text.tsx"
+    },
+    {
+      "id": "magicui-animated-grid-pattern",
+      "sha": "249c19d12677db24fd0f219c208ed01dff512e2f",
+      "path": "apps/www/registry/magicui/animated-grid-pattern.tsx"
+    },
+    {
+      "id": "magicui-animated-list",
+      "sha": "56028f0446caa9d320e63b5b4c7ed0ceea5a1093",
+      "path": "apps/www/registry/magicui/animated-list.tsx"
+    },
+    {
+      "id": "magicui-animated-shiny-text",
+      "sha": "02b24c1934efc0d0071a9d4e6cdba306cf2a8ff2",
+      "path": "apps/www/registry/magicui/animated-shiny-text.tsx"
+    },
+    {
+      "id": "magicui-animated-theme-toggler",
+      "sha": "a4185ec5c7d33f56d38c7269a7439ede7cd081b8",
+      "path": "apps/www/registry/magicui/animated-theme-toggler.tsx"
+    },
+    {
+      "id": "magicui-aurora-text",
+      "sha": "85857c1ab1bd5a2cac7bb41c5aee6fb3bdabe7f3",
+      "path": "apps/www/registry/magicui/aurora-text.tsx"
+    },
+    {
+      "id": "magicui-avatar-circles",
+      "sha": "d4a3ccc76d20be566ba71a5c2893c1207f21ebd8",
+      "path": "apps/www/registry/magicui/avatar-circles.tsx"
+    },
+    {
+      "id": "magicui-backlight",
+      "sha": "94fcf556395df59995a3a429db5a477025155e70",
+      "path": "apps/www/registry/magicui/backlight.tsx"
+    },
+    {
+      "id": "magicui-blur-fade",
+      "sha": "fe7ca1e575afd280907cca70b55186870c368f13",
+      "path": "apps/www/registry/magicui/blur-fade.tsx"
+    },
+    {
+      "id": "magicui-border-beam",
+      "sha": "f35bb34ccbeb836013f4b3b4b4bebe1084a8482d",
+      "path": "apps/www/registry/magicui/border-beam.tsx"
+    },
+    {
+      "id": "magicui-client-tweet-card",
+      "sha": "182d9c54dcbf0747f8671d933831fbe08d31e891",
+      "path": "apps/www/registry/magicui/client-tweet-card.tsx"
+    },
+    {
+      "id": "magicui-code-comparison",
+      "sha": "846eba5cc4fb1aee52c08f21adc75a969cca69d7",
+      "path": "apps/www/registry/magicui/code-comparison.tsx"
+    },
+    {
+      "id": "magicui-comic-text",
+      "sha": "12c9b4a0ce0dd518346b882e6c31929ebf1aca28",
+      "path": "apps/www/registry/magicui/comic-text.tsx"
+    },
+    {
+      "id": "magicui-confetti",
+      "sha": "88b361f64655f5f1d638202ba0c465b1e14a9160",
+      "path": "apps/www/registry/magicui/confetti.tsx"
+    },
+    {
+      "id": "magicui-cool-mode",
+      "sha": "3f2570538b1c4917e6e9260dc1454c36d6b7e9a4",
+      "path": "apps/www/registry/magicui/cool-mode.tsx"
+    },
+    {
+      "id": "magicui-dia-text-reveal",
+      "sha": "814bba9053bec18023d28aa7b276b733994b4234",
+      "path": "apps/www/registry/magicui/dia-text-reveal.tsx"
+    },
+    {
+      "id": "magicui-dither",
+      "sha": "b34deb97e6ebe704bdc68ab81917e0642b8bbe1f",
+      "path": "apps/www/registry/magicui/dither.tsx"
+    },
+    {
+      "id": "magicui-dot-pattern",
+      "sha": "0e2d51dbb9a97d86d60638692a5500fef8398f18",
+      "path": "apps/www/registry/magicui/dot-pattern.tsx"
+    },
+    {
+      "id": "magicui-dotted-map",
+      "sha": "4697010e64270634568cc97673123823265b4c4e",
+      "path": "apps/www/registry/magicui/dotted-map.tsx"
+    },
+    {
+      "id": "magicui-file-tree",
+      "sha": "b09f7dd870dd67e9513ffbf5c5f902d691e3946f",
+      "path": "apps/www/registry/magicui/file-tree.tsx"
+    },
+    {
+      "id": "magicui-flickering-grid",
+      "sha": "e2764dd01a563974affde4ca31e0cb304bca52c0",
+      "path": "apps/www/registry/magicui/flickering-grid.tsx"
+    },
+    {
+      "id": "magicui-floating-3d-particles",
+      "sha": "cc587311eedcca0093d1b92f8a0b72c35660a34f",
+      "path": "apps/www/registry/magicui/floating-3d-particles.tsx"
+    },
+    {
+      "id": "magicui-glare-hover",
+      "sha": "a9e553a22e174ab850f3ba0b5675f06eb0dda62a",
+      "path": "apps/www/registry/magicui/glare-hover.tsx"
+    },
+    {
+      "id": "magicui-globe",
+      "sha": "84c6de4df4fefc579538704a48fac7e4ec655847",
+      "path": "apps/www/registry/magicui/globe.tsx"
+    },
+    {
+      "id": "magicui-glyph-matrix",
+      "sha": "cfbdada56a187ac8ef35a95a83f190c2e2d16155",
+      "path": "apps/www/registry/magicui/glyph-matrix.tsx"
+    },
+    {
+      "id": "magicui-grid-pattern",
+      "sha": "a6d18398e88ec670d0722af6c121b4d0d745667f",
+      "path": "apps/www/registry/magicui/grid-pattern.tsx"
+    },
+    {
+      "id": "magicui-hero-video-dialog",
+      "sha": "600601e141797f1be8ddee16074d037d2dc74c46",
+      "path": "apps/www/registry/magicui/hero-video-dialog.tsx"
+    },
+    {
+      "id": "magicui-hexagon-pattern",
+      "sha": "dd8826ac7ed70030e252529ca11ff0e7dd38a710",
+      "path": "apps/www/registry/magicui/hexagon-pattern.tsx"
+    },
+    {
+      "id": "magicui-highlighter",
+      "sha": "89a49214203a7455c315ff069be76963c0861bb8",
+      "path": "apps/www/registry/magicui/highlighter.tsx"
+    },
+    {
+      "id": "magicui-hyper-text",
+      "sha": "045e992d3a2ee8d3887b58a7f70f324cc8f44c9a",
+      "path": "apps/www/registry/magicui/hyper-text.tsx"
+    },
+    {
+      "id": "magicui-icon-cloud",
+      "sha": "ada6311dc09a8d021f80c06073e3a6f8d3176a8d",
+      "path": "apps/www/registry/magicui/icon-cloud.tsx"
+    },
+    {
+      "id": "magicui-interactive-grid-pattern",
+      "sha": "7cd6bd23731c98219e761c273a283b46fa1ac40c",
+      "path": "apps/www/registry/magicui/interactive-grid-pattern.tsx"
+    },
+    {
+      "id": "magicui-interactive-hover-button",
+      "sha": "606a2372bd49c0b25fbf83d68b4b129c80311992",
+      "path": "apps/www/registry/magicui/interactive-hover-button.tsx"
+    },
+    {
+      "id": "magicui-iphone",
+      "sha": "e13a6c549491847db7327c5c7ace60c5e904973f",
+      "path": "apps/www/registry/magicui/iphone.tsx"
+    },
+    {
+      "id": "magicui-kinetic-text",
+      "sha": "5c224a454eb03a1293e3a208fdace64d3148fa4d",
+      "path": "apps/www/registry/magicui/kinetic-text.tsx"
+    },
+    {
+      "id": "magicui-lens",
+      "sha": "7f8cdbc2e15ee2e506d4ab6d602ec6a0e60a2ef4",
+      "path": "apps/www/registry/magicui/lens.tsx"
+    },
+    {
+      "id": "magicui-light-rays",
+      "sha": "575afc579a0f31606b62ff5abf51c7bb4cb6ee15",
+      "path": "apps/www/registry/magicui/light-rays.tsx"
+    },
+    {
+      "id": "magicui-line-shadow-text",
+      "sha": "099c55d66698ebc370b40d4f7594136d186f1edf",
+      "path": "apps/www/registry/magicui/line-shadow-text.tsx"
+    },
+    {
+      "id": "magicui-magic-card",
+      "sha": "e6d69ca0c8210d30e0d36c439f36f91f99bff443",
+      "path": "apps/www/registry/magicui/magic-card.tsx"
+    },
+    {
+      "id": "magicui-meteors",
+      "sha": "31fc147f7717692e592c92733ee133a6365bb466",
+      "path": "apps/www/registry/magicui/meteors.tsx"
+    },
+    {
+      "id": "magicui-morphing-text",
+      "sha": "ff2baf0d2862da6803301c109735430e1bbfb9e5",
+      "path": "apps/www/registry/magicui/morphing-text.tsx"
+    },
+    {
+      "id": "magicui-neon-gradient-card",
+      "sha": "931de84f775d7277cc69de1ebb9faccc17c9cf65",
+      "path": "apps/www/registry/magicui/neon-gradient-card.tsx"
+    },
+    {
+      "id": "magicui-noise-texture",
+      "sha": "08f55053045177962ffc417c147bda1aa7c405a3",
+      "path": "apps/www/registry/magicui/noise-texture.tsx"
+    },
+    {
+      "id": "magicui-orbiting-circles",
+      "sha": "3334cd68d4e2c7430edddc03a0fbee3812ffce5a",
+      "path": "apps/www/registry/magicui/orbiting-circles.tsx"
+    },
+    {
+      "id": "magicui-particles",
+      "sha": "ec0dda71dbf70f1a33fcf49bf06ff324d5c60f50",
+      "path": "apps/www/registry/magicui/particles.tsx"
+    },
+    {
+      "id": "magicui-pixel-image",
+      "sha": "a6350040fdb58c840c51b71b46ec125adf14769d",
+      "path": "apps/www/registry/magicui/pixel-image.tsx"
+    },
+    {
+      "id": "magicui-pointer",
+      "sha": "b64dce7bf046d2f6d349abd4cab53b40fd5002ad",
+      "path": "apps/www/registry/magicui/pointer.tsx"
+    },
+    {
+      "id": "magicui-progressive-blur",
+      "sha": "0d74b36881bb6e4d8c68cfb6c12694c09d6ae64c",
+      "path": "apps/www/registry/magicui/progressive-blur.tsx"
+    },
+    {
+      "id": "magicui-pulsating-button",
+      "sha": "e2ea6142b3f51acaf5c5ac2fc09b951bb65eb603",
+      "path": "apps/www/registry/magicui/pulsating-button.tsx"
+    },
+    {
+      "id": "magicui-rainbow-button",
+      "sha": "47273007769aeafc77da575e5ef54851f0298c4a",
+      "path": "apps/www/registry/magicui/rainbow-button.tsx"
+    },
+    {
+      "id": "magicui-retro-grid",
+      "sha": "aee04bbe47fd688550c2f535b03a15ea0f3da498",
+      "path": "apps/www/registry/magicui/retro-grid.tsx"
+    },
+    {
+      "id": "magicui-ripple",
+      "sha": "23671fbeadc6c61f2b4bce3041ee5155d3217abe",
+      "path": "apps/www/registry/magicui/ripple.tsx"
+    },
+    {
+      "id": "magicui-ripple-button",
+      "sha": "efe83c8d8907c70ffb05ef544440694c868a244c",
+      "path": "apps/www/registry/magicui/ripple-button.tsx"
+    },
+    {
+      "id": "magicui-safari",
+      "sha": "35ab6e5f41fd3079b5808d75d99393e77448ea24",
+      "path": "apps/www/registry/magicui/safari.tsx"
+    },
+    {
+      "id": "magicui-scroll-based-velocity",
+      "sha": "4b86e4bf2d6254c0805f0052284706d5efb10f6c",
+      "path": "apps/www/registry/magicui/scroll-based-velocity.tsx"
+    },
+    {
+      "id": "magicui-scroll-progress",
+      "sha": "f4828f601b79b73998f0420d79b941084dcc0835",
+      "path": "apps/www/registry/magicui/scroll-progress.tsx"
+    },
+    {
+      "id": "magicui-shimmer-button",
+      "sha": "664af6263e16569def7e4998886b0271d48dfd84",
+      "path": "apps/www/registry/magicui/shimmer-button.tsx"
+    },
+    {
+      "id": "magicui-shine-border",
+      "sha": "1a55bfc86be5e80c7e2ee7820469946bcb5bc45c",
+      "path": "apps/www/registry/magicui/shine-border.tsx"
+    },
+    {
+      "id": "magicui-shiny-button",
+      "sha": "191108a0eb9a5315c348d7c5264dd4ba1210c215",
+      "path": "apps/www/registry/magicui/shiny-button.tsx"
+    },
+    {
+      "id": "magicui-smooth-cursor",
+      "sha": "0476e5f281ec37f76c029a2af9b96f7f2b30da88",
+      "path": "apps/www/registry/magicui/smooth-cursor.tsx"
+    },
+    {
+      "id": "magicui-sparkles-text",
+      "sha": "01bc9113c9bab49a64d37694fd2415039e839b6f",
+      "path": "apps/www/registry/magicui/sparkles-text.tsx"
+    },
+    {
+      "id": "magicui-spinning-text",
+      "sha": "bf0ae578730ce1165911e6a0e7740da9612f405f",
+      "path": "apps/www/registry/magicui/spinning-text.tsx"
+    },
+    {
+      "id": "magicui-striped-pattern",
+      "sha": "2112977418be922abf03ce87eb53dae92b257db0",
+      "path": "apps/www/registry/magicui/striped-pattern.tsx"
+    },
+    {
+      "id": "magicui-terminal",
+      "sha": "0131d2e4ccc6ef01986e8cd59be6a58b1e41649d",
+      "path": "apps/www/registry/magicui/terminal.tsx"
+    },
+    {
+      "id": "magicui-text-3d-flip",
+      "sha": "9f20a6e43e4d47f39a0d0056a321ad830c7aacd4",
+      "path": "apps/www/registry/magicui/text-3d-flip.tsx"
+    },
+    {
+      "id": "magicui-text-animate",
+      "sha": "6b470f1edc333114d18ffb30422573d51433760c",
+      "path": "apps/www/registry/magicui/text-animate.tsx"
+    },
+    {
+      "id": "magicui-text-reveal",
+      "sha": "07de79df3033ec041148398dba9ac76ec50c1391",
+      "path": "apps/www/registry/magicui/text-reveal.tsx"
+    },
+    {
+      "id": "magicui-tweet-card",
+      "sha": "b57f248d182ff7913844a85039347fa1443c093b",
+      "path": "apps/www/registry/magicui/tweet-card.tsx"
+    },
+    {
+      "id": "magicui-typing-animation",
+      "sha": "bc3ef8b45ceca32ddfa18396ca6710d5ceb1e997",
+      "path": "apps/www/registry/magicui/typing-animation.tsx"
+    },
+    {
+      "id": "magicui-video-text",
+      "sha": "274c119752de241ddabbcaf009efa30e22921d6d",
+      "path": "apps/www/registry/magicui/video-text.tsx"
+    },
+    {
+      "id": "magicui-warp-background",
+      "sha": "c687a433939236a1a65eebf9b47069839998a306",
+      "path": "apps/www/registry/magicui/warp-background.tsx"
+    },
+    {
+      "id": "magicui-word-rotate",
+      "sha": "dac091ceffabccfcc929ccbbda703073eca7b1a5",
+      "path": "apps/www/registry/magicui/word-rotate.tsx"
+    }
+  ],
+  "runtime_tests": "not run"
+}
