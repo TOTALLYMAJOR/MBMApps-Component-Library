@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-15",
+  "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+  "results": [
+    {
+      "id": "candidate-053",
+      "name": "Animated Beam",
+      "path": "components/magicui/animated-beam/animated-beam.tsx",
+      "sha": "3b2e9cb5363398f63a529ae5c2d8a2c1ecf4a55f"
+    },
+    {
+      "id": "candidate-051",
+      "name": "Dock",
+      "path": "components/magicui/dock/dock.tsx",
+      "sha": "c62a97b100ff63abe9ac1c7013c886b94a89c990"
+    },
+    {
+      "id": "candidate-055",
+      "name": "Number Ticker",
+      "path": "components/magicui/number-ticker/number-ticker.tsx",
+      "sha": "99ef26e27af2989b1951248cd942a488e5de0feb"
+    },
+    {
+      "id": "magicui-aurora-text",
+      "name": "Aurora Text",
+      "path": "components/magicui/aurora-text/aurora-text.tsx",
+      "sha": "85857c1ab1bd5a2cac7bb41c5aee6fb3bdabe7f3"
+    },
+    {
+      "id": "magicui-morphing-text",
+      "name": "Morphing Text",
+      "path": "components/magicui/morphing-text/morphing-text.tsx",
+      "sha": "ff2baf0d2862da6803301c109735430e1bbfb9e5"
+    },
+    {
+      "id": "candidate-052",
+      "name": "Bento Grid",
+      "path": "components/magicui/bento-grid/bento-grid.tsx",
+      "sha": "7d1062504b2562c4333106a5a9e9e2197f792fe1"
+    },
+    {
+      "id": "magicui-hero-video-dialog",
+      "name": "Hero Video Dialog",
+      "path": "components/magicui/hero-video-dialog/hero-video-dialog.tsx",
+      "sha": "600601e141797f1be8ddee16074d037d2dc74c46"
+    },
+    {
+      "id": "magicui-code-comparison",
+      "name": "Code Comparison",
+      "path": "components/magicui/code-comparison/code-comparison.tsx",
+      "sha": "846eba5cc4fb1aee52c08f21adc75a969cca69d7"
+    },
+    {
+      "id": "magicui-globe",
+      "name": "Globe",
+      "path": "components/magicui/globe/globe.tsx",
+      "sha": "84c6de4df4fefc579538704a48fac7e4ec655847"
+    },
+    {
+      "id": "magicui-text-reveal",
+      "name": "Text Reveal",
+      "path": "components/magicui/text-reveal/text-reveal.tsx",
+      "sha": "07de79df3033ec041148398dba9ac76ec50c1391"
+    },
+    {
+      "id": "magicui-dia-text-reveal",
+      "name": "Dia Text Reveal",
+      "path": "components/magicui/dia-text-reveal/dia-text-reveal.tsx",
+      "sha": "814bba9053bec18023d28aa7b276b733994b4234"
+    },
+    {
+      "id": "magicui-file-tree",
+      "name": "File Tree",
+      "path": "components/magicui/file-tree/file-tree.tsx",
+      "sha": "b09f7dd870dd67e9513ffbf5c5f902d691e3946f"
+    }
+  ],
+  "failures": [],
+  "readback": "pending",
+  "runtime_tests": "not run"
+}

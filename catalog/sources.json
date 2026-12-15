@@ -12,7 +12,7 @@
   {
     "name": "Magic UI",
     "url": "https://magicui.design/",
-    "policy": "Pinned MIT LICENSE.md retrieved at 56da040f33c58a697d7c39bff9ea1d5eb50646d3; registry-listed entries remain metadata-only until code and blob SHA retrieved."
+    "policy": "MIT root license pinned at 6874efdc42dec5d5d52005743abc69bf0e8c9fe7; actual source path starts apps/www/registry/magicui/. Source blob evidence required; runtime qualification separate."
   },
   {
     "name": "React Bits",

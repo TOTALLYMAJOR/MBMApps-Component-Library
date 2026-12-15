@@ -1625,10 +1625,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/dock",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/dock.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/dock.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/dock.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/dock.tsx",
+      "upstream_blob_sha": "c62a97b100ff63abe9ac1c7013c886b94a89c990"
     },
     "framework": [
       "React",
@@ -1641,16 +1641,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/dock",
-    "implementation_prompt": "Evaluate Dock for the target interface. An implementation of the MacOS dock using react + tailwindcss + motion Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Dock from components/magicui/dock/dock.tsx. An implementation of the MacOS dock using react + tailwindcss + motion Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -1661,10 +1661,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/bento-grid",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/bento-grid.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/bento-grid.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/bento-grid.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/bento-grid.tsx",
+      "upstream_blob_sha": "7d1062504b2562c4333106a5a9e9e2197f792fe1"
     },
     "framework": [
       "React",
@@ -1678,16 +1678,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/bento-grid",
-    "implementation_prompt": "Evaluate Bento Grid for the target interface. Bento grid is a layout used to showcase the features of a product in a simple and elegant way. Retrieve the pinned source, resolve React, @radix-ui/react-icons, registry:button and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Bento Grid from components/magicui/bento-grid/bento-grid.tsx. Bento grid is a layout used to showcase the features of a product in a simple and elegant way. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -1698,10 +1698,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/animated-beam",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/animated-beam.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/animated-beam.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/animated-beam.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/animated-beam.tsx",
+      "upstream_blob_sha": "3b2e9cb5363398f63a529ae5c2d8a2c1ecf4a55f"
     },
     "framework": [
       "React",
@@ -1714,16 +1714,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/animated-beam",
-    "implementation_prompt": "Evaluate Animated Beam for the target interface. An animated beam of light which travels along a path. Useful for showcasing the integration features of a website. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Animated Beam from components/magicui/animated-beam/animated-beam.tsx. An animated beam of light which travels along a path. Useful for showcasing the integration features of a website. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -1769,10 +1769,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/number-ticker",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/number-ticker.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/number-ticker.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/number-ticker.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/number-ticker.tsx",
+      "upstream_blob_sha": "99ef26e27af2989b1951248cd942a488e5de0feb"
     },
     "framework": [
       "React",
@@ -1785,16 +1785,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/number-ticker",
-    "implementation_prompt": "Evaluate Number Ticker for the target interface. Animate numbers to count up or down to a target number Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Number Ticker from components/magicui/number-ticker/number-ticker.tsx. Animate numbers to count up or down to a target number Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -11872,10 +11872,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/aurora-text",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/aurora-text.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/aurora-text.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/aurora-text.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/aurora-text.tsx",
+      "upstream_blob_sha": "85857c1ab1bd5a2cac7bb41c5aee6fb3bdabe7f3"
     },
     "framework": [
       "React",
@@ -11887,16 +11887,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/aurora-text",
-    "implementation_prompt": "Evaluate Aurora Text for the target interface. A beautiful aurora text effect Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Aurora Text from components/magicui/aurora-text/aurora-text.tsx. A beautiful aurora text effect Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -11907,10 +11907,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/morphing-text",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/morphing-text.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/morphing-text.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/morphing-text.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/morphing-text.tsx",
+      "upstream_blob_sha": "ff2baf0d2862da6803301c109735430e1bbfb9e5"
     },
     "framework": [
       "React",
@@ -11922,16 +11922,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/morphing-text",
-    "implementation_prompt": "Evaluate Morphing Text for the target interface. A dynamic text morphing component for Magic UI. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Morphing Text from components/magicui/morphing-text/morphing-text.tsx. A dynamic text morphing component for Magic UI. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -12436,10 +12436,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/hero-video-dialog",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/hero-video-dialog.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/hero-video-dialog.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/hero-video-dialog.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/hero-video-dialog.tsx",
+      "upstream_blob_sha": "600601e141797f1be8ddee16074d037d2dc74c46"
     },
     "framework": [
       "React",
@@ -12452,16 +12452,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/hero-video-dialog",
-    "implementation_prompt": "Evaluate Hero Video Dialog for the target interface. A hero video dialog component. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Hero Video Dialog from components/magicui/hero-video-dialog/hero-video-dialog.tsx. A hero video dialog component. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -12472,10 +12472,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/code-comparison",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/code-comparison.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/code-comparison.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/code-comparison.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/code-comparison.tsx",
+      "upstream_blob_sha": "846eba5cc4fb1aee52c08f21adc75a969cca69d7"
     },
     "framework": [
       "React",
@@ -12489,16 +12489,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/code-comparison",
-    "implementation_prompt": "Evaluate Code Comparison for the target interface. A component which compares two code snippets. Retrieve the pinned source, resolve React, shiki, @shikijs/transformers and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Code Comparison from components/magicui/code-comparison/code-comparison.tsx. A component which compares two code snippets. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -12509,10 +12509,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/globe",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/globe.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/globe.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/globe.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/globe.tsx",
+      "upstream_blob_sha": "84c6de4df4fefc579538704a48fac7e4ec655847"
     },
     "framework": [
       "React",
@@ -12526,16 +12526,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/globe",
-    "implementation_prompt": "Evaluate Globe for the target interface. An autorotating, interactive, and highly performant globe made using WebGL. Retrieve the pinned source, resolve React, cobe@^0.6.4, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Globe from components/magicui/globe/globe.tsx. An autorotating, interactive, and highly performant globe made using WebGL. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -12971,10 +12971,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/text-reveal",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/text-reveal.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/text-reveal.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/text-reveal.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/text-reveal.tsx",
+      "upstream_blob_sha": "07de79df3033ec041148398dba9ac76ec50c1391"
     },
     "framework": [
       "React",
@@ -12987,16 +12987,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/text-reveal",
-    "implementation_prompt": "Evaluate Text Reveal for the target interface. Fade in text as you scroll down the page. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Text Reveal from components/magicui/text-reveal/text-reveal.tsx. Fade in text as you scroll down the page. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -13007,10 +13007,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/dia-text-reveal",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/dia-text-reveal.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/dia-text-reveal.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/dia-text-reveal.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/dia-text-reveal.tsx",
+      "upstream_blob_sha": "814bba9053bec18023d28aa7b276b733994b4234"
     },
     "framework": [
       "React",
@@ -13023,16 +13023,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/dia-text-reveal",
-    "implementation_prompt": "Evaluate Dia Text Reveal for the target interface. A horizontal color band sweeps across text, revealing a gradient shine before settling on the base color. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Dia Text Reveal from components/magicui/dia-text-reveal/dia-text-reveal.tsx. A horizontal color band sweeps across text, revealing a gradient shine before settling on the base color. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -13722,10 +13722,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/file-tree",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/file-tree.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/file-tree.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/file-tree.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/file-tree.tsx",
+      "upstream_blob_sha": "b09f7dd870dd67e9513ffbf5c5f902d691e3946f"
     },
     "framework": [
       "React",
@@ -13737,16 +13737,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/file-tree",
-    "implementation_prompt": "Evaluate File Tree for the target interface. A component used to showcase the folder and file structure of a directory. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate File Tree from components/magicui/file-tree/file-tree.tsx. A component used to showcase the folder and file structure of a directory. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
