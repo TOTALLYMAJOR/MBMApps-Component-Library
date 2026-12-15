@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-15",
+  "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+  "results": [
+    {
+      "id": "magicui-magic-card",
+      "name": "Magic Card",
+      "path": "components/magicui/magic-card/magic-card.tsx",
+      "sha": "e6d69ca0c8210d30e0d36c439f36f91f99bff443"
+    },
+    {
+      "id": "magicui-android",
+      "name": "Android",
+      "path": "components/magicui/android/android.tsx",
+      "sha": "754b0655011ef874ccc480903dee6a70d9a4a37d"
+    },
+    {
+      "id": "magicui-warp-background",
+      "name": "Warp Background",
+      "path": "components/magicui/warp-background/warp-background.tsx",
+      "sha": "c687a433939236a1a65eebf9b47069839998a306"
+    },
+    {
+      "id": "candidate-054",
+      "name": "Marquee",
+      "path": "components/magicui/marquee/marquee.tsx",
+      "sha": "c07ffb94452bfe45d7de998c918c736e47511c00"
+    },
+    {
+      "id": "magicui-line-shadow-text",
+      "name": "Line Shadow Text",
+      "path": "components/magicui/line-shadow-text/line-shadow-text.tsx",
+      "sha": "099c55d66698ebc370b40d4f7594136d186f1edf"
+    },
+    {
+      "id": "magicui-scroll-progress",
+      "name": "Scroll Progress",
+      "path": "components/magicui/scroll-progress/scroll-progress.tsx",
+      "sha": "f4828f601b79b73998f0420d79b941084dcc0835"
+    },
+    {
+      "id": "magicui-lens",
+      "name": "Lens",
+      "path": "components/magicui/lens/lens.tsx",
+      "sha": "7f8cdbc2e15ee2e506d4ab6d602ec6a0e60a2ef4"
+    },
+    {
+      "id": "magicui-pointer",
+      "name": "Pointer",
+      "path": "components/magicui/pointer/pointer.tsx",
+      "sha": "b64dce7bf046d2f6d349abd4cab53b40fd5002ad"
+    },
+    {
+      "id": "magicui-smooth-cursor",
+      "name": "Smooth Cursor",
+      "path": "components/magicui/smooth-cursor/smooth-cursor.tsx",
+      "sha": "0476e5f281ec37f76c029a2af9b96f7f2b30da88"
+    },
+    {
+      "id": "magicui-progressive-blur",
+      "name": "Progressive Blur",
+      "path": "components/magicui/progressive-blur/progressive-blur.tsx",
+      "sha": "0d74b36881bb6e4d8c68cfb6c12694c09d6ae64c"
+    },
+    {
+      "id": "magicui-neon-gradient-card",
+      "name": "Neon Gradient Card",
+      "path": "components/magicui/neon-gradient-card/neon-gradient-card.tsx",
+      "sha": "931de84f775d7277cc69de1ebb9faccc17c9cf65"
+    },
+    {
+      "id": "magicui-noise-texture",
+      "name": "Noise Texture",
+      "path": "components/magicui/noise-texture/noise-texture.tsx",
+      "sha": "08f55053045177962ffc417c147bda1aa7c405a3"
+    },
+    {
+      "id": "magicui-meteors",
+      "name": "Meteors",
+      "path": "components/magicui/meteors/meteors.tsx",
+      "sha": "31fc147f7717692e592c92733ee133a6365bb466"
+    },
+    {
+      "id": "magicui-grid-pattern",
+      "name": "Grid Pattern",
+      "path": "components/magicui/grid-pattern/grid-pattern.tsx",
+      "sha": "a6d18398e88ec670d0722af6c121b4d0d745667f"
+    },
+    {
+      "id": "magicui-hexagon-pattern",
+      "name": "Hexagon Pattern",
+      "path": "components/magicui/hexagon-pattern/hexagon-pattern.tsx",
+      "sha": "dd8826ac7ed70030e252529ca11ff0e7dd38a710"
+    }
+  ],
+  "failures": [],
+  "readback": "pending",
+  "runtime_tests": "not run"
+}
