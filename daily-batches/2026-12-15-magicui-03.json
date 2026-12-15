@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-15",
+  "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+  "results": [
+    {
+      "id": "magicui-striped-pattern",
+      "name": "Striped Pattern",
+      "path": "components/magicui/striped-pattern/striped-pattern.tsx",
+      "sha": "2112977418be922abf03ce87eb53dae92b257db0"
+    },
+    {
+      "id": "magicui-interactive-grid-pattern",
+      "name": "Interactive Grid Pattern",
+      "path": "components/magicui/interactive-grid-pattern/interactive-grid-pattern.tsx",
+      "sha": "7cd6bd23731c98219e761c273a283b46fa1ac40c"
+    },
+    {
+      "id": "magicui-dot-pattern",
+      "name": "Dot Pattern",
+      "path": "components/magicui/dot-pattern/dot-pattern.tsx",
+      "sha": "0e2d51dbb9a97d86d60638692a5500fef8398f18"
+    },
+    {
+      "id": "magicui-flickering-grid",
+      "name": "Flickering Grid",
+      "path": "components/magicui/flickering-grid/flickering-grid.tsx",
+      "sha": "e2764dd01a563974affde4ca31e0cb304bca52c0"
+    },
+    {
+      "id": "magicui-glyph-matrix",
+      "name": "Glyph Matrix",
+      "path": "components/magicui/glyph-matrix/glyph-matrix.tsx",
+      "sha": "cfbdada56a187ac8ef35a95a83f190c2e2d16155"
+    },
+    {
+      "id": "magicui-shimmer-button",
+      "name": "Shimmer Button",
+      "path": "components/magicui/shimmer-button/shimmer-button.tsx",
+      "sha": "664af6263e16569def7e4998886b0271d48dfd84"
+    },
+    {
+      "id": "magicui-tweet-card",
+      "name": "Tweet Card",
+      "path": "components/magicui/tweet-card/tweet-card.tsx",
+      "sha": "b57f248d182ff7913844a85039347fa1443c093b"
+    },
+    {
+      "id": "magicui-client-tweet-card",
+      "name": "Client Tweet Card",
+      "path": "components/magicui/client-tweet-card/client-tweet-card.tsx",
+      "sha": "182d9c54dcbf0747f8671d933831fbe08d31e891"
+    },
+    {
+      "id": "magicui-particles",
+      "name": "Particles",
+      "path": "components/magicui/particles/particles.tsx",
+      "sha": "ec0dda71dbf70f1a33fcf49bf06ff324d5c60f50"
+    },
+    {
+      "id": "magicui-glare-hover",
+      "name": "Glare Hover",
+      "path": "components/magicui/glare-hover/glare-hover.tsx",
+      "sha": "a9e553a22e174ab850f3ba0b5675f06eb0dda62a"
+    },
+    {
+      "id": "magicui-ripple",
+      "name": "Ripple",
+      "path": "components/magicui/ripple/ripple.tsx",
+      "sha": "23671fbeadc6c61f2b4bce3041ee5155d3217abe"
+    },
+    {
+      "id": "magicui-retro-grid",
+      "name": "Retro Grid",
+      "path": "components/magicui/retro-grid/retro-grid.tsx",
+      "sha": "aee04bbe47fd688550c2f535b03a15ea0f3da498"
+    },
+    {
+      "id": "magicui-animated-list",
+      "name": "Animated List",
+      "path": "components/magicui/animated-list/animated-list.tsx",
+      "sha": "56028f0446caa9d320e63b5b4c7ed0ceea5a1093"
+    },
+    {
+      "id": "magicui-animated-shiny-text",
+      "name": "Animated Shiny Text",
+      "path": "components/magicui/animated-shiny-text/animated-shiny-text.tsx",
+      "sha": "02b24c1934efc0d0071a9d4e6cdba306cf2a8ff2"
+    },
+    {
+      "id": "magicui-animated-grid-pattern",
+      "name": "Animated Grid Pattern",
+      "path": "components/magicui/animated-grid-pattern/animated-grid-pattern.tsx",
+      "sha": "249c19d12677db24fd0f219c208ed01dff512e2f"
+    }
+  ],
+  "failures": [],
+  "readback": "pending",
+  "runtime_tests": "not run"
+}

@@ -12296,10 +12296,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/striped-pattern",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/striped-pattern.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/striped-pattern.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/striped-pattern.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/striped-pattern.tsx",
+      "upstream_blob_sha": "2112977418be922abf03ce87eb53dae92b257db0"
     },
     "framework": [
       "React",
@@ -12311,16 +12311,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/striped-pattern",
-    "implementation_prompt": "Evaluate Striped Pattern for the target interface. A background striped pattern made with SVGs, fully customizable using Tailwind CSS. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Striped Pattern from components/magicui/striped-pattern/striped-pattern.tsx. A background striped pattern made with SVGs, fully customizable using Tailwind CSS. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -12331,10 +12331,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/interactive-grid-pattern",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/interactive-grid-pattern.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/interactive-grid-pattern.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/interactive-grid-pattern.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/interactive-grid-pattern.tsx",
+      "upstream_blob_sha": "7cd6bd23731c98219e761c273a283b46fa1ac40c"
     },
     "framework": [
       "React",
@@ -12346,16 +12346,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/interactive-grid-pattern",
-    "implementation_prompt": "Evaluate Interactive Grid Pattern for the target interface. A interactive background grid pattern made with SVGs, fully customizable using Tailwind CSS. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Interactive Grid Pattern from components/magicui/interactive-grid-pattern/interactive-grid-pattern.tsx. A interactive background grid pattern made with SVGs, fully customizable using Tailwind CSS. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -12366,10 +12366,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/dot-pattern",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/dot-pattern.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/dot-pattern.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/dot-pattern.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/dot-pattern.tsx",
+      "upstream_blob_sha": "0e2d51dbb9a97d86d60638692a5500fef8398f18"
     },
     "framework": [
       "React",
@@ -12381,16 +12381,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/dot-pattern",
-    "implementation_prompt": "Evaluate Dot Pattern for the target interface. A background dot pattern made with SVGs, fully customizable using Tailwind CSS. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Dot Pattern from components/magicui/dot-pattern/dot-pattern.tsx. A background dot pattern made with SVGs, fully customizable using Tailwind CSS. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -12401,10 +12401,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/flickering-grid",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/flickering-grid.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/flickering-grid.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/flickering-grid.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/flickering-grid.tsx",
+      "upstream_blob_sha": "e2764dd01a563974affde4ca31e0cb304bca52c0"
     },
     "framework": [
       "React",
@@ -12416,16 +12416,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/flickering-grid",
-    "implementation_prompt": "Evaluate Flickering Grid for the target interface. A flickering grid background made with SVGs, fully customizable using Tailwind CSS. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Flickering Grid from components/magicui/flickering-grid/flickering-grid.tsx. A flickering grid background made with SVGs, fully customizable using Tailwind CSS. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -12546,10 +12546,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/glyph-matrix",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/glyph-matrix.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/glyph-matrix.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/glyph-matrix.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/glyph-matrix.tsx",
+      "upstream_blob_sha": "cfbdada56a187ac8ef35a95a83f190c2e2d16155"
     },
     "framework": [
       "React",
@@ -12561,16 +12561,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/glyph-matrix",
-    "implementation_prompt": "Evaluate Glyph Matrix for the target interface. An animated grid of subtly shifting glyphs with fade effect and theme support. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Glyph Matrix from components/magicui/glyph-matrix/glyph-matrix.tsx. An animated grid of subtly shifting glyphs with fade effect and theme support. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -12581,10 +12581,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/glare-hover",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/glare-hover.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/glare-hover.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/glare-hover.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/glare-hover.tsx",
+      "upstream_blob_sha": "a9e553a22e174ab850f3ba0b5675f06eb0dda62a"
     },
     "framework": [
       "React",
@@ -12596,16 +12596,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/glare-hover",
-    "implementation_prompt": "Evaluate Glare Hover for the target interface. A diagonal glare on hover using a ::before gradient and CSS variables (angle, size, duration, color). Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Glare Hover from components/magicui/glare-hover/glare-hover.tsx. A diagonal glare on hover using a ::before gradient and CSS variables (angle, size, duration, color). Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -12616,10 +12616,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/shimmer-button",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/shimmer-button.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/shimmer-button.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/shimmer-button.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/shimmer-button.tsx",
+      "upstream_blob_sha": "664af6263e16569def7e4998886b0271d48dfd84"
     },
     "framework": [
       "React",
@@ -12631,16 +12631,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/shimmer-button",
-    "implementation_prompt": "Evaluate Shimmer Button for the target interface. A button with a shimmering light which travels around the perimeter. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Shimmer Button from components/magicui/shimmer-button/shimmer-button.tsx. A button with a shimmering light which travels around the perimeter. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -12651,10 +12651,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/tweet-card",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/tweet-card.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/tweet-card.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/tweet-card.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/tweet-card.tsx",
+      "upstream_blob_sha": "b57f248d182ff7913844a85039347fa1443c093b"
     },
     "framework": [
       "React",
@@ -12667,16 +12667,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/tweet-card",
-    "implementation_prompt": "Evaluate Tweet Card for the target interface. A card that displays a tweet with the author's name, handle, and profile picture. Retrieve the pinned source, resolve React, react-tweet and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Tweet Card from components/magicui/tweet-card/tweet-card.tsx. A card that displays a tweet with the author's name, handle, and profile picture. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -12687,10 +12687,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/client-tweet-card",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/client-tweet-card.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/client-tweet-card.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/client-tweet-card.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/client-tweet-card.tsx",
+      "upstream_blob_sha": "182d9c54dcbf0747f8671d933831fbe08d31e891"
     },
     "framework": [
       "React",
@@ -12703,16 +12703,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/client-tweet-card",
-    "implementation_prompt": "Evaluate Client Tweet Card for the target interface. A client-side version of the tweet card that displays a tweet with the author's name, handle, and profile picture. Retrieve the pinned source, resolve React, react-tweet and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Client Tweet Card from components/magicui/client-tweet-card/client-tweet-card.tsx. A client-side version of the tweet card that displays a tweet with the author's name, handle, and profile picture. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -12723,10 +12723,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/particles",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/particles.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/particles.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/particles.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/particles.tsx",
+      "upstream_blob_sha": "ec0dda71dbf70f1a33fcf49bf06ff324d5c60f50"
     },
     "framework": [
       "React",
@@ -12738,16 +12738,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/particles",
-    "implementation_prompt": "Evaluate Particles for the target interface. Particles are a fun way to add some visual flair to your website. They can be used to create a sense of depth, movement, and interactivity. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Particles from components/magicui/particles/particles.tsx. Particles are a fun way to add some visual flair to your website. They can be used to create a sense of depth, movement, and interactivity. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -12758,10 +12758,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/ripple",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/ripple.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/ripple.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/ripple.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/ripple.tsx",
+      "upstream_blob_sha": "23671fbeadc6c61f2b4bce3041ee5155d3217abe"
     },
     "framework": [
       "React",
@@ -12773,16 +12773,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/ripple",
-    "implementation_prompt": "Evaluate Ripple for the target interface. An animated ripple effect typically used behind elements to emphasize them. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Ripple from components/magicui/ripple/ripple.tsx. An animated ripple effect typically used behind elements to emphasize them. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -12793,10 +12793,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/retro-grid",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/retro-grid.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/retro-grid.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/retro-grid.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/retro-grid.tsx",
+      "upstream_blob_sha": "aee04bbe47fd688550c2f535b03a15ea0f3da498"
     },
     "framework": [
       "React",
@@ -12808,16 +12808,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/retro-grid",
-    "implementation_prompt": "Evaluate Retro Grid for the target interface. An animated scrolling retro grid effect Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Retro Grid from components/magicui/retro-grid/retro-grid.tsx. An animated scrolling retro grid effect Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -12828,10 +12828,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/animated-list",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/animated-list.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/animated-list.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/animated-list.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/animated-list.tsx",
+      "upstream_blob_sha": "56028f0446caa9d320e63b5b4c7ed0ceea5a1093"
     },
     "framework": [
       "React",
@@ -12844,16 +12844,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/animated-list",
-    "implementation_prompt": "Evaluate Animated List for the target interface. A list that animates each item in sequence with a delay. Used to showcase notifications or events on your landing page. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Animated List from components/magicui/animated-list/animated-list.tsx. A list that animates each item in sequence with a delay. Used to showcase notifications or events on your landing page. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -12864,10 +12864,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/animated-shiny-text",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/animated-shiny-text.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/animated-shiny-text.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/animated-shiny-text.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/animated-shiny-text.tsx",
+      "upstream_blob_sha": "02b24c1934efc0d0071a9d4e6cdba306cf2a8ff2"
     },
     "framework": [
       "React",
@@ -12879,16 +12879,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/animated-shiny-text",
-    "implementation_prompt": "Evaluate Animated Shiny Text for the target interface. A light glare effect which pans across text making it appear as if it is shimmering. Retrieve the pinned source, resolve React and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Animated Shiny Text from components/magicui/animated-shiny-text/animated-shiny-text.tsx. A light glare effect which pans across text making it appear as if it is shimmering. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
@@ -12899,10 +12899,10 @@
     "source": {
       "canonical_url": "https://magicui.design/docs/components/animated-grid-pattern",
       "repository": "magicuidesign/magicui",
-      "path": "registry/magicui/animated-grid-pattern.tsx",
-      "revision": "56da040f33c58a697d7c39bff9ea1d5eb50646d3",
-      "source_code_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/registry/magicui/animated-grid-pattern.tsx",
-      "upstream_blob_sha": null
+      "path": "apps/www/registry/magicui/animated-grid-pattern.tsx",
+      "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+      "source_code_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/apps/www/registry/magicui/animated-grid-pattern.tsx",
+      "upstream_blob_sha": "249c19d12677db24fd0f219c208ed01dff512e2f"
     },
     "framework": [
       "React",
@@ -12915,16 +12915,16 @@
     ],
     "license": {
       "spdx": "MIT",
-      "evidence_url": "https://github.com/magicuidesign/magicui/blob/56da040f33c58a697d7c39bff9ea1d5eb50646d3/LICENSE.md",
-      "notes": "Pinned repository MIT license retrieved; source file and individual licensing not yet verified.",
-      "redistribution_allowed": null
+      "evidence_url": "https://github.com/magicuidesign/magicui/blob/6874efdc42dec5d5d52005743abc69bf0e8c9fe7/LICENSE.md",
+      "notes": "Pinned MIT root license and source blob retrieved; dependency/asset license and runtime audit pending.",
+      "redistribution_allowed": true
     },
     "attribution": "Copyright (c) Magic UI",
     "preview_url": "https://magicui.design/docs/components/animated-grid-pattern",
-    "implementation_prompt": "Evaluate Animated Grid Pattern for the target interface. A animated background grid pattern made with SVGs, fully customizable using Tailwind CSS. Retrieve the pinned source, resolve React, motion and registry CSS/config, adapt tokens, retain notices, test responsive behavior, keyboard/focus, and reduced motion where applicable. Do not assume a registry entry is acquired source.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Animated Grid Pattern from components/magicui/animated-grid-pattern/animated-grid-pattern.tsx. A animated background grid pattern made with SVGs, fully customizable using Tailwind CSS. Resolve imports, registry CSS and theme settings; preserve keyboard/focus semantics, responsive layout, reduced motion and MIT notices. Test in destination application.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-15",
     "test_record": null
   },
   {
