@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-15",
+  "revision": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+  "results": [
+    {
+      "id": "magicui-confetti",
+      "name": "Confetti",
+      "path": "components/magicui/confetti/confetti.tsx",
+      "sha": "88b361f64655f5f1d638202ba0c465b1e14a9160"
+    },
+    {
+      "id": "magicui-cool-mode",
+      "name": "Cool Mode",
+      "path": "components/magicui/cool-mode/cool-mode.tsx",
+      "sha": "3f2570538b1c4917e6e9260dc1454c36d6b7e9a4"
+    },
+    {
+      "id": "magicui-animated-circular-progress-bar",
+      "name": "Animated Circular Progress Bar",
+      "path": "components/magicui/animated-circular-progress-bar/animated-circular-progress-bar.tsx",
+      "sha": "88a5e9cb422588a9cccffd99e09ce374de0cc9b8"
+    },
+    {
+      "id": "magicui-pulsating-button",
+      "name": "Pulsating Button",
+      "path": "components/magicui/pulsating-button/pulsating-button.tsx",
+      "sha": "e2ea6142b3f51acaf5c5ac2fc09b951bb65eb603"
+    },
+    {
+      "id": "magicui-ripple-button",
+      "name": "Ripple Button",
+      "path": "components/magicui/ripple-button/ripple-button.tsx",
+      "sha": "efe83c8d8907c70ffb05ef544440694c868a244c"
+    },
+    {
+      "id": "magicui-blur-fade",
+      "name": "Blur Fade",
+      "path": "components/magicui/blur-fade/blur-fade.tsx",
+      "sha": "fe7ca1e575afd280907cca70b55186870c368f13"
+    },
+    {
+      "id": "magicui-safari",
+      "name": "Safari",
+      "path": "components/magicui/safari/safari.tsx",
+      "sha": "35ab6e5f41fd3079b5808d75d99393e77448ea24"
+    },
+    {
+      "id": "magicui-iphone",
+      "name": "iPhone",
+      "path": "components/magicui/iphone/iphone.tsx",
+      "sha": "e13a6c549491847db7327c5c7ace60c5e904973f"
+    },
+    {
+      "id": "magicui-rainbow-button",
+      "name": "Rainbow Button",
+      "path": "components/magicui/rainbow-button/rainbow-button.tsx",
+      "sha": "47273007769aeafc77da575e5ef54851f0298c4a"
+    },
+    {
+      "id": "magicui-interactive-hover-button",
+      "name": "Interactive Hover Button",
+      "path": "components/magicui/interactive-hover-button/interactive-hover-button.tsx",
+      "sha": "606a2372bd49c0b25fbf83d68b4b129c80311992"
+    },
+    {
+      "id": "magicui-terminal",
+      "name": "Terminal",
+      "path": "components/magicui/terminal/terminal.tsx",
+      "sha": "0131d2e4ccc6ef01986e8cd59be6a58b1e41649d"
+    },
+    {
+      "id": "magicui-video-text",
+      "name": "Video Text",
+      "path": "components/magicui/video-text/video-text.tsx",
+      "sha": "274c119752de241ddabbcaf009efa30e22921d6d"
+    },
+    {
+      "id": "magicui-pixel-image",
+      "name": "Pixel Image",
+      "path": "components/magicui/pixel-image/pixel-image.tsx",
+      "sha": "a6350040fdb58c840c51b71b46ec125adf14769d"
+    },
+    {
+      "id": "magicui-highlighter",
+      "name": "Highlighter",
+      "path": "components/magicui/highlighter/highlighter.tsx",
+      "sha": "89a49214203a7455c315ff069be76963c0861bb8"
+    },
+    {
+      "id": "magicui-animated-theme-toggler",
+      "name": "Theme Toggler",
+      "path": "components/magicui/animated-theme-toggler/animated-theme-toggler.tsx",
+      "sha": "a4185ec5c7d33f56d38c7269a7439ede7cd081b8"
+    }
+  ],
+  "failures": [],
+  "readback": "pending",
+  "runtime_tests": "not run"
+}
