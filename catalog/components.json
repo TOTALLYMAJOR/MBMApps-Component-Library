@@ -19740,7 +19740,7 @@
   },
   {
     "id": "hyperui-application-file-uploaders-1",
-    "name": "file uploaders 1",
+    "name": "Base - File Uploaders",
     "category": "application/file-uploaders",
     "description": "HyperUI file uploaders layout 1.",
     "source": {
@@ -19749,7 +19749,7 @@
       "path": "public/examples/application/file-uploaders/1.html",
       "revision": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
       "source_code_url": "https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/application/file-uploaders/1.html",
-      "upstream_blob_sha": null
+      "upstream_blob_sha": "6b57d6e232eca39fdf970902ca36da73c5cea23b"
     },
     "framework": [
       "HTML",
@@ -19767,15 +19767,15 @@
     },
     "attribution": "Copyright (c) Mark Mead; preserve MIT notice.",
     "preview_url": "https://www.hyperui.dev/components/application/file-uploaders",
-    "implementation_prompt": "Integrate file uploaders 1 from https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/application/file-uploaders/1.html. Bind typed application data and actual event handlers; cover empty, loading, error and permission states as applicable. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Base - File Uploaders from components/hyperui/application/file-uploaders/1.html. Bind typed application data and actual event handlers; cover empty, loading, error and permission states as applicable. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-16",
     "test_record": null
   },
   {
     "id": "hyperui-application-page-headers-1",
-    "name": "page headers 1",
+    "name": "Base - Page headers",
     "category": "application/page-headers",
     "description": "HyperUI page headers layout 1.",
     "source": {
@@ -19784,7 +19784,7 @@
       "path": "public/examples/application/page-headers/1.html",
       "revision": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
       "source_code_url": "https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/application/page-headers/1.html",
-      "upstream_blob_sha": null
+      "upstream_blob_sha": "c953d5517d902459da8048670e8890361f6dc87a"
     },
     "framework": [
       "HTML",
@@ -19802,15 +19802,15 @@
     },
     "attribution": "Copyright (c) Mark Mead; preserve MIT notice.",
     "preview_url": "https://www.hyperui.dev/components/application/page-headers",
-    "implementation_prompt": "Integrate page headers 1 from https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/application/page-headers/1.html. Bind typed application data and actual event handlers; cover empty, loading, error and permission states as applicable. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Base - Page headers from components/hyperui/application/page-headers/1.html. Bind typed application data and actual event handlers; cover empty, loading, error and permission states as applicable. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-16",
     "test_record": null
   },
   {
     "id": "hyperui-application-details-list-1",
-    "name": "details list 1",
+    "name": "Base - Details Lists",
     "category": "application/details-list",
     "description": "HyperUI details list layout 1.",
     "source": {
@@ -19819,7 +19819,7 @@
       "path": "public/examples/application/details-list/1.html",
       "revision": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
       "source_code_url": "https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/application/details-list/1.html",
-      "upstream_blob_sha": null
+      "upstream_blob_sha": "20dedf7e1f7327b5aee7d709ccd7768d07afe24a"
     },
     "framework": [
       "HTML",
@@ -19837,15 +19837,15 @@
     },
     "attribution": "Copyright (c) Mark Mead; preserve MIT notice.",
     "preview_url": "https://www.hyperui.dev/components/application/details-list",
-    "implementation_prompt": "Integrate details list 1 from https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/application/details-list/1.html. Bind typed application data and actual event handlers; cover empty, loading, error and permission states as applicable. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Base - Details Lists from components/hyperui/application/details-list/1.html. Bind typed application data and actual event handlers; cover empty, loading, error and permission states as applicable. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-16",
     "test_record": null
   },
   {
     "id": "hyperui-application-vertical-menu-1",
-    "name": "vertical menu 1",
+    "name": "Base - Vertical Menu",
     "category": "application/vertical-menu",
     "description": "HyperUI vertical menu layout 1.",
     "source": {
@@ -19854,7 +19854,7 @@
       "path": "public/examples/application/vertical-menu/1.html",
       "revision": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
       "source_code_url": "https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/application/vertical-menu/1.html",
-      "upstream_blob_sha": null
+      "upstream_blob_sha": "8d804cc64377c7e4cee6fe5e4bfc873bdc3bcf00"
     },
     "framework": [
       "HTML",
@@ -19872,15 +19872,15 @@
     },
     "attribution": "Copyright (c) Mark Mead; preserve MIT notice.",
     "preview_url": "https://www.hyperui.dev/components/application/vertical-menu",
-    "implementation_prompt": "Integrate vertical menu 1 from https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/application/vertical-menu/1.html. Bind typed application data and actual event handlers; cover empty, loading, error and permission states as applicable. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Base - Vertical Menu from components/hyperui/application/vertical-menu/1.html. Bind typed application data and actual event handlers; cover empty, loading, error and permission states as applicable. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-16",
     "test_record": null
   },
   {
     "id": "hyperui-application-modals-1",
-    "name": "modals 1",
+    "name": "Confirm - Modals",
     "category": "application/modals",
     "description": "HyperUI modals layout 1.",
     "source": {
@@ -19889,7 +19889,7 @@
       "path": "public/examples/application/modals/1.html",
       "revision": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
       "source_code_url": "https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/application/modals/1.html",
-      "upstream_blob_sha": null
+      "upstream_blob_sha": "8ac03fa1bb701845bc3d95ea215aba1cf8466bff"
     },
     "framework": [
       "HTML",
@@ -19897,7 +19897,8 @@
     ],
     "dependencies": [
       "Tailwind CSS (match upstream utilities)",
-      "Preview helper /component.js is not for production"
+      "Preview helper /component.js is not for production",
+      "Inline demo JavaScript; review and port"
     ],
     "license": {
       "spdx": "MIT",
@@ -19907,15 +19908,15 @@
     },
     "attribution": "Copyright (c) Mark Mead; preserve MIT notice.",
     "preview_url": "https://www.hyperui.dev/components/application/modals",
-    "implementation_prompt": "Integrate modals 1 from https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/application/modals/1.html. Bind typed application data and actual event handlers; cover empty, loading, error and permission states as applicable. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Confirm - Modals from components/hyperui/application/modals/1.html. Bind typed application data and actual event handlers; cover empty, loading, error and permission states as applicable. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-16",
     "test_record": null
   },
   {
     "id": "hyperui-application-tabs-1",
-    "name": "tabs 1",
+    "name": "Base - Tabs",
     "category": "application/tabs",
     "description": "HyperUI tabs layout 1.",
     "source": {
@@ -19924,7 +19925,7 @@
       "path": "public/examples/application/tabs/1.html",
       "revision": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
       "source_code_url": "https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/application/tabs/1.html",
-      "upstream_blob_sha": null
+      "upstream_blob_sha": "8e3131eeefeced62f4eff9b3c31c60729040a710"
     },
     "framework": [
       "HTML",
@@ -19932,7 +19933,8 @@
     ],
     "dependencies": [
       "Tailwind CSS (match upstream utilities)",
-      "Preview helper /component.js is not for production"
+      "Preview helper /component.js is not for production",
+      "Inline demo JavaScript; review and port"
     ],
     "license": {
       "spdx": "MIT",
@@ -19942,15 +19944,15 @@
     },
     "attribution": "Copyright (c) Mark Mead; preserve MIT notice.",
     "preview_url": "https://www.hyperui.dev/components/application/tabs",
-    "implementation_prompt": "Integrate tabs 1 from https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/application/tabs/1.html. Bind typed application data and actual event handlers; cover empty, loading, error and permission states as applicable. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Base - Tabs from components/hyperui/application/tabs/1.html. Bind typed application data and actual event handlers; cover empty, loading, error and permission states as applicable. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-16",
     "test_record": null
   },
   {
     "id": "hyperui-application-accordions-1",
-    "name": "accordions 1",
+    "name": "Base - Accordions",
     "category": "application/accordions",
     "description": "HyperUI accordions layout 1.",
     "source": {
@@ -19959,7 +19961,7 @@
       "path": "public/examples/application/accordions/1.html",
       "revision": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
       "source_code_url": "https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/application/accordions/1.html",
-      "upstream_blob_sha": null
+      "upstream_blob_sha": "b9b88f524bccf4e1b2e8c64996eb02238e344cd3"
     },
     "framework": [
       "HTML",
@@ -19977,15 +19979,15 @@
     },
     "attribution": "Copyright (c) Mark Mead; preserve MIT notice.",
     "preview_url": "https://www.hyperui.dev/components/application/accordions",
-    "implementation_prompt": "Integrate accordions 1 from https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/application/accordions/1.html. Bind typed application data and actual event handlers; cover empty, loading, error and permission states as applicable. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Base - Accordions from components/hyperui/application/accordions/1.html. Bind typed application data and actual event handlers; cover empty, loading, error and permission states as applicable. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-16",
     "test_record": null
   },
   {
     "id": "hyperui-marketing-newsletter-signup-1",
-    "name": "newsletter signup 1",
+    "name": "Simple signup - Newsletter Signup",
     "category": "marketing/newsletter-signup",
     "description": "HyperUI newsletter signup layout 1.",
     "source": {
@@ -19994,7 +19996,7 @@
       "path": "public/examples/marketing/newsletter-signup/1.html",
       "revision": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
       "source_code_url": "https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/marketing/newsletter-signup/1.html",
-      "upstream_blob_sha": null
+      "upstream_blob_sha": "eafcac849c218d12a519ce7afeb1b14f35735506"
     },
     "framework": [
       "HTML",
@@ -20012,15 +20014,15 @@
     },
     "attribution": "Copyright (c) Mark Mead; preserve MIT notice.",
     "preview_url": "https://www.hyperui.dev/components/marketing/newsletter-signup",
-    "implementation_prompt": "Integrate newsletter signup 1 from https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/marketing/newsletter-signup/1.html. Bind real copy, catalog or pricing data as relevant and actual CTA destinations; remove unsupported claims. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Simple signup - Newsletter Signup from components/hyperui/marketing/newsletter-signup/1.html. Bind real copy, catalog or pricing data as relevant and actual CTA destinations; remove unsupported claims. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-16",
     "test_record": null
   },
   {
     "id": "hyperui-marketing-team-sections-1",
-    "name": "team sections 1",
+    "name": "Base - Team Sections",
     "category": "marketing/team-sections",
     "description": "HyperUI team sections layout 1.",
     "source": {
@@ -20029,7 +20031,7 @@
       "path": "public/examples/marketing/team-sections/1.html",
       "revision": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
       "source_code_url": "https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/marketing/team-sections/1.html",
-      "upstream_blob_sha": null
+      "upstream_blob_sha": "ea976639cc622d09c5ff12e9d11fe523f2bc7a89"
     },
     "framework": [
       "HTML",
@@ -20037,7 +20039,8 @@
     ],
     "dependencies": [
       "Tailwind CSS (match upstream utilities)",
-      "Preview helper /component.js is not for production"
+      "Preview helper /component.js is not for production",
+      "External demo assets/links; replace or independently license"
     ],
     "license": {
       "spdx": "MIT",
@@ -20047,15 +20050,15 @@
     },
     "attribution": "Copyright (c) Mark Mead; preserve MIT notice.",
     "preview_url": "https://www.hyperui.dev/components/marketing/team-sections",
-    "implementation_prompt": "Integrate team sections 1 from https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/marketing/team-sections/1.html. Bind real copy, catalog or pricing data as relevant and actual CTA destinations; remove unsupported claims. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Base - Team Sections from components/hyperui/marketing/team-sections/1.html. Bind real copy, catalog or pricing data as relevant and actual CTA destinations; remove unsupported claims. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-16",
     "test_record": null
   },
   {
     "id": "hyperui-marketing-announcements-1",
-    "name": "announcements 1",
+    "name": "Base - Announcements",
     "category": "marketing/announcements",
     "description": "HyperUI announcements layout 1.",
     "source": {
@@ -20064,7 +20067,7 @@
       "path": "public/examples/marketing/announcements/1.html",
       "revision": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
       "source_code_url": "https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/marketing/announcements/1.html",
-      "upstream_blob_sha": null
+      "upstream_blob_sha": "8b85a5207602083f35cc2ee9c8b8b10d3873aad1"
     },
     "framework": [
       "HTML",
@@ -20082,15 +20085,15 @@
     },
     "attribution": "Copyright (c) Mark Mead; preserve MIT notice.",
     "preview_url": "https://www.hyperui.dev/components/marketing/announcements",
-    "implementation_prompt": "Integrate announcements 1 from https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/marketing/announcements/1.html. Bind real copy, catalog or pricing data as relevant and actual CTA destinations; remove unsupported claims. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Base - Announcements from components/hyperui/marketing/announcements/1.html. Bind real copy, catalog or pricing data as relevant and actual CTA destinations; remove unsupported claims. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-16",
     "test_record": null
   },
   {
     "id": "hyperui-marketing-banners-1",
-    "name": "banners 1",
+    "name": "Center - Banners",
     "category": "marketing/banners",
     "description": "HyperUI banners layout 1.",
     "source": {
@@ -20099,7 +20102,7 @@
       "path": "public/examples/marketing/banners/1.html",
       "revision": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
       "source_code_url": "https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/marketing/banners/1.html",
-      "upstream_blob_sha": null
+      "upstream_blob_sha": "a434299336bd437650b729644b4f5b93a689aa3b"
     },
     "framework": [
       "HTML",
@@ -20117,15 +20120,15 @@
     },
     "attribution": "Copyright (c) Mark Mead; preserve MIT notice.",
     "preview_url": "https://www.hyperui.dev/components/marketing/banners",
-    "implementation_prompt": "Integrate banners 1 from https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/marketing/banners/1.html. Bind real copy, catalog or pricing data as relevant and actual CTA destinations; remove unsupported claims. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Center - Banners from components/hyperui/marketing/banners/1.html. Bind real copy, catalog or pricing data as relevant and actual CTA destinations; remove unsupported claims. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-16",
     "test_record": null
   },
   {
     "id": "hyperui-marketing-sections-2",
-    "name": "sections 2",
+    "name": "Content with image, 2/3 grid - Sections",
     "category": "marketing/sections",
     "description": "HyperUI sections layout 2.",
     "source": {
@@ -20134,7 +20137,7 @@
       "path": "public/examples/marketing/sections/2.html",
       "revision": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
       "source_code_url": "https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/marketing/sections/2.html",
-      "upstream_blob_sha": null
+      "upstream_blob_sha": "009cfa4fb7f4befc368bf12e12267e00c6b60274"
     },
     "framework": [
       "HTML",
@@ -20142,7 +20145,8 @@
     ],
     "dependencies": [
       "Tailwind CSS (match upstream utilities)",
-      "Preview helper /component.js is not for production"
+      "Preview helper /component.js is not for production",
+      "External demo assets/links; replace or independently license"
     ],
     "license": {
       "spdx": "MIT",
@@ -20152,15 +20156,15 @@
     },
     "attribution": "Copyright (c) Mark Mead; preserve MIT notice.",
     "preview_url": "https://www.hyperui.dev/components/marketing/sections",
-    "implementation_prompt": "Integrate sections 2 from https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/marketing/sections/2.html. Bind real copy, catalog or pricing data as relevant and actual CTA destinations; remove unsupported claims. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Content with image, 2/3 grid - Sections from components/hyperui/marketing/sections/2.html. Bind real copy, catalog or pricing data as relevant and actual CTA destinations; remove unsupported claims. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-16",
     "test_record": null
   },
   {
     "id": "hyperui-marketing-ctas-2",
-    "name": "ctas 2",
+    "name": "Newsletter - CTAs",
     "category": "marketing/ctas",
     "description": "HyperUI ctas layout 2.",
     "source": {
@@ -20169,7 +20173,7 @@
       "path": "public/examples/marketing/ctas/2.html",
       "revision": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
       "source_code_url": "https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/marketing/ctas/2.html",
-      "upstream_blob_sha": null
+      "upstream_blob_sha": "7fab4e987796ed24e19c3f27c67119c4cf3e3cb4"
     },
     "framework": [
       "HTML",
@@ -20187,10 +20191,10 @@
     },
     "attribution": "Copyright (c) Mark Mead; preserve MIT notice.",
     "preview_url": "https://www.hyperui.dev/components/marketing/ctas",
-    "implementation_prompt": "Integrate ctas 2 from https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/public/examples/marketing/ctas/2.html. Bind real copy, catalog or pricing data as relevant and actual CTA destinations; remove unsupported claims. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
-    "status": "discovered",
-    "evidence_confidence": "medium",
-    "acquired_at": null,
+    "implementation_prompt": "Integrate Newsletter - CTAs from components/hyperui/marketing/ctas/2.html. Bind real copy, catalog or pricing data as relevant and actual CTA destinations; remove unsupported claims. Extract body markup, not preview wrapper. Do not ship component.js (it disables demo actions). Convert attributes and events to JSX for React/Next.js, reuse existing design tokens and dependencies, replace sample data and external assets. Verify responsive layout, keyboard behavior, reduced motion where relevant and real actions. Preserve MIT notice from licenses/hyperui-LICENSE.txt.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-16",
     "test_record": null
   },
   {

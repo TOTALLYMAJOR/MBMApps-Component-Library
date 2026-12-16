@@ -541,6 +541,84 @@
       "path": "components/hyperui/application/empty-states/1.html",
       "upstream_blob_sha": "8d139d915745628dea62c669ee6086cf30992aa2",
       "fetched_blob_sha": "8d139d915745628dea62c669ee6086cf30992aa2"
+    },
+    {
+      "id": "hyperui-application-file-uploaders-1",
+      "path": "components/hyperui/application/file-uploaders/1.html",
+      "upstream_blob_sha": "6b57d6e232eca39fdf970902ca36da73c5cea23b",
+      "fetched_blob_sha": "6b57d6e232eca39fdf970902ca36da73c5cea23b"
+    },
+    {
+      "id": "hyperui-application-page-headers-1",
+      "path": "components/hyperui/application/page-headers/1.html",
+      "upstream_blob_sha": "c953d5517d902459da8048670e8890361f6dc87a",
+      "fetched_blob_sha": "c953d5517d902459da8048670e8890361f6dc87a"
+    },
+    {
+      "id": "hyperui-application-details-list-1",
+      "path": "components/hyperui/application/details-list/1.html",
+      "upstream_blob_sha": "20dedf7e1f7327b5aee7d709ccd7768d07afe24a",
+      "fetched_blob_sha": "20dedf7e1f7327b5aee7d709ccd7768d07afe24a"
+    },
+    {
+      "id": "hyperui-application-vertical-menu-1",
+      "path": "components/hyperui/application/vertical-menu/1.html",
+      "upstream_blob_sha": "8d804cc64377c7e4cee6fe5e4bfc873bdc3bcf00",
+      "fetched_blob_sha": "8d804cc64377c7e4cee6fe5e4bfc873bdc3bcf00"
+    },
+    {
+      "id": "hyperui-application-modals-1",
+      "path": "components/hyperui/application/modals/1.html",
+      "upstream_blob_sha": "8ac03fa1bb701845bc3d95ea215aba1cf8466bff",
+      "fetched_blob_sha": "8ac03fa1bb701845bc3d95ea215aba1cf8466bff"
+    },
+    {
+      "id": "hyperui-application-tabs-1",
+      "path": "components/hyperui/application/tabs/1.html",
+      "upstream_blob_sha": "8e3131eeefeced62f4eff9b3c31c60729040a710",
+      "fetched_blob_sha": "8e3131eeefeced62f4eff9b3c31c60729040a710"
+    },
+    {
+      "id": "hyperui-application-accordions-1",
+      "path": "components/hyperui/application/accordions/1.html",
+      "upstream_blob_sha": "b9b88f524bccf4e1b2e8c64996eb02238e344cd3",
+      "fetched_blob_sha": "b9b88f524bccf4e1b2e8c64996eb02238e344cd3"
+    },
+    {
+      "id": "hyperui-marketing-newsletter-signup-1",
+      "path": "components/hyperui/marketing/newsletter-signup/1.html",
+      "upstream_blob_sha": "eafcac849c218d12a519ce7afeb1b14f35735506",
+      "fetched_blob_sha": "eafcac849c218d12a519ce7afeb1b14f35735506"
+    },
+    {
+      "id": "hyperui-marketing-team-sections-1",
+      "path": "components/hyperui/marketing/team-sections/1.html",
+      "upstream_blob_sha": "ea976639cc622d09c5ff12e9d11fe523f2bc7a89",
+      "fetched_blob_sha": "ea976639cc622d09c5ff12e9d11fe523f2bc7a89"
+    },
+    {
+      "id": "hyperui-marketing-announcements-1",
+      "path": "components/hyperui/marketing/announcements/1.html",
+      "upstream_blob_sha": "8b85a5207602083f35cc2ee9c8b8b10d3873aad1",
+      "fetched_blob_sha": "8b85a5207602083f35cc2ee9c8b8b10d3873aad1"
+    },
+    {
+      "id": "hyperui-marketing-banners-1",
+      "path": "components/hyperui/marketing/banners/1.html",
+      "upstream_blob_sha": "a434299336bd437650b729644b4f5b93a689aa3b",
+      "fetched_blob_sha": "a434299336bd437650b729644b4f5b93a689aa3b"
+    },
+    {
+      "id": "hyperui-marketing-sections-2",
+      "path": "components/hyperui/marketing/sections/2.html",
+      "upstream_blob_sha": "009cfa4fb7f4befc368bf12e12267e00c6b60274",
+      "fetched_blob_sha": "009cfa4fb7f4befc368bf12e12267e00c6b60274"
+    },
+    {
+      "id": "hyperui-marketing-ctas-2",
+      "path": "components/hyperui/marketing/ctas/2.html",
+      "upstream_blob_sha": "7fab4e987796ed24e19c3f27c67119c4cf3e3cb4",
+      "fetched_blob_sha": "7fab4e987796ed24e19c3f27c67119c4cf3e3cb4"
     }
   ],
   "build_tested": false
