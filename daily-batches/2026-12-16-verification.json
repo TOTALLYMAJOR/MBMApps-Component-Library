@@ -1,0 +1,469 @@
+{
+  "date": "2026-12-16",
+  "source_revision": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+  "candidates": [
+    {
+      "path": "public/examples/marketing/sections/1.html",
+      "tree_sha": "a0094c3829e1f99ee93717bf9c3b8ecd3fae64d0"
+    },
+    {
+      "path": "public/examples/marketing/ctas/1.html",
+      "tree_sha": "8b9f48e6a4f9c1e0b870951068cecfbdf5b21627"
+    },
+    {
+      "path": "public/examples/marketing/feature-grids/1.html",
+      "tree_sha": "5399fe318428c3db7e73e360c22dede911b512a6"
+    },
+    {
+      "path": "public/examples/marketing/product-cards/1.html",
+      "tree_sha": "4b5afd4a083d448be5b9aa65496aca68347265e2"
+    },
+    {
+      "path": "public/examples/marketing/product-collections/1.html",
+      "tree_sha": "e998473e74bf6c39ea1dccf79d3af71db193ffac"
+    },
+    {
+      "path": "public/examples/marketing/carts/1.html",
+      "tree_sha": "3597725739fef6eabf957a8ce5b8c5f6d091372a"
+    },
+    {
+      "path": "public/examples/marketing/pricing/1.html",
+      "tree_sha": "b2894a695c02618ee2637699fbfb32e7a2cf51c2"
+    },
+    {
+      "path": "public/examples/marketing/contact-forms/1.html",
+      "tree_sha": "c43501321e87f137251a1016acf707827f668778"
+    },
+    {
+      "path": "public/examples/marketing/headers/1.html",
+      "tree_sha": "a48792e3844fa6d7c552a9f6617e0bc0926402d4"
+    },
+    {
+      "path": "public/examples/marketing/footers/1.html",
+      "tree_sha": "fc13c7565dfba37f3c52550f3dbe32485c38e263"
+    },
+    {
+      "path": "public/examples/marketing/testimonials/1.html",
+      "tree_sha": "4f1a2e88e2325f1b8b5dffcaa0724b562bb2be02"
+    },
+    {
+      "path": "public/examples/marketing/faqs/1.html",
+      "tree_sha": "b3da94830723bf70db304f45ebe6a4ff757044f8"
+    },
+    {
+      "path": "public/examples/marketing/logo-clouds/1.html",
+      "tree_sha": "0772925fc54c837d1b323844b8e46673eca9b060"
+    },
+    {
+      "path": "public/examples/marketing/blog-cards/1.html",
+      "tree_sha": "2b4103ece9e5a96f826a96db387b9001a6d112f9"
+    },
+    {
+      "path": "public/examples/application/app-shells/1.html",
+      "tree_sha": "c80143dffa9f75f243ea25f6b741d1b70f2c28b5"
+    },
+    {
+      "path": "public/examples/application/form-layouts/1.html",
+      "tree_sha": "c16ecd5690f1bcc7c100b296bc172532b0a31ac6"
+    },
+    {
+      "path": "public/examples/application/tables/1.html",
+      "tree_sha": "fc971e47dbd10c027af091f5afbc3937bfa037d5"
+    },
+    {
+      "path": "public/examples/application/filters/1.html",
+      "tree_sha": "8f5cfce69ce219010812436611700ceea9c44703"
+    },
+    {
+      "path": "public/examples/application/steps/1.html",
+      "tree_sha": "46428ca90e72a24510a4a4d250b7361c83de7caf"
+    },
+    {
+      "path": "public/examples/application/charts/1.html",
+      "tree_sha": "ff5ecbe696522085662036017b267764620fd9e6"
+    },
+    {
+      "path": "public/examples/application/stats/1.html",
+      "tree_sha": "a8b938556a66199447bd1f9ff75e35d02d55ea26"
+    },
+    {
+      "path": "public/examples/application/timelines/1.html",
+      "tree_sha": "ac8ce4cbfb758f50826f8aa44d1b035d777cc0ab"
+    },
+    {
+      "path": "public/examples/application/empty-states/1.html",
+      "tree_sha": "8d139d915745628dea62c669ee6086cf30992aa2"
+    },
+    {
+      "path": "public/examples/application/file-uploaders/1.html",
+      "tree_sha": "6b57d6e232eca39fdf970902ca36da73c5cea23b"
+    },
+    {
+      "path": "public/examples/application/page-headers/1.html",
+      "tree_sha": "c953d5517d902459da8048670e8890361f6dc87a"
+    },
+    {
+      "path": "public/examples/application/details-list/1.html",
+      "tree_sha": "20dedf7e1f7327b5aee7d709ccd7768d07afe24a"
+    },
+    {
+      "path": "public/examples/application/vertical-menu/1.html",
+      "tree_sha": "8d804cc64377c7e4cee6fe5e4bfc873bdc3bcf00"
+    },
+    {
+      "path": "public/examples/application/modals/1.html",
+      "tree_sha": "8ac03fa1bb701845bc3d95ea215aba1cf8466bff"
+    },
+    {
+      "path": "public/examples/application/tabs/1.html",
+      "tree_sha": "8e3131eeefeced62f4eff9b3c31c60729040a710"
+    },
+    {
+      "path": "public/examples/application/accordions/1.html",
+      "tree_sha": "b9b88f524bccf4e1b2e8c64996eb02238e344cd3"
+    },
+    {
+      "path": "public/examples/marketing/newsletter-signup/1.html",
+      "tree_sha": "eafcac849c218d12a519ce7afeb1b14f35735506"
+    },
+    {
+      "path": "public/examples/marketing/team-sections/1.html",
+      "tree_sha": "ea976639cc622d09c5ff12e9d11fe523f2bc7a89"
+    },
+    {
+      "path": "public/examples/marketing/announcements/1.html",
+      "tree_sha": "8b85a5207602083f35cc2ee9c8b8b10d3873aad1"
+    },
+    {
+      "path": "public/examples/marketing/banners/1.html",
+      "tree_sha": "a434299336bd437650b729644b4f5b93a689aa3b"
+    },
+    {
+      "path": "public/examples/marketing/sections/2.html",
+      "tree_sha": "009cfa4fb7f4befc368bf12e12267e00c6b60274"
+    },
+    {
+      "path": "public/examples/marketing/ctas/2.html",
+      "tree_sha": "7fab4e987796ed24e19c3f27c67119c4cf3e3cb4"
+    },
+    {
+      "path": "public/examples/marketing/feature-grids/2.html",
+      "tree_sha": "c1f696e7bcffad96f59018b5e47bbc762bb8763b"
+    },
+    {
+      "path": "public/examples/marketing/product-cards/2.html",
+      "tree_sha": "6b5628a9568043cb123c84dca6fe7bc5c9e36607"
+    },
+    {
+      "path": "public/examples/marketing/product-collections/2.html",
+      "tree_sha": "92de342248512f96a1b1b7fdab35be48bd0795fa"
+    },
+    {
+      "path": "public/examples/marketing/carts/2.html",
+      "tree_sha": "1dcf03177106722676dd4588438069783ab56124"
+    },
+    {
+      "path": "public/examples/marketing/pricing/2.html",
+      "tree_sha": "ccc950e59b4eedb6e1b5c32c19d03c24160b957b"
+    },
+    {
+      "path": "public/examples/marketing/contact-forms/2.html",
+      "tree_sha": "1709357ce073ede9c6c5b69d73b6644a345abb05"
+    },
+    {
+      "path": "public/examples/marketing/headers/2.html",
+      "tree_sha": "2e3bf1d589bbc4ea6ad256ee0c0cb4a036239c32"
+    },
+    {
+      "path": "public/examples/marketing/footers/2.html",
+      "tree_sha": "d295eccd0c75c5e679553d83b3ecffe21d6185b3"
+    },
+    {
+      "path": "public/examples/marketing/testimonials/2.html",
+      "tree_sha": "3559808834b2f1f0fa4065c1ada694daabdce524"
+    },
+    {
+      "path": "public/examples/marketing/faqs/2.html",
+      "tree_sha": "49ba1f1c74eb655a37eb39e35cbc5c7444ad5a9c"
+    },
+    {
+      "path": "public/examples/marketing/logo-clouds/2.html",
+      "tree_sha": "ba8330151a4d1bf639d2af123742ae59e2cc89ea"
+    },
+    {
+      "path": "public/examples/marketing/blog-cards/2.html",
+      "tree_sha": "7bb4a36b194c8740d96c348e0697f833920f3339"
+    },
+    {
+      "path": "public/examples/application/app-shells/2.html",
+      "tree_sha": "6616e413023f4c062a19181e9e65e1fa1bb71535"
+    },
+    {
+      "path": "public/examples/application/form-layouts/2.html",
+      "tree_sha": "33da945f543f10786e2635677cacf2d027d7a27d"
+    },
+    {
+      "path": "public/examples/application/tables/2.html",
+      "tree_sha": "dc850816278aababb2700d34c22c264bdd4e2a88"
+    },
+    {
+      "path": "public/examples/application/filters/2.html",
+      "tree_sha": "9ce55af98b80fb656869ed80822e13a8a0cb56ed"
+    },
+    {
+      "path": "public/examples/application/steps/2.html",
+      "tree_sha": "f17399cdf61a3ec5a75d74e0dd26b3b0d7443279"
+    },
+    {
+      "path": "public/examples/application/charts/2.html",
+      "tree_sha": "78c6d0a506339eddf3d8ed7f22c89708563a31ff"
+    },
+    {
+      "path": "public/examples/application/stats/2.html",
+      "tree_sha": "63d4c1d558040525cbbaa5a105de100515476906"
+    },
+    {
+      "path": "public/examples/application/timelines/2.html",
+      "tree_sha": "32f391b1454a3a53d8c1c65673d789c9b01fc338"
+    },
+    {
+      "path": "public/examples/application/empty-states/2.html",
+      "tree_sha": "68653e90926262975da669a536ac73455a09d3a7"
+    },
+    {
+      "path": "public/examples/application/file-uploaders/2.html",
+      "tree_sha": "d2689d767644021d4a64a4758742920204c3de4f"
+    },
+    {
+      "path": "public/examples/application/page-headers/2.html",
+      "tree_sha": "0ad6d5a106c116d3bf95ee7708ce53a584bf2ea1"
+    },
+    {
+      "path": "public/examples/application/details-list/2.html",
+      "tree_sha": "ae77df8a83b4bac1f3e73500fbb64069ba0d4ea6"
+    },
+    {
+      "path": "public/examples/application/vertical-menu/2.html",
+      "tree_sha": "c71756e7792aa0f1c504527e697da4426c6113fe"
+    },
+    {
+      "path": "public/examples/application/modals/2.html",
+      "tree_sha": "6caf2102243577f49b6642ad3b66fa74e49ffc4a"
+    },
+    {
+      "path": "public/examples/application/tabs/2.html",
+      "tree_sha": "7047b312151c466746901157ecfd101e92a45575"
+    },
+    {
+      "path": "public/examples/application/accordions/2.html",
+      "tree_sha": "2372783ca06cbe4d284eebf9b40a71d8ab047f74"
+    },
+    {
+      "path": "public/examples/marketing/newsletter-signup/2.html",
+      "tree_sha": "8ce0a788faf5c8fa7db9b2663eef0893a0485a8d"
+    },
+    {
+      "path": "public/examples/marketing/team-sections/2.html",
+      "tree_sha": "c084078013abdf48ea5bcb1cf332de4db01b2e7d"
+    },
+    {
+      "path": "public/examples/marketing/announcements/2.html",
+      "tree_sha": "48c452adaee66d3ec7dd2b1aa06c64663cf43c26"
+    },
+    {
+      "path": "public/examples/marketing/banners/2.html",
+      "tree_sha": "5577f83c721dd7d90c14d495a6f1cf59a9865f11"
+    },
+    {
+      "path": "public/examples/marketing/sections/3.html",
+      "tree_sha": "69e20d2ff8b56fdcef8e5d8e85642fce6eb77952"
+    },
+    {
+      "path": "public/examples/marketing/ctas/3.html",
+      "tree_sha": "ba7eb65768485ff2ae96edab879a04742a25d11e"
+    },
+    {
+      "path": "public/examples/marketing/feature-grids/3.html",
+      "tree_sha": "7eb5d3772f2f6e47bd75b67e9fb83c22cc460410"
+    },
+    {
+      "path": "public/examples/marketing/product-cards/3.html",
+      "tree_sha": "a2d8f581bece86b63fc3748367bfc003b70a7f57"
+    },
+    {
+      "path": "public/examples/marketing/product-collections/3.html",
+      "tree_sha": "27d927c71537765d912ac8f35c2e685070f57a2d"
+    },
+    {
+      "path": "public/examples/marketing/carts/3.html",
+      "tree_sha": "c893f0d0e5cfe123672db3d9c0ad9562e5f06e37"
+    },
+    {
+      "path": "public/examples/marketing/pricing/3.html",
+      "tree_sha": "5cd189f3626abd60d7540881090ad0ea92f274b7"
+    },
+    {
+      "path": "public/examples/marketing/contact-forms/3.html",
+      "tree_sha": "45706da0dba101a0e40b02c1c4d60c4db7924bd3"
+    },
+    {
+      "path": "public/examples/marketing/headers/3.html",
+      "tree_sha": "4fc215f3685f8fa5b50adaab29a1c160043da174"
+    },
+    {
+      "path": "public/examples/marketing/footers/3.html",
+      "tree_sha": "bc9a9fb22d9dade6ee3de344821bb422d3e1507a"
+    },
+    {
+      "path": "public/examples/marketing/testimonials/3.html",
+      "tree_sha": "ad07dda89cce7bfa6255edc0bc1c1ad89964e7b7"
+    },
+    {
+      "path": "public/examples/marketing/faqs/3.html",
+      "tree_sha": "010e5b9bc428d5042ccdc22a7355d8240d95d8ef"
+    },
+    {
+      "path": "public/examples/marketing/logo-clouds/3.html",
+      "tree_sha": "8994b0099703ea8f3a815fcf5d8bc3982cc548ba"
+    },
+    {
+      "path": "public/examples/marketing/blog-cards/3.html",
+      "tree_sha": "6864ae9562f2bc54e1209a88116a031d81d97373"
+    },
+    {
+      "path": "public/examples/application/app-shells/3.html",
+      "tree_sha": "cb7c0cbc36376aad2ff5e5dc3441fd6d9baae8d9"
+    },
+    {
+      "path": "public/examples/application/form-layouts/3.html",
+      "tree_sha": "a80ceef91e1ba137094914e6e43515eaeb77af52"
+    },
+    {
+      "path": "public/examples/application/tables/3.html",
+      "tree_sha": "efd66e66c27ed816d6b67f69ff0328ac84317e10"
+    },
+    {
+      "path": "public/examples/application/filters/3.html",
+      "tree_sha": "f528085b43f6d78d169925ce1f74eba12c76176e"
+    },
+    {
+      "path": "public/examples/application/steps/3.html",
+      "tree_sha": "d56179186e4c93542da096d69537ac949b8f8fb2"
+    },
+    {
+      "path": "public/examples/application/charts/3.html",
+      "tree_sha": "defad274f029598e6ac149c7c3abee6d92d6959b"
+    },
+    {
+      "path": "public/examples/application/stats/3.html",
+      "tree_sha": "4d6d9e0012c6db776c8f59f0c5dce5b65217aac7"
+    },
+    {
+      "path": "public/examples/application/timelines/3.html",
+      "tree_sha": "1db29bf2727a6b04cd3733c3e2b171aeedba7738"
+    },
+    {
+      "path": "public/examples/application/empty-states/3.html",
+      "tree_sha": "5fdcad733844cd1decd99c7c38a8d73639a2c435"
+    },
+    {
+      "path": "public/examples/application/page-headers/3.html",
+      "tree_sha": "72d4999686ac33ec188fbf800ea57250da11a675"
+    },
+    {
+      "path": "public/examples/application/details-list/3.html",
+      "tree_sha": "ba3362dd976b134c1db4716fb63786b73ce1372d"
+    },
+    {
+      "path": "public/examples/application/vertical-menu/3.html",
+      "tree_sha": "710ff232c3d6724710c0751478a0dc9ca0014643"
+    },
+    {
+      "path": "public/examples/application/modals/3.html",
+      "tree_sha": "749ea9e6817a4c00316da4064b55e745b1dc4bf8"
+    },
+    {
+      "path": "public/examples/application/tabs/3.html",
+      "tree_sha": "f4082de56cf35a3028836d99327935410b275384"
+    },
+    {
+      "path": "public/examples/application/accordions/3.html",
+      "tree_sha": "770717cb9ab6e401366f3bd10b2c6beb4004b0e1"
+    },
+    {
+      "path": "public/examples/marketing/newsletter-signup/3.html",
+      "tree_sha": "72732fc54f469c4e56402faff18fe59f297c7c1a"
+    },
+    {
+      "path": "public/examples/marketing/team-sections/3.html",
+      "tree_sha": "257f085c258a4e54fd2c6bb8aba4d32977b4d02e"
+    },
+    {
+      "path": "public/examples/marketing/announcements/3.html",
+      "tree_sha": "c906552c7276a29cd7f7234da64fbf262e70a4c4"
+    }
+  ],
+  "source_checks": [
+    {
+      "id": "hyperui-marketing-sections-1",
+      "path": "components/hyperui/marketing/sections/1.html",
+      "upstream_blob_sha": "a0094c3829e1f99ee93717bf9c3b8ecd3fae64d0",
+      "fetched_blob_sha": "a0094c3829e1f99ee93717bf9c3b8ecd3fae64d0"
+    },
+    {
+      "id": "hyperui-marketing-ctas-1",
+      "path": "components/hyperui/marketing/ctas/1.html",
+      "upstream_blob_sha": "8b9f48e6a4f9c1e0b870951068cecfbdf5b21627",
+      "fetched_blob_sha": "8b9f48e6a4f9c1e0b870951068cecfbdf5b21627"
+    },
+    {
+      "id": "hyperui-marketing-feature-grids-1",
+      "path": "components/hyperui/marketing/feature-grids/1.html",
+      "upstream_blob_sha": "5399fe318428c3db7e73e360c22dede911b512a6",
+      "fetched_blob_sha": "5399fe318428c3db7e73e360c22dede911b512a6"
+    },
+    {
+      "id": "hyperui-marketing-product-cards-1",
+      "path": "components/hyperui/marketing/product-cards/1.html",
+      "upstream_blob_sha": "4b5afd4a083d448be5b9aa65496aca68347265e2",
+      "fetched_blob_sha": "4b5afd4a083d448be5b9aa65496aca68347265e2"
+    },
+    {
+      "id": "hyperui-marketing-product-collections-1",
+      "path": "components/hyperui/marketing/product-collections/1.html",
+      "upstream_blob_sha": "e998473e74bf6c39ea1dccf79d3af71db193ffac",
+      "fetched_blob_sha": "e998473e74bf6c39ea1dccf79d3af71db193ffac"
+    },
+    {
+      "id": "hyperui-marketing-carts-1",
+      "path": "components/hyperui/marketing/carts/1.html",
+      "upstream_blob_sha": "3597725739fef6eabf957a8ce5b8c5f6d091372a",
+      "fetched_blob_sha": "3597725739fef6eabf957a8ce5b8c5f6d091372a"
+    },
+    {
+      "id": "hyperui-marketing-pricing-1",
+      "path": "components/hyperui/marketing/pricing/1.html",
+      "upstream_blob_sha": "b2894a695c02618ee2637699fbfb32e7a2cf51c2",
+      "fetched_blob_sha": "b2894a695c02618ee2637699fbfb32e7a2cf51c2"
+    },
+    {
+      "id": "hyperui-marketing-contact-forms-1",
+      "path": "components/hyperui/marketing/contact-forms/1.html",
+      "upstream_blob_sha": "c43501321e87f137251a1016acf707827f668778",
+      "fetched_blob_sha": "c43501321e87f137251a1016acf707827f668778"
+    },
+    {
+      "id": "hyperui-marketing-headers-1",
+      "path": "components/hyperui/marketing/headers/1.html",
+      "upstream_blob_sha": "a48792e3844fa6d7c552a9f6617e0bc0926402d4",
+      "fetched_blob_sha": "a48792e3844fa6d7c552a9f6617e0bc0926402d4"
+    },
+    {
+      "id": "hyperui-marketing-footers-1",
+      "path": "components/hyperui/marketing/footers/1.html",
+      "upstream_blob_sha": "fc13c7565dfba37f3c52550f3dbe32485c38e263",
+      "fetched_blob_sha": "fc13c7565dfba37f3c52550f3dbe32485c38e263"
+    }
+  ],
+  "build_tested": false
+}
