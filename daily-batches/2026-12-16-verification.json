@@ -619,6 +619,84 @@
       "path": "components/hyperui/marketing/ctas/2.html",
       "upstream_blob_sha": "7fab4e987796ed24e19c3f27c67119c4cf3e3cb4",
       "fetched_blob_sha": "7fab4e987796ed24e19c3f27c67119c4cf3e3cb4"
+    },
+    {
+      "id": "hyperui-marketing-feature-grids-2",
+      "path": "components/hyperui/marketing/feature-grids/2.html",
+      "upstream_blob_sha": "c1f696e7bcffad96f59018b5e47bbc762bb8763b",
+      "fetched_blob_sha": "c1f696e7bcffad96f59018b5e47bbc762bb8763b"
+    },
+    {
+      "id": "hyperui-marketing-product-cards-2",
+      "path": "components/hyperui/marketing/product-cards/2.html",
+      "upstream_blob_sha": "6b5628a9568043cb123c84dca6fe7bc5c9e36607",
+      "fetched_blob_sha": "6b5628a9568043cb123c84dca6fe7bc5c9e36607"
+    },
+    {
+      "id": "hyperui-marketing-product-collections-2",
+      "path": "components/hyperui/marketing/product-collections/2.html",
+      "upstream_blob_sha": "92de342248512f96a1b1b7fdab35be48bd0795fa",
+      "fetched_blob_sha": "92de342248512f96a1b1b7fdab35be48bd0795fa"
+    },
+    {
+      "id": "hyperui-marketing-carts-2",
+      "path": "components/hyperui/marketing/carts/2.html",
+      "upstream_blob_sha": "1dcf03177106722676dd4588438069783ab56124",
+      "fetched_blob_sha": "1dcf03177106722676dd4588438069783ab56124"
+    },
+    {
+      "id": "hyperui-marketing-pricing-2",
+      "path": "components/hyperui/marketing/pricing/2.html",
+      "upstream_blob_sha": "ccc950e59b4eedb6e1b5c32c19d03c24160b957b",
+      "fetched_blob_sha": "ccc950e59b4eedb6e1b5c32c19d03c24160b957b"
+    },
+    {
+      "id": "hyperui-marketing-contact-forms-2",
+      "path": "components/hyperui/marketing/contact-forms/2.html",
+      "upstream_blob_sha": "1709357ce073ede9c6c5b69d73b6644a345abb05",
+      "fetched_blob_sha": "1709357ce073ede9c6c5b69d73b6644a345abb05"
+    },
+    {
+      "id": "hyperui-marketing-headers-2",
+      "path": "components/hyperui/marketing/headers/2.html",
+      "upstream_blob_sha": "2e3bf1d589bbc4ea6ad256ee0c0cb4a036239c32",
+      "fetched_blob_sha": "2e3bf1d589bbc4ea6ad256ee0c0cb4a036239c32"
+    },
+    {
+      "id": "hyperui-marketing-footers-2",
+      "path": "components/hyperui/marketing/footers/2.html",
+      "upstream_blob_sha": "d295eccd0c75c5e679553d83b3ecffe21d6185b3",
+      "fetched_blob_sha": "d295eccd0c75c5e679553d83b3ecffe21d6185b3"
+    },
+    {
+      "id": "hyperui-marketing-testimonials-2",
+      "path": "components/hyperui/marketing/testimonials/2.html",
+      "upstream_blob_sha": "3559808834b2f1f0fa4065c1ada694daabdce524",
+      "fetched_blob_sha": "3559808834b2f1f0fa4065c1ada694daabdce524"
+    },
+    {
+      "id": "hyperui-marketing-faqs-2",
+      "path": "components/hyperui/marketing/faqs/2.html",
+      "upstream_blob_sha": "49ba1f1c74eb655a37eb39e35cbc5c7444ad5a9c",
+      "fetched_blob_sha": "49ba1f1c74eb655a37eb39e35cbc5c7444ad5a9c"
+    },
+    {
+      "id": "hyperui-marketing-logo-clouds-2",
+      "path": "components/hyperui/marketing/logo-clouds/2.html",
+      "upstream_blob_sha": "ba8330151a4d1bf639d2af123742ae59e2cc89ea",
+      "fetched_blob_sha": "ba8330151a4d1bf639d2af123742ae59e2cc89ea"
+    },
+    {
+      "id": "hyperui-marketing-blog-cards-2",
+      "path": "components/hyperui/marketing/blog-cards/2.html",
+      "upstream_blob_sha": "7bb4a36b194c8740d96c348e0697f833920f3339",
+      "fetched_blob_sha": "7bb4a36b194c8740d96c348e0697f833920f3339"
+    },
+    {
+      "id": "hyperui-application-app-shells-2",
+      "path": "components/hyperui/application/app-shells/2.html",
+      "upstream_blob_sha": "6616e413023f4c062a19181e9e65e1fa1bb71535",
+      "fetched_blob_sha": "6616e413023f4c062a19181e9e65e1fa1bb71535"
     }
   ],
   "build_tested": false
