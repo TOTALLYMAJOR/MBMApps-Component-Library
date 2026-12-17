@@ -58,5 +58,10 @@
     "name": "HyperUI",
     "url": "https://github.com/markmead/hyperui",
     "policy": "MIT LICENSE verified at 01d8d6d95a86c2a854d1cec2818bdfd5890b2380; exact HTML source, replace external demo assets and remove preview helper; test separately."
+  },
+  {
+    "name": "Meraki UI",
+    "url": "https://github.com/merakiuilabs/merakiui",
+    "policy": "MIT root LICENSE retained at fe0472efe93f6cd275424ecbdfa7f6cb8da6f908; exact HTML source only; replace demo assets and assess third-party icon notices; verify Alpine/Tailwind compatibility before reuse."
   }
 ]
