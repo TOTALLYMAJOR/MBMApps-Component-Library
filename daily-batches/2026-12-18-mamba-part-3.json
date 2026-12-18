@@ -1,0 +1,152 @@
+[
+  {
+    "path": "src/app/components/header/header2/header2.component.html",
+    "local": "components/mambaui/header/header2.component.html",
+    "sha": "60a15f7ca321c11bf91da490fc5400358ccfc147",
+    "cat": "header",
+    "name": "header2",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/header/header3/header3.component.html",
+    "local": "components/mambaui/header/header3.component.html",
+    "sha": "06596e51218b946aacb44e6d79136c5a653fc20a",
+    "cat": "header",
+    "name": "header3",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/header/header4/header4.component.html",
+    "local": "components/mambaui/header/header4.component.html",
+    "sha": "621e6fb30e9e44ed4d3cdc838643c7474ed2afbc",
+    "cat": "header",
+    "name": "header4",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/header/header5/header5.component.html",
+    "local": "components/mambaui/header/header5.component.html",
+    "sha": "de6442a337c9dece8ff9bd5c813a6f7f4ed30cd7",
+    "cat": "header",
+    "name": "header5",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/sidebar/sidebar1/sidebar1.component.html",
+    "local": "components/mambaui/sidebar/sidebar1.component.html",
+    "sha": "31be34a1018bc143d514374d53eafe743cbf758b",
+    "cat": "sidebar",
+    "name": "sidebar1",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/sidebar/sidebar2/sidebar2.component.html",
+    "local": "components/mambaui/sidebar/sidebar2.component.html",
+    "sha": "1ddfafaca7fa3c73d5a5f898efb08f33bf2ae85c",
+    "cat": "sidebar",
+    "name": "sidebar2",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/sidebar/sidebar3/sidebar3.component.html",
+    "local": "components/mambaui/sidebar/sidebar3.component.html",
+    "sha": "93a8f4a3a30497334f98c39d5169e1eea59021bc",
+    "cat": "sidebar",
+    "name": "sidebar3",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/table/table1/table1.component.html",
+    "local": "components/mambaui/table/table1.component.html",
+    "sha": "6a7afead376694c14bd9487fca406d4d622077d0",
+    "cat": "table",
+    "name": "table1",
+    "angular": true,
+    "external": false,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/table/table2/table2.component.html",
+    "local": "components/mambaui/table/table2.component.html",
+    "sha": "5fb6a9f69486b1c77df36b30d19058a068ae2473",
+    "cat": "table",
+    "name": "table2",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/table/table3/table3.component.html",
+    "local": "components/mambaui/table/table3.component.html",
+    "sha": "8d70b3f1ba63befab8a9abc0506e61dc8b4eb7c9",
+    "cat": "table",
+    "name": "table3",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/table/table4/table4.component.html",
+    "local": "components/mambaui/table/table4.component.html",
+    "sha": "0bd4252c5ee194f7701cec8801645ce586ad4b51",
+    "cat": "table",
+    "name": "table4",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/stats/stats1/stats1.component.html",
+    "local": "components/mambaui/stats/stats1.component.html",
+    "sha": "46f75b5b074b31b72e533807e2aa78ae6043ce7d",
+    "cat": "stats",
+    "name": "stats1",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/stats/stats2/stats2.component.html",
+    "local": "components/mambaui/stats/stats2.component.html",
+    "sha": "b9e2724a2afc2805130a30304f8550a7b20f2d75",
+    "cat": "stats",
+    "name": "stats2",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/stats/stats3/stats3.component.html",
+    "local": "components/mambaui/stats/stats3.component.html",
+    "sha": "bb55c711e1f3fe0af77f5cceeb85efe0434e781c",
+    "cat": "stats",
+    "name": "stats3",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/stats/stats4/stats4.component.html",
+    "local": "components/mambaui/stats/stats4.component.html",
+    "sha": "3aa609295b3358c01cbf72b1338aff6d2e44a3b0",
+    "cat": "stats",
+    "name": "stats4",
+    "angular": true,
+    "external": false,
+    "svg": false
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "path": "src/app/components/testimonial/testimonial4/testimonial4.component.html",
+    "local": "components/mambaui/testimonial/testimonial4.component.html",
+    "sha": "30058d8c9f8a754671ae7f3c7542cce2409e9e16",
+    "cat": "testimonial",
+    "name": "testimonial4",
+    "angular": true,
+    "external": true,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/testimonial/testimonial5/testimonial5.component.html",
+    "local": "components/mambaui/testimonial/testimonial5.component.html",
+    "sha": "9be3a45849a07b8b6b5777bff1bb64fd3bf8c063",
+    "cat": "testimonial",
+    "name": "testimonial5",
+    "angular": true,
+    "external": true,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/contact/contact1/contact1.component.html",
+    "local": "components/mambaui/contact/contact1.component.html",
+    "sha": "ed21668d1bcd9997dfc3615e2f278770d52d32a2",
+    "cat": "contact",
+    "name": "contact1",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/contact/contact2/contact2.component.html",
+    "local": "components/mambaui/contact/contact2.component.html",
+    "sha": "c09b7f7aabf47ec8938624a476efc00d7a290e9a",
+    "cat": "contact",
+    "name": "contact2",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/contact/contact3/contact3.component.html",
+    "local": "components/mambaui/contact/contact3.component.html",
+    "sha": "8fcbe7e8469c8d187a3961a8a675ff9377f19982",
+    "cat": "contact",
+    "name": "contact3",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/footer/footer1/footer1.component.html",
+    "local": "components/mambaui/footer/footer1.component.html",
+    "sha": "cdb8d4458eed402df8d82762b88cdd3c8e45dd71",
+    "cat": "footer",
+    "name": "footer1",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/footer/footer2/footer2.component.html",
+    "local": "components/mambaui/footer/footer2.component.html",
+    "sha": "6f897751c8f35713a01411f7e1a8bb690b1b66f7",
+    "cat": "footer",
+    "name": "footer2",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/footer/footer3/footer3.component.html",
+    "local": "components/mambaui/footer/footer3.component.html",
+    "sha": "ca8c24231ddd46b2cd42da13d74b79600b8e33fa",
+    "cat": "footer",
+    "name": "footer3",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/footer/footer4/footer4.component.html",
+    "local": "components/mambaui/footer/footer4.component.html",
+    "sha": "ac529b63ac7d2310d4e7e35667a2db18f9b1a218",
+    "cat": "footer",
+    "name": "footer4",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/footer/footer5/footer5.component.html",
+    "local": "components/mambaui/footer/footer5.component.html",
+    "sha": "8ac25ae5c91cb1bff9cc77fef4e7b09d51450e3a",
+    "cat": "footer",
+    "name": "footer5",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/pagination/pagination1/pagination1.component.html",
+    "local": "components/mambaui/pagination/pagination1.component.html",
+    "sha": "bb8d28c220c8695628575cc30f8b1fe89eb10e59",
+    "cat": "pagination",
+    "name": "pagination1",
+    "angular": true,
+    "external": false,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/pagination/pagination2/pagination2.component.html",
+    "local": "components/mambaui/pagination/pagination2.component.html",
+    "sha": "9a0bca96e46ba17a1c6357c45858ae2ad015783a",
+    "cat": "pagination",
+    "name": "pagination2",
+    "angular": false,
+    "external": false,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/pagination/pagination3/pagination3.component.html",
+    "local": "components/mambaui/pagination/pagination3.component.html",
+    "sha": "8b8084b42bc7f8ff03223171d84c01b38e592802",
+    "cat": "pagination",
+    "name": "pagination3",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/loading/loading1/loading1.component.html",
+    "local": "components/mambaui/loading/loading1.component.html",
+    "sha": "9ab2a84caa593b766ca33b7a4489b9eae124650c",
+    "cat": "loading",
+    "name": "loading1",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/loading/loading2/loading2.component.html",
+    "local": "components/mambaui/loading/loading2.component.html",
+    "sha": "d60155b8a358f19b912d32fe49a10e78ddf1244c",
+    "cat": "loading",
+    "name": "loading2",
+    "angular": true,
+    "external": false,
+    "svg": false
+  }
+]

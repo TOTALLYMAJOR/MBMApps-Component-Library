@@ -1,0 +1,152 @@
+[
+  {
+    "path": "src/app/components/stats/stats5/stats5.component.html",
+    "local": "components/mambaui/stats/stats5.component.html",
+    "sha": "91b935fbab80fd4c5136ad3c671552cb8c176086",
+    "cat": "stats",
+    "name": "stats5",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/steps/steps1/steps1.component.html",
+    "local": "components/mambaui/steps/steps1.component.html",
+    "sha": "4692ac1bcd68df7982a504cd1ce1f13b7155fd46",
+    "cat": "steps",
+    "name": "steps1",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/steps/steps2/steps2.component.html",
+    "local": "components/mambaui/steps/steps2.component.html",
+    "sha": "5585ce71d774df431702c40298f4d32f5a628203",
+    "cat": "steps",
+    "name": "steps2",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/steps/steps3/steps3.component.html",
+    "local": "components/mambaui/steps/steps3.component.html",
+    "sha": "759767fcbcdbec6457350c3c2046b28f3011bcfa",
+    "cat": "steps",
+    "name": "steps3",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/steps/steps4/steps4.component.html",
+    "local": "components/mambaui/steps/steps4.component.html",
+    "sha": "84b41dc60272173770d13daed5c6077f46cec953",
+    "cat": "steps",
+    "name": "steps4",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/timeline/timeline1/timeline1.component.html",
+    "local": "components/mambaui/timeline/timeline1.component.html",
+    "sha": "05bccd45786cec50fdc95dc261b60d132a6b03a6",
+    "cat": "timeline",
+    "name": "timeline1",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/timeline/timeline2/timeline2.component.html",
+    "local": "components/mambaui/timeline/timeline2.component.html",
+    "sha": "92d758eb9c0bcd8062a6fd0909bc03e4a0f788fd",
+    "cat": "timeline",
+    "name": "timeline2",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/timeline/timeline3/timeline3.component.html",
+    "local": "components/mambaui/timeline/timeline3.component.html",
+    "sha": "ffde3cd1f0ef28914d8d5e7336eb02550bfc79f9",
+    "cat": "timeline",
+    "name": "timeline3",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/timeline/timeline4/timeline4.component.html",
+    "local": "components/mambaui/timeline/timeline4.component.html",
+    "sha": "d713da60b089de2f48869fa1b279538a0ed80048",
+    "cat": "timeline",
+    "name": "timeline4",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/timeline/timeline5/timeline5.component.html",
+    "local": "components/mambaui/timeline/timeline5.component.html",
+    "sha": "51279a78b87d4e846b8aadb7649a4cab5c26c464",
+    "cat": "timeline",
+    "name": "timeline5",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/login/login1/login1.component.html",
+    "local": "components/mambaui/login/login1.component.html",
+    "sha": "1d88bdd956095c57a8f5dd4bd06d1cb5fbca6fce",
+    "cat": "login",
+    "name": "login1",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/login/login2/login2.component.html",
+    "local": "components/mambaui/login/login2.component.html",
+    "sha": "f4552a90984478e06f7cf07635fd26de8f584509",
+    "cat": "login",
+    "name": "login2",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/login/login3/login3.component.html",
+    "local": "components/mambaui/login/login3.component.html",
+    "sha": "03123d97b78f9a74311464b99df8f7036de1f550",
+    "cat": "login",
+    "name": "login3",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/login/login4/login4.component.html",
+    "local": "components/mambaui/login/login4.component.html",
+    "sha": "8f51463420d2b462fcd7e30ae573eb480ea2e7cf",
+    "cat": "login",
+    "name": "login4",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/login/login5/login5.component.html",
+    "local": "components/mambaui/login/login5.component.html",
+    "sha": "b802f462cd79e46b344e1aeb3bcecf77052cd4c2",
+    "cat": "login",
+    "name": "login5",
+    "angular": true,
+    "external": true,
+    "svg": true
+  }
+]

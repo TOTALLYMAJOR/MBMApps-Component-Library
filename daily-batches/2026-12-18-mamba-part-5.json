@@ -1,0 +1,152 @@
+[
+  {
+    "path": "src/app/components/form/form1/form1.component.html",
+    "local": "components/mambaui/form/form1.component.html",
+    "sha": "d9deb34366f7ee04d555249657382e392c3c2897",
+    "cat": "form",
+    "name": "form1",
+    "angular": true,
+    "external": true,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/input/input1/input1.component.html",
+    "local": "components/mambaui/input/input1.component.html",
+    "sha": "dceebb9c95ea82a406821a9d9d6c3b6e2a9beeb3",
+    "cat": "input",
+    "name": "input1",
+    "angular": true,
+    "external": true,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/input/input2/input2.component.html",
+    "local": "components/mambaui/input/input2.component.html",
+    "sha": "6df45045b36b0f44480049406fe7f7446155f5a7",
+    "cat": "input",
+    "name": "input2",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/input/input3/input3.component.html",
+    "local": "components/mambaui/input/input3.component.html",
+    "sha": "c8fb090c48709cf4e051fe19e1ada029ea72e186",
+    "cat": "input",
+    "name": "input3",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/input/input4/input4.component.html",
+    "local": "components/mambaui/input/input4.component.html",
+    "sha": "c2b92f87a810259ef734993ca218991761b9770d",
+    "cat": "input",
+    "name": "input4",
+    "angular": true,
+    "external": false,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/modal/modal1/modal1.component.html",
+    "local": "components/mambaui/modal/modal1.component.html",
+    "sha": "975b7cf5f70e6b95e7869c190e1b94c423ec5201",
+    "cat": "modal",
+    "name": "modal1",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/modal/modal2/modal2.component.html",
+    "local": "components/mambaui/modal/modal2.component.html",
+    "sha": "07f463f693b56a1a0f88c3bfb0e8919836841cb5",
+    "cat": "modal",
+    "name": "modal2",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/modal/modal3/modal3.component.html",
+    "local": "components/mambaui/modal/modal3.component.html",
+    "sha": "409a54b5c3954b6dac7762c3cae89d3c4eab5826",
+    "cat": "modal",
+    "name": "modal3",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/modal/modal4/modal4.component.html",
+    "local": "components/mambaui/modal/modal4.component.html",
+    "sha": "f6be43e7c981259ef326dd1570b96443b765a50f",
+    "cat": "modal",
+    "name": "modal4",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/tabs/tabs1/tabs1.component.html",
+    "local": "components/mambaui/tabs/tabs1.component.html",
+    "sha": "bb74fe5aa30881a21696f4a90fc1c1441f1ab045",
+    "cat": "tabs",
+    "name": "tabs1",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/tabs/tabs2/tabs2.component.html",
+    "local": "components/mambaui/tabs/tabs2.component.html",
+    "sha": "b825d7e4a4585819df3800e8ea2f9cddd8c7069e",
+    "cat": "tabs",
+    "name": "tabs2",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/tabs/tabs3/tabs3.component.html",
+    "local": "components/mambaui/tabs/tabs3.component.html",
+    "sha": "f4dd59f17037d257dc4022aeb81911b8ed93115c",
+    "cat": "tabs",
+    "name": "tabs3",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/shopping-cart/cart1/cart1.component.html",
+    "local": "components/mambaui/shopping-cart/cart1.component.html",
+    "sha": "0a2454a6eaf3da7839d14cfbb1ee0f286540baf8",
+    "cat": "shopping-cart",
+    "name": "cart1",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/shopping-cart/cart2/cart2.component.html",
+    "local": "components/mambaui/shopping-cart/cart2.component.html",
+    "sha": "b5f5729fb7b8740d74c1e4a7142f365702645a64",
+    "cat": "shopping-cart",
+    "name": "cart2",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/gallery/gallery1/gallery1.component.html",
+    "local": "components/mambaui/gallery/gallery1.component.html",
+    "sha": "9f01e9faef8a19410f34e9e9710464a9e59a32d6",
+    "cat": "gallery",
+    "name": "gallery1",
+    "angular": true,
+    "external": true,
+    "svg": false
+  }
+]

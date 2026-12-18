@@ -1,0 +1,152 @@
+[
+  {
+    "path": "src/app/components/gallery/gallery2/gallery2.component.html",
+    "local": "components/mambaui/gallery/gallery2.component.html",
+    "sha": "a9a9daef39dd89fe928eba6e27d511426a12606a",
+    "cat": "gallery",
+    "name": "gallery2",
+    "angular": true,
+    "external": true,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/card/card1/card1.component.html",
+    "local": "components/mambaui/card/card1.component.html",
+    "sha": "d60b641862582d98d9272a9c041960dc8de73ed2",
+    "cat": "card",
+    "name": "card1",
+    "angular": true,
+    "external": true,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/card/card2/card2.component.html",
+    "local": "components/mambaui/card/card2.component.html",
+    "sha": "2382adf391b3e2b0f8f6ea037e77496a4b647b43",
+    "cat": "card",
+    "name": "card2",
+    "angular": true,
+    "external": true,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/card/card3/card3.component.html",
+    "local": "components/mambaui/card/card3.component.html",
+    "sha": "583ae0864ebda537999414961cc64ee750e46a49",
+    "cat": "card",
+    "name": "card3",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/card/card4/card4.component.html",
+    "local": "components/mambaui/card/card4.component.html",
+    "sha": "9219ad1f6fb5d1e724b735e293c5b5418e09373e",
+    "cat": "card",
+    "name": "card4",
+    "angular": true,
+    "external": true,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/card/card5/card5.component.html",
+    "local": "components/mambaui/card/card5.component.html",
+    "sha": "17983860344bddaafd54384b4f50562cc9c4ffdd",
+    "cat": "card",
+    "name": "card5",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/faq/faq1/faq1.component.html",
+    "local": "components/mambaui/faq/faq1.component.html",
+    "sha": "3af02f4e6b6da3129b817d713f05d2691521febe",
+    "cat": "faq",
+    "name": "faq1",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/faq/faq2/faq2.component.html",
+    "local": "components/mambaui/faq/faq2.component.html",
+    "sha": "afa1d7b4c07e4fac919ba523e53a58b4c178a3c7",
+    "cat": "faq",
+    "name": "faq2",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/faq/faq3/faq3.component.html",
+    "local": "components/mambaui/faq/faq3.component.html",
+    "sha": "737e6a3d33109e9da95c58dc5bd9e680155450ff",
+    "cat": "faq",
+    "name": "faq3",
+    "angular": true,
+    "external": false,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/faq/faq4/faq4.component.html",
+    "local": "components/mambaui/faq/faq4.component.html",
+    "sha": "ce417849cca685d11cd21a133f773e3c99170bfe",
+    "cat": "faq",
+    "name": "faq4",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/faq/faq5/faq5.component.html",
+    "local": "components/mambaui/faq/faq5.component.html",
+    "sha": "70942be345886b7cd196d99fbd4f8df415560792",
+    "cat": "faq",
+    "name": "faq5",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/faq/faq6/faq6.component.html",
+    "local": "components/mambaui/faq/faq6.component.html",
+    "sha": "cfbc85828cf1b4579ed6ea88e8059d1d5d32409e",
+    "cat": "faq",
+    "name": "faq6",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/testimonial/testimonial1/testimonial1.component.html",
+    "local": "components/mambaui/testimonial/testimonial1.component.html",
+    "sha": "e1b51175ddcc468acb74331aedd2432d9cdb0260",
+    "cat": "testimonial",
+    "name": "testimonial1",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/testimonial/testimonial2/testimonial2.component.html",
+    "local": "components/mambaui/testimonial/testimonial2.component.html",
+    "sha": "6249c3bf78ee0567c86801296061bb0fb7950968",
+    "cat": "testimonial",
+    "name": "testimonial2",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/testimonial/testimonial3/testimonial3.component.html",
+    "local": "components/mambaui/testimonial/testimonial3.component.html",
+    "sha": "c48fc951f312a63bc88859e6686fde5896b594ab",
+    "cat": "testimonial",
+    "name": "testimonial3",
+    "angular": true,
+    "external": true,
+    "svg": true
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "path": "src/app/components/hero/hero1/hero1.component.html",
+    "local": "components/mambaui/hero/hero1.component.html",
+    "sha": "81313038014e3589e02e10a250310e4e59910701",
+    "cat": "hero",
+    "name": "hero1",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/hero/hero2/hero2.component.html",
+    "local": "components/mambaui/hero/hero2.component.html",
+    "sha": "af168e0a919037aa8231a5940e4c97b573a21149",
+    "cat": "hero",
+    "name": "hero2",
+    "angular": true,
+    "external": true,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/hero/hero3/hero3.component.html",
+    "local": "components/mambaui/hero/hero3.component.html",
+    "sha": "f049e4865a7c88b9cb1e534412444d4dd0102137",
+    "cat": "hero",
+    "name": "hero3",
+    "angular": true,
+    "external": true,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/hero/hero4/hero4.component.html",
+    "local": "components/mambaui/hero/hero4.component.html",
+    "sha": "f888d34c0395f77a3d1e9aacda4997a548799f2f",
+    "cat": "hero",
+    "name": "hero4",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/hero/hero5/hero5.component.html",
+    "local": "components/mambaui/hero/hero5.component.html",
+    "sha": "2b47e2c47f610abc7d0e045617ccfdb8046a515b",
+    "cat": "hero",
+    "name": "hero5",
+    "angular": true,
+    "external": false,
+    "svg": false
+  },
+  {
+    "path": "src/app/components/feature/feature1/feature1.component.html",
+    "local": "components/mambaui/feature/feature1.component.html",
+    "sha": "f57458827939ef801ac7e35acb41cd7a653e7d2d",
+    "cat": "feature",
+    "name": "feature1",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/feature/feature2/feature2.component.html",
+    "local": "components/mambaui/feature/feature2.component.html",
+    "sha": "57b7b34eb12e9ce632b9221e5a2a8497e7bf5dab",
+    "cat": "feature",
+    "name": "feature2",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/feature/feature3/feature3.component.html",
+    "local": "components/mambaui/feature/feature3.component.html",
+    "sha": "4fb6071f9a42d96a4a03eb94d992cd2da8e01465",
+    "cat": "feature",
+    "name": "feature3",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/feature/feature4/feature4.component.html",
+    "local": "components/mambaui/feature/feature4.component.html",
+    "sha": "9f36858e7528dc38b4dceef68f489e1afed88d16",
+    "cat": "feature",
+    "name": "feature4",
+    "angular": true,
+    "external": true,
+    "svg": true
+  },
+  {
+    "path": "src/app/components/feature/feature5/feature5.component.html",
+    "local": "components/mambaui/feature/feature5.component.html",
+    "sha": "50fa7f39bf1a0293b25271514fc0be80c3fe5c32",
+    "cat": "feature",
+    "name": "feature5",
+    "angular": true,
+    "external": true,
+    "svg": true
+  }
+]

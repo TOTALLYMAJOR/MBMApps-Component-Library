@@ -63,5 +63,10 @@
     "name": "Meraki UI",
     "url": "https://github.com/merakiuilabs/merakiui",
     "policy": "MIT root LICENSE retained at fe0472efe93f6cd275424ecbdfa7f6cb8da6f908; exact HTML source only; replace demo assets and assess third-party icon notices; verify Alpine/Tailwind compatibility before reuse."
+  },
+  {
+    "name": "Mamba UI",
+    "url": "https://github.com/Microwawe/mamba-ui",
+    "policy": "MIT root license retained at de03932581585acb38adb6039ce2cae7e57cd619; original Angular HTML templates only, not standalone components; retain upstream credits and review inline SVG/external asset rights. Convert bindings/theme to host stack and test before reuse."
   }
 ]
