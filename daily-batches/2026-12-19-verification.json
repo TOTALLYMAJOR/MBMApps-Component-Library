@@ -1,0 +1,839 @@
+{
+  "date": "2026-12-19",
+  "upstream": "yurigok/tuffui",
+  "revision": "d1d54471ba509cc3b7a0de4d977f184f5ec17fd3",
+  "base": "1fb0343740c9525a6e3629b14c622995a1bc593b",
+  "verified_candidate_tree": "fab888e24c64fe7bf42a3dfce96d305cacc6bb19",
+  "records": [
+    {
+      "id": "tuffui-surface",
+      "upstream_path": "registry/surface/surface.tsx",
+      "library_path": "components/tuffui/registry/surface/surface.tsx",
+      "upstream_blob_sha": "319bfa2b042af193144a2b5afaf146e14c3517eb",
+      "library_blob_sha": "319bfa2b042af193144a2b5afaf146e14c3517eb",
+      "match": true
+    },
+    {
+      "id": "tuffui-action-button",
+      "upstream_path": "registry/action-button/action-button.tsx",
+      "library_path": "components/tuffui/registry/action-button/action-button.tsx",
+      "upstream_blob_sha": "ade5d35fbfd3a873b86257081dea450338390386",
+      "library_blob_sha": "ade5d35fbfd3a873b86257081dea450338390386",
+      "match": true
+    },
+    {
+      "id": "tuffui-choice-controls",
+      "upstream_path": "registry/choice-controls/choice-controls.tsx",
+      "library_path": "components/tuffui/registry/choice-controls/choice-controls.tsx",
+      "upstream_blob_sha": "34c17d8a94adf02131742d6ed3239f711fe79a41",
+      "library_blob_sha": "34c17d8a94adf02131742d6ed3239f711fe79a41",
+      "match": true
+    },
+    {
+      "id": "tuffui-status-pill",
+      "upstream_path": "registry/status-pill/status-pill.tsx",
+      "library_path": "components/tuffui/registry/status-pill/status-pill.tsx",
+      "upstream_blob_sha": "bc4688ec96ffb9113798ab110a1e7cdf084fab15",
+      "library_blob_sha": "bc4688ec96ffb9113798ab110a1e7cdf084fab15",
+      "match": true
+    },
+    {
+      "id": "tuffui-segmented-control",
+      "upstream_path": "registry/segmented-control/segmented-control.tsx",
+      "library_path": "components/tuffui/registry/segmented-control/segmented-control.tsx",
+      "upstream_blob_sha": "dacbdef14a4fc062aa0c50fad652244fa06d2c8b",
+      "library_blob_sha": "dacbdef14a4fc062aa0c50fad652244fa06d2c8b",
+      "match": true
+    },
+    {
+      "id": "tuffui-progress-bar",
+      "upstream_path": "registry/progress-bar/progress-bar.tsx",
+      "library_path": "components/tuffui/registry/progress-bar/progress-bar.tsx",
+      "upstream_blob_sha": "c3d7352c9ced7b4a73347092fbecf6c68014a968",
+      "library_blob_sha": "c3d7352c9ced7b4a73347092fbecf6c68014a968",
+      "match": true
+    },
+    {
+      "id": "tuffui-rolling-number",
+      "upstream_path": "registry/rolling-number/rolling-number.tsx",
+      "library_path": "components/tuffui/registry/rolling-number/rolling-number.tsx",
+      "upstream_blob_sha": "9150436b25cb3fa47ebd82b7ae8db30ba1bc67ea",
+      "library_blob_sha": "9150436b25cb3fa47ebd82b7ae8db30ba1bc67ea",
+      "match": true
+    },
+    {
+      "id": "tuffui-text-field",
+      "upstream_path": "registry/text-field/text-field.tsx",
+      "library_path": "components/tuffui/registry/text-field/text-field.tsx",
+      "upstream_blob_sha": "0ccdf57efca97bada374bf89c4193ee0046d9ac6",
+      "library_blob_sha": "0ccdf57efca97bada374bf89c4193ee0046d9ac6",
+      "match": true
+    },
+    {
+      "id": "tuffui-tooltip-hint",
+      "upstream_path": "registry/tooltip-hint/tooltip-hint.tsx",
+      "library_path": "components/tuffui/registry/tooltip-hint/tooltip-hint.tsx",
+      "upstream_blob_sha": "f6275405d1ab0c2f1928f1520c18f136c2d69c87",
+      "library_blob_sha": "f6275405d1ab0c2f1928f1520c18f136c2d69c87",
+      "match": true
+    },
+    {
+      "id": "tuffui-action-menu",
+      "upstream_path": "registry/action-menu/action-menu.tsx",
+      "library_path": "components/tuffui/registry/action-menu/action-menu.tsx",
+      "upstream_blob_sha": "c9649d332e255aea44b7f00b861781e9bed8a818",
+      "library_blob_sha": "c9649d332e255aea44b7f00b861781e9bed8a818",
+      "match": true
+    },
+    {
+      "id": "tuffui-popover-panel",
+      "upstream_path": "registry/popover-panel/popover-panel.tsx",
+      "library_path": "components/tuffui/registry/popover-panel/popover-panel.tsx",
+      "upstream_blob_sha": "1260c01dee338a125f912b9a04cf6ba247bf76a9",
+      "library_blob_sha": "1260c01dee338a125f912b9a04cf6ba247bf76a9",
+      "match": true
+    },
+    {
+      "id": "tuffui-modal-sheet",
+      "upstream_path": "registry/modal-sheet/modal-sheet.tsx",
+      "library_path": "components/tuffui/registry/modal-sheet/modal-sheet.tsx",
+      "upstream_blob_sha": "21cd46f494402c8f6155c55091206318c7fa10dc",
+      "library_blob_sha": "21cd46f494402c8f6155c55091206318c7fa10dc",
+      "match": true
+    },
+    {
+      "id": "tuffui-toast-stack",
+      "upstream_path": "registry/toast-stack/toast-stack.tsx",
+      "library_path": "components/tuffui/registry/toast-stack/toast-stack.tsx",
+      "upstream_blob_sha": "3406841e2431900973d6f748f9881a0416ed5ab6",
+      "library_blob_sha": "3406841e2431900973d6f748f9881a0416ed5ab6",
+      "match": true
+    },
+    {
+      "id": "tuffui-select-field",
+      "upstream_path": "registry/select-field/select-field.tsx",
+      "library_path": "components/tuffui/registry/select-field/select-field.tsx",
+      "upstream_blob_sha": "b4f58222ced4a302fa4c22f2b91419d8e6d15c14",
+      "library_blob_sha": "b4f58222ced4a302fa4c22f2b91419d8e6d15c14",
+      "match": true
+    },
+    {
+      "id": "tuffui-tab-panels",
+      "upstream_path": "registry/tab-panels/tab-panels.tsx",
+      "library_path": "components/tuffui/registry/tab-panels/tab-panels.tsx",
+      "upstream_blob_sha": "1b2c968fcf2a2d89ef49c108587be0f9a5b2c5a4",
+      "library_blob_sha": "1b2c968fcf2a2d89ef49c108587be0f9a5b2c5a4",
+      "match": true
+    },
+    {
+      "id": "tuffui-disclosure",
+      "upstream_path": "registry/disclosure/disclosure.tsx",
+      "library_path": "components/tuffui/registry/disclosure/disclosure.tsx",
+      "upstream_blob_sha": "fe0858fed50bbedb149e0483fc75af71f8038b22",
+      "library_blob_sha": "fe0858fed50bbedb149e0483fc75af71f8038b22",
+      "match": true
+    },
+    {
+      "id": "tuffui-agent-avatar",
+      "upstream_path": "registry/agent-avatar/agent-avatar.tsx",
+      "library_path": "components/tuffui/registry/agent-avatar/agent-avatar.tsx",
+      "upstream_blob_sha": "ec56b29f2e8f63fcf6640d6d864a4ea3892f5f59",
+      "library_blob_sha": "ec56b29f2e8f63fcf6640d6d864a4ea3892f5f59",
+      "match": true
+    },
+    {
+      "id": "tuffui-loading-skeleton",
+      "upstream_path": "registry/loading-skeleton/loading-skeleton.tsx",
+      "library_path": "components/tuffui/registry/loading-skeleton/loading-skeleton.tsx",
+      "upstream_blob_sha": "12d6b6ac3f1ca64e5c5532a578490b8cf9e46aec",
+      "library_blob_sha": "12d6b6ac3f1ca64e5c5532a578490b8cf9e46aec",
+      "match": true
+    },
+    {
+      "id": "tuffui-range-slider",
+      "upstream_path": "registry/range-slider/range-slider.tsx",
+      "library_path": "components/tuffui/registry/range-slider/range-slider.tsx",
+      "upstream_blob_sha": "c89be4131a33a09b2cd6a7cf312a7623d340a6c8",
+      "library_blob_sha": "c89be4131a33a09b2cd6a7cf312a7623d340a6c8",
+      "match": true
+    },
+    {
+      "id": "tuffui-key-hint",
+      "upstream_path": "registry/key-hint/key-hint.tsx",
+      "library_path": "components/tuffui/registry/key-hint/key-hint.tsx",
+      "upstream_blob_sha": "70a2f67307b77291e18dd30f6696e6913a76cb2a",
+      "library_blob_sha": "70a2f67307b77291e18dd30f6696e6913a76cb2a",
+      "match": true
+    },
+    {
+      "id": "tuffui-loader",
+      "upstream_path": "registry/loader/loader.tsx",
+      "library_path": "components/tuffui/registry/loader/loader.tsx",
+      "upstream_blob_sha": "85945c229034fd6557caaca5f5f7f2b05eac153d",
+      "library_blob_sha": "85945c229034fd6557caaca5f5f7f2b05eac153d",
+      "match": true
+    },
+    {
+      "id": "tuffui-empty-state",
+      "upstream_path": "registry/empty-state/empty-state.tsx",
+      "library_path": "components/tuffui/registry/empty-state/empty-state.tsx",
+      "upstream_blob_sha": "4c8662a6608cb2b6375375d3d78706b1836044b0",
+      "library_blob_sha": "4c8662a6608cb2b6375375d3d78706b1836044b0",
+      "match": true
+    },
+    {
+      "id": "tuffui-date-field",
+      "upstream_path": "registry/date-field/date-field.tsx",
+      "library_path": "components/tuffui/registry/date-field/date-field.tsx",
+      "upstream_blob_sha": "1c3755bad3d09133144713987510d9f33759914f",
+      "library_blob_sha": "1c3755bad3d09133144713987510d9f33759914f",
+      "match": true
+    },
+    {
+      "id": "tuffui-drop-zone",
+      "upstream_path": "registry/drop-zone/drop-zone.tsx",
+      "library_path": "components/tuffui/registry/drop-zone/drop-zone.tsx",
+      "upstream_blob_sha": "7831944d56f070348a9ac2bd5d233ae022c6457d",
+      "library_blob_sha": "7831944d56f070348a9ac2bd5d233ae022c6457d",
+      "match": true
+    },
+    {
+      "id": "tuffui-ai-chat",
+      "upstream_path": "registry/ai-chat/ai-chat.tsx",
+      "library_path": "components/tuffui/registry/ai-chat/ai-chat.tsx",
+      "upstream_blob_sha": "1fb0fc9efd1ae7856658c18a27e848dafcc25a62",
+      "library_blob_sha": "1fb0fc9efd1ae7856658c18a27e848dafcc25a62",
+      "match": true
+    },
+    {
+      "id": "tuffui-coding-agent",
+      "upstream_path": "registry/coding-agent/coding-agent.tsx",
+      "library_path": "components/tuffui/registry/coding-agent/coding-agent.tsx",
+      "upstream_blob_sha": "0c83050c7758d1b6e296b02cc51613aaa96a5737",
+      "library_blob_sha": "0c83050c7758d1b6e296b02cc51613aaa96a5737",
+      "match": true
+    },
+    {
+      "id": "tuffui-data-answer",
+      "upstream_path": "registry/data-answer/data-answer.tsx",
+      "library_path": "components/tuffui/registry/data-answer/data-answer.tsx",
+      "upstream_blob_sha": "00f095a4c0fa01869ab0d3ae5cfd539919343f1d",
+      "library_blob_sha": "00f095a4c0fa01869ab0d3ae5cfd539919343f1d",
+      "match": true
+    },
+    {
+      "id": "tuffui-booking-assistant",
+      "upstream_path": "registry/booking-assistant/booking-assistant.tsx",
+      "library_path": "components/tuffui/registry/booking-assistant/booking-assistant.tsx",
+      "upstream_blob_sha": "47f820acb9725b0b0cb280938e496aa4f250304d",
+      "library_blob_sha": "47f820acb9725b0b0cb280938e496aa4f250304d",
+      "match": true
+    },
+    {
+      "id": "tuffui-agent-console",
+      "upstream_path": "registry/agent-console/agent-console.tsx",
+      "library_path": "components/tuffui/registry/agent-console/agent-console.tsx",
+      "upstream_blob_sha": "5a8cacbe53bd74aa0b61d7100054d1e1be48b0c0",
+      "library_blob_sha": "5a8cacbe53bd74aa0b61d7100054d1e1be48b0c0",
+      "match": true
+    },
+    {
+      "id": "tuffui-support-widget",
+      "upstream_path": "registry/support-widget/support-widget.tsx",
+      "library_path": "components/tuffui/registry/support-widget/support-widget.tsx",
+      "upstream_blob_sha": "1bed80ff17c1717e4d0328370d7dd19654f0d5fd",
+      "library_blob_sha": "1bed80ff17c1717e4d0328370d7dd19654f0d5fd",
+      "match": true
+    },
+    {
+      "id": "tuffui-handoff-inbox",
+      "upstream_path": "registry/handoff-inbox/handoff-inbox.tsx",
+      "library_path": "components/tuffui/registry/handoff-inbox/handoff-inbox.tsx",
+      "upstream_blob_sha": "827e719cd093c55a2f140d72da30397bb4f26373",
+      "library_blob_sha": "827e719cd093c55a2f140d72da30397bb4f26373",
+      "match": true
+    },
+    {
+      "id": "tuffui-kiln-landing",
+      "upstream_path": "registry/kiln-landing/kiln-landing.tsx",
+      "library_path": "components/tuffui/registry/kiln-landing/kiln-landing.tsx",
+      "upstream_blob_sha": "d3805ce61209c06f07fa4dce1e5feb19e3a24808",
+      "library_blob_sha": "d3805ce61209c06f07fa4dce1e5feb19e3a24808",
+      "match": true
+    },
+    {
+      "id": "tuffui-hollis-landing",
+      "upstream_path": "registry/hollis-landing/hollis-landing.tsx",
+      "library_path": "components/tuffui/registry/hollis-landing/hollis-landing.tsx",
+      "upstream_blob_sha": "46937014363672c1dcbec0c5f0faa7942879b0c1",
+      "library_blob_sha": "46937014363672c1dcbec0c5f0faa7942879b0c1",
+      "match": true
+    },
+    {
+      "id": "tuffui-model-picker",
+      "upstream_path": "registry/model-picker/model-picker.tsx",
+      "library_path": "components/tuffui/registry/model-picker/model-picker.tsx",
+      "upstream_blob_sha": "0634e343f5a69a1441043bbedf57219a14e312f3",
+      "library_blob_sha": "0634e343f5a69a1441043bbedf57219a14e312f3",
+      "match": true
+    },
+    {
+      "id": "tuffui-voice-session",
+      "upstream_path": "registry/voice-session/voice-session.tsx",
+      "library_path": "components/tuffui/registry/voice-session/voice-session.tsx",
+      "upstream_blob_sha": "3da8080542cc7e61424d557d1feeaf0b8a0f281e",
+      "library_blob_sha": "3da8080542cc7e61424d557d1feeaf0b8a0f281e",
+      "match": true
+    },
+    {
+      "id": "tuffui-prompt-template",
+      "upstream_path": "registry/prompt-template/prompt-template.tsx",
+      "library_path": "components/tuffui/registry/prompt-template/prompt-template.tsx",
+      "upstream_blob_sha": "c06d4dc091fc2cf3fa222a41bc384cc353db17c2",
+      "library_blob_sha": "c06d4dc091fc2cf3fa222a41bc384cc353db17c2",
+      "match": true
+    },
+    {
+      "id": "tuffui-streaming-message",
+      "upstream_path": "registry/streaming-message/streaming-message.tsx",
+      "library_path": "components/tuffui/registry/streaming-message/streaming-message.tsx",
+      "upstream_blob_sha": "b54af78972a6437ef2d0274da87c2ca45b595821",
+      "library_blob_sha": "b54af78972a6437ef2d0274da87c2ca45b595821",
+      "match": true
+    },
+    {
+      "id": "tuffui-agent-status",
+      "upstream_path": "registry/agent-status/agent-status.tsx",
+      "library_path": "components/tuffui/registry/agent-status/agent-status.tsx",
+      "upstream_blob_sha": "ce2f66ada41d0557bfe3ce11a3885b97b61971f5",
+      "library_blob_sha": "ce2f66ada41d0557bfe3ce11a3885b97b61971f5",
+      "match": true
+    },
+    {
+      "id": "tuffui-message-branches",
+      "upstream_path": "registry/message-branches/message-branches.tsx",
+      "library_path": "components/tuffui/registry/message-branches/message-branches.tsx",
+      "upstream_blob_sha": "2f27a77ad4e9c1b1f8fd4e252b3fdbf7cd3d1ce0",
+      "library_blob_sha": "2f27a77ad4e9c1b1f8fd4e252b3fdbf7cd3d1ce0",
+      "match": true
+    },
+    {
+      "id": "tuffui-response-feedback",
+      "upstream_path": "registry/response-feedback/response-feedback.tsx",
+      "library_path": "components/tuffui/registry/response-feedback/response-feedback.tsx",
+      "upstream_blob_sha": "fd4d68b7385c28a7f59a64360ef94dcbca9a9a5b",
+      "library_blob_sha": "fd4d68b7385c28a7f59a64360ef94dcbca9a9a5b",
+      "match": true
+    },
+    {
+      "id": "tuffui-agent-composer",
+      "upstream_path": "registry/agent-composer/agent-composer.tsx",
+      "library_path": "components/tuffui/registry/agent-composer/agent-composer.tsx",
+      "upstream_blob_sha": "85bfe07d990b640b1bd06c99f0d9a89a52a4c61c",
+      "library_blob_sha": "85bfe07d990b640b1bd06c99f0d9a89a52a4c61c",
+      "match": true
+    },
+    {
+      "id": "tuffui-agent-question",
+      "upstream_path": "registry/agent-question/agent-question.tsx",
+      "library_path": "components/tuffui/registry/agent-question/agent-question.tsx",
+      "upstream_blob_sha": "11e0c2c501aa55ade7a0d52e4dbe47affc8d3f15",
+      "library_blob_sha": "11e0c2c501aa55ade7a0d52e4dbe47affc8d3f15",
+      "match": true
+    },
+    {
+      "id": "tuffui-guardrail-check",
+      "upstream_path": "registry/guardrail-check/guardrail-check.tsx",
+      "library_path": "components/tuffui/registry/guardrail-check/guardrail-check.tsx",
+      "upstream_blob_sha": "6c74b284b5f7d452b014703366393b20925a8a10",
+      "library_blob_sha": "6c74b284b5f7d452b014703366393b20925a8a10",
+      "match": true
+    },
+    {
+      "id": "tuffui-agent-persona",
+      "upstream_path": "registry/agent-persona/agent-persona.tsx",
+      "library_path": "components/tuffui/registry/agent-persona/agent-persona.tsx",
+      "upstream_blob_sha": "b9dbbc6ad5962f4c747e130eae96891f443dac0f",
+      "library_blob_sha": "b9dbbc6ad5962f4c747e130eae96891f443dac0f",
+      "match": true
+    },
+    {
+      "id": "tuffui-api-key-card",
+      "upstream_path": "registry/api-key-card/api-key-card.tsx",
+      "library_path": "components/tuffui/registry/api-key-card/api-key-card.tsx",
+      "upstream_blob_sha": "8ee86f499c18f177df66d477b7b201d752bcd47e",
+      "library_blob_sha": "8ee86f499c18f177df66d477b7b201d752bcd47e",
+      "match": true
+    },
+    {
+      "id": "tuffui-tool-approval-queue",
+      "upstream_path": "registry/tool-approval-queue/tool-approval-queue.tsx",
+      "library_path": "components/tuffui/registry/tool-approval-queue/tool-approval-queue.tsx",
+      "upstream_blob_sha": "02ff252eba6caab0209047de3924552e7964b1c4",
+      "library_blob_sha": "02ff252eba6caab0209047de3924552e7964b1c4",
+      "match": true
+    },
+    {
+      "id": "tuffui-tool-call-block",
+      "upstream_path": "registry/tool-call-block/tool-call-block.tsx",
+      "library_path": "components/tuffui/registry/tool-call-block/tool-call-block.tsx",
+      "upstream_blob_sha": "6a5e0f2ded1e460c74329558bedada0e5c095411",
+      "library_blob_sha": "6a5e0f2ded1e460c74329558bedada0e5c095411",
+      "match": true
+    },
+    {
+      "id": "tuffui-file-changes",
+      "upstream_path": "registry/file-changes/file-changes.tsx",
+      "library_path": "components/tuffui/registry/file-changes/file-changes.tsx",
+      "upstream_blob_sha": "8f2d55c35bc3344437a41535b79700bb4f4596a4",
+      "library_blob_sha": "8f2d55c35bc3344437a41535b79700bb4f4596a4",
+      "match": true
+    },
+    {
+      "id": "tuffui-terminal-output",
+      "upstream_path": "registry/terminal-output/terminal-output.tsx",
+      "library_path": "components/tuffui/registry/terminal-output/terminal-output.tsx",
+      "upstream_blob_sha": "7edcb95c41e12321dec03be0634a75318436f17d",
+      "library_blob_sha": "7edcb95c41e12321dec03be0634a75318436f17d",
+      "match": true
+    },
+    {
+      "id": "tuffui-mcp-servers",
+      "upstream_path": "registry/mcp-servers/mcp-servers.tsx",
+      "library_path": "components/tuffui/registry/mcp-servers/mcp-servers.tsx",
+      "upstream_blob_sha": "4725d729f70486ddfe8e91e810e1bf689c4b427f",
+      "library_blob_sha": "4725d729f70486ddfe8e91e810e1bf689c4b427f",
+      "match": true
+    },
+    {
+      "id": "tuffui-plan-editor",
+      "upstream_path": "registry/plan-editor/plan-editor.tsx",
+      "library_path": "components/tuffui/registry/plan-editor/plan-editor.tsx",
+      "upstream_blob_sha": "eaa1cd9090f46501e60f60e5f4e3273e45098266",
+      "library_blob_sha": "eaa1cd9090f46501e60f60e5f4e3273e45098266",
+      "match": true
+    },
+    {
+      "id": "tuffui-subagent-split",
+      "upstream_path": "registry/subagent-split/subagent-split.tsx",
+      "library_path": "components/tuffui/registry/subagent-split/subagent-split.tsx",
+      "upstream_blob_sha": "ea7d6a6845b5bacc743a8b2873e9f791b0538102",
+      "library_blob_sha": "ea7d6a6845b5bacc743a8b2873e9f791b0538102",
+      "match": true
+    },
+    {
+      "id": "tuffui-task-board-answer",
+      "upstream_path": "registry/task-board-answer/task-board-answer.tsx",
+      "library_path": "components/tuffui/registry/task-board-answer/task-board-answer.tsx",
+      "upstream_blob_sha": "74c1de44f6cb274afa83d73200ce8780a9309451",
+      "library_blob_sha": "74c1de44f6cb274afa83d73200ce8780a9309451",
+      "match": true
+    },
+    {
+      "id": "tuffui-background-agents",
+      "upstream_path": "registry/background-agents/background-agents.tsx",
+      "library_path": "components/tuffui/registry/background-agents/background-agents.tsx",
+      "upstream_blob_sha": "c75e88a10aa4d2bbfe40293fcb0625aa7e1caf2a",
+      "library_blob_sha": "c75e88a10aa4d2bbfe40293fcb0625aa7e1caf2a",
+      "match": true
+    },
+    {
+      "id": "tuffui-checkpoint-timeline",
+      "upstream_path": "registry/checkpoint-timeline/checkpoint-timeline.tsx",
+      "library_path": "components/tuffui/registry/checkpoint-timeline/checkpoint-timeline.tsx",
+      "upstream_blob_sha": "c5513ec1f22fff453ea1513af3080a4cf1300d1d",
+      "library_blob_sha": "c5513ec1f22fff453ea1513af3080a4cf1300d1d",
+      "match": true
+    },
+    {
+      "id": "tuffui-retrieval-inspector",
+      "upstream_path": "registry/retrieval-inspector/retrieval-inspector.tsx",
+      "library_path": "components/tuffui/registry/retrieval-inspector/retrieval-inspector.tsx",
+      "upstream_blob_sha": "a1da4d3e1466f6fab7444572dd64dc7cf4572389",
+      "library_blob_sha": "a1da4d3e1466f6fab7444572dd64dc7cf4572389",
+      "match": true
+    },
+    {
+      "id": "tuffui-research-trail",
+      "upstream_path": "registry/research-trail/research-trail.tsx",
+      "library_path": "components/tuffui/registry/research-trail/research-trail.tsx",
+      "upstream_blob_sha": "e700d2f50fcace74611e88776756993d0aa5541b",
+      "library_blob_sha": "e700d2f50fcace74611e88776756993d0aa5541b",
+      "match": true
+    },
+    {
+      "id": "tuffui-run-trace",
+      "upstream_path": "registry/run-trace/run-trace.tsx",
+      "library_path": "components/tuffui/registry/run-trace/run-trace.tsx",
+      "upstream_blob_sha": "bc76de955b0e1a32122e43f307ec2dcdd8352ea7",
+      "library_blob_sha": "bc76de955b0e1a32122e43f307ec2dcdd8352ea7",
+      "match": true
+    },
+    {
+      "id": "tuffui-eval-results",
+      "upstream_path": "registry/eval-results/eval-results.tsx",
+      "library_path": "components/tuffui/registry/eval-results/eval-results.tsx",
+      "upstream_blob_sha": "b31af9c9678a2ce4ad9537fa3b7752f431bea71e",
+      "library_blob_sha": "b31af9c9678a2ce4ad9537fa3b7752f431bea71e",
+      "match": true
+    },
+    {
+      "id": "tuffui-lap-timer",
+      "upstream_path": "registry/lap-timer/lap-timer.tsx",
+      "library_path": "components/tuffui/registry/lap-timer/lap-timer.tsx",
+      "upstream_blob_sha": "ce858f31121d445d7a12aa2d552c83c278c66658",
+      "library_blob_sha": "ce858f31121d445d7a12aa2d552c83c278c66658",
+      "match": true
+    },
+    {
+      "id": "tuffui-eval-race",
+      "upstream_path": "registry/eval-race/eval-race.tsx",
+      "library_path": "components/tuffui/registry/eval-race/eval-race.tsx",
+      "upstream_blob_sha": "139088e4c3c36796fce5d879475eef2bcd36d995",
+      "library_blob_sha": "139088e4c3c36796fce5d879475eef2bcd36d995",
+      "match": true
+    },
+    {
+      "id": "tuffui-tool-call-graph",
+      "upstream_path": "registry/tool-call-graph/tool-call-graph.tsx",
+      "library_path": "components/tuffui/registry/tool-call-graph/tool-call-graph.tsx",
+      "upstream_blob_sha": "b7202d0f2d029a0c29a8d799ee955618fa35ea9a",
+      "library_blob_sha": "b7202d0f2d029a0c29a8d799ee955618fa35ea9a",
+      "match": true
+    },
+    {
+      "id": "tuffui-deploy-timeline",
+      "upstream_path": "registry/deploy-timeline/deploy-timeline.tsx",
+      "library_path": "components/tuffui/registry/deploy-timeline/deploy-timeline.tsx",
+      "upstream_blob_sha": "26b95a6ba0205e5c2f79388f984ca94814d55675",
+      "library_blob_sha": "26b95a6ba0205e5c2f79388f984ca94814d55675",
+      "match": true
+    },
+    {
+      "id": "tuffui-extraction-grid",
+      "upstream_path": "registry/extraction-grid/extraction-grid.tsx",
+      "library_path": "components/tuffui/registry/extraction-grid/extraction-grid.tsx",
+      "upstream_blob_sha": "593a56895276fb246b7115e543b6d0aefef05ebc",
+      "library_blob_sha": "593a56895276fb246b7115e543b6d0aefef05ebc",
+      "match": true
+    },
+    {
+      "id": "tuffui-funnel-answer",
+      "upstream_path": "registry/funnel-answer/funnel-answer.tsx",
+      "library_path": "components/tuffui/registry/funnel-answer/funnel-answer.tsx",
+      "upstream_blob_sha": "3d8c238bd54533d1d111e76d6f29a0a3c918ff67",
+      "library_blob_sha": "3d8c238bd54533d1d111e76d6f29a0a3c918ff67",
+      "match": true
+    },
+    {
+      "id": "tuffui-token-flow",
+      "upstream_path": "registry/token-flow/token-flow.tsx",
+      "library_path": "components/tuffui/registry/token-flow/token-flow.tsx",
+      "upstream_blob_sha": "15d4e4271a328b0e8747f6f03791b8f1919754dd",
+      "library_blob_sha": "15d4e4271a328b0e8747f6f03791b8f1919754dd",
+      "match": true
+    },
+    {
+      "id": "tuffui-co-edit-doc",
+      "upstream_path": "registry/co-edit-doc/co-edit-doc.tsx",
+      "library_path": "components/tuffui/registry/co-edit-doc/co-edit-doc.tsx",
+      "upstream_blob_sha": "bbf44699623cf39d33e567fe15684ff19ba6df6e",
+      "library_blob_sha": "bbf44699623cf39d33e567fe15684ff19ba6df6e",
+      "match": true
+    },
+    {
+      "id": "tuffui-tone-rewrite",
+      "upstream_path": "registry/tone-rewrite/tone-rewrite.tsx",
+      "library_path": "components/tuffui/registry/tone-rewrite/tone-rewrite.tsx",
+      "upstream_blob_sha": "d2da305318980bc2fc96284a4c621cec741a7059",
+      "library_blob_sha": "d2da305318980bc2fc96284a4c621cec741a7059",
+      "match": true
+    },
+    {
+      "id": "tuffui-inbox-cleanup",
+      "upstream_path": "registry/inbox-cleanup/inbox-cleanup.tsx",
+      "library_path": "components/tuffui/registry/inbox-cleanup/inbox-cleanup.tsx",
+      "upstream_blob_sha": "806f7cd5a89d12e64d4b7c165ebb91cf3ee14f3c",
+      "library_blob_sha": "806f7cd5a89d12e64d4b7c165ebb91cf3ee14f3c",
+      "match": true
+    },
+    {
+      "id": "tuffui-clause-playbook",
+      "upstream_path": "registry/clause-playbook/clause-playbook.tsx",
+      "library_path": "components/tuffui/registry/clause-playbook/clause-playbook.tsx",
+      "upstream_blob_sha": "9b083860766eecaa289ce1efa0f0c543dc31ffed",
+      "library_blob_sha": "9b083860766eecaa289ce1efa0f0c543dc31ffed",
+      "match": true
+    },
+    {
+      "id": "tuffui-delivery-heatmap",
+      "upstream_path": "registry/delivery-heatmap/delivery-heatmap.tsx",
+      "library_path": "components/tuffui/registry/delivery-heatmap/delivery-heatmap.tsx",
+      "upstream_blob_sha": "b3573e1716e0838374ee14983edf5fc57359440d",
+      "library_blob_sha": "b3573e1716e0838374ee14983edf5fc57359440d",
+      "match": true
+    },
+    {
+      "id": "tuffui-message-log",
+      "upstream_path": "registry/message-log/message-log.tsx",
+      "library_path": "components/tuffui/registry/message-log/message-log.tsx",
+      "upstream_blob_sha": "75a66a55b834762c386574fb38f9f429e43c3efa",
+      "library_blob_sha": "75a66a55b834762c386574fb38f9f429e43c3efa",
+      "match": true
+    },
+    {
+      "id": "tuffui-run-receipt",
+      "upstream_path": "registry/run-receipt/run-receipt.tsx",
+      "library_path": "components/tuffui/registry/run-receipt/run-receipt.tsx",
+      "upstream_blob_sha": "c45f2b6c8548c27eac330cba7986eee3e074bd0a",
+      "library_blob_sha": "c45f2b6c8548c27eac330cba7986eee3e074bd0a",
+      "match": true
+    },
+    {
+      "id": "tuffui-context-picker",
+      "upstream_path": "registry/context-picker/context-picker.tsx",
+      "library_path": "components/tuffui/registry/context-picker/context-picker.tsx",
+      "upstream_blob_sha": "c94b1766ad4a00b71084723fe2fcc5995090a0de",
+      "library_blob_sha": "c94b1766ad4a00b71084723fe2fcc5995090a0de",
+      "match": true
+    },
+    {
+      "id": "tuffui-budget-guard",
+      "upstream_path": "registry/budget-guard/budget-guard.tsx",
+      "library_path": "components/tuffui/registry/budget-guard/budget-guard.tsx",
+      "upstream_blob_sha": "787703c5769cccb96b21e600992a4d11b6d0368d",
+      "library_blob_sha": "787703c5769cccb96b21e600992a4d11b6d0368d",
+      "match": true
+    },
+    {
+      "id": "tuffui-context-window-meter",
+      "upstream_path": "registry/context-window-meter/context-window-meter.tsx",
+      "library_path": "components/tuffui/registry/context-window-meter/context-window-meter.tsx",
+      "upstream_blob_sha": "f9ad73c61e2dcaee4f6c7794862267e6c4ff01ec",
+      "library_blob_sha": "f9ad73c61e2dcaee4f6c7794862267e6c4ff01ec",
+      "match": true
+    },
+    {
+      "id": "tuffui-memory-panel",
+      "upstream_path": "registry/memory-panel/memory-panel.tsx",
+      "library_path": "components/tuffui/registry/memory-panel/memory-panel.tsx",
+      "upstream_blob_sha": "8939f1dc8e6ee80690af953333282f2bea80cd34",
+      "library_blob_sha": "8939f1dc8e6ee80690af953333282f2bea80cd34",
+      "match": true
+    },
+    {
+      "id": "tuffui-usage-summary",
+      "upstream_path": "registry/usage-summary/usage-summary.tsx",
+      "library_path": "components/tuffui/registry/usage-summary/usage-summary.tsx",
+      "upstream_blob_sha": "dff31946f7d6ec6460aa4fcbd3530474696ced0c",
+      "library_blob_sha": "dff31946f7d6ec6460aa4fcbd3530474696ced0c",
+      "match": true
+    },
+    {
+      "id": "tuffui-rate-limits",
+      "upstream_path": "registry/rate-limits/rate-limits.tsx",
+      "library_path": "components/tuffui/registry/rate-limits/rate-limits.tsx",
+      "upstream_blob_sha": "83cf6a4d5f973ca4101aed85b6f2c8b59fbcd7a0",
+      "library_blob_sha": "83cf6a4d5f973ca4101aed85b6f2c8b59fbcd7a0",
+      "match": true
+    },
+    {
+      "id": "tuffui-chat-thread",
+      "upstream_path": "registry/chat-thread/chat-thread.tsx",
+      "library_path": "components/tuffui/registry/chat-thread/chat-thread.tsx",
+      "upstream_blob_sha": "4e63946160d79158fc92f18aab0037edf112af84",
+      "library_blob_sha": "4e63946160d79158fc92f18aab0037edf112af84",
+      "match": true
+    },
+    {
+      "id": "tuffui-user-message",
+      "upstream_path": "registry/user-message/user-message.tsx",
+      "library_path": "components/tuffui/registry/user-message/user-message.tsx",
+      "upstream_blob_sha": "fcf98c46759d62ce82554b75665d76428158cf9b",
+      "library_blob_sha": "fcf98c46759d62ce82554b75665d76428158cf9b",
+      "match": true
+    },
+    {
+      "id": "tuffui-conversation-list",
+      "upstream_path": "registry/conversation-list/conversation-list.tsx",
+      "library_path": "components/tuffui/registry/conversation-list/conversation-list.tsx",
+      "upstream_blob_sha": "065f375a74f5934f5b218a96f00591dcc55ad0ce",
+      "library_blob_sha": "065f375a74f5934f5b218a96f00591dcc55ad0ce",
+      "match": true
+    },
+    {
+      "id": "tuffui-prompt-suggestions",
+      "upstream_path": "registry/prompt-suggestions/prompt-suggestions.tsx",
+      "library_path": "components/tuffui/registry/prompt-suggestions/prompt-suggestions.tsx",
+      "upstream_blob_sha": "0b3dd02c3fbe145273b9dc16e64e318e085a5c00",
+      "library_blob_sha": "0b3dd02c3fbe145273b9dc16e64e318e085a5c00",
+      "match": true
+    },
+    {
+      "id": "tuffui-attachment-preview",
+      "upstream_path": "registry/attachment-preview/attachment-preview.tsx",
+      "library_path": "components/tuffui/registry/attachment-preview/attachment-preview.tsx",
+      "upstream_blob_sha": "abf12f40b88e0737fcae4cdfc0d27583c500cd74",
+      "library_blob_sha": "abf12f40b88e0737fcae4cdfc0d27583c500cd74",
+      "match": true
+    },
+    {
+      "id": "tuffui-code-block",
+      "upstream_path": "registry/code-block/code-block.tsx",
+      "library_path": "components/tuffui/registry/code-block/code-block.tsx",
+      "upstream_blob_sha": "5101d1d23bef439cc1f6a02ae7321ec65d0a9176",
+      "library_blob_sha": "5101d1d23bef439cc1f6a02ae7321ec65d0a9176",
+      "match": true
+    },
+    {
+      "id": "tuffui-source-list",
+      "upstream_path": "registry/source-list/source-list.tsx",
+      "library_path": "components/tuffui/registry/source-list/source-list.tsx",
+      "upstream_blob_sha": "7d97767e20c1ed3128f2b5e15cc55e7cc321cfc8",
+      "library_blob_sha": "7d97767e20c1ed3128f2b5e15cc55e7cc321cfc8",
+      "match": true
+    },
+    {
+      "id": "tuffui-chart-card",
+      "upstream_path": "registry/chart-card/chart-card.tsx",
+      "library_path": "components/tuffui/registry/chart-card/chart-card.tsx",
+      "upstream_blob_sha": "5ea1dee4725cae39cc053d280c5b4dfd6f2d81ea",
+      "library_blob_sha": "5ea1dee4725cae39cc053d280c5b4dfd6f2d81ea",
+      "match": true
+    },
+    {
+      "id": "tuffui-dot-histogram",
+      "upstream_path": "registry/dot-histogram/dot-histogram.tsx",
+      "library_path": "components/tuffui/registry/dot-histogram/dot-histogram.tsx",
+      "upstream_blob_sha": "410ca7932119426f21b14cd732f05747e950bc8e",
+      "library_blob_sha": "410ca7932119426f21b14cd732f05747e950bc8e",
+      "match": true
+    },
+    {
+      "id": "tuffui-tick-gauge",
+      "upstream_path": "registry/tick-gauge/tick-gauge.tsx",
+      "library_path": "components/tuffui/registry/tick-gauge/tick-gauge.tsx",
+      "upstream_blob_sha": "ac845a2b8e673e77c94681ad6f8aa835550bb440",
+      "library_blob_sha": "ac845a2b8e673e77c94681ad6f8aa835550bb440",
+      "match": true
+    },
+    {
+      "id": "tuffui-radar-chart",
+      "upstream_path": "registry/radar-chart/radar-chart.tsx",
+      "library_path": "components/tuffui/registry/radar-chart/radar-chart.tsx",
+      "upstream_blob_sha": "17af29877ea40243a61ef3d58e0b27d7c2175e03",
+      "library_blob_sha": "17af29877ea40243a61ef3d58e0b27d7c2175e03",
+      "match": true
+    },
+    {
+      "id": "tuffui-diverging-bars",
+      "upstream_path": "registry/diverging-bars/diverging-bars.tsx",
+      "library_path": "components/tuffui/registry/diverging-bars/diverging-bars.tsx",
+      "upstream_blob_sha": "691bc6c486a220591ba087f6e7807a55bec7ce98",
+      "library_blob_sha": "691bc6c486a220591ba087f6e7807a55bec7ce98",
+      "match": true
+    },
+    {
+      "id": "tuffui-blast-radius",
+      "upstream_path": "registry/blast-radius/blast-radius.tsx",
+      "library_path": "components/tuffui/registry/blast-radius/blast-radius.tsx",
+      "upstream_blob_sha": "b100fb9f763f18433e452e04c10e718cb90e0d63",
+      "library_blob_sha": "b100fb9f763f18433e452e04c10e718cb90e0d63",
+      "match": true
+    },
+    {
+      "id": "tuffui-data-table",
+      "upstream_path": "registry/data-table/data-table.tsx",
+      "library_path": "components/tuffui/registry/data-table/data-table.tsx",
+      "upstream_blob_sha": "ab9d4cf9b2ca333bb2c094a05caec175abfd1373",
+      "library_blob_sha": "ab9d4cf9b2ca333bb2c094a05caec175abfd1373",
+      "match": true
+    },
+    {
+      "id": "tuffui-stat-grid",
+      "upstream_path": "registry/stat-grid/stat-grid.tsx",
+      "library_path": "components/tuffui/registry/stat-grid/stat-grid.tsx",
+      "upstream_blob_sha": "81ea1590f81a370089c59e0eb0bb9b69e22c7e0d",
+      "library_blob_sha": "81ea1590f81a370089c59e0eb0bb9b69e22c7e0d",
+      "match": true
+    },
+    {
+      "id": "tuffui-form-card",
+      "upstream_path": "registry/form-card/form-card.tsx",
+      "library_path": "components/tuffui/registry/form-card/form-card.tsx",
+      "upstream_blob_sha": "25e51a4ad36083f5b4f501f14d4a0f6158d365f0",
+      "library_blob_sha": "25e51a4ad36083f5b4f501f14d4a0f6158d365f0",
+      "match": true
+    },
+    {
+      "id": "tuffui-result-carousel",
+      "upstream_path": "registry/result-carousel/result-carousel.tsx",
+      "library_path": "components/tuffui/registry/result-carousel/result-carousel.tsx",
+      "upstream_blob_sha": "d49491122daafb105b86408bddc534b22f0fddee",
+      "library_blob_sha": "d49491122daafb105b86408bddc534b22f0fddee",
+      "match": true
+    },
+    {
+      "id": "tuffui-slot-picker",
+      "upstream_path": "registry/slot-picker/slot-picker.tsx",
+      "library_path": "components/tuffui/registry/slot-picker/slot-picker.tsx",
+      "upstream_blob_sha": "45bfc22aaae79f1afd1fa55d2888cc6cf522db77",
+      "library_blob_sha": "45bfc22aaae79f1afd1fa55d2888cc6cf522db77",
+      "match": true
+    },
+    {
+      "id": "tuffui-confirmation-card",
+      "upstream_path": "registry/confirmation-card/confirmation-card.tsx",
+      "library_path": "components/tuffui/registry/confirmation-card/confirmation-card.tsx",
+      "upstream_blob_sha": "8796abd4371460279edea478359c8043da52bcd1",
+      "library_blob_sha": "8796abd4371460279edea478359c8043da52bcd1",
+      "match": true
+    },
+    {
+      "id": "tuffui-json-viewer",
+      "upstream_path": "registry/json-viewer/json-viewer.tsx",
+      "library_path": "components/tuffui/registry/json-viewer/json-viewer.tsx",
+      "upstream_blob_sha": "d63d3b600faca9daceda835c4809e29971bbb774",
+      "library_blob_sha": "d63d3b600faca9daceda835c4809e29971bbb774",
+      "match": true
+    },
+    {
+      "id": "tuffui-artifact-panel",
+      "upstream_path": "registry/artifact-panel/artifact-panel.tsx",
+      "library_path": "components/tuffui/registry/artifact-panel/artifact-panel.tsx",
+      "upstream_blob_sha": "6248de2b4563b7bebe07f972984cbbb947219ede",
+      "library_blob_sha": "6248de2b4563b7bebe07f972984cbbb947219ede",
+      "match": true
+    }
+  ],
+  "counts": {
+    "foundations": 24,
+    "screens": 7,
+    "landings": 2,
+    "conversation": 16,
+    "tools": 8,
+    "planning": 5,
+    "observability": 10,
+    "generative": 21,
+    "usage": 7
+  },
+  "support": [
+    {
+      "path": "registry/motion-tokens/motion-tokens.ts",
+      "sha": "744e7a5475e1349db5db67aed282e4470118a23f"
+    },
+    {
+      "path": "registry/use-mock-run/use-mock-run.ts",
+      "sha": "84b7a0df1bff062c1b406804bce4240693828cc6"
+    },
+    {
+      "path": "registry.json",
+      "sha": "b855fdb928a10f923cd8ae2db3eb718d62482178"
+    },
+    {
+      "path": "LICENSE",
+      "sha": "bebfc963a4d784f3be3fe8faa6f4ece438ec8e4f"
+    }
+  ],
+  "runtime_tests": "not_run"
+}
