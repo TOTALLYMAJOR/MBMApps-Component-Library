@@ -1,0 +1,1097 @@
+{
+  "date": "2026-12-20",
+  "upstream": "teamofsilicons/silicon-ui",
+  "revision": "397146334e7fda5c38fd20c9f9e23811352aea1d",
+  "base": "fc21eaa7ee6139cdc905e02fa9b84811e7b9b551",
+  "verified_candidate_source_tree": "d0135ea5e10bc174bde61ece5a76d1b70d3b6bfc",
+  "records": [
+    {
+      "id": "silicon-ui-accordion",
+      "role": "catalog",
+      "upstream_path": "public/r/accordion.json",
+      "library_path": "components/silicon-ui/public/r/accordion.json",
+      "upstream_blob_sha": "f7f6d1600c24790e382c9731f2192b80e703b64b",
+      "library_blob_sha": "f7f6d1600c24790e382c9731f2192b80e703b64b",
+      "bytes": 7198,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-action-button",
+      "role": "catalog",
+      "upstream_path": "public/r/action-button.json",
+      "library_path": "components/silicon-ui/public/r/action-button.json",
+      "upstream_blob_sha": "e8c032646b56f3cf0489435b4eb6049b375cd353",
+      "library_blob_sha": "e8c032646b56f3cf0489435b4eb6049b375cd353",
+      "bytes": 15679,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-activity-heatmap",
+      "role": "catalog",
+      "upstream_path": "public/r/activity-heatmap.json",
+      "library_path": "components/silicon-ui/public/r/activity-heatmap.json",
+      "upstream_blob_sha": "40a9ae308650e59b15f7bf36c8900c5bf75f0c72",
+      "library_blob_sha": "40a9ae308650e59b15f7bf36c8900c5bf75f0c72",
+      "bytes": 37176,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-alert",
+      "role": "catalog",
+      "upstream_path": "public/r/alert.json",
+      "library_path": "components/silicon-ui/public/r/alert.json",
+      "upstream_blob_sha": "64dbe94ba583aad0c361c9d5c8d6e4bddb51cd6e",
+      "library_blob_sha": "64dbe94ba583aad0c361c9d5c8d6e4bddb51cd6e",
+      "bytes": 11065,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-animated-counter",
+      "role": "support",
+      "upstream_path": "public/r/animated-counter.json",
+      "library_path": "components/silicon-ui/public/r/animated-counter.json",
+      "upstream_blob_sha": "28577a964f74166ea7c8b9ba929619fffee1b2e5",
+      "library_blob_sha": "28577a964f74166ea7c8b9ba929619fffee1b2e5",
+      "bytes": 9373,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-app-shell",
+      "role": "catalog",
+      "upstream_path": "public/r/app-shell.json",
+      "library_path": "components/silicon-ui/public/r/app-shell.json",
+      "upstream_blob_sha": "ff53d73ec24d9e22f774df6b0355873c4b994d01",
+      "library_blob_sha": "ff53d73ec24d9e22f774df6b0355873c4b994d01",
+      "bytes": 46426,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-avatar-group",
+      "role": "support",
+      "upstream_path": "public/r/avatar-group.json",
+      "library_path": "components/silicon-ui/public/r/avatar-group.json",
+      "upstream_blob_sha": "d960aa3c8e5e8a7ebd7a9a66f07fba64f782cbc6",
+      "library_blob_sha": "d960aa3c8e5e8a7ebd7a9a66f07fba64f782cbc6",
+      "bytes": 17658,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-avatar",
+      "role": "catalog",
+      "upstream_path": "public/r/avatar.json",
+      "library_path": "components/silicon-ui/public/r/avatar.json",
+      "upstream_blob_sha": "da2078b9aeb7842682371e1948bc8c9609879e0b",
+      "library_blob_sha": "da2078b9aeb7842682371e1948bc8c9609879e0b",
+      "bytes": 10296,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-badge",
+      "role": "catalog",
+      "upstream_path": "public/r/badge.json",
+      "library_path": "components/silicon-ui/public/r/badge.json",
+      "upstream_blob_sha": "c97afb8554722190b6f01011139580ce7e3bd08c",
+      "library_blob_sha": "c97afb8554722190b6f01011139580ce7e3bd08c",
+      "bytes": 10429,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-bar-chart",
+      "role": "catalog",
+      "upstream_path": "public/r/bar-chart.json",
+      "library_path": "components/silicon-ui/public/r/bar-chart.json",
+      "upstream_blob_sha": "7b6d1ac94cd12be0be1702393fa53563d5c41c3a",
+      "library_blob_sha": "7b6d1ac94cd12be0be1702393fa53563d5c41c3a",
+      "bytes": 32168,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-billing-toggle",
+      "role": "catalog",
+      "upstream_path": "public/r/billing-toggle.json",
+      "library_path": "components/silicon-ui/public/r/billing-toggle.json",
+      "upstream_blob_sha": "6d9e5951559119f6996743554b310895be6c73b5",
+      "library_blob_sha": "6d9e5951559119f6996743554b310895be6c73b5",
+      "bytes": 24567,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-blog-grid",
+      "role": "catalog",
+      "upstream_path": "public/r/blog-grid.json",
+      "library_path": "components/silicon-ui/public/r/blog-grid.json",
+      "upstream_blob_sha": "64620fddf0b67a499ab44afd1d5cba7bfccb7852",
+      "library_blob_sha": "64620fddf0b67a499ab44afd1d5cba7bfccb7852",
+      "bytes": 34489,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-bottom-sheet",
+      "role": "catalog",
+      "upstream_path": "public/r/bottom-sheet.json",
+      "library_path": "components/silicon-ui/public/r/bottom-sheet.json",
+      "upstream_blob_sha": "1ec78bc1c97103646bbdd7e9ea17321f43ee9f22",
+      "library_blob_sha": "1ec78bc1c97103646bbdd7e9ea17321f43ee9f22",
+      "bytes": 34072,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-breadcrumb",
+      "role": "catalog",
+      "upstream_path": "public/r/breadcrumb.json",
+      "library_path": "components/silicon-ui/public/r/breadcrumb.json",
+      "upstream_blob_sha": "44ad3666c0a68da1bde717e1c0679c6780cdcd93",
+      "library_blob_sha": "44ad3666c0a68da1bde717e1c0679c6780cdcd93",
+      "bytes": 51686,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-brush-chart",
+      "role": "catalog",
+      "upstream_path": "public/r/brush-chart.json",
+      "library_path": "components/silicon-ui/public/r/brush-chart.json",
+      "upstream_blob_sha": "4a805f316653717fb72cbd14b397c3040c0bec40",
+      "library_blob_sha": "4a805f316653717fb72cbd14b397c3040c0bec40",
+      "bytes": 40720,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-button",
+      "role": "support",
+      "upstream_path": "public/r/button.json",
+      "library_path": "components/silicon-ui/public/r/button.json",
+      "upstream_blob_sha": "8f159771896e7ee3e01b82beb14e142804b0af2f",
+      "library_blob_sha": "8f159771896e7ee3e01b82beb14e142804b0af2f",
+      "bytes": 19870,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-calendar",
+      "role": "catalog",
+      "upstream_path": "public/r/calendar.json",
+      "library_path": "components/silicon-ui/public/r/calendar.json",
+      "upstream_blob_sha": "6f510eef37807eedcd4af3ab7b7eed6fc995edbc",
+      "library_blob_sha": "6f510eef37807eedcd4af3ab7b7eed6fc995edbc",
+      "bytes": 43178,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-card",
+      "role": "catalog",
+      "upstream_path": "public/r/card.json",
+      "library_path": "components/silicon-ui/public/r/card.json",
+      "upstream_blob_sha": "cfb31f70ee1db98c2b4f17d8b76b05a630120d38",
+      "library_blob_sha": "cfb31f70ee1db98c2b4f17d8b76b05a630120d38",
+      "bytes": 20705,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-carousel",
+      "role": "catalog",
+      "upstream_path": "public/r/carousel.json",
+      "library_path": "components/silicon-ui/public/r/carousel.json",
+      "upstream_blob_sha": "e64d0fe3596949a8eb2723da7395a927eaafa4f9",
+      "library_blob_sha": "e64d0fe3596949a8eb2723da7395a927eaafa4f9",
+      "bytes": 27511,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-changelog-feed",
+      "role": "catalog",
+      "upstream_path": "public/r/changelog-feed.json",
+      "library_path": "components/silicon-ui/public/r/changelog-feed.json",
+      "upstream_blob_sha": "220ae1e186fd2d34c3cae5f430ea36e861a68153",
+      "library_blob_sha": "220ae1e186fd2d34c3cae5f430ea36e861a68153",
+      "bytes": 68692,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-checkbox",
+      "role": "catalog",
+      "upstream_path": "public/r/checkbox.json",
+      "library_path": "components/silicon-ui/public/r/checkbox.json",
+      "upstream_blob_sha": "121178f76a25cd8ed359ebb652bb178b90787809",
+      "library_blob_sha": "121178f76a25cd8ed359ebb652bb178b90787809",
+      "bytes": 6069,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-chip",
+      "role": "catalog",
+      "upstream_path": "public/r/chip.json",
+      "library_path": "components/silicon-ui/public/r/chip.json",
+      "upstream_blob_sha": "07e129e53dbfb1bb3958abee9f5187142521e33c",
+      "library_blob_sha": "07e129e53dbfb1bb3958abee9f5187142521e33c",
+      "bytes": 11447,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-code-block",
+      "role": "catalog",
+      "upstream_path": "public/r/code-block.json",
+      "library_path": "components/silicon-ui/public/r/code-block.json",
+      "upstream_blob_sha": "ee59ec556569ef7d275331c7973d88c72f3b93ab",
+      "library_blob_sha": "ee59ec556569ef7d275331c7973d88c72f3b93ab",
+      "bytes": 31313,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-color-picker",
+      "role": "catalog",
+      "upstream_path": "public/r/color-picker.json",
+      "library_path": "components/silicon-ui/public/r/color-picker.json",
+      "upstream_blob_sha": "6fedf13707af79cc4509378a7ad9af396ae84f65",
+      "library_blob_sha": "6fedf13707af79cc4509378a7ad9af396ae84f65",
+      "bytes": 49085,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-combobox",
+      "role": "catalog",
+      "upstream_path": "public/r/combobox.json",
+      "library_path": "components/silicon-ui/public/r/combobox.json",
+      "upstream_blob_sha": "9eb316a2e1eb268980c0cd7a2f4d8332d130a89d",
+      "library_blob_sha": "9eb316a2e1eb268980c0cd7a2f4d8332d130a89d",
+      "bytes": 31139,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-command-palette",
+      "role": "catalog",
+      "upstream_path": "public/r/command-palette.json",
+      "library_path": "components/silicon-ui/public/r/command-palette.json",
+      "upstream_blob_sha": "40cd8e56c5362f16b987066d5fb250338e4fd0e9",
+      "library_blob_sha": "40cd8e56c5362f16b987066d5fb250338e4fd0e9",
+      "bytes": 33361,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-comparison-table",
+      "role": "catalog",
+      "upstream_path": "public/r/comparison-table.json",
+      "library_path": "components/silicon-ui/public/r/comparison-table.json",
+      "upstream_blob_sha": "381a8b13a306d7625221ea6f56fe43caa1fca975",
+      "library_blob_sha": "381a8b13a306d7625221ea6f56fe43caa1fca975",
+      "bytes": 27699,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-contact-section",
+      "role": "catalog",
+      "upstream_path": "public/r/contact-section.json",
+      "library_path": "components/silicon-ui/public/r/contact-section.json",
+      "upstream_blob_sha": "5875d71d80277189f6f4fc28c4d372ce8ee670e5",
+      "library_blob_sha": "5875d71d80277189f6f4fc28c4d372ce8ee670e5",
+      "bytes": 131955,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-copy-button",
+      "role": "catalog",
+      "upstream_path": "public/r/copy-button.json",
+      "library_path": "components/silicon-ui/public/r/copy-button.json",
+      "upstream_blob_sha": "117cb307bcf7f737f993d973ac8ddd584d01f074",
+      "library_blob_sha": "117cb307bcf7f737f993d973ac8ddd584d01f074",
+      "bytes": 13829,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-cta-section",
+      "role": "catalog",
+      "upstream_path": "public/r/cta-section.json",
+      "library_path": "components/silicon-ui/public/r/cta-section.json",
+      "upstream_blob_sha": "6f42adc3be9124b8aa156ded034104cc0de42cef",
+      "library_blob_sha": "6f42adc3be9124b8aa156ded034104cc0de42cef",
+      "bytes": 76133,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-date-picker",
+      "role": "catalog",
+      "upstream_path": "public/r/date-picker.json",
+      "library_path": "components/silicon-ui/public/r/date-picker.json",
+      "upstream_blob_sha": "e47266e902355d439d13a20a36b9e4fc7ee26971",
+      "library_blob_sha": "e47266e902355d439d13a20a36b9e4fc7ee26971",
+      "bytes": 58176,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-date-range-picker",
+      "role": "catalog",
+      "upstream_path": "public/r/date-range-picker.json",
+      "library_path": "components/silicon-ui/public/r/date-range-picker.json",
+      "upstream_blob_sha": "b67ca794089e7c59504b54977d4f75ff42aba1bb",
+      "library_blob_sha": "b67ca794089e7c59504b54977d4f75ff42aba1bb",
+      "bytes": 66595,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-dialog",
+      "role": "catalog",
+      "upstream_path": "public/r/dialog.json",
+      "library_path": "components/silicon-ui/public/r/dialog.json",
+      "upstream_blob_sha": "3f459082a20bd0c2110f7a28d61f721bb075d9f2",
+      "library_blob_sha": "3f459082a20bd0c2110f7a28d61f721bb075d9f2",
+      "bytes": 19711,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-donut-chart",
+      "role": "catalog",
+      "upstream_path": "public/r/donut-chart.json",
+      "library_path": "components/silicon-ui/public/r/donut-chart.json",
+      "upstream_blob_sha": "fdc26c523f2a048812ce7ab394063854e98f520e",
+      "library_blob_sha": "fdc26c523f2a048812ce7ab394063854e98f520e",
+      "bytes": 35435,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-drawer",
+      "role": "catalog",
+      "upstream_path": "public/r/drawer.json",
+      "library_path": "components/silicon-ui/public/r/drawer.json",
+      "upstream_blob_sha": "61bea926024983c64736e9c6244a4c24d7a909e1",
+      "library_blob_sha": "61bea926024983c64736e9c6244a4c24d7a909e1",
+      "bytes": 25958,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-dropdown-menu",
+      "role": "catalog",
+      "upstream_path": "public/r/dropdown-menu.json",
+      "library_path": "components/silicon-ui/public/r/dropdown-menu.json",
+      "upstream_blob_sha": "abad118cdd05591d000b9863df7f1f261adc9400",
+      "library_blob_sha": "abad118cdd05591d000b9863df7f1f261adc9400",
+      "bytes": 39883,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-empty-state",
+      "role": "catalog",
+      "upstream_path": "public/r/empty-state.json",
+      "library_path": "components/silicon-ui/public/r/empty-state.json",
+      "upstream_blob_sha": "aea20c3188946f84a9819e8d39fa9aef8e549dc2",
+      "library_blob_sha": "aea20c3188946f84a9819e8d39fa9aef8e549dc2",
+      "bytes": 8232,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-empty-states",
+      "role": "catalog",
+      "upstream_path": "public/r/empty-states.json",
+      "library_path": "components/silicon-ui/public/r/empty-states.json",
+      "upstream_blob_sha": "0af06507e94b6c3daa08009e03824c269061a239",
+      "library_blob_sha": "0af06507e94b6c3daa08009e03824c269061a239",
+      "bytes": 62176,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-expandable-card",
+      "role": "catalog",
+      "upstream_path": "public/r/expandable-card.json",
+      "library_path": "components/silicon-ui/public/r/expandable-card.json",
+      "upstream_blob_sha": "c9dea367cd4f55d9d5ec1111d3ce8976d99250b3",
+      "library_blob_sha": "c9dea367cd4f55d9d5ec1111d3ce8976d99250b3",
+      "bytes": 11758,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-expanding-search",
+      "role": "catalog",
+      "upstream_path": "public/r/expanding-search.json",
+      "library_path": "components/silicon-ui/public/r/expanding-search.json",
+      "upstream_blob_sha": "6b2162ec06c38f276bbb19f2a8078cb0300b6958",
+      "library_blob_sha": "6b2162ec06c38f276bbb19f2a8078cb0300b6958",
+      "bytes": 29259,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-faq-section",
+      "role": "catalog",
+      "upstream_path": "public/r/faq-section.json",
+      "library_path": "components/silicon-ui/public/r/faq-section.json",
+      "upstream_blob_sha": "0515142940de68333dba0811613a82dcf6340964",
+      "library_blob_sha": "0515142940de68333dba0811613a82dcf6340964",
+      "bytes": 53403,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-file-dropzone",
+      "role": "catalog",
+      "upstream_path": "public/r/file-dropzone.json",
+      "library_path": "components/silicon-ui/public/r/file-dropzone.json",
+      "upstream_blob_sha": "ab2a4ec22421e797069d43a9a5b024f6ecee978f",
+      "library_blob_sha": "ab2a4ec22421e797069d43a9a5b024f6ecee978f",
+      "bytes": 48168,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-file-upload",
+      "role": "catalog",
+      "upstream_path": "public/r/file-upload.json",
+      "library_path": "components/silicon-ui/public/r/file-upload.json",
+      "upstream_blob_sha": "31cd3093aa028966de07dcc62016344445d73191",
+      "library_blob_sha": "31cd3093aa028966de07dcc62016344445d73191",
+      "bytes": 23496,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-filter-toolbar",
+      "role": "catalog",
+      "upstream_path": "public/r/filter-toolbar.json",
+      "library_path": "components/silicon-ui/public/r/filter-toolbar.json",
+      "upstream_blob_sha": "f4e209d7a3da84240e63ee8b253b37a595131774",
+      "library_blob_sha": "f4e209d7a3da84240e63ee8b253b37a595131774",
+      "bytes": 53642,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-gauge",
+      "role": "catalog",
+      "upstream_path": "public/r/gauge.json",
+      "library_path": "components/silicon-ui/public/r/gauge.json",
+      "upstream_blob_sha": "e46ace384333714125ff94630f889ed2e1424314",
+      "library_blob_sha": "e46ace384333714125ff94630f889ed2e1424314",
+      "bytes": 11665,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-hero-section",
+      "role": "catalog",
+      "upstream_path": "public/r/hero-section.json",
+      "library_path": "components/silicon-ui/public/r/hero-section.json",
+      "upstream_blob_sha": "0487679eca41c0792ddeedbabee5545742b2d408",
+      "library_blob_sha": "0487679eca41c0792ddeedbabee5545742b2d408",
+      "bytes": 219770,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-hold-to-confirm",
+      "role": "catalog",
+      "upstream_path": "public/r/hold-to-confirm.json",
+      "library_path": "components/silicon-ui/public/r/hold-to-confirm.json",
+      "upstream_blob_sha": "60f3d69f3ba5ed06969111a59ef4a7c6c1327c8e",
+      "library_blob_sha": "60f3d69f3ba5ed06969111a59ef4a7c6c1327c8e",
+      "bytes": 16191,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-hover-card",
+      "role": "catalog",
+      "upstream_path": "public/r/hover-card.json",
+      "library_path": "components/silicon-ui/public/r/hover-card.json",
+      "upstream_blob_sha": "5e7d6e285905fdb9d6767a551592e53cf1922ff8",
+      "library_blob_sha": "5e7d6e285905fdb9d6767a551592e53cf1922ff8",
+      "bytes": 16620,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-inline-edit",
+      "role": "catalog",
+      "upstream_path": "public/r/inline-edit.json",
+      "library_path": "components/silicon-ui/public/r/inline-edit.json",
+      "upstream_blob_sha": "8771a9d3362b8938943a2a098f8e70fb99b09bfc",
+      "library_blob_sha": "8771a9d3362b8938943a2a098f8e70fb99b09bfc",
+      "bytes": 31089,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-input",
+      "role": "catalog",
+      "upstream_path": "public/r/input.json",
+      "library_path": "components/silicon-ui/public/r/input.json",
+      "upstream_blob_sha": "8d5a60899f607ff635b8dbcf61868b6b49aebd89",
+      "library_blob_sha": "8d5a60899f607ff635b8dbcf61868b6b49aebd89",
+      "bytes": 12998,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-line-chart",
+      "role": "catalog",
+      "upstream_path": "public/r/line-chart.json",
+      "library_path": "components/silicon-ui/public/r/line-chart.json",
+      "upstream_blob_sha": "6931a453b9a1dc333444a5f749ee0b22229d220d",
+      "library_blob_sha": "6931a453b9a1dc333444a5f749ee0b22229d220d",
+      "bytes": 36907,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-list-row",
+      "role": "catalog",
+      "upstream_path": "public/r/list-row.json",
+      "library_path": "components/silicon-ui/public/r/list-row.json",
+      "upstream_blob_sha": "0627b701bdeb9b0dbffb8260fba33094f8123b82",
+      "library_blob_sha": "0627b701bdeb9b0dbffb8260fba33094f8123b82",
+      "bytes": 7335,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-login-centered",
+      "role": "catalog",
+      "upstream_path": "public/r/login-centered.json",
+      "library_path": "components/silicon-ui/public/r/login-centered.json",
+      "upstream_blob_sha": "0e45418c9c0fea21ee464e7d1291c5ed0f0af935",
+      "library_blob_sha": "0e45418c9c0fea21ee464e7d1291c5ed0f0af935",
+      "bytes": 86569,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-logo-marquee",
+      "role": "catalog",
+      "upstream_path": "public/r/logo-marquee.json",
+      "library_path": "components/silicon-ui/public/r/logo-marquee.json",
+      "upstream_blob_sha": "c8f31c8e2499d1c0613dec73ca7d83fc282731a5",
+      "library_blob_sha": "c8f31c8e2499d1c0613dec73ca7d83fc282731a5",
+      "bytes": 28551,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-mention-input",
+      "role": "catalog",
+      "upstream_path": "public/r/mention-input.json",
+      "library_path": "components/silicon-ui/public/r/mention-input.json",
+      "upstream_blob_sha": "703b5b1704ce179727abed903a62f3669c318aa1",
+      "library_blob_sha": "703b5b1704ce179727abed903a62f3669c318aa1",
+      "bytes": 45515,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-metric-card",
+      "role": "catalog",
+      "upstream_path": "public/r/metric-card.json",
+      "library_path": "components/silicon-ui/public/r/metric-card.json",
+      "upstream_blob_sha": "e534ad2c3884af8409cdc5aa59127fa7250c2d68",
+      "library_blob_sha": "e534ad2c3884af8409cdc5aa59127fa7250c2d68",
+      "bytes": 16182,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-money-input",
+      "role": "catalog",
+      "upstream_path": "public/r/money-input.json",
+      "library_path": "components/silicon-ui/public/r/money-input.json",
+      "upstream_blob_sha": "402e701863e3093afcbe848d8a0940b6065d7aa0",
+      "library_blob_sha": "402e701863e3093afcbe848d8a0940b6065d7aa0",
+      "bytes": 59349,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-multi-select",
+      "role": "catalog",
+      "upstream_path": "public/r/multi-select.json",
+      "library_path": "components/silicon-ui/public/r/multi-select.json",
+      "upstream_blob_sha": "4700695df4615534062bd2cf606c9cbd26790745",
+      "library_blob_sha": "4700695df4615534062bd2cf606c9cbd26790745",
+      "bytes": 31602,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-nav-list",
+      "role": "catalog",
+      "upstream_path": "public/r/nav-list.json",
+      "library_path": "components/silicon-ui/public/r/nav-list.json",
+      "upstream_blob_sha": "fdd3c1112e76256f7821d67ea484c7c0a384eb7f",
+      "library_blob_sha": "fdd3c1112e76256f7821d67ea484c7c0a384eb7f",
+      "bytes": 49681,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-newsletter-signup",
+      "role": "catalog",
+      "upstream_path": "public/r/newsletter-signup.json",
+      "library_path": "components/silicon-ui/public/r/newsletter-signup.json",
+      "upstream_blob_sha": "26176fbaed00adfdcac6c86a985f73f2bbdaceb2",
+      "library_blob_sha": "26176fbaed00adfdcac6c86a985f73f2bbdaceb2",
+      "bytes": 84390,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-notification-center",
+      "role": "catalog",
+      "upstream_path": "public/r/notification-center.json",
+      "library_path": "components/silicon-ui/public/r/notification-center.json",
+      "upstream_blob_sha": "bb8a110065901fddf5e421944dd17eed9332ce9d",
+      "library_blob_sha": "bb8a110065901fddf5e421944dd17eed9332ce9d",
+      "bytes": 42141,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-number-field",
+      "role": "catalog",
+      "upstream_path": "public/r/number-field.json",
+      "library_path": "components/silicon-ui/public/r/number-field.json",
+      "upstream_blob_sha": "6d22268983f76823efbafbeb70ae6d4f16bd2803",
+      "library_blob_sha": "6d22268983f76823efbafbeb70ae6d4f16bd2803",
+      "bytes": 45196,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-otp-input",
+      "role": "catalog",
+      "upstream_path": "public/r/otp-input.json",
+      "library_path": "components/silicon-ui/public/r/otp-input.json",
+      "upstream_blob_sha": "4203f102bdeae0cd334ae40405d607c328986a91",
+      "library_blob_sha": "4203f102bdeae0cd334ae40405d607c328986a91",
+      "bytes": 15895,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-page-bar",
+      "role": "catalog",
+      "upstream_path": "public/r/page-bar.json",
+      "library_path": "components/silicon-ui/public/r/page-bar.json",
+      "upstream_blob_sha": "ac45d5f00b177a926a8cc04fa5cf7b59973b063f",
+      "library_blob_sha": "ac45d5f00b177a926a8cc04fa5cf7b59973b063f",
+      "bytes": 3412,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-page-header",
+      "role": "catalog",
+      "upstream_path": "public/r/page-header.json",
+      "library_path": "components/silicon-ui/public/r/page-header.json",
+      "upstream_blob_sha": "1abdc8962e5fc84a29813446441c37f384b7557a",
+      "library_blob_sha": "1abdc8962e5fc84a29813446441c37f384b7557a",
+      "bytes": 113130,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-pagination",
+      "role": "catalog",
+      "upstream_path": "public/r/pagination.json",
+      "library_path": "components/silicon-ui/public/r/pagination.json",
+      "upstream_blob_sha": "06c9cc45adef444eaeccb7ee19bca847aececbc7",
+      "library_blob_sha": "06c9cc45adef444eaeccb7ee19bca847aececbc7",
+      "bytes": 8055,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-password-field",
+      "role": "catalog",
+      "upstream_path": "public/r/password-field.json",
+      "library_path": "components/silicon-ui/public/r/password-field.json",
+      "upstream_blob_sha": "cdd2a590013922535222771b0fab10108c5884bb",
+      "library_blob_sha": "cdd2a590013922535222771b0fab10108c5884bb",
+      "bytes": 11180,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-password-strength",
+      "role": "catalog",
+      "upstream_path": "public/r/password-strength.json",
+      "library_path": "components/silicon-ui/public/r/password-strength.json",
+      "upstream_blob_sha": "d35660ff4dc9487552d2e296bf05ae71700e495f",
+      "library_blob_sha": "d35660ff4dc9487552d2e296bf05ae71700e495f",
+      "bytes": 29715,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-phone-input",
+      "role": "catalog",
+      "upstream_path": "public/r/phone-input.json",
+      "library_path": "components/silicon-ui/public/r/phone-input.json",
+      "upstream_blob_sha": "228412a1e6a2657fa182a7ebd40ea91554180394",
+      "library_blob_sha": "228412a1e6a2657fa182a7ebd40ea91554180394",
+      "bytes": 72827,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-plan-comparison",
+      "role": "catalog",
+      "upstream_path": "public/r/plan-comparison.json",
+      "library_path": "components/silicon-ui/public/r/plan-comparison.json",
+      "upstream_blob_sha": "b54db51148356231fa375f3e4c942ffa3334e5cd",
+      "library_blob_sha": "b54db51148356231fa375f3e4c942ffa3334e5cd",
+      "bytes": 65252,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-popover",
+      "role": "catalog",
+      "upstream_path": "public/r/popover.json",
+      "library_path": "components/silicon-ui/public/r/popover.json",
+      "upstream_blob_sha": "ce007f67d6da46fb7c24980c9238f0dc8922e59c",
+      "library_blob_sha": "ce007f67d6da46fb7c24980c9238f0dc8922e59c",
+      "bytes": 7694,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-progress",
+      "role": "catalog",
+      "upstream_path": "public/r/progress.json",
+      "library_path": "components/silicon-ui/public/r/progress.json",
+      "upstream_blob_sha": "f7994aecf452b771a82ae785a7b38fd30175da0d",
+      "library_blob_sha": "f7994aecf452b771a82ae785a7b38fd30175da0d",
+      "bytes": 6475,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-radio-cards",
+      "role": "catalog",
+      "upstream_path": "public/r/radio-cards.json",
+      "library_path": "components/silicon-ui/public/r/radio-cards.json",
+      "upstream_blob_sha": "8ab1e0d1fe568b005f148bed3c14022d90d376d3",
+      "library_blob_sha": "8ab1e0d1fe568b005f148bed3c14022d90d376d3",
+      "bytes": 13830,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-radio-group",
+      "role": "catalog",
+      "upstream_path": "public/r/radio-group.json",
+      "library_path": "components/silicon-ui/public/r/radio-group.json",
+      "upstream_blob_sha": "4cba3ca69a32bbbd8e3940310cc585485899ef18",
+      "library_blob_sha": "4cba3ca69a32bbbd8e3940310cc585485899ef18",
+      "bytes": 21888,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-resizable-panels",
+      "role": "catalog",
+      "upstream_path": "public/r/resizable-panels.json",
+      "library_path": "components/silicon-ui/public/r/resizable-panels.json",
+      "upstream_blob_sha": "077ae727ecbd418c4958eb345b87b1687104bddc",
+      "library_blob_sha": "077ae727ecbd418c4958eb345b87b1687104bddc",
+      "bytes": 30372,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-rich-text-editor",
+      "role": "catalog",
+      "upstream_path": "public/r/rich-text-editor.json",
+      "library_path": "components/silicon-ui/public/r/rich-text-editor.json",
+      "upstream_blob_sha": "bfab4b777f964a16dfc1b7df47d4b0ad7f1cc789",
+      "library_blob_sha": "bfab4b777f964a16dfc1b7df47d4b0ad7f1cc789",
+      "bytes": 90173,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-scroll-area",
+      "role": "catalog",
+      "upstream_path": "public/r/scroll-area.json",
+      "library_path": "components/silicon-ui/public/r/scroll-area.json",
+      "upstream_blob_sha": "ce9c078df19c3586bbc7bd57fb9bdd7953539d6f",
+      "library_blob_sha": "ce9c078df19c3586bbc7bd57fb9bdd7953539d6f",
+      "bytes": 17123,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-search-field",
+      "role": "catalog",
+      "upstream_path": "public/r/search-field.json",
+      "library_path": "components/silicon-ui/public/r/search-field.json",
+      "upstream_blob_sha": "5d4bb28d2ecf3a58229e2dd4c1f1e2d6e6debc59",
+      "library_blob_sha": "5d4bb28d2ecf3a58229e2dd4c1f1e2d6e6debc59",
+      "bytes": 6817,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-segmented-control",
+      "role": "catalog",
+      "upstream_path": "public/r/segmented-control.json",
+      "library_path": "components/silicon-ui/public/r/segmented-control.json",
+      "upstream_blob_sha": "31605eddb36bd74591b91889440030277d0351a5",
+      "library_blob_sha": "31605eddb36bd74591b91889440030277d0351a5",
+      "bytes": 22781,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-select",
+      "role": "catalog",
+      "upstream_path": "public/r/select.json",
+      "library_path": "components/silicon-ui/public/r/select.json",
+      "upstream_blob_sha": "51b9e4995875eb332df1fc5f91da167f660f2bed",
+      "library_blob_sha": "51b9e4995875eb332df1fc5f91da167f660f2bed",
+      "bytes": 28923,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-shortcut-recorder",
+      "role": "catalog",
+      "upstream_path": "public/r/shortcut-recorder.json",
+      "library_path": "components/silicon-ui/public/r/shortcut-recorder.json",
+      "upstream_blob_sha": "4fa3f64f618f23a406ca57aa75d0afdaaa945268",
+      "library_blob_sha": "4fa3f64f618f23a406ca57aa75d0afdaaa945268",
+      "bytes": 45386,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-sign-in",
+      "role": "catalog",
+      "upstream_path": "public/r/sign-in.json",
+      "library_path": "components/silicon-ui/public/r/sign-in.json",
+      "upstream_blob_sha": "03f23c72c1ded4588a31149d0ba369e04a878372",
+      "library_blob_sha": "03f23c72c1ded4588a31149d0ba369e04a878372",
+      "bytes": 96844,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-signature-pad",
+      "role": "catalog",
+      "upstream_path": "public/r/signature-pad.json",
+      "library_path": "components/silicon-ui/public/r/signature-pad.json",
+      "upstream_blob_sha": "cbaa8cd1e787f4e14078800671e9d5edc45cb7b3",
+      "library_blob_sha": "cbaa8cd1e787f4e14078800671e9d5edc45cb7b3",
+      "bytes": 37243,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-signup-form",
+      "role": "catalog",
+      "upstream_path": "public/r/signup-form.json",
+      "library_path": "components/silicon-ui/public/r/signup-form.json",
+      "upstream_blob_sha": "a64f9a894bccd1cb3b5ccf5e5bb14f7aba0546eb",
+      "library_blob_sha": "a64f9a894bccd1cb3b5ccf5e5bb14f7aba0546eb",
+      "bytes": 73159,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-silicon-foundation",
+      "role": "support",
+      "upstream_path": "public/r/silicon-foundation.json",
+      "library_path": "components/silicon-ui/public/r/silicon-foundation.json",
+      "upstream_blob_sha": "d950cedc2151790a7e194a1ecda7ddf5b4791a0f",
+      "library_blob_sha": "d950cedc2151790a7e194a1ecda7ddf5b4791a0f",
+      "bytes": 30648,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-silicon-motion-tokens",
+      "role": "support",
+      "upstream_path": "public/r/silicon-motion-tokens.json",
+      "library_path": "components/silicon-ui/public/r/silicon-motion-tokens.json",
+      "upstream_blob_sha": "2342b5467f49119eed3ded6c6df08d7bc3f46b11",
+      "library_blob_sha": "2342b5467f49119eed3ded6c6df08d7bc3f46b11",
+      "bytes": 4187,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-site-footer",
+      "role": "catalog",
+      "upstream_path": "public/r/site-footer.json",
+      "library_path": "components/silicon-ui/public/r/site-footer.json",
+      "upstream_blob_sha": "ca19def603b96f9215cabee5c127e5af66f81d2b",
+      "library_blob_sha": "ca19def603b96f9215cabee5c127e5af66f81d2b",
+      "bytes": 64434,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-site-header",
+      "role": "catalog",
+      "upstream_path": "public/r/site-header.json",
+      "library_path": "components/silicon-ui/public/r/site-header.json",
+      "upstream_blob_sha": "d84151649a96fea85f345349e1bda03229756e94",
+      "library_blob_sha": "d84151649a96fea85f345349e1bda03229756e94",
+      "bytes": 76867,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-skeleton",
+      "role": "catalog",
+      "upstream_path": "public/r/skeleton.json",
+      "library_path": "components/silicon-ui/public/r/skeleton.json",
+      "upstream_blob_sha": "c8f1d257a3317e250dc001e4f24f7e9246804ae4",
+      "library_blob_sha": "c8f1d257a3317e250dc001e4f24f7e9246804ae4",
+      "bytes": 6717,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-slider",
+      "role": "catalog",
+      "upstream_path": "public/r/slider.json",
+      "library_path": "components/silicon-ui/public/r/slider.json",
+      "upstream_blob_sha": "63c6acb8d1ea5e8716194dfbc51850131f9d54e0",
+      "library_blob_sha": "63c6acb8d1ea5e8716194dfbc51850131f9d54e0",
+      "bytes": 34092,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-sortable-data-table",
+      "role": "catalog",
+      "upstream_path": "public/r/sortable-data-table.json",
+      "library_path": "components/silicon-ui/public/r/sortable-data-table.json",
+      "upstream_blob_sha": "0eb1728f058e82ff59e6c1902066d61125371233",
+      "library_blob_sha": "0eb1728f058e82ff59e6c1902066d61125371233",
+      "bytes": 34272,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-sparkline",
+      "role": "catalog",
+      "upstream_path": "public/r/sparkline.json",
+      "library_path": "components/silicon-ui/public/r/sparkline.json",
+      "upstream_blob_sha": "1796643472ea69f2ad45b2272c730c62d139ce6d",
+      "library_blob_sha": "1796643472ea69f2ad45b2272c730c62d139ce6d",
+      "bytes": 22764,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-stats-band",
+      "role": "catalog",
+      "upstream_path": "public/r/stats-band.json",
+      "library_path": "components/silicon-ui/public/r/stats-band.json",
+      "upstream_blob_sha": "3508d708ee4c1704ff237ba54483e2d06a93f6d3",
+      "library_blob_sha": "3508d708ee4c1704ff237ba54483e2d06a93f6d3",
+      "bytes": 52834,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-stepper",
+      "role": "catalog",
+      "upstream_path": "public/r/stepper.json",
+      "library_path": "components/silicon-ui/public/r/stepper.json",
+      "upstream_blob_sha": "49bcaccc9289712d808e9467f381fb9576123428",
+      "library_blob_sha": "49bcaccc9289712d808e9467f381fb9576123428",
+      "bytes": 20108,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-switch",
+      "role": "catalog",
+      "upstream_path": "public/r/switch.json",
+      "library_path": "components/silicon-ui/public/r/switch.json",
+      "upstream_blob_sha": "c0daeef76dffef24262f40e58e52523120d7e5b4",
+      "library_blob_sha": "c0daeef76dffef24262f40e58e52523120d7e5b4",
+      "bytes": 6745,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-tabs",
+      "role": "catalog",
+      "upstream_path": "public/r/tabs.json",
+      "library_path": "components/silicon-ui/public/r/tabs.json",
+      "upstream_blob_sha": "f5d02e402f8abfa7d664317b8ad8dc4d550a8e7c",
+      "library_blob_sha": "f5d02e402f8abfa7d664317b8ad8dc4d550a8e7c",
+      "bytes": 29307,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-tag-input",
+      "role": "catalog",
+      "upstream_path": "public/r/tag-input.json",
+      "library_path": "components/silicon-ui/public/r/tag-input.json",
+      "upstream_blob_sha": "f7f29036b617383f8334546656f4387059cb9faa",
+      "library_blob_sha": "f7f29036b617383f8334546656f4387059cb9faa",
+      "bytes": 18497,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-text-morph",
+      "role": "support",
+      "upstream_path": "public/r/text-morph.json",
+      "library_path": "components/silicon-ui/public/r/text-morph.json",
+      "upstream_blob_sha": "96e1a93d04f61a30c38f66aaafca2c557d556b15",
+      "library_blob_sha": "96e1a93d04f61a30c38f66aaafca2c557d556b15",
+      "bytes": 7280,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-textarea",
+      "role": "catalog",
+      "upstream_path": "public/r/textarea.json",
+      "library_path": "components/silicon-ui/public/r/textarea.json",
+      "upstream_blob_sha": "a51d84355cba8f03e6d9d6e16c440cc4261b32ea",
+      "library_blob_sha": "a51d84355cba8f03e6d9d6e16c440cc4261b32ea",
+      "bytes": 9977,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-time-picker",
+      "role": "catalog",
+      "upstream_path": "public/r/time-picker.json",
+      "library_path": "components/silicon-ui/public/r/time-picker.json",
+      "upstream_blob_sha": "16364b761f38e19c7c84bd7c3bdb614bc78f402a",
+      "library_blob_sha": "16364b761f38e19c7c84bd7c3bdb614bc78f402a",
+      "bytes": 25402,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-timeline",
+      "role": "catalog",
+      "upstream_path": "public/r/timeline.json",
+      "library_path": "components/silicon-ui/public/r/timeline.json",
+      "upstream_blob_sha": "376c90a399ee126e884e524a560815f0f3636a27",
+      "library_blob_sha": "376c90a399ee126e884e524a560815f0f3636a27",
+      "bytes": 27002,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-toast",
+      "role": "catalog",
+      "upstream_path": "public/r/toast.json",
+      "library_path": "components/silicon-ui/public/r/toast.json",
+      "upstream_blob_sha": "7e8177d2dbbf5d2abbf8b6ef89b3f21d93ca13a8",
+      "library_blob_sha": "7e8177d2dbbf5d2abbf8b6ef89b3f21d93ca13a8",
+      "bytes": 12882,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-tooltip",
+      "role": "catalog",
+      "upstream_path": "public/r/tooltip.json",
+      "library_path": "components/silicon-ui/public/r/tooltip.json",
+      "upstream_blob_sha": "4f8229b154cd450888002473a9c574c152be2ffc",
+      "library_blob_sha": "4f8229b154cd450888002473a9c574c152be2ffc",
+      "bytes": 7937,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-tree-view",
+      "role": "catalog",
+      "upstream_path": "public/r/tree-view.json",
+      "library_path": "components/silicon-ui/public/r/tree-view.json",
+      "upstream_blob_sha": "a4bfdd6e99b7d62320ba1b75191fa3b4eb6711f3",
+      "library_blob_sha": "a4bfdd6e99b7d62320ba1b75191fa3b4eb6711f3",
+      "bytes": 27578,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-treemap",
+      "role": "catalog",
+      "upstream_path": "public/r/treemap.json",
+      "library_path": "components/silicon-ui/public/r/treemap.json",
+      "upstream_blob_sha": "de052b0bbbd36e103d21d1f0dd79b89274e445bf",
+      "library_blob_sha": "de052b0bbbd36e103d21d1f0dd79b89274e445bf",
+      "bytes": 32532,
+      "match": true
+    },
+    {
+      "id": "silicon-ui-usage-meter",
+      "role": "catalog",
+      "upstream_path": "public/r/usage-meter.json",
+      "library_path": "components/silicon-ui/public/r/usage-meter.json",
+      "upstream_blob_sha": "6f1ed2dd622e7b87685556c0645e3e252177b3c2",
+      "library_blob_sha": "6f1ed2dd622e7b87685556c0645e3e252177b3c2",
+      "bytes": 31189,
+      "match": true
+    }
+  ],
+  "summary": {
+    "catalog_added": 100,
+    "supporting_packages": 6,
+    "matching_registry_bundles": 106,
+    "unique_new_catalog_hashes": 100,
+    "prior_catalog_count": 948,
+    "new_catalog_count": 1048,
+    "prior_hash_duplicates": 0,
+    "declared_registry_dependency_closure": true,
+    "runtime_tests": "not_run"
+  },
+  "supporting_artifacts": [
+    {
+      "upstream_path": "registry.json",
+      "library_path": "components/silicon-ui/registry.json",
+      "upstream_blob_sha": "51c810f9a6d60e249e99ec18be6948fa7597c5cf"
+    },
+    {
+      "upstream_path": "LICENSE",
+      "library_path": "licenses/silicon-ui-LICENSE.txt",
+      "upstream_blob_sha": "c07b78984bdc1a5c6e7ae338216185b0f50d4f3f"
+    },
+    {
+      "upstream_path": "site/public/media/CREDITS.md",
+      "library_path": "licenses/silicon-ui-CREDITS.md",
+      "upstream_blob_sha": "7b9563010c6351caf7f79d30d8504d76c32db7eb"
+    }
+  ]
+}

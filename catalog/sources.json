@@ -73,5 +73,10 @@
     "name": "TuffUI",
     "url": "https://github.com/yurigok/tuffui",
     "policy": "MIT LICENSE pinned at d1d54471ba509cc3b7a0de4d977f184f5ec17fd3; source-only UI and blocks. Review theme, shared dependencies, demo state, third-party assets; no runtime qualification."
+  },
+  {
+    "name": "Silicon UI",
+    "url": "https://github.com/teamofsilicons/silicon-ui",
+    "policy": "MIT root LICENSE at 397146334e7fda5c38fd20c9f9e23811352aea1d; 106 exact source-containing registry bundles (100 catalog items, six supports). CSS modules, React 19; retain notices, review third-party assets and test integration separately."
   }
 ]
