@@ -78,5 +78,10 @@
     "name": "Silicon UI",
     "url": "https://github.com/teamofsilicons/silicon-ui",
     "policy": "MIT root LICENSE at 397146334e7fda5c38fd20c9f9e23811352aea1d; 106 exact source-containing registry bundles (100 catalog items, six supports). CSS modules, React 19; retain notices, review third-party assets and test integration separately."
+  },
+  {
+    "name": "Cult UI",
+    "url": "https://github.com/nolly-studio/cult-ui",
+    "policy": "MIT root LICENSE.md at d71b1428b811c2779d46ea41b7ef8c9f9c9991c2; 100 embedded-source packages. Preserve notices; independently qualify dependencies and assets."
   }
 ]

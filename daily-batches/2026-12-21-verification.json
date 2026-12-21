@@ -1,0 +1,729 @@
+{
+  "date": "2026-12-21",
+  "source_repository": "nolly-studio/cult-ui",
+  "upstream_revision": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+  "prior_head": "47954ebe0d9640858e42972f8389a2ad46fdef4d",
+  "source_verification_commit": "2fa49b74c7b51563b98a90afc35efe200e6fd8f7",
+  "acquired": 100,
+  "prior_records_preserved": 1048,
+  "total": 1148,
+  "distinct_known_source_hashes": 915,
+  "category_counts": {
+    "cult-ui/workflows-data": 17,
+    "cult-ui/visual-effects": 25,
+    "cult-ui/inputs-forms": 11,
+    "cult-ui/navigation-media": 17,
+    "cult-ui/controls-feedback": 14,
+    "cult-ui/marketing-sections": 8,
+    "cult-ui/typography": 8
+  },
+  "source_matches": 100,
+  "source_hash_duplicate_count": 0,
+  "verification_method": "Fetched each pinned upstream package; required registry identity and embedded nonempty source; created staged tree; read all 100 packages back from immutable staged commit and compared Git blob SHAs. License and registry also matched. Final tree inherits staged source tree.",
+  "license_blob_sha": "4420c7b454948b901a339b59590c87e856db9eac",
+  "registry_blob_sha": "f2d1b82abfe608aae930356b889e5e09970cd411",
+  "declared_cult_url_dependencies_missing": [],
+  "qualification": "not performed",
+  "records": [
+    {
+      "id": "cult-ui-rolling-number",
+      "upstream": "apps/www/public/r/rolling-number.json",
+      "library": "components/cult-ui/public/r/rolling-number.json",
+      "sha": "e2e632b7526c44d55d5473e5ba658e362b5eace4",
+      "match": true
+    },
+    {
+      "id": "cult-ui-texture-overlay",
+      "upstream": "apps/www/public/r/texture-overlay.json",
+      "library": "components/cult-ui/public/r/texture-overlay.json",
+      "sha": "58434f03111e36a9708b5eab34ffce2bac6f887f",
+      "match": true
+    },
+    {
+      "id": "cult-ui-base-select",
+      "upstream": "apps/www/public/r/base-select.json",
+      "library": "components/cult-ui/public/r/base-select.json",
+      "sha": "dc930f649b47698fa44db8d31f74519ebdae01a5",
+      "match": true
+    },
+    {
+      "id": "cult-ui-base-tooltip",
+      "upstream": "apps/www/public/r/base-tooltip.json",
+      "library": "components/cult-ui/public/r/base-tooltip.json",
+      "sha": "2742ea2d38f37ed522ce0ed5d012bf361274678a",
+      "match": true
+    },
+    {
+      "id": "cult-ui-gateway-endpoint-illustration",
+      "upstream": "apps/www/public/r/gateway-endpoint-illustration.json",
+      "library": "components/cult-ui/public/r/gateway-endpoint-illustration.json",
+      "sha": "8aefeefda4283df7364795bd6517fb571afb8e6c",
+      "match": true
+    },
+    {
+      "id": "cult-ui-gateway-route-illustration",
+      "upstream": "apps/www/public/r/gateway-route-illustration.json",
+      "library": "components/cult-ui/public/r/gateway-route-illustration.json",
+      "sha": "71a0bac9c002936e668efc9a628c5e25048cbd3d",
+      "match": true
+    },
+    {
+      "id": "cult-ui-gateway-svg-illustration",
+      "upstream": "apps/www/public/r/gateway-svg-illustration.json",
+      "library": "components/cult-ui/public/r/gateway-svg-illustration.json",
+      "sha": "57d3b92ebac77a578123277fd9159d8c1158a894",
+      "match": true
+    },
+    {
+      "id": "cult-ui-halo-dropzone",
+      "upstream": "apps/www/public/r/halo-dropzone.json",
+      "library": "components/cult-ui/public/r/halo-dropzone.json",
+      "sha": "86217cd9dd2834944d98a8092a365ef9d129b338",
+      "match": true
+    },
+    {
+      "id": "cult-ui-halo-search",
+      "upstream": "apps/www/public/r/halo-search.json",
+      "library": "components/cult-ui/public/r/halo-search.json",
+      "sha": "d0609b6a41c0d44c78f647fd651c52f201397f9b",
+      "match": true
+    },
+    {
+      "id": "cult-ui-halo-button",
+      "upstream": "apps/www/public/r/halo-button.json",
+      "library": "components/cult-ui/public/r/halo-button.json",
+      "sha": "288a006f9c0973cb48dfa70b148d6b5b64e34811",
+      "match": true
+    },
+    {
+      "id": "cult-ui-halo-card",
+      "upstream": "apps/www/public/r/halo-card.json",
+      "library": "components/cult-ui/public/r/halo-card.json",
+      "sha": "766e8dbb7db0861ab7e0098f30d7f78d43cbdbb8",
+      "match": true
+    },
+    {
+      "id": "cult-ui-halo-tabs",
+      "upstream": "apps/www/public/r/halo-tabs.json",
+      "library": "components/cult-ui/public/r/halo-tabs.json",
+      "sha": "f69719b19e07933e991beb5689477ac381f6083d",
+      "match": true
+    },
+    {
+      "id": "cult-ui-halo-segmented",
+      "upstream": "apps/www/public/r/halo-segmented.json",
+      "library": "components/cult-ui/public/r/halo-segmented.json",
+      "sha": "515270f45fb6ee2a9f0704a349415f0ed67babf9",
+      "match": true
+    },
+    {
+      "id": "cult-ui-halo-toggle-group",
+      "upstream": "apps/www/public/r/halo-toggle-group.json",
+      "library": "components/cult-ui/public/r/halo-toggle-group.json",
+      "sha": "ebffcebd36f95e4b05f0d8cd19539daf1a5a3cf2",
+      "match": true
+    },
+    {
+      "id": "cult-ui-halo-notification",
+      "upstream": "apps/www/public/r/halo-notification.json",
+      "library": "components/cult-ui/public/r/halo-notification.json",
+      "sha": "94b531064b583ff6f72be26522a1bebd31ed9263",
+      "match": true
+    },
+    {
+      "id": "cult-ui-halo-toast",
+      "upstream": "apps/www/public/r/halo-toast.json",
+      "library": "components/cult-ui/public/r/halo-toast.json",
+      "sha": "ea988ca849d355f5c41bf13f9d3ac5059a27a388",
+      "match": true
+    },
+    {
+      "id": "cult-ui-halo-switch",
+      "upstream": "apps/www/public/r/halo-switch.json",
+      "library": "components/cult-ui/public/r/halo-switch.json",
+      "sha": "4502d9cd3f94067eff819bab5d4f8edc3a3d32c1",
+      "match": true
+    },
+    {
+      "id": "cult-ui-halo-input",
+      "upstream": "apps/www/public/r/halo-input.json",
+      "library": "components/cult-ui/public/r/halo-input.json",
+      "sha": "604a954c0a5d8a2f708b13d3794dd5574d887b2b",
+      "match": true
+    },
+    {
+      "id": "cult-ui-halo-field",
+      "upstream": "apps/www/public/r/halo-field.json",
+      "library": "components/cult-ui/public/r/halo-field.json",
+      "sha": "36c7706dcf5401a2f829393f11c2baccddce566f",
+      "match": true
+    },
+    {
+      "id": "cult-ui-halo-progress",
+      "upstream": "apps/www/public/r/halo-progress.json",
+      "library": "components/cult-ui/public/r/halo-progress.json",
+      "sha": "9fe59ef4cad1cb58b84771f1e93c9e37e3b0ba04",
+      "match": true
+    },
+    {
+      "id": "cult-ui-halo-badge",
+      "upstream": "apps/www/public/r/halo-badge.json",
+      "library": "components/cult-ui/public/r/halo-badge.json",
+      "sha": "372745659a7147de3d8ff1f5b32f7fcfbaa7e39f",
+      "match": true
+    },
+    {
+      "id": "cult-ui-halo-select",
+      "upstream": "apps/www/public/r/halo-select.json",
+      "library": "components/cult-ui/public/r/halo-select.json",
+      "sha": "0d4297148619721e06ac90fdb7eb96d0a30fd261",
+      "match": true
+    },
+    {
+      "id": "cult-ui-prompt-composer",
+      "upstream": "apps/www/public/r/prompt-composer.json",
+      "library": "components/cult-ui/public/r/prompt-composer.json",
+      "sha": "2a4eebeec79f58f5e3a45dc4ce1db095793674cb",
+      "match": true
+    },
+    {
+      "id": "cult-ui-wizard-expandable",
+      "upstream": "apps/www/public/r/wizard-expandable.json",
+      "library": "components/cult-ui/public/r/wizard-expandable.json",
+      "sha": "a123a35fc40fc6d79e2658ea5f991fd7f20b4027",
+      "match": true
+    },
+    {
+      "id": "cult-ui-timer",
+      "upstream": "apps/www/public/r/timer.json",
+      "library": "components/cult-ui/public/r/timer.json",
+      "sha": "303fe1246c7130bde8090616a5a7599141d7276a",
+      "match": true
+    },
+    {
+      "id": "cult-ui-direction-aware-tabs",
+      "upstream": "apps/www/public/r/direction-aware-tabs.json",
+      "library": "components/cult-ui/public/r/direction-aware-tabs.json",
+      "sha": "4edfd41d7d776b97c40a7986607105fa349f3298",
+      "match": true
+    },
+    {
+      "id": "cult-ui-side-panel",
+      "upstream": "apps/www/public/r/side-panel.json",
+      "library": "components/cult-ui/public/r/side-panel.json",
+      "sha": "60027855a9192bfd0fa87781817582621c3a647b",
+      "match": true
+    },
+    {
+      "id": "cult-ui-three-d-carousel",
+      "upstream": "apps/www/public/r/three-d-carousel.json",
+      "library": "components/cult-ui/public/r/three-d-carousel.json",
+      "sha": "c9bf67ccb3b4646f9af167d7dc34080ed8d3760d",
+      "match": true
+    },
+    {
+      "id": "cult-ui-sortable-list",
+      "upstream": "apps/www/public/r/sortable-list.json",
+      "library": "components/cult-ui/public/r/sortable-list.json",
+      "sha": "63344bc9ba5cbb281c6efab1e39f2dcaf9d48372",
+      "match": true
+    },
+    {
+      "id": "cult-ui-popover",
+      "upstream": "apps/www/public/r/popover.json",
+      "library": "components/cult-ui/public/r/popover.json",
+      "sha": "122b435daf165098ef679192fe416bf1aabd8d1d",
+      "match": true
+    },
+    {
+      "id": "cult-ui-floating-panel",
+      "upstream": "apps/www/public/r/floating-panel.json",
+      "library": "components/cult-ui/public/r/floating-panel.json",
+      "sha": "f0806ebf75b81633a5efcbaadd6700f760dee5c4",
+      "match": true
+    },
+    {
+      "id": "cult-ui-color-picker",
+      "upstream": "apps/www/public/r/color-picker.json",
+      "library": "components/cult-ui/public/r/color-picker.json",
+      "sha": "1dda713819c4ef84dd1537b3c13d80ade8bf27ab",
+      "match": true
+    },
+    {
+      "id": "cult-ui-popover-form",
+      "upstream": "apps/www/public/r/popover-form.json",
+      "library": "components/cult-ui/public/r/popover-form.json",
+      "sha": "e327618f8d9251a27d81125f7d473e08652799cb",
+      "match": true
+    },
+    {
+      "id": "cult-ui-expandable",
+      "upstream": "apps/www/public/r/expandable.json",
+      "library": "components/cult-ui/public/r/expandable.json",
+      "sha": "b8ac536558b3857cc7925800c228c1a48463d36f",
+      "match": true
+    },
+    {
+      "id": "cult-ui-logo-carousel",
+      "upstream": "apps/www/public/r/logo-carousel.json",
+      "library": "components/cult-ui/public/r/logo-carousel.json",
+      "sha": "7eca165a7dbee6bc6d04bf6d28c06418402ae6a1",
+      "match": true
+    },
+    {
+      "id": "cult-ui-loading-carousel",
+      "upstream": "apps/www/public/r/loading-carousel.json",
+      "library": "components/cult-ui/public/r/loading-carousel.json",
+      "sha": "7a3ef87d60ced5f05da437ec28f6d9bf71a6cc31",
+      "match": true
+    },
+    {
+      "id": "cult-ui-hover-video-player",
+      "upstream": "apps/www/public/r/hover-video-player.json",
+      "library": "components/cult-ui/public/r/hover-video-player.json",
+      "sha": "0a3ec50a0e88902d8b5d3670e8668e12de1b8e80",
+      "match": true
+    },
+    {
+      "id": "cult-ui-feature-carousel",
+      "upstream": "apps/www/public/r/feature-carousel.json",
+      "library": "components/cult-ui/public/r/feature-carousel.json",
+      "sha": "63c0135468dc4f5bbcb42180ca0816a30e470022",
+      "match": true
+    },
+    {
+      "id": "cult-ui-choice-poll",
+      "upstream": "apps/www/public/r/choice-poll.json",
+      "library": "components/cult-ui/public/r/choice-poll.json",
+      "sha": "102ac2c596735263cd21635a229d8277ed7b2396",
+      "match": true
+    },
+    {
+      "id": "cult-ui-feature-poll",
+      "upstream": "apps/www/public/r/feature-poll.json",
+      "library": "components/cult-ui/public/r/feature-poll.json",
+      "sha": "08e605b5fdc7a0522b9836eaa274170885e73705",
+      "match": true
+    },
+    {
+      "id": "cult-ui-feature-voting",
+      "upstream": "apps/www/public/r/feature-voting.json",
+      "library": "components/cult-ui/public/r/feature-voting.json",
+      "sha": "a552a7b53e44ac24ed335bb246ab04419798ba07",
+      "match": true
+    },
+    {
+      "id": "cult-ui-poll-widget",
+      "upstream": "apps/www/public/r/poll-widget.json",
+      "library": "components/cult-ui/public/r/poll-widget.json",
+      "sha": "76cffe90863d208e61ddc648cf3a1aba57a0b778",
+      "match": true
+    },
+    {
+      "id": "cult-ui-prompt-library",
+      "upstream": "apps/www/public/r/prompt-library.json",
+      "library": "components/cult-ui/public/r/prompt-library.json",
+      "sha": "beda449631496111d03ce7064bb2ad3e1f489b77",
+      "match": true
+    },
+    {
+      "id": "cult-ui-ai-instructions",
+      "upstream": "apps/www/public/r/ai-instructions.json",
+      "library": "components/cult-ui/public/r/ai-instructions.json",
+      "sha": "a56216f3adc6b0e9cf2c3521700daad856f2a1cc",
+      "match": true
+    },
+    {
+      "id": "cult-ui-youtube-video-player",
+      "upstream": "apps/www/public/r/youtube-video-player.json",
+      "library": "components/cult-ui/public/r/youtube-video-player.json",
+      "sha": "f4ed62bb52e2f0bb025d1bfbf7fe4e3633cc6891",
+      "match": true
+    },
+    {
+      "id": "cult-ui-toolbar-expandable",
+      "upstream": "apps/www/public/r/toolbar-expandable.json",
+      "library": "components/cult-ui/public/r/toolbar-expandable.json",
+      "sha": "b5366fad86c7fe55d0d75f316e64e5bb1f70846c",
+      "match": true
+    },
+    {
+      "id": "cult-ui-code-block",
+      "upstream": "apps/www/public/r/code-block.json",
+      "library": "components/cult-ui/public/r/code-block.json",
+      "sha": "309f635aa4866d7b479d091ebff2477d85f74812",
+      "match": true
+    },
+    {
+      "id": "cult-ui-family-drawer",
+      "upstream": "apps/www/public/r/family-drawer.json",
+      "library": "components/cult-ui/public/r/family-drawer.json",
+      "sha": "c1ef0754687f3a7f4c920f0dead89b1b5f6ad0b0",
+      "match": true
+    },
+    {
+      "id": "cult-ui-expandable-screen",
+      "upstream": "apps/www/public/r/expandable-screen.json",
+      "library": "components/cult-ui/public/r/expandable-screen.json",
+      "sha": "ac5e574559cc02c47d932cac2f941cb93d6b0bdb",
+      "match": true
+    },
+    {
+      "id": "cult-ui-onboarding",
+      "upstream": "apps/www/public/r/onboarding.json",
+      "library": "components/cult-ui/public/r/onboarding.json",
+      "sha": "9abdc9528e46dd32e242f0c662f5a09d17039621",
+      "match": true
+    },
+    {
+      "id": "cult-ui-terminal-animation",
+      "upstream": "apps/www/public/r/terminal-animation.json",
+      "library": "components/cult-ui/public/r/terminal-animation.json",
+      "sha": "6d4b8a618682e4a9c894ad9ca7888b011d5b30b6",
+      "match": true
+    },
+    {
+      "id": "cult-ui-hero-dithering",
+      "upstream": "apps/www/public/r/hero-dithering.json",
+      "library": "components/cult-ui/public/r/hero-dithering.json",
+      "sha": "d6e379582e60ed6be1bdf24eaca7ab7da1b88258",
+      "match": true
+    },
+    {
+      "id": "cult-ui-hero-color-panel",
+      "upstream": "apps/www/public/r/hero-color-panel.json",
+      "library": "components/cult-ui/public/r/hero-color-panel.json",
+      "sha": "a27aa2d088d3ed978c378e754c01ac237a2cd3b8",
+      "match": true
+    },
+    {
+      "id": "cult-ui-hero-static-radial-gradient",
+      "upstream": "apps/www/public/r/hero-static-radial-gradient.json",
+      "library": "components/cult-ui/public/r/hero-static-radial-gradient.json",
+      "sha": "069e690393e69885d10f3e7f39cb9bd393875381",
+      "match": true
+    },
+    {
+      "id": "cult-ui-hero-heatmap",
+      "upstream": "apps/www/public/r/hero-heatmap.json",
+      "library": "components/cult-ui/public/r/hero-heatmap.json",
+      "sha": "cc89ca34d671220d7601d93cce184dbb3d1256b9",
+      "match": true
+    },
+    {
+      "id": "cult-ui-hero-liquid-metal",
+      "upstream": "apps/www/public/r/hero-liquid-metal.json",
+      "library": "components/cult-ui/public/r/hero-liquid-metal.json",
+      "sha": "41616a3bef6f928272bd2536d9ae8116a15d90d0",
+      "match": true
+    },
+    {
+      "id": "cult-ui-tabs-illustration-vercel",
+      "upstream": "apps/www/public/r/tabs-illustration-vercel.json",
+      "library": "components/cult-ui/public/r/tabs-illustration-vercel.json",
+      "sha": "e92d2eb7d275a5f21f860d15140b6b27313e27ed",
+      "match": true
+    },
+    {
+      "id": "cult-ui-marketing-hero-analytics",
+      "upstream": "apps/www/public/r/marketing-hero-analytics.json",
+      "library": "components/cult-ui/public/r/marketing-hero-analytics.json",
+      "sha": "504ddcb53d28219e44cddcf3270d91788c1daf6a",
+      "match": true
+    },
+    {
+      "id": "cult-ui-marketing-feature-code",
+      "upstream": "apps/www/public/r/marketing-feature-code.json",
+      "library": "components/cult-ui/public/r/marketing-feature-code.json",
+      "sha": "f0c83a9a0ef4d411dad0f8db1bff4d2f110d65e3",
+      "match": true
+    },
+    {
+      "id": "cult-ui-feature-sticky-section",
+      "upstream": "apps/www/public/r/feature-sticky-section.json",
+      "library": "components/cult-ui/public/r/feature-sticky-section.json",
+      "sha": "28fa50e8014bc74cf94782abbc983989fd97b57e",
+      "match": true
+    },
+    {
+      "id": "cult-ui-analytics-chart",
+      "upstream": "apps/www/public/r/analytics-chart.json",
+      "library": "components/cult-ui/public/r/analytics-chart.json",
+      "sha": "671583f7bd767870d90cb809f2f8a593e309421d",
+      "match": true
+    },
+    {
+      "id": "cult-ui-kanban-board",
+      "upstream": "apps/www/public/r/kanban-board.json",
+      "library": "components/cult-ui/public/r/kanban-board.json",
+      "sha": "b1f3338be899f53b0f5f8fe8d835da24bd0ee0ca",
+      "match": true
+    },
+    {
+      "id": "cult-ui-collab-avatar",
+      "upstream": "apps/www/public/r/collab-avatar.json",
+      "library": "components/cult-ui/public/r/collab-avatar.json",
+      "sha": "36514eec0e0561959ce072b013f97b3d86edf459",
+      "match": true
+    },
+    {
+      "id": "cult-ui-collab-toolbar",
+      "upstream": "apps/www/public/r/collab-toolbar.json",
+      "library": "components/cult-ui/public/r/collab-toolbar.json",
+      "sha": "0bd6ea4bbc90427571d3d88ca6595f29cf56b69e",
+      "match": true
+    },
+    {
+      "id": "cult-ui-text-animate",
+      "upstream": "apps/www/public/r/text-animate.json",
+      "library": "components/cult-ui/public/r/text-animate.json",
+      "sha": "8725bb43209633a5160ed9e3ca65119a9a27c284",
+      "match": true
+    },
+    {
+      "id": "cult-ui-bg-media",
+      "upstream": "apps/www/public/r/bg-media.json",
+      "library": "components/cult-ui/public/r/bg-media.json",
+      "sha": "e5aa21f43760ca33d7a88f381fa34f8375575a05",
+      "match": true
+    },
+    {
+      "id": "cult-ui-tweet-grid",
+      "upstream": "apps/www/public/r/tweet-grid.json",
+      "library": "components/cult-ui/public/r/tweet-grid.json",
+      "sha": "7d840d37914a8a7d86c9d8dd71e3d56e3b16238c",
+      "match": true
+    },
+    {
+      "id": "cult-ui-gradient-heading",
+      "upstream": "apps/www/public/r/gradient-heading.json",
+      "library": "components/cult-ui/public/r/gradient-heading.json",
+      "sha": "ba0e6365472fec1065101c7e9f48653273b09d27",
+      "match": true
+    },
+    {
+      "id": "cult-ui-typewriter",
+      "upstream": "apps/www/public/r/typewriter.json",
+      "library": "components/cult-ui/public/r/typewriter.json",
+      "sha": "3ed7fa13aa206da0717bd35d45a623b29f806079",
+      "match": true
+    },
+    {
+      "id": "cult-ui-dock",
+      "upstream": "apps/www/public/r/dock.json",
+      "library": "components/cult-ui/public/r/dock.json",
+      "sha": "0f27e300a95ebd92ef82acf293c6e76a75081d6a",
+      "match": true
+    },
+    {
+      "id": "cult-ui-canvas-fractal-grid",
+      "upstream": "apps/www/public/r/canvas-fractal-grid.json",
+      "library": "components/cult-ui/public/r/canvas-fractal-grid.json",
+      "sha": "d5262983814b3c029f9b1b9bb5a3ef17d8e69037",
+      "match": true
+    },
+    {
+      "id": "cult-ui-bg-animated-fractal-dot-grid",
+      "upstream": "apps/www/public/r/bg-animated-fractal-dot-grid.json",
+      "library": "components/cult-ui/public/r/bg-animated-fractal-dot-grid.json",
+      "sha": "eb28e00b03e3ec0eb368b577a0a5b6a73b5d1be0",
+      "match": true
+    },
+    {
+      "id": "cult-ui-text-gif",
+      "upstream": "apps/www/public/r/text-gif.json",
+      "library": "components/cult-ui/public/r/text-gif.json",
+      "sha": "18f71f13472f56dab435b381beedc5856919f468",
+      "match": true
+    },
+    {
+      "id": "cult-ui-grid-beam",
+      "upstream": "apps/www/public/r/grid-beam.json",
+      "library": "components/cult-ui/public/r/grid-beam.json",
+      "sha": "d771dfd44b88e8a0981e92064152d6954fe38751",
+      "match": true
+    },
+    {
+      "id": "cult-ui-mock-browser-window",
+      "upstream": "apps/www/public/r/mock-browser-window.json",
+      "library": "components/cult-ui/public/r/mock-browser-window.json",
+      "sha": "8e9fbcb1e9bbfa7faaf49b51faf2a6a987b4de7c",
+      "match": true
+    },
+    {
+      "id": "cult-ui-pixel-heading-character",
+      "upstream": "apps/www/public/r/pixel-heading-character.json",
+      "library": "components/cult-ui/public/r/pixel-heading-character.json",
+      "sha": "14045708a92d53b9a3c469951b860c8d0d33c950",
+      "match": true
+    },
+    {
+      "id": "cult-ui-pixel-heading-word",
+      "upstream": "apps/www/public/r/pixel-heading-word.json",
+      "library": "components/cult-ui/public/r/pixel-heading-word.json",
+      "sha": "c4dea8027044ab6044c243101b38d00c91462982",
+      "match": true
+    },
+    {
+      "id": "cult-ui-pixel-paragraph-words-inverse",
+      "upstream": "apps/www/public/r/pixel-paragraph-words-inverse.json",
+      "library": "components/cult-ui/public/r/pixel-paragraph-words-inverse.json",
+      "sha": "aa354e03428733122aebf2428935ed37f276ba0a",
+      "match": true
+    },
+    {
+      "id": "cult-ui-pixel-paragraph-words",
+      "upstream": "apps/www/public/r/pixel-paragraph-words.json",
+      "library": "components/cult-ui/public/r/pixel-paragraph-words.json",
+      "sha": "4f983c7e4661979b6217f8fe54026ae6ffa446d6",
+      "match": true
+    },
+    {
+      "id": "cult-ui-illustration-card-grid",
+      "upstream": "apps/www/public/r/illustration-card-grid.json",
+      "library": "components/cult-ui/public/r/illustration-card-grid.json",
+      "sha": "b5d62cf5e8e3134970e582731007e7756d01ffd2",
+      "match": true
+    },
+    {
+      "id": "cult-ui-illustration-cursor",
+      "upstream": "apps/www/public/r/illustration-cursor.json",
+      "library": "components/cult-ui/public/r/illustration-cursor.json",
+      "sha": "f2be8ce6229a38da815f528b163cf633fca99848",
+      "match": true
+    },
+    {
+      "id": "cult-ui-illustration-comment-bubble",
+      "upstream": "apps/www/public/r/illustration-comment-bubble.json",
+      "library": "components/cult-ui/public/r/illustration-comment-bubble.json",
+      "sha": "d1b113d49b668e7c337b7d6cca863c932b80823b",
+      "match": true
+    },
+    {
+      "id": "cult-ui-illustration-fluid-rendering",
+      "upstream": "apps/www/public/r/illustration-fluid-rendering.json",
+      "library": "components/cult-ui/public/r/illustration-fluid-rendering.json",
+      "sha": "38b9e9cbd0b6c109e871037909f31c9303ebca20",
+      "match": true
+    },
+    {
+      "id": "cult-ui-illustration-globe-vercel",
+      "upstream": "apps/www/public/r/illustration-globe-vercel.json",
+      "library": "components/cult-ui/public/r/illustration-globe-vercel.json",
+      "sha": "91213f6d67478b9ae93be60e5f220ba05854d2c4",
+      "match": true
+    },
+    {
+      "id": "cult-ui-illustration-graph",
+      "upstream": "apps/www/public/r/illustration-graph.json",
+      "library": "components/cult-ui/public/r/illustration-graph.json",
+      "sha": "f8a15fb45573c23a6bea65c9223681e78e2411a1",
+      "match": true
+    },
+    {
+      "id": "cult-ui-mac-screen",
+      "upstream": "apps/www/public/r/mac-screen.json",
+      "library": "components/cult-ui/public/r/mac-screen.json",
+      "sha": "8ec92614e7d4e8dcab094126de682d8c81bf86b7",
+      "match": true
+    },
+    {
+      "id": "cult-ui-globe",
+      "upstream": "apps/www/public/r/globe.json",
+      "library": "components/cult-ui/public/r/globe.json",
+      "sha": "d367076606289880152f975deb083a1fe3fe2f06",
+      "match": true
+    },
+    {
+      "id": "cult-ui-file-icons",
+      "upstream": "apps/www/public/r/file-icons.json",
+      "library": "components/cult-ui/public/r/file-icons.json",
+      "sha": "31af559802273a10657ac4cf4d89fc1607899b54",
+      "match": true
+    },
+    {
+      "id": "cult-ui-cosmic-button",
+      "upstream": "apps/www/public/r/cosmic-button.json",
+      "library": "components/cult-ui/public/r/cosmic-button.json",
+      "sha": "cb240804591b63a3386af05a927a2ee8788e64f4",
+      "match": true
+    },
+    {
+      "id": "cult-ui-texture-button",
+      "upstream": "apps/www/public/r/texture-button.json",
+      "library": "components/cult-ui/public/r/texture-button.json",
+      "sha": "cffa1704cc1b2fc99bb46e919fcc5d0b99afbf61",
+      "match": true
+    },
+    {
+      "id": "cult-ui-texture-card",
+      "upstream": "apps/www/public/r/texture-card.json",
+      "library": "components/cult-ui/public/r/texture-card.json",
+      "sha": "a108ea56aa0b52d33caa3826b7cd78b93c5cf25c",
+      "match": true
+    },
+    {
+      "id": "cult-ui-shift-card",
+      "upstream": "apps/www/public/r/shift-card.json",
+      "library": "components/cult-ui/public/r/shift-card.json",
+      "sha": "08682a473e61bcc3cfe1aa7b2584043b6f995da5",
+      "match": true
+    },
+    {
+      "id": "cult-ui-minimal-card",
+      "upstream": "apps/www/public/r/minimal-card.json",
+      "library": "components/cult-ui/public/r/minimal-card.json",
+      "sha": "1dd99bff8e077028b152187b6cbfbe4e217f1355",
+      "match": true
+    },
+    {
+      "id": "cult-ui-cutout-card",
+      "upstream": "apps/www/public/r/cutout-card.json",
+      "library": "components/cult-ui/public/r/cutout-card.json",
+      "sha": "87c3473fc65db872520e4ecdde3fd657086d689e",
+      "match": true
+    },
+    {
+      "id": "cult-ui-dynamic-island",
+      "upstream": "apps/www/public/r/dynamic-island.json",
+      "library": "components/cult-ui/public/r/dynamic-island.json",
+      "sha": "1748933eb1efc9d5d4db4966c9f3a21b03c78249",
+      "match": true
+    },
+    {
+      "id": "cult-ui-bg-animated-gradient",
+      "upstream": "apps/www/public/r/bg-animated-gradient.json",
+      "library": "components/cult-ui/public/r/bg-animated-gradient.json",
+      "sha": "88990e33958ecc6d91a131b83d7f95b5ba45bd27",
+      "match": true
+    },
+    {
+      "id": "cult-ui-bg-image-texture",
+      "upstream": "apps/www/public/r/bg-image-texture.json",
+      "library": "components/cult-ui/public/r/bg-image-texture.json",
+      "sha": "ccc471253cd6e79715cf7ce701e6161d0d94a7c1",
+      "match": true
+    },
+    {
+      "id": "cult-ui-shader-lens-blur",
+      "upstream": "apps/www/public/r/shader-lens-blur.json",
+      "library": "components/cult-ui/public/r/shader-lens-blur.json",
+      "sha": "c362d83b286b2fd1df392df7fb8ecdcacb6f6881",
+      "match": true
+    },
+    {
+      "id": "cult-ui-edge-blur",
+      "upstream": "apps/www/public/r/edge-blur.json",
+      "library": "components/cult-ui/public/r/edge-blur.json",
+      "sha": "071bb6517e9fbf7be9ad65dd34e191aa06245fc7",
+      "match": true
+    },
+    {
+      "id": "cult-ui-dither-image",
+      "upstream": "apps/www/public/r/dither-image.json",
+      "library": "components/cult-ui/public/r/dither-image.json",
+      "sha": "5a0bb78dda99ccd253baff7bcaf5df2d4eb4e060",
+      "match": true
+    }
+  ]
+}
