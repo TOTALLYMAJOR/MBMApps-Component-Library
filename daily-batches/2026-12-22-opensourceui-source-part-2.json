@@ -1,0 +1,194 @@
+[
+  {
+    "path": "components/inputs/input-group-field.tsx",
+    "sha": "9870186cfb18b654036edc392f14de61cc7c0045",
+    "name": "input-group-field",
+    "category": "inputs",
+    "local": "components/opensourceui/components/inputs/input-group-field.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 3423
+  },
+  {
+    "path": "components/inputs/password-field-input.tsx",
+    "sha": "3e02f91f1aa1163086df16c7a66ca09033f481f9",
+    "name": "password-field-input",
+    "category": "inputs",
+    "local": "components/opensourceui/components/inputs/password-field-input.tsx",
+    "deps": [
+      "react",
+      "lucide-react",
+      "@/lib/cn"
+    ],
+    "bytes": 3627
+  },
+  {
+    "path": "components/inputs/phone-field-input.tsx",
+    "sha": "2cf3b597151aa1dd4e710297b7033d132fdea3b2",
+    "name": "phone-field-input",
+    "category": "inputs",
+    "local": "components/opensourceui/components/inputs/phone-field-input.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 4312
+  },
+  {
+    "path": "components/inputs/radio-group-field-input.tsx",
+    "sha": "d28f5503608eab04f3b06152ff333089be9cf28f",
+    "name": "radio-group-field-input",
+    "category": "inputs",
+    "local": "components/opensourceui/components/inputs/radio-group-field-input.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 6523
+  },
+  {
+    "path": "components/inputs/search-input.tsx",
+    "sha": "af74baf91c45b8cf89e33677b00607f6aafd0572",
+    "name": "search-input",
+    "category": "inputs",
+    "local": "components/opensourceui/components/inputs/search-input.tsx",
+    "deps": [
+      "react",
+      "lucide-react",
+      "@/lib/cn"
+    ],
+    "bytes": 4903
+  },
+  {
+    "path": "components/inputs/select-field-input.tsx",
+    "sha": "ddf861a5f14780ef9d8b09ca4eb913652ba0d4a9",
+    "name": "select-field-input",
+    "category": "inputs",
+    "local": "components/opensourceui/components/inputs/select-field-input.tsx",
+    "deps": [
+      "react",
+      "lucide-react",
+      "@/lib/cn"
+    ],
+    "bytes": 11840
+  },
+  {
+    "path": "components/inputs/switch-field-input.tsx",
+    "sha": "aa8754409dbd50bdf4301a8bc42c92b47b036ccc",
+    "name": "switch-field-input",
+    "category": "inputs",
+    "local": "components/opensourceui/components/inputs/switch-field-input.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 4879
+  },
+  {
+    "path": "components/inputs/text-field-input.tsx",
+    "sha": "494a92f78317f5f39894cd9f79406601f814b26c",
+    "name": "text-field-input",
+    "category": "inputs",
+    "local": "components/opensourceui/components/inputs/text-field-input.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 2486
+  },
+  {
+    "path": "components/inputs/textarea-field-input.tsx",
+    "sha": "505a038c4e6c2064c7d7f77807df57b1aaffa695",
+    "name": "textarea-field-input",
+    "category": "inputs",
+    "local": "components/opensourceui/components/inputs/textarea-field-input.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 4109
+  },
+  {
+    "path": "components/table/customers-table.tsx",
+    "sha": "98816cbd717ecb62cf310d6dbb5b463201d34207",
+    "name": "customers-table",
+    "category": "table",
+    "local": "components/opensourceui/components/table/customers-table.tsx",
+    "deps": [
+      "next/image",
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 4485
+  },
+  {
+    "path": "components/table/orders-table.tsx",
+    "sha": "d58ddc9da7efb05f78754dadaf1cbe905d882593",
+    "name": "orders-table",
+    "category": "table",
+    "local": "components/opensourceui/components/table/orders-table.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 5881
+  },
+  {
+    "path": "components/table/recent-transactions-table.tsx",
+    "sha": "e0afe6401eb616e102dddc97548014d91ca5764a",
+    "name": "recent-transactions-table",
+    "category": "table",
+    "local": "components/opensourceui/components/table/recent-transactions-table.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 4256
+  },
+  {
+    "path": "components/table/tasks-table.tsx",
+    "sha": "ea681d1069298107826941a4099c74ba0fa6235d",
+    "name": "tasks-table",
+    "category": "table",
+    "local": "components/opensourceui/components/table/tasks-table.tsx",
+    "deps": [
+      "next/image",
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 5000
+  },
+  {
+    "path": "components/table/team-members-table.tsx",
+    "sha": "c9ad647fe5a6207da9d6c11b27e501a8089feda7",
+    "name": "team-members-table",
+    "category": "table",
+    "local": "components/opensourceui/components/table/team-members-table.tsx",
+    "deps": [
+      "next/image",
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 4909
+  },
+  {
+    "path": "components/table/users-select-table.tsx",
+    "sha": "98afb5431e4574130e7cbcc228c20c1a91454fad",
+    "name": "users-select-table",
+    "category": "table",
+    "local": "components/opensourceui/components/table/users-select-table.tsx",
+    "deps": [
+      "next/image",
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 5709
+  }
+]

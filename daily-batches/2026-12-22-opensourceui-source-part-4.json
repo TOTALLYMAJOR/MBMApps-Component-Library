@@ -1,0 +1,200 @@
+[
+  {
+    "path": "components/files/ink-stamp-document-card.tsx",
+    "sha": "df706caae6a87764f9fa6341073b33c9d691e478",
+    "name": "ink-stamp-document-card",
+    "category": "files",
+    "local": "components/opensourceui/components/files/ink-stamp-document-card.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 2507
+  },
+  {
+    "path": "components/files/stacked-folder-card.tsx",
+    "sha": "f4c151232d89262c7878799c658cb28c487c187a",
+    "name": "stacked-folder-card",
+    "category": "files",
+    "local": "components/opensourceui/components/files/stacked-folder-card.tsx",
+    "deps": [
+      "next/image",
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 4621
+  },
+  {
+    "path": "components/folder/opensource-folder-tab-card.tsx",
+    "sha": "9995e1f57ba3bea854ff79aa14a5f22f1b60238a",
+    "name": "opensource-folder-tab-card",
+    "category": "folder",
+    "local": "components/opensourceui/components/folder/opensource-folder-tab-card.tsx",
+    "deps": [
+      "next/image",
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 3817
+  },
+  {
+    "path": "components/event/event-ticket-card.tsx",
+    "sha": "33007ada524f8c8eba9ca58f979bef507012c10b",
+    "name": "event-ticket-card",
+    "category": "event",
+    "local": "components/opensourceui/components/event/event-ticket-card.tsx",
+    "deps": [
+      "react",
+      "next/image",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 3389
+  },
+  {
+    "path": "components/docks/app-dock.tsx",
+    "sha": "c28d21718403452b7cf15da6191f1ebe39208bc0",
+    "name": "app-dock",
+    "category": "docks",
+    "local": "components/opensourceui/components/docks/app-dock.tsx",
+    "deps": [
+      "react",
+      "lucide-react",
+      "@/lib/cn"
+    ],
+    "bytes": 3544
+  },
+  {
+    "path": "components/docks/editor-tool-dock.tsx",
+    "sha": "3f76afd8f2b56173abd3d10f4520be21546dbe28",
+    "name": "editor-tool-dock",
+    "category": "docks",
+    "local": "components/opensourceui/components/docks/editor-tool-dock.tsx",
+    "deps": [
+      "react",
+      "lucide-react",
+      "@/lib/cn"
+    ],
+    "bytes": 3258
+  },
+  {
+    "path": "components/docks/mac-dock.tsx",
+    "sha": "562163cf20eac72b7d5b8a93315e30090fb9ee70",
+    "name": "mac-dock",
+    "category": "docks",
+    "local": "components/opensourceui/components/docks/mac-dock.tsx",
+    "deps": [
+      "react",
+      "next/link",
+      "@/lib/cn",
+      "./Icons"
+    ],
+    "bytes": 3920
+  },
+  {
+    "path": "components/docks/presence-dock.tsx",
+    "sha": "78192120611eb78ba1182032ebed7f96dd073685",
+    "name": "presence-dock",
+    "category": "docks",
+    "local": "components/opensourceui/components/docks/presence-dock.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 5915
+  },
+  {
+    "path": "components/docks/spotlight-bar.tsx",
+    "sha": "6e3b35380fbf6aa8622aa6e9357c283c387098e9",
+    "name": "spotlight-bar",
+    "category": "docks",
+    "local": "components/opensourceui/components/docks/spotlight-bar.tsx",
+    "deps": [
+      "react",
+      "lucide-react",
+      "@/lib/cn"
+    ],
+    "bytes": 6074
+  },
+  {
+    "path": "components/notifications/calendar-reminder-notification-banner.tsx",
+    "sha": "782d95a23ea2048d53195163d4db507eea829946",
+    "name": "calendar-reminder-notification-banner",
+    "category": "notifications",
+    "local": "components/opensourceui/components/notifications/calendar-reminder-notification-banner.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 4269
+  },
+  {
+    "path": "components/notifications/chat-bubble-notification-banner.tsx",
+    "sha": "dbf2254911a7a8785afb62b295b26035f2dbdc2d",
+    "name": "chat-bubble-notification-banner",
+    "category": "notifications",
+    "local": "components/opensourceui/components/notifications/chat-bubble-notification-banner.tsx",
+    "deps": [
+      "react",
+      "next/image",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 3750
+  },
+  {
+    "path": "components/notifications/delivery-notification-banner.tsx",
+    "sha": "aac360548e192896716db5b301f632dcc4e5de1c",
+    "name": "delivery-notification-banner",
+    "category": "notifications",
+    "local": "components/opensourceui/components/notifications/delivery-notification-banner.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 3658
+  },
+  {
+    "path": "components/notifications/deploy-notification-banner.tsx",
+    "sha": "791f0e52f6ee4a5bc0eb14b85cc5354916c9abdc",
+    "name": "deploy-notification-banner",
+    "category": "notifications",
+    "local": "components/opensourceui/components/notifications/deploy-notification-banner.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 4406
+  },
+  {
+    "path": "components/notifications/email-notification-banner.tsx",
+    "sha": "b1430c24a8191696c094db3bed4f410406d8fab1",
+    "name": "email-notification-banner",
+    "category": "notifications",
+    "local": "components/opensourceui/components/notifications/email-notification-banner.tsx",
+    "deps": [
+      "react",
+      "next/image",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 4589
+  },
+  {
+    "path": "components/notifications/payment-notification-banner.tsx",
+    "sha": "c8e63e6b349b461f1e6b0b74eafe4c511db86032",
+    "name": "payment-notification-banner",
+    "category": "notifications",
+    "local": "components/opensourceui/components/notifications/payment-notification-banner.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 4204
+  }
+]

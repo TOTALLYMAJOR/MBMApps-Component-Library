@@ -1,0 +1,127 @@
+[
+  {
+    "path": "components/buttons/copy-button.tsx",
+    "sha": "3a28f32fa162c489f84b392a40fdd74b93a747bd",
+    "name": "copy-button",
+    "category": "buttons",
+    "local": "components/opensourceui/components/buttons/copy-button.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 5067
+  },
+  {
+    "path": "components/buttons/depth-outline-button.tsx",
+    "sha": "e5f18722a52e85772749dbab16b29c20bc965c56",
+    "name": "depth-outline-button",
+    "category": "buttons",
+    "local": "components/opensourceui/components/buttons/depth-outline-button.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 2588
+  },
+  {
+    "path": "components/buttons/dimple-switch.tsx",
+    "sha": "e4865a0aef7a6dd0af99435b1c58f41202e40ca0",
+    "name": "dimple-switch",
+    "category": "buttons",
+    "local": "components/opensourceui/components/buttons/dimple-switch.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 3815
+  },
+  {
+    "path": "components/buttons/download-button.tsx",
+    "sha": "5a1334fd4cbebeb5580007e33b9c14165ab99e44",
+    "name": "download-button",
+    "category": "buttons",
+    "local": "components/opensourceui/components/buttons/download-button.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 6156
+  },
+  {
+    "path": "components/buttons/follow-button.tsx",
+    "sha": "77ae54477e0abe5852ebe22226a17c6b77fc3f51",
+    "name": "follow-button",
+    "category": "buttons",
+    "local": "components/opensourceui/components/buttons/follow-button.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 3644
+  },
+  {
+    "path": "components/buttons/hold-to-delete-button.tsx",
+    "sha": "6fa793ecc030b14cb7bd77d3d89d186b5a2cc33a",
+    "name": "hold-to-delete-button",
+    "category": "buttons",
+    "local": "components/opensourceui/components/buttons/hold-to-delete-button.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 6962
+  },
+  {
+    "path": "components/buttons/inset-button.tsx",
+    "sha": "6de49057bac922b1114b4d171f2d90a8a62c8e46",
+    "name": "inset-button",
+    "category": "buttons",
+    "local": "components/opensourceui/components/buttons/inset-button.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 2400
+  },
+  {
+    "path": "components/buttons/like-button.tsx",
+    "sha": "4fb1775fcc076fbe72918edc34eb8f3936c9509f",
+    "name": "like-button",
+    "category": "buttons",
+    "local": "components/opensourceui/components/buttons/like-button.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 4259
+  },
+  {
+    "path": "components/buttons/linen-tab-button.tsx",
+    "sha": "702edcdda8a40830b21082225e398c8fb1f7c8d4",
+    "name": "linen-tab-button",
+    "category": "buttons",
+    "local": "components/opensourceui/components/buttons/linen-tab-button.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 2918
+  },
+  {
+    "path": "components/buttons/prism-depth-button.tsx",
+    "sha": "331b803dde553af5559cc7582c0b1a189ee7bd19",
+    "name": "prism-depth-button",
+    "category": "buttons",
+    "local": "components/opensourceui/components/buttons/prism-depth-button.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 2851
+  }
+]

@@ -1,0 +1,198 @@
+[
+  {
+    "path": "components/text/cafe-menu-board-card.tsx",
+    "sha": "ad83548407e153c7bcee1b1c1a260215cb8580b1",
+    "name": "cafe-menu-board-card",
+    "category": "text",
+    "local": "components/opensourceui/components/text/cafe-menu-board-card.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 2896
+  },
+  {
+    "path": "components/text/drop-cap-editorial-card.tsx",
+    "sha": "32ac548ad776f8b3749a95f8d6c9381a6d994a42",
+    "name": "drop-cap-editorial-card",
+    "category": "text",
+    "local": "components/opensourceui/components/text/drop-cap-editorial-card.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 1496
+  },
+  {
+    "path": "components/text/editorial-quote-card.tsx",
+    "sha": "202dfd80da7c9620a15670db4e01d5b605055e2b",
+    "name": "editorial-quote-card",
+    "category": "text",
+    "local": "components/opensourceui/components/text/editorial-quote-card.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 2786
+  },
+  {
+    "path": "components/text/journal-writing-card.tsx",
+    "sha": "e2956d4103b886736d308d79c06f48f2c86fedd0",
+    "name": "journal-writing-card",
+    "category": "text",
+    "local": "components/opensourceui/components/text/journal-writing-card.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 4204
+  },
+  {
+    "path": "components/text/keyboard-shortcuts-card.tsx",
+    "sha": "ac27d24cad6d4c9fe248b347df40f942c27d803e",
+    "name": "keyboard-shortcuts-card",
+    "category": "text",
+    "local": "components/opensourceui/components/text/keyboard-shortcuts-card.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 2721
+  },
+  {
+    "path": "components/text/magazine-cover-card.tsx",
+    "sha": "a30cc423465ab8bc653e4b91ddc6a629d8ee82d3",
+    "name": "magazine-cover-card",
+    "category": "text",
+    "local": "components/opensourceui/components/text/magazine-cover-card.tsx",
+    "deps": [
+      "react",
+      "next/image",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 3116
+  },
+  {
+    "path": "components/text/notepad-card.tsx",
+    "sha": "003d3ebb8d17583d122eca6af08f14489c95cd37",
+    "name": "notepad-card",
+    "category": "text",
+    "local": "components/opensourceui/components/text/notepad-card.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 2478
+  },
+  {
+    "path": "components/underlines/annotated-text.tsx",
+    "sha": "b310b3274f20efbf65969aea1b234e6b1bcca520",
+    "name": "annotated-text",
+    "category": "underlines",
+    "local": "components/opensourceui/components/underlines/annotated-text.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 12591
+  },
+  {
+    "path": "components/loaders/spin-loader.tsx",
+    "sha": "63ef211c8793560895e37d22ba644a9b559472b4",
+    "name": "spin-loader",
+    "category": "loaders",
+    "local": "components/opensourceui/components/loaders/spin-loader.tsx",
+    "deps": [
+      "lucide-react",
+      "@/lib/cn"
+    ],
+    "bytes": 1041
+  },
+  {
+    "path": "components/loaders/text-loader.tsx",
+    "sha": "31bfb7f777e2cac7cf7a62c28f5699edd017df54",
+    "name": "text-loader",
+    "category": "loaders",
+    "local": "components/opensourceui/components/loaders/text-loader.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 4097
+  },
+  {
+    "path": "components/users/team-member-card.tsx",
+    "sha": "4f2e9d7b604b3e27fdf37a442b84a1918bb4e89b",
+    "name": "team-member-card",
+    "category": "users",
+    "local": "components/opensourceui/components/users/team-member-card.tsx",
+    "deps": [
+      "react",
+      "next/image",
+      "@/lib/cn",
+      "@/icons/brands/github",
+      "lucide-react"
+    ],
+    "bytes": 2041
+  },
+  {
+    "path": "components/users/testimonial-card.tsx",
+    "sha": "0eb36d581370297f62af12a4f28bda2ef82cd467",
+    "name": "testimonial-card",
+    "category": "users",
+    "local": "components/opensourceui/components/users/testimonial-card.tsx",
+    "deps": [
+      "react",
+      "next/image",
+      "@/lib/cn",
+      "lucide-react",
+      "@/lib/home/testimonials"
+    ],
+    "bytes": 6402
+  },
+  {
+    "path": "components/buttons/add-to-cart-button.tsx",
+    "sha": "b92822fb3c74c7c0d13f8bb90908bf28abfd7920",
+    "name": "add-to-cart-button",
+    "category": "buttons",
+    "local": "components/opensourceui/components/buttons/add-to-cart-button.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 6157
+  },
+  {
+    "path": "components/buttons/bookmark-save-button.tsx",
+    "sha": "b2b8d5c5bd7d55858004574683c28807b2ad7dda",
+    "name": "bookmark-save-button",
+    "category": "buttons",
+    "local": "components/opensourceui/components/buttons/bookmark-save-button.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 3636
+  },
+  {
+    "path": "components/buttons/cinder-latch-button.tsx",
+    "sha": "f3077616606b33d5ffa40bc747ddbba6bbffc972",
+    "name": "cinder-latch-button",
+    "category": "buttons",
+    "local": "components/opensourceui/components/buttons/cinder-latch-button.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 2616
+  }
+]

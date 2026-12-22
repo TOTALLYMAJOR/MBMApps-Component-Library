@@ -83,5 +83,10 @@
     "name": "Cult UI",
     "url": "https://github.com/nolly-studio/cult-ui",
     "policy": "MIT root LICENSE.md at d71b1428b811c2779d46ea41b7ef8c9f9c9991c2; 100 embedded-source packages. Preserve notices; independently qualify dependencies and assets."
+  },
+  {
+    "name": "Opensource UI",
+    "url": "https://github.com/bidyut10/opensourceui",
+    "policy": "MIT root LICENSE retained at 94af6f2f36f549c71cfb4ecc3a261605d9432267; 100 exact TSX source files plus cn helper. React/TypeScript/Tailwind v4; review external assets and unbundled local imports before integration."
   }
 ]

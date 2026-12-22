@@ -1,0 +1,205 @@
+[
+  {
+    "path": "components/dropdowns/file-menu-dropdown.tsx",
+    "sha": "b935507ffb2ec11e02e191c7900566412fb92a58",
+    "name": "file-menu-dropdown",
+    "category": "dropdowns",
+    "local": "components/opensourceui/components/dropdowns/file-menu-dropdown.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 5479
+  },
+  {
+    "path": "components/dropdowns/filter-sort-dropdown.tsx",
+    "sha": "ccd85599e83734d4cd790a8e5d9bdc5048c909cc",
+    "name": "filter-sort-dropdown",
+    "category": "dropdowns",
+    "local": "components/opensourceui/components/dropdowns/filter-sort-dropdown.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 5371
+  },
+  {
+    "path": "components/dropdowns/kebab-actions-dropdown.tsx",
+    "sha": "4255741ef46ffd45ebbcb9e630bfe9e23b3e1879",
+    "name": "kebab-actions-dropdown",
+    "category": "dropdowns",
+    "local": "components/opensourceui/components/dropdowns/kebab-actions-dropdown.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 5360
+  },
+  {
+    "path": "components/dropdowns/notification-dropdown.tsx",
+    "sha": "8e581718fb420a33665901b6a6f2a4d43acf26c4",
+    "name": "notification-dropdown",
+    "category": "dropdowns",
+    "local": "components/opensourceui/components/dropdowns/notification-dropdown.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 6850
+  },
+  {
+    "path": "components/dropdowns/share-menu-dropdown.tsx",
+    "sha": "928526115847c9352b111aff413480f89d7be1f7",
+    "name": "share-menu-dropdown",
+    "category": "dropdowns",
+    "local": "components/opensourceui/components/dropdowns/share-menu-dropdown.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react",
+      "@/icons/brands/twitter",
+      "@/icons/brands/linkedin",
+      "@/icons/brands/github",
+      "@/icons/brands/discord"
+    ],
+    "bytes": 6306
+  },
+  {
+    "path": "components/dropdowns/user-menu-dropdown.tsx",
+    "sha": "d35d4b30609b28390295281288ee997ab29f5d1b",
+    "name": "user-menu-dropdown",
+    "category": "dropdowns",
+    "local": "components/opensourceui/components/dropdowns/user-menu-dropdown.tsx",
+    "deps": [
+      "react",
+      "next/image",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 7471
+  },
+  {
+    "path": "components/dropdowns/workspace-switcher-dropdown.tsx",
+    "sha": "d36423375554d95e6f49f19b43c775ecb9c58b21",
+    "name": "workspace-switcher-dropdown",
+    "category": "dropdowns",
+    "local": "components/opensourceui/components/dropdowns/workspace-switcher-dropdown.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react",
+      "@/icons/brands/next-js",
+      "@/icons/brands/vercel",
+      "@/icons/brands/github"
+    ],
+    "bytes": 7107
+  },
+  {
+    "path": "components/pricing/toggle-pricing-cards.tsx",
+    "sha": "b881b01ab2809342814c8a9d448454b0cc74e3a2",
+    "name": "toggle-pricing-cards",
+    "category": "pricing",
+    "local": "components/opensourceui/components/pricing/toggle-pricing-cards.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 5618
+  },
+  {
+    "path": "components/profile/contact-profile-card.tsx",
+    "sha": "798f2b4c72e287d0510ffda7ef6ec7c30f2ff07a",
+    "name": "contact-profile-card",
+    "category": "profile",
+    "local": "components/opensourceui/components/profile/contact-profile-card.tsx",
+    "deps": [
+      "react",
+      "next/link",
+      "@/lib/cn"
+    ],
+    "bytes": 2706
+  },
+  {
+    "path": "components/profile/editorial-staff-profile-card.tsx",
+    "sha": "f765baf40b6a5bca624e87c1915a58df99420895",
+    "name": "editorial-staff-profile-card",
+    "category": "profile",
+    "local": "components/opensourceui/components/profile/editorial-staff-profile-card.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 2235
+  },
+  {
+    "path": "components/profile/team-member-profile-grid.tsx",
+    "sha": "69d3e83bda5ef4ffe59aba043e960824194876f7",
+    "name": "team-member-profile-grid",
+    "category": "profile",
+    "local": "components/opensourceui/components/profile/team-member-profile-grid.tsx",
+    "deps": [
+      "react",
+      "next/link",
+      "@/lib/cn"
+    ],
+    "bytes": 4346
+  },
+  {
+    "path": "components/profile/user-profile-card.tsx",
+    "sha": "dd6348cfb830e91eff70f89923b3cae65cbf0f9a",
+    "name": "user-profile-card",
+    "category": "profile",
+    "local": "components/opensourceui/components/profile/user-profile-card.tsx",
+    "deps": [
+      "react",
+      "next/link",
+      "lucide-react",
+      "@/lib/cn"
+    ],
+    "bytes": 3629
+  },
+  {
+    "path": "components/resources/resource-links-panel.tsx",
+    "sha": "d6140d841ca682ede1cceaa09e38e802e4ae460d",
+    "name": "resource-links-panel",
+    "category": "resources",
+    "local": "components/opensourceui/components/resources/resource-links-panel.tsx",
+    "deps": [
+      "next/image",
+      "react",
+      "@/lib/cn",
+      "@/icons/brands/producthunt"
+    ],
+    "bytes": 4795
+  },
+  {
+    "path": "components/otp/otp-boxed-input.tsx",
+    "sha": "52c99adb18afd0f52fc2dbbb38a6f18491e0ddd4",
+    "name": "otp-boxed-input",
+    "category": "otp",
+    "local": "components/opensourceui/components/otp/otp-boxed-input.tsx",
+    "deps": [
+      "react",
+      "lucide-react",
+      "@/lib/cn"
+    ],
+    "bytes": 13971
+  },
+  {
+    "path": "components/otp/otp-underline-input.tsx",
+    "sha": "c2d4ddc24235285913ec2d64d5404c7b3dd9ac69",
+    "name": "otp-underline-input",
+    "category": "otp",
+    "local": "components/opensourceui/components/otp/otp-underline-input.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 9579
+  }
+]

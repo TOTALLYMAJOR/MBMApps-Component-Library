@@ -1,0 +1,733 @@
+{
+  "date": "2026-12-22",
+  "source": "bidyut10/opensourceui",
+  "revision": "94af6f2f36f549c71cfb4ecc3a261605d9432267",
+  "verification_commit": "97805f9a3f53f0d0192565c7550c803c2c565e2c",
+  "verification_method": "Fetched each source file from upstream pinned revision and read back each destination file at staging commit; compared provider Git blob SHA values.",
+  "count": 100,
+  "matched": 100,
+  "unique_new_hashes": 100,
+  "duplicates_with_previous_catalog": 0,
+  "previous_records": 1148,
+  "total_records": 1248,
+  "distinct_catalog_source_hashes": 1015,
+  "license": {
+    "path": "licenses/opensourceui-LICENSE.txt",
+    "sha": "360c0a3065a778320d0ffccb9b8c401d1e7d0506"
+  },
+  "support": {
+    "path": "components/opensourceui/lib/cn.ts",
+    "sha": "365058cebd7d2bdb327ca1c081b16e4937e11050"
+  },
+  "runtime_tested": false,
+  "unbundled_local_import_components": [
+    "share-menu-dropdown",
+    "workspace-switcher-dropdown",
+    "resource-links-panel",
+    "mac-dock",
+    "team-member-card",
+    "testimonial-card"
+  ],
+  "components": [
+    {
+      "path": "components/opensourceui/components/calender/booking-slot-calendar.tsx",
+      "upstream_path": "components/calender/booking-slot-calendar.tsx",
+      "upstream_blob_sha": "c3341b8ae8f37e027eb474db47ce9c1e48120b14",
+      "verified_destination_blob_sha": "c3341b8ae8f37e027eb474db47ce9c1e48120b14",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/calender/date-range-picker-card.tsx",
+      "upstream_path": "components/calender/date-range-picker-card.tsx",
+      "upstream_blob_sha": "a906b06efe136a0d9b25efb098ee8be4ae16ee5c",
+      "verified_destination_blob_sha": "a906b06efe136a0d9b25efb098ee8be4ae16ee5c",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/calender/event-countdown-card.tsx",
+      "upstream_path": "components/calender/event-countdown-card.tsx",
+      "upstream_blob_sha": "fbd036447b68f66ff8b5bfe23d35831f724cdffa",
+      "verified_destination_blob_sha": "fbd036447b68f66ff8b5bfe23d35831f724cdffa",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/calender/month-picker-calendar.tsx",
+      "upstream_path": "components/calender/month-picker-calendar.tsx",
+      "upstream_blob_sha": "1c5e2b5379ed01d1f2323652b096c846b04c9388",
+      "verified_destination_blob_sha": "1c5e2b5379ed01d1f2323652b096c846b04c9388",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/calender/week-strip-calendar.tsx",
+      "upstream_path": "components/calender/week-strip-calendar.tsx",
+      "upstream_blob_sha": "33a85fe0b81c6166d7db439183abc01e6bfb9933",
+      "verified_destination_blob_sha": "33a85fe0b81c6166d7db439183abc01e6bfb9933",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/forms/contact-form.tsx",
+      "upstream_path": "components/forms/contact-form.tsx",
+      "upstream_blob_sha": "a55d05312064df79bd7b66041e44a7bd611652cc",
+      "verified_destination_blob_sha": "a55d05312064df79bd7b66041e44a7bd611652cc",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/forms/forgot-password-form.tsx",
+      "upstream_path": "components/forms/forgot-password-form.tsx",
+      "upstream_blob_sha": "a3bc2381124ac9bdad7fa28918aa22b6261bd69c",
+      "verified_destination_blob_sha": "a3bc2381124ac9bdad7fa28918aa22b6261bd69c",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/forms/login-form.tsx",
+      "upstream_path": "components/forms/login-form.tsx",
+      "upstream_blob_sha": "767dc542223c159b0fbdaa6c284b7e32524a0968",
+      "verified_destination_blob_sha": "767dc542223c159b0fbdaa6c284b7e32524a0968",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/forms/newsletter-form.tsx",
+      "upstream_path": "components/forms/newsletter-form.tsx",
+      "upstream_blob_sha": "38797b99604aa747c4ecf385d844cb453023160e",
+      "verified_destination_blob_sha": "38797b99604aa747c4ecf385d844cb453023160e",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/forms/signup-form.tsx",
+      "upstream_path": "components/forms/signup-form.tsx",
+      "upstream_blob_sha": "3c60232318abcc67b485f05f6c0560c6a5f7ee58",
+      "verified_destination_blob_sha": "3c60232318abcc67b485f05f6c0560c6a5f7ee58",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/inputs/checkbox-field-input.tsx",
+      "upstream_path": "components/inputs/checkbox-field-input.tsx",
+      "upstream_blob_sha": "393ca58d94d7784173336948a87ab9498ef241f4",
+      "verified_destination_blob_sha": "393ca58d94d7784173336948a87ab9498ef241f4",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/inputs/combobox-field-input.tsx",
+      "upstream_path": "components/inputs/combobox-field-input.tsx",
+      "upstream_blob_sha": "8e25b01dd22a26e2e51004f91bfe7c4fa58bf94a",
+      "verified_destination_blob_sha": "8e25b01dd22a26e2e51004f91bfe7c4fa58bf94a",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/inputs/date-field-input.tsx",
+      "upstream_path": "components/inputs/date-field-input.tsx",
+      "upstream_blob_sha": "d78dbd236979d2914e6966d565443e1474fbfd00",
+      "verified_destination_blob_sha": "d78dbd236979d2914e6966d565443e1474fbfd00",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/inputs/file-upload-field-input.tsx",
+      "upstream_path": "components/inputs/file-upload-field-input.tsx",
+      "upstream_blob_sha": "e0a22b94cfd01ffbf99541739991b4678a93d179",
+      "verified_destination_blob_sha": "e0a22b94cfd01ffbf99541739991b4678a93d179",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/inputs/floating-label-field-input.tsx",
+      "upstream_path": "components/inputs/floating-label-field-input.tsx",
+      "upstream_blob_sha": "e833253bc689ded1f571e70c1da98be09f9750f1",
+      "verified_destination_blob_sha": "e833253bc689ded1f571e70c1da98be09f9750f1",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/inputs/input-group-field.tsx",
+      "upstream_path": "components/inputs/input-group-field.tsx",
+      "upstream_blob_sha": "9870186cfb18b654036edc392f14de61cc7c0045",
+      "verified_destination_blob_sha": "9870186cfb18b654036edc392f14de61cc7c0045",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/inputs/password-field-input.tsx",
+      "upstream_path": "components/inputs/password-field-input.tsx",
+      "upstream_blob_sha": "3e02f91f1aa1163086df16c7a66ca09033f481f9",
+      "verified_destination_blob_sha": "3e02f91f1aa1163086df16c7a66ca09033f481f9",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/inputs/phone-field-input.tsx",
+      "upstream_path": "components/inputs/phone-field-input.tsx",
+      "upstream_blob_sha": "2cf3b597151aa1dd4e710297b7033d132fdea3b2",
+      "verified_destination_blob_sha": "2cf3b597151aa1dd4e710297b7033d132fdea3b2",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/inputs/radio-group-field-input.tsx",
+      "upstream_path": "components/inputs/radio-group-field-input.tsx",
+      "upstream_blob_sha": "d28f5503608eab04f3b06152ff333089be9cf28f",
+      "verified_destination_blob_sha": "d28f5503608eab04f3b06152ff333089be9cf28f",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/inputs/search-input.tsx",
+      "upstream_path": "components/inputs/search-input.tsx",
+      "upstream_blob_sha": "af74baf91c45b8cf89e33677b00607f6aafd0572",
+      "verified_destination_blob_sha": "af74baf91c45b8cf89e33677b00607f6aafd0572",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/inputs/select-field-input.tsx",
+      "upstream_path": "components/inputs/select-field-input.tsx",
+      "upstream_blob_sha": "ddf861a5f14780ef9d8b09ca4eb913652ba0d4a9",
+      "verified_destination_blob_sha": "ddf861a5f14780ef9d8b09ca4eb913652ba0d4a9",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/inputs/switch-field-input.tsx",
+      "upstream_path": "components/inputs/switch-field-input.tsx",
+      "upstream_blob_sha": "aa8754409dbd50bdf4301a8bc42c92b47b036ccc",
+      "verified_destination_blob_sha": "aa8754409dbd50bdf4301a8bc42c92b47b036ccc",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/inputs/text-field-input.tsx",
+      "upstream_path": "components/inputs/text-field-input.tsx",
+      "upstream_blob_sha": "494a92f78317f5f39894cd9f79406601f814b26c",
+      "verified_destination_blob_sha": "494a92f78317f5f39894cd9f79406601f814b26c",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/inputs/textarea-field-input.tsx",
+      "upstream_path": "components/inputs/textarea-field-input.tsx",
+      "upstream_blob_sha": "505a038c4e6c2064c7d7f77807df57b1aaffa695",
+      "verified_destination_blob_sha": "505a038c4e6c2064c7d7f77807df57b1aaffa695",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/table/customers-table.tsx",
+      "upstream_path": "components/table/customers-table.tsx",
+      "upstream_blob_sha": "98816cbd717ecb62cf310d6dbb5b463201d34207",
+      "verified_destination_blob_sha": "98816cbd717ecb62cf310d6dbb5b463201d34207",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/table/orders-table.tsx",
+      "upstream_path": "components/table/orders-table.tsx",
+      "upstream_blob_sha": "d58ddc9da7efb05f78754dadaf1cbe905d882593",
+      "verified_destination_blob_sha": "d58ddc9da7efb05f78754dadaf1cbe905d882593",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/table/recent-transactions-table.tsx",
+      "upstream_path": "components/table/recent-transactions-table.tsx",
+      "upstream_blob_sha": "e0afe6401eb616e102dddc97548014d91ca5764a",
+      "verified_destination_blob_sha": "e0afe6401eb616e102dddc97548014d91ca5764a",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/table/tasks-table.tsx",
+      "upstream_path": "components/table/tasks-table.tsx",
+      "upstream_blob_sha": "ea681d1069298107826941a4099c74ba0fa6235d",
+      "verified_destination_blob_sha": "ea681d1069298107826941a4099c74ba0fa6235d",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/table/team-members-table.tsx",
+      "upstream_path": "components/table/team-members-table.tsx",
+      "upstream_blob_sha": "c9ad647fe5a6207da9d6c11b27e501a8089feda7",
+      "verified_destination_blob_sha": "c9ad647fe5a6207da9d6c11b27e501a8089feda7",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/table/users-select-table.tsx",
+      "upstream_path": "components/table/users-select-table.tsx",
+      "upstream_blob_sha": "98afb5431e4574130e7cbcc228c20c1a91454fad",
+      "verified_destination_blob_sha": "98afb5431e4574130e7cbcc228c20c1a91454fad",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/dropdowns/file-menu-dropdown.tsx",
+      "upstream_path": "components/dropdowns/file-menu-dropdown.tsx",
+      "upstream_blob_sha": "b935507ffb2ec11e02e191c7900566412fb92a58",
+      "verified_destination_blob_sha": "b935507ffb2ec11e02e191c7900566412fb92a58",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/dropdowns/filter-sort-dropdown.tsx",
+      "upstream_path": "components/dropdowns/filter-sort-dropdown.tsx",
+      "upstream_blob_sha": "ccd85599e83734d4cd790a8e5d9bdc5048c909cc",
+      "verified_destination_blob_sha": "ccd85599e83734d4cd790a8e5d9bdc5048c909cc",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/dropdowns/kebab-actions-dropdown.tsx",
+      "upstream_path": "components/dropdowns/kebab-actions-dropdown.tsx",
+      "upstream_blob_sha": "4255741ef46ffd45ebbcb9e630bfe9e23b3e1879",
+      "verified_destination_blob_sha": "4255741ef46ffd45ebbcb9e630bfe9e23b3e1879",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/dropdowns/notification-dropdown.tsx",
+      "upstream_path": "components/dropdowns/notification-dropdown.tsx",
+      "upstream_blob_sha": "8e581718fb420a33665901b6a6f2a4d43acf26c4",
+      "verified_destination_blob_sha": "8e581718fb420a33665901b6a6f2a4d43acf26c4",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/dropdowns/share-menu-dropdown.tsx",
+      "upstream_path": "components/dropdowns/share-menu-dropdown.tsx",
+      "upstream_blob_sha": "928526115847c9352b111aff413480f89d7be1f7",
+      "verified_destination_blob_sha": "928526115847c9352b111aff413480f89d7be1f7",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/dropdowns/user-menu-dropdown.tsx",
+      "upstream_path": "components/dropdowns/user-menu-dropdown.tsx",
+      "upstream_blob_sha": "d35d4b30609b28390295281288ee997ab29f5d1b",
+      "verified_destination_blob_sha": "d35d4b30609b28390295281288ee997ab29f5d1b",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/dropdowns/workspace-switcher-dropdown.tsx",
+      "upstream_path": "components/dropdowns/workspace-switcher-dropdown.tsx",
+      "upstream_blob_sha": "d36423375554d95e6f49f19b43c775ecb9c58b21",
+      "verified_destination_blob_sha": "d36423375554d95e6f49f19b43c775ecb9c58b21",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/pricing/toggle-pricing-cards.tsx",
+      "upstream_path": "components/pricing/toggle-pricing-cards.tsx",
+      "upstream_blob_sha": "b881b01ab2809342814c8a9d448454b0cc74e3a2",
+      "verified_destination_blob_sha": "b881b01ab2809342814c8a9d448454b0cc74e3a2",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/profile/contact-profile-card.tsx",
+      "upstream_path": "components/profile/contact-profile-card.tsx",
+      "upstream_blob_sha": "798f2b4c72e287d0510ffda7ef6ec7c30f2ff07a",
+      "verified_destination_blob_sha": "798f2b4c72e287d0510ffda7ef6ec7c30f2ff07a",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/profile/editorial-staff-profile-card.tsx",
+      "upstream_path": "components/profile/editorial-staff-profile-card.tsx",
+      "upstream_blob_sha": "f765baf40b6a5bca624e87c1915a58df99420895",
+      "verified_destination_blob_sha": "f765baf40b6a5bca624e87c1915a58df99420895",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/profile/team-member-profile-grid.tsx",
+      "upstream_path": "components/profile/team-member-profile-grid.tsx",
+      "upstream_blob_sha": "69d3e83bda5ef4ffe59aba043e960824194876f7",
+      "verified_destination_blob_sha": "69d3e83bda5ef4ffe59aba043e960824194876f7",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/profile/user-profile-card.tsx",
+      "upstream_path": "components/profile/user-profile-card.tsx",
+      "upstream_blob_sha": "dd6348cfb830e91eff70f89923b3cae65cbf0f9a",
+      "verified_destination_blob_sha": "dd6348cfb830e91eff70f89923b3cae65cbf0f9a",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/resources/resource-links-panel.tsx",
+      "upstream_path": "components/resources/resource-links-panel.tsx",
+      "upstream_blob_sha": "d6140d841ca682ede1cceaa09e38e802e4ae460d",
+      "verified_destination_blob_sha": "d6140d841ca682ede1cceaa09e38e802e4ae460d",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/otp/otp-boxed-input.tsx",
+      "upstream_path": "components/otp/otp-boxed-input.tsx",
+      "upstream_blob_sha": "52c99adb18afd0f52fc2dbbb38a6f18491e0ddd4",
+      "verified_destination_blob_sha": "52c99adb18afd0f52fc2dbbb38a6f18491e0ddd4",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/otp/otp-underline-input.tsx",
+      "upstream_path": "components/otp/otp-underline-input.tsx",
+      "upstream_blob_sha": "c2d4ddc24235285913ec2d64d5404c7b3dd9ac69",
+      "verified_destination_blob_sha": "c2d4ddc24235285913ec2d64d5404c7b3dd9ac69",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/files/ink-stamp-document-card.tsx",
+      "upstream_path": "components/files/ink-stamp-document-card.tsx",
+      "upstream_blob_sha": "df706caae6a87764f9fa6341073b33c9d691e478",
+      "verified_destination_blob_sha": "df706caae6a87764f9fa6341073b33c9d691e478",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/files/stacked-folder-card.tsx",
+      "upstream_path": "components/files/stacked-folder-card.tsx",
+      "upstream_blob_sha": "f4c151232d89262c7878799c658cb28c487c187a",
+      "verified_destination_blob_sha": "f4c151232d89262c7878799c658cb28c487c187a",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/folder/opensource-folder-tab-card.tsx",
+      "upstream_path": "components/folder/opensource-folder-tab-card.tsx",
+      "upstream_blob_sha": "9995e1f57ba3bea854ff79aa14a5f22f1b60238a",
+      "verified_destination_blob_sha": "9995e1f57ba3bea854ff79aa14a5f22f1b60238a",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/event/event-ticket-card.tsx",
+      "upstream_path": "components/event/event-ticket-card.tsx",
+      "upstream_blob_sha": "33007ada524f8c8eba9ca58f979bef507012c10b",
+      "verified_destination_blob_sha": "33007ada524f8c8eba9ca58f979bef507012c10b",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/docks/app-dock.tsx",
+      "upstream_path": "components/docks/app-dock.tsx",
+      "upstream_blob_sha": "c28d21718403452b7cf15da6191f1ebe39208bc0",
+      "verified_destination_blob_sha": "c28d21718403452b7cf15da6191f1ebe39208bc0",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/docks/editor-tool-dock.tsx",
+      "upstream_path": "components/docks/editor-tool-dock.tsx",
+      "upstream_blob_sha": "3f76afd8f2b56173abd3d10f4520be21546dbe28",
+      "verified_destination_blob_sha": "3f76afd8f2b56173abd3d10f4520be21546dbe28",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/docks/mac-dock.tsx",
+      "upstream_path": "components/docks/mac-dock.tsx",
+      "upstream_blob_sha": "562163cf20eac72b7d5b8a93315e30090fb9ee70",
+      "verified_destination_blob_sha": "562163cf20eac72b7d5b8a93315e30090fb9ee70",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/docks/presence-dock.tsx",
+      "upstream_path": "components/docks/presence-dock.tsx",
+      "upstream_blob_sha": "78192120611eb78ba1182032ebed7f96dd073685",
+      "verified_destination_blob_sha": "78192120611eb78ba1182032ebed7f96dd073685",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/docks/spotlight-bar.tsx",
+      "upstream_path": "components/docks/spotlight-bar.tsx",
+      "upstream_blob_sha": "6e3b35380fbf6aa8622aa6e9357c283c387098e9",
+      "verified_destination_blob_sha": "6e3b35380fbf6aa8622aa6e9357c283c387098e9",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/notifications/calendar-reminder-notification-banner.tsx",
+      "upstream_path": "components/notifications/calendar-reminder-notification-banner.tsx",
+      "upstream_blob_sha": "782d95a23ea2048d53195163d4db507eea829946",
+      "verified_destination_blob_sha": "782d95a23ea2048d53195163d4db507eea829946",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/notifications/chat-bubble-notification-banner.tsx",
+      "upstream_path": "components/notifications/chat-bubble-notification-banner.tsx",
+      "upstream_blob_sha": "dbf2254911a7a8785afb62b295b26035f2dbdc2d",
+      "verified_destination_blob_sha": "dbf2254911a7a8785afb62b295b26035f2dbdc2d",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/notifications/delivery-notification-banner.tsx",
+      "upstream_path": "components/notifications/delivery-notification-banner.tsx",
+      "upstream_blob_sha": "aac360548e192896716db5b301f632dcc4e5de1c",
+      "verified_destination_blob_sha": "aac360548e192896716db5b301f632dcc4e5de1c",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/notifications/deploy-notification-banner.tsx",
+      "upstream_path": "components/notifications/deploy-notification-banner.tsx",
+      "upstream_blob_sha": "791f0e52f6ee4a5bc0eb14b85cc5354916c9abdc",
+      "verified_destination_blob_sha": "791f0e52f6ee4a5bc0eb14b85cc5354916c9abdc",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/notifications/email-notification-banner.tsx",
+      "upstream_path": "components/notifications/email-notification-banner.tsx",
+      "upstream_blob_sha": "b1430c24a8191696c094db3bed4f410406d8fab1",
+      "verified_destination_blob_sha": "b1430c24a8191696c094db3bed4f410406d8fab1",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/notifications/payment-notification-banner.tsx",
+      "upstream_path": "components/notifications/payment-notification-banner.tsx",
+      "upstream_blob_sha": "c8e63e6b349b461f1e6b0b74eafe4c511db86032",
+      "verified_destination_blob_sha": "c8e63e6b349b461f1e6b0b74eafe4c511db86032",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/notifications/system-alert-banner.tsx",
+      "upstream_path": "components/notifications/system-alert-banner.tsx",
+      "upstream_blob_sha": "b6a1b82e806754d9c3b0de763e24731d9cba6655",
+      "verified_destination_blob_sha": "b6a1b82e806754d9c3b0de763e24731d9cba6655",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/notifications/toast-notification-banner.tsx",
+      "upstream_path": "components/notifications/toast-notification-banner.tsx",
+      "upstream_blob_sha": "908696c19d855daed010023c4e71ae1f6e19d07d",
+      "verified_destination_blob_sha": "908696c19d855daed010023c4e71ae1f6e19d07d",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/others/progress-ring-card.tsx",
+      "upstream_path": "components/others/progress-ring-card.tsx",
+      "upstream_blob_sha": "df6a87df3ca5acaea8316cea5f402a68d9d8c451",
+      "verified_destination_blob_sha": "df6a87df3ca5acaea8316cea5f402a68d9d8c451",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/others/stacked-cards-effect.tsx",
+      "upstream_path": "components/others/stacked-cards-effect.tsx",
+      "upstream_blob_sha": "979b1068957209d5056c66f4c87357e3989d221e",
+      "verified_destination_blob_sha": "979b1068957209d5056c66f4c87357e3989d221e",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/others/terminal-log-card.tsx",
+      "upstream_path": "components/others/terminal-log-card.tsx",
+      "upstream_blob_sha": "51336acd31e4655c079848a4536d264d464749e8",
+      "verified_destination_blob_sha": "51336acd31e4655c079848a4536d264d464749e8",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/gallery/film-strip-card.tsx",
+      "upstream_path": "components/gallery/film-strip-card.tsx",
+      "upstream_blob_sha": "2510444d9c0ef74872927030c15967f636bd93de",
+      "verified_destination_blob_sha": "2510444d9c0ef74872927030c15967f636bd93de",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/gallery/gallery-grid-card.tsx",
+      "upstream_path": "components/gallery/gallery-grid-card.tsx",
+      "upstream_blob_sha": "1010d3ee1542b4a5bf5b987a7c7084941875fbc4",
+      "verified_destination_blob_sha": "1010d3ee1542b4a5bf5b987a7c7084941875fbc4",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/gallery/gallery-wall-card.tsx",
+      "upstream_path": "components/gallery/gallery-wall-card.tsx",
+      "upstream_blob_sha": "c4335b3de48afc7b514668ae610b56251d76558e",
+      "verified_destination_blob_sha": "c4335b3de48afc7b514668ae610b56251d76558e",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/gallery/glass-overlay-image-card.tsx",
+      "upstream_path": "components/gallery/glass-overlay-image-card.tsx",
+      "upstream_blob_sha": "8ca041ff5205f84b95047e873bc934720f417657",
+      "verified_destination_blob_sha": "8ca041ff5205f84b95047e873bc934720f417657",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/gallery/museum-placard-card.tsx",
+      "upstream_path": "components/gallery/museum-placard-card.tsx",
+      "upstream_blob_sha": "df1ecef792ddc89054d6c2c9567d0045bf963306",
+      "verified_destination_blob_sha": "df1ecef792ddc89054d6c2c9567d0045bf963306",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/gallery/photo-album-card.tsx",
+      "upstream_path": "components/gallery/photo-album-card.tsx",
+      "upstream_blob_sha": "abb8798d915cfc869098a27c5de6a66a456941ea",
+      "verified_destination_blob_sha": "abb8798d915cfc869098a27c5de6a66a456941ea",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/gallery/photo-contact-sheet-card.tsx",
+      "upstream_path": "components/gallery/photo-contact-sheet-card.tsx",
+      "upstream_blob_sha": "3621b8a6c577cb94545dee635afefd3691da5107",
+      "verified_destination_blob_sha": "3621b8a6c577cb94545dee635afefd3691da5107",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/gallery/polaroid-image-card.tsx",
+      "upstream_path": "components/gallery/polaroid-image-card.tsx",
+      "upstream_blob_sha": "e20be562771aa619175516daf63ae8a32581ada5",
+      "verified_destination_blob_sha": "e20be562771aa619175516daf63ae8a32581ada5",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/gallery/slow-living-polaroid-card.tsx",
+      "upstream_path": "components/gallery/slow-living-polaroid-card.tsx",
+      "upstream_blob_sha": "608249e8ea1c2ed6c2121edf85684d3acbb9b1c3",
+      "verified_destination_blob_sha": "608249e8ea1c2ed6c2121edf85684d3acbb9b1c3",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/gallery/stamp-postcard-card.tsx",
+      "upstream_path": "components/gallery/stamp-postcard-card.tsx",
+      "upstream_blob_sha": "99ff5eb0769d6228358cdf462a5b18ce7cdf9ef2",
+      "verified_destination_blob_sha": "99ff5eb0769d6228358cdf462a5b18ce7cdf9ef2",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/text/cafe-menu-board-card.tsx",
+      "upstream_path": "components/text/cafe-menu-board-card.tsx",
+      "upstream_blob_sha": "ad83548407e153c7bcee1b1c1a260215cb8580b1",
+      "verified_destination_blob_sha": "ad83548407e153c7bcee1b1c1a260215cb8580b1",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/text/drop-cap-editorial-card.tsx",
+      "upstream_path": "components/text/drop-cap-editorial-card.tsx",
+      "upstream_blob_sha": "32ac548ad776f8b3749a95f8d6c9381a6d994a42",
+      "verified_destination_blob_sha": "32ac548ad776f8b3749a95f8d6c9381a6d994a42",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/text/editorial-quote-card.tsx",
+      "upstream_path": "components/text/editorial-quote-card.tsx",
+      "upstream_blob_sha": "202dfd80da7c9620a15670db4e01d5b605055e2b",
+      "verified_destination_blob_sha": "202dfd80da7c9620a15670db4e01d5b605055e2b",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/text/journal-writing-card.tsx",
+      "upstream_path": "components/text/journal-writing-card.tsx",
+      "upstream_blob_sha": "e2956d4103b886736d308d79c06f48f2c86fedd0",
+      "verified_destination_blob_sha": "e2956d4103b886736d308d79c06f48f2c86fedd0",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/text/keyboard-shortcuts-card.tsx",
+      "upstream_path": "components/text/keyboard-shortcuts-card.tsx",
+      "upstream_blob_sha": "ac27d24cad6d4c9fe248b347df40f942c27d803e",
+      "verified_destination_blob_sha": "ac27d24cad6d4c9fe248b347df40f942c27d803e",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/text/magazine-cover-card.tsx",
+      "upstream_path": "components/text/magazine-cover-card.tsx",
+      "upstream_blob_sha": "a30cc423465ab8bc653e4b91ddc6a629d8ee82d3",
+      "verified_destination_blob_sha": "a30cc423465ab8bc653e4b91ddc6a629d8ee82d3",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/text/notepad-card.tsx",
+      "upstream_path": "components/text/notepad-card.tsx",
+      "upstream_blob_sha": "003d3ebb8d17583d122eca6af08f14489c95cd37",
+      "verified_destination_blob_sha": "003d3ebb8d17583d122eca6af08f14489c95cd37",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/underlines/annotated-text.tsx",
+      "upstream_path": "components/underlines/annotated-text.tsx",
+      "upstream_blob_sha": "b310b3274f20efbf65969aea1b234e6b1bcca520",
+      "verified_destination_blob_sha": "b310b3274f20efbf65969aea1b234e6b1bcca520",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/loaders/spin-loader.tsx",
+      "upstream_path": "components/loaders/spin-loader.tsx",
+      "upstream_blob_sha": "63ef211c8793560895e37d22ba644a9b559472b4",
+      "verified_destination_blob_sha": "63ef211c8793560895e37d22ba644a9b559472b4",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/loaders/text-loader.tsx",
+      "upstream_path": "components/loaders/text-loader.tsx",
+      "upstream_blob_sha": "31bfb7f777e2cac7cf7a62c28f5699edd017df54",
+      "verified_destination_blob_sha": "31bfb7f777e2cac7cf7a62c28f5699edd017df54",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/users/team-member-card.tsx",
+      "upstream_path": "components/users/team-member-card.tsx",
+      "upstream_blob_sha": "4f2e9d7b604b3e27fdf37a442b84a1918bb4e89b",
+      "verified_destination_blob_sha": "4f2e9d7b604b3e27fdf37a442b84a1918bb4e89b",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/users/testimonial-card.tsx",
+      "upstream_path": "components/users/testimonial-card.tsx",
+      "upstream_blob_sha": "0eb36d581370297f62af12a4f28bda2ef82cd467",
+      "verified_destination_blob_sha": "0eb36d581370297f62af12a4f28bda2ef82cd467",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/buttons/add-to-cart-button.tsx",
+      "upstream_path": "components/buttons/add-to-cart-button.tsx",
+      "upstream_blob_sha": "b92822fb3c74c7c0d13f8bb90908bf28abfd7920",
+      "verified_destination_blob_sha": "b92822fb3c74c7c0d13f8bb90908bf28abfd7920",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/buttons/bookmark-save-button.tsx",
+      "upstream_path": "components/buttons/bookmark-save-button.tsx",
+      "upstream_blob_sha": "b2b8d5c5bd7d55858004574683c28807b2ad7dda",
+      "verified_destination_blob_sha": "b2b8d5c5bd7d55858004574683c28807b2ad7dda",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/buttons/cinder-latch-button.tsx",
+      "upstream_path": "components/buttons/cinder-latch-button.tsx",
+      "upstream_blob_sha": "f3077616606b33d5ffa40bc747ddbba6bbffc972",
+      "verified_destination_blob_sha": "f3077616606b33d5ffa40bc747ddbba6bbffc972",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/buttons/copy-button.tsx",
+      "upstream_path": "components/buttons/copy-button.tsx",
+      "upstream_blob_sha": "3a28f32fa162c489f84b392a40fdd74b93a747bd",
+      "verified_destination_blob_sha": "3a28f32fa162c489f84b392a40fdd74b93a747bd",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/buttons/depth-outline-button.tsx",
+      "upstream_path": "components/buttons/depth-outline-button.tsx",
+      "upstream_blob_sha": "e5f18722a52e85772749dbab16b29c20bc965c56",
+      "verified_destination_blob_sha": "e5f18722a52e85772749dbab16b29c20bc965c56",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/buttons/dimple-switch.tsx",
+      "upstream_path": "components/buttons/dimple-switch.tsx",
+      "upstream_blob_sha": "e4865a0aef7a6dd0af99435b1c58f41202e40ca0",
+      "verified_destination_blob_sha": "e4865a0aef7a6dd0af99435b1c58f41202e40ca0",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/buttons/download-button.tsx",
+      "upstream_path": "components/buttons/download-button.tsx",
+      "upstream_blob_sha": "5a1334fd4cbebeb5580007e33b9c14165ab99e44",
+      "verified_destination_blob_sha": "5a1334fd4cbebeb5580007e33b9c14165ab99e44",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/buttons/follow-button.tsx",
+      "upstream_path": "components/buttons/follow-button.tsx",
+      "upstream_blob_sha": "77ae54477e0abe5852ebe22226a17c6b77fc3f51",
+      "verified_destination_blob_sha": "77ae54477e0abe5852ebe22226a17c6b77fc3f51",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/buttons/hold-to-delete-button.tsx",
+      "upstream_path": "components/buttons/hold-to-delete-button.tsx",
+      "upstream_blob_sha": "6fa793ecc030b14cb7bd77d3d89d186b5a2cc33a",
+      "verified_destination_blob_sha": "6fa793ecc030b14cb7bd77d3d89d186b5a2cc33a",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/buttons/inset-button.tsx",
+      "upstream_path": "components/buttons/inset-button.tsx",
+      "upstream_blob_sha": "6de49057bac922b1114b4d171f2d90a8a62c8e46",
+      "verified_destination_blob_sha": "6de49057bac922b1114b4d171f2d90a8a62c8e46",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/buttons/like-button.tsx",
+      "upstream_path": "components/buttons/like-button.tsx",
+      "upstream_blob_sha": "4fb1775fcc076fbe72918edc34eb8f3936c9509f",
+      "verified_destination_blob_sha": "4fb1775fcc076fbe72918edc34eb8f3936c9509f",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/buttons/linen-tab-button.tsx",
+      "upstream_path": "components/buttons/linen-tab-button.tsx",
+      "upstream_blob_sha": "702edcdda8a40830b21082225e398c8fb1f7c8d4",
+      "verified_destination_blob_sha": "702edcdda8a40830b21082225e398c8fb1f7c8d4",
+      "status": "match"
+    },
+    {
+      "path": "components/opensourceui/components/buttons/prism-depth-button.tsx",
+      "upstream_path": "components/buttons/prism-depth-button.tsx",
+      "upstream_blob_sha": "331b803dde553af5559cc7582c0b1a189ee7bd19",
+      "verified_destination_blob_sha": "331b803dde553af5559cc7582c0b1a189ee7bd19",
+      "status": "match"
+    }
+  ]
+}

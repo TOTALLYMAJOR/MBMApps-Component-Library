@@ -1,0 +1,197 @@
+[
+  {
+    "path": "components/notifications/system-alert-banner.tsx",
+    "sha": "b6a1b82e806754d9c3b0de763e24731d9cba6655",
+    "name": "system-alert-banner",
+    "category": "notifications",
+    "local": "components/opensourceui/components/notifications/system-alert-banner.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 4229
+  },
+  {
+    "path": "components/notifications/toast-notification-banner.tsx",
+    "sha": "908696c19d855daed010023c4e71ae1f6e19d07d",
+    "name": "toast-notification-banner",
+    "category": "notifications",
+    "local": "components/opensourceui/components/notifications/toast-notification-banner.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 3609
+  },
+  {
+    "path": "components/others/progress-ring-card.tsx",
+    "sha": "df6a87df3ca5acaea8316cea5f402a68d9d8c451",
+    "name": "progress-ring-card",
+    "category": "others",
+    "local": "components/opensourceui/components/others/progress-ring-card.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 6312
+  },
+  {
+    "path": "components/others/stacked-cards-effect.tsx",
+    "sha": "979b1068957209d5056c66f4c87357e3989d221e",
+    "name": "stacked-cards-effect",
+    "category": "others",
+    "local": "components/opensourceui/components/others/stacked-cards-effect.tsx",
+    "deps": [
+      "react",
+      "next/image",
+      "@/lib/cn"
+    ],
+    "bytes": 2279
+  },
+  {
+    "path": "components/others/terminal-log-card.tsx",
+    "sha": "51336acd31e4655c079848a4536d264d464749e8",
+    "name": "terminal-log-card",
+    "category": "others",
+    "local": "components/opensourceui/components/others/terminal-log-card.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 3060
+  },
+  {
+    "path": "components/gallery/film-strip-card.tsx",
+    "sha": "2510444d9c0ef74872927030c15967f636bd93de",
+    "name": "film-strip-card",
+    "category": "gallery",
+    "local": "components/opensourceui/components/gallery/film-strip-card.tsx",
+    "deps": [
+      "next/image",
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 2809
+  },
+  {
+    "path": "components/gallery/gallery-grid-card.tsx",
+    "sha": "1010d3ee1542b4a5bf5b987a7c7084941875fbc4",
+    "name": "gallery-grid-card",
+    "category": "gallery",
+    "local": "components/opensourceui/components/gallery/gallery-grid-card.tsx",
+    "deps": [
+      "react",
+      "next/image",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 2894
+  },
+  {
+    "path": "components/gallery/gallery-wall-card.tsx",
+    "sha": "c4335b3de48afc7b514668ae610b56251d76558e",
+    "name": "gallery-wall-card",
+    "category": "gallery",
+    "local": "components/opensourceui/components/gallery/gallery-wall-card.tsx",
+    "deps": [
+      "react",
+      "next/image",
+      "@/lib/cn"
+    ],
+    "bytes": 1950
+  },
+  {
+    "path": "components/gallery/glass-overlay-image-card.tsx",
+    "sha": "8ca041ff5205f84b95047e873bc934720f417657",
+    "name": "glass-overlay-image-card",
+    "category": "gallery",
+    "local": "components/opensourceui/components/gallery/glass-overlay-image-card.tsx",
+    "deps": [
+      "react",
+      "next/image",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 4811
+  },
+  {
+    "path": "components/gallery/museum-placard-card.tsx",
+    "sha": "df1ecef792ddc89054d6c2c9567d0045bf963306",
+    "name": "museum-placard-card",
+    "category": "gallery",
+    "local": "components/opensourceui/components/gallery/museum-placard-card.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 3807
+  },
+  {
+    "path": "components/gallery/photo-album-card.tsx",
+    "sha": "abb8798d915cfc869098a27c5de6a66a456941ea",
+    "name": "photo-album-card",
+    "category": "gallery",
+    "local": "components/opensourceui/components/gallery/photo-album-card.tsx",
+    "deps": [
+      "react",
+      "next/image",
+      "@/lib/cn"
+    ],
+    "bytes": 3518
+  },
+  {
+    "path": "components/gallery/photo-contact-sheet-card.tsx",
+    "sha": "3621b8a6c577cb94545dee635afefd3691da5107",
+    "name": "photo-contact-sheet-card",
+    "category": "gallery",
+    "local": "components/opensourceui/components/gallery/photo-contact-sheet-card.tsx",
+    "deps": [
+      "next/image",
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 1956
+  },
+  {
+    "path": "components/gallery/polaroid-image-card.tsx",
+    "sha": "e20be562771aa619175516daf63ae8a32581ada5",
+    "name": "polaroid-image-card",
+    "category": "gallery",
+    "local": "components/opensourceui/components/gallery/polaroid-image-card.tsx",
+    "deps": [
+      "react",
+      "next/image",
+      "@/lib/cn"
+    ],
+    "bytes": 2007
+  },
+  {
+    "path": "components/gallery/slow-living-polaroid-card.tsx",
+    "sha": "608249e8ea1c2ed6c2121edf85684d3acbb9b1c3",
+    "name": "slow-living-polaroid-card",
+    "category": "gallery",
+    "local": "components/opensourceui/components/gallery/slow-living-polaroid-card.tsx",
+    "deps": [
+      "react",
+      "next/image",
+      "@/lib/cn"
+    ],
+    "bytes": 2706
+  },
+  {
+    "path": "components/gallery/stamp-postcard-card.tsx",
+    "sha": "99ff5eb0769d6228358cdf462a5b18ce7cdf9ef2",
+    "name": "stamp-postcard-card",
+    "category": "gallery",
+    "local": "components/opensourceui/components/gallery/stamp-postcard-card.tsx",
+    "deps": [
+      "next/image",
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 2513
+  }
+]

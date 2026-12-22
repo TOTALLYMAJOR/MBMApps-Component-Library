@@ -1,0 +1,198 @@
+[
+  {
+    "path": "components/calender/booking-slot-calendar.tsx",
+    "sha": "c3341b8ae8f37e027eb474db47ce9c1e48120b14",
+    "name": "booking-slot-calendar",
+    "category": "calender",
+    "local": "components/opensourceui/components/calender/booking-slot-calendar.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 11658
+  },
+  {
+    "path": "components/calender/date-range-picker-card.tsx",
+    "sha": "a906b06efe136a0d9b25efb098ee8be4ae16ee5c",
+    "name": "date-range-picker-card",
+    "category": "calender",
+    "local": "components/opensourceui/components/calender/date-range-picker-card.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 7000
+  },
+  {
+    "path": "components/calender/event-countdown-card.tsx",
+    "sha": "fbd036447b68f66ff8b5bfe23d35831f724cdffa",
+    "name": "event-countdown-card",
+    "category": "calender",
+    "local": "components/opensourceui/components/calender/event-countdown-card.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 3136
+  },
+  {
+    "path": "components/calender/month-picker-calendar.tsx",
+    "sha": "1c5e2b5379ed01d1f2323652b096c846b04c9388",
+    "name": "month-picker-calendar",
+    "category": "calender",
+    "local": "components/opensourceui/components/calender/month-picker-calendar.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 5655
+  },
+  {
+    "path": "components/calender/week-strip-calendar.tsx",
+    "sha": "33a85fe0b81c6166d7db439183abc01e6bfb9933",
+    "name": "week-strip-calendar",
+    "category": "calender",
+    "local": "components/opensourceui/components/calender/week-strip-calendar.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn",
+      "lucide-react"
+    ],
+    "bytes": 6194
+  },
+  {
+    "path": "components/forms/contact-form.tsx",
+    "sha": "a55d05312064df79bd7b66041e44a7bd611652cc",
+    "name": "contact-form",
+    "category": "forms",
+    "local": "components/opensourceui/components/forms/contact-form.tsx",
+    "deps": [
+      "react",
+      "lucide-react",
+      "@/lib/cn"
+    ],
+    "bytes": 13702
+  },
+  {
+    "path": "components/forms/forgot-password-form.tsx",
+    "sha": "a3bc2381124ac9bdad7fa28918aa22b6261bd69c",
+    "name": "forgot-password-form",
+    "category": "forms",
+    "local": "components/opensourceui/components/forms/forgot-password-form.tsx",
+    "deps": [
+      "react",
+      "next/link",
+      "lucide-react",
+      "@/lib/cn"
+    ],
+    "bytes": 7595
+  },
+  {
+    "path": "components/forms/login-form.tsx",
+    "sha": "767dc542223c159b0fbdaa6c284b7e32524a0968",
+    "name": "login-form",
+    "category": "forms",
+    "local": "components/opensourceui/components/forms/login-form.tsx",
+    "deps": [
+      "react",
+      "next/link",
+      "lucide-react",
+      "@/lib/cn"
+    ],
+    "bytes": 11307
+  },
+  {
+    "path": "components/forms/newsletter-form.tsx",
+    "sha": "38797b99604aa747c4ecf385d844cb453023160e",
+    "name": "newsletter-form",
+    "category": "forms",
+    "local": "components/opensourceui/components/forms/newsletter-form.tsx",
+    "deps": [
+      "react",
+      "lucide-react",
+      "@/lib/cn"
+    ],
+    "bytes": 6568
+  },
+  {
+    "path": "components/forms/signup-form.tsx",
+    "sha": "3c60232318abcc67b485f05f6c0560c6a5f7ee58",
+    "name": "signup-form",
+    "category": "forms",
+    "local": "components/opensourceui/components/forms/signup-form.tsx",
+    "deps": [
+      "react",
+      "next/link",
+      "lucide-react",
+      "@/lib/cn"
+    ],
+    "bytes": 15613
+  },
+  {
+    "path": "components/inputs/checkbox-field-input.tsx",
+    "sha": "393ca58d94d7784173336948a87ab9498ef241f4",
+    "name": "checkbox-field-input",
+    "category": "inputs",
+    "local": "components/opensourceui/components/inputs/checkbox-field-input.tsx",
+    "deps": [
+      "react",
+      "lucide-react",
+      "@/lib/cn"
+    ],
+    "bytes": 4163
+  },
+  {
+    "path": "components/inputs/combobox-field-input.tsx",
+    "sha": "8e25b01dd22a26e2e51004f91bfe7c4fa58bf94a",
+    "name": "combobox-field-input",
+    "category": "inputs",
+    "local": "components/opensourceui/components/inputs/combobox-field-input.tsx",
+    "deps": [
+      "react",
+      "lucide-react",
+      "@/lib/cn"
+    ],
+    "bytes": 13260
+  },
+  {
+    "path": "components/inputs/date-field-input.tsx",
+    "sha": "d78dbd236979d2914e6966d565443e1474fbfd00",
+    "name": "date-field-input",
+    "category": "inputs",
+    "local": "components/opensourceui/components/inputs/date-field-input.tsx",
+    "deps": [
+      "react",
+      "lucide-react",
+      "@/lib/cn"
+    ],
+    "bytes": 14383
+  },
+  {
+    "path": "components/inputs/file-upload-field-input.tsx",
+    "sha": "e0a22b94cfd01ffbf99541739991b4678a93d179",
+    "name": "file-upload-field-input",
+    "category": "inputs",
+    "local": "components/opensourceui/components/inputs/file-upload-field-input.tsx",
+    "deps": [
+      "react",
+      "lucide-react",
+      "@/lib/cn"
+    ],
+    "bytes": 19899
+  },
+  {
+    "path": "components/inputs/floating-label-field-input.tsx",
+    "sha": "e833253bc689ded1f571e70c1da98be09f9750f1",
+    "name": "floating-label-field-input",
+    "category": "inputs",
+    "local": "components/opensourceui/components/inputs/floating-label-field-input.tsx",
+    "deps": [
+      "react",
+      "@/lib/cn"
+    ],
+    "bytes": 5729
+  }
+]
