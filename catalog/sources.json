@@ -88,5 +88,10 @@
     "name": "Opensource UI",
     "url": "https://github.com/bidyut10/opensourceui",
     "policy": "MIT root LICENSE retained at 94af6f2f36f549c71cfb4ecc3a261605d9432267; 100 exact TSX source files plus cn helper. React/TypeScript/Tailwind v4; review external assets and unbundled local imports before integration."
+  },
+  {
+    "name": "Tailark",
+    "url": "https://github.com/tailark/blocks",
+    "policy": "MIT root LICENCE.md retained at 8139698115c1341bfd2e3e286c04bb4d8146f472; 100 exact Base UI single-file TSX blocks from Dusk, Mist and Veil. Local dependencies and external assets not bundled or qualified; gated Quartz excluded."
   }
 ]
