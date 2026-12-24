@@ -1,0 +1,822 @@
+{
+  "date": "2026-12-24",
+  "source_repository": "cosscom/ui",
+  "upstream_revision": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2",
+  "base_commit": "1689e8c7a5b3fcff41f7cef96e0e19d0fd13712a",
+  "source_count": 100,
+  "source_bytes": 330668,
+  "distinct_new_hashes": 100,
+  "duplicate_previous_hashes": 0,
+  "previous_catalog_count": 1348,
+  "new_catalog_count": 1448,
+  "license": {
+    "path": "licenses/coss-ui-LICENSE.txt",
+    "upstream_path": "LICENSE",
+    "sha": "26ada3d446b25fd81fbb23f593d748400c0a4ea5",
+    "match": true
+  },
+  "records": [
+    {
+      "id": "coss-ui-p-alert-dialog-1",
+      "upstream_path": "apps/ui/public/r/p-alert-dialog-1.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-alert-dialog-1.json",
+      "upstream_blob_sha": "1ada9600d1b18176840877ceed468d40d35d31cb",
+      "staged_blob_sha": "1ada9600d1b18176840877ceed468d40d35d31cb",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-alert-dialog-2",
+      "upstream_path": "apps/ui/public/r/p-alert-dialog-2.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-alert-dialog-2.json",
+      "upstream_blob_sha": "61e22a0ad54b69abfda7da434dae0c757f6a1962",
+      "staged_blob_sha": "61e22a0ad54b69abfda7da434dae0c757f6a1962",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-autocomplete-1",
+      "upstream_path": "apps/ui/public/r/p-autocomplete-1.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-autocomplete-1.json",
+      "upstream_blob_sha": "7035d78fe89509d1034c4ca91db515198946d80a",
+      "staged_blob_sha": "7035d78fe89509d1034c4ca91db515198946d80a",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-autocomplete-10",
+      "upstream_path": "apps/ui/public/r/p-autocomplete-10.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-autocomplete-10.json",
+      "upstream_blob_sha": "6765f37d959e6e25964a1ce7c9ee27f30fc9afc1",
+      "staged_blob_sha": "6765f37d959e6e25964a1ce7c9ee27f30fc9afc1",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-autocomplete-2",
+      "upstream_path": "apps/ui/public/r/p-autocomplete-2.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-autocomplete-2.json",
+      "upstream_blob_sha": "ae82714177d953cd8f8fba597adf9cc1e5e45089",
+      "staged_blob_sha": "ae82714177d953cd8f8fba597adf9cc1e5e45089",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-autocomplete-3",
+      "upstream_path": "apps/ui/public/r/p-autocomplete-3.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-autocomplete-3.json",
+      "upstream_blob_sha": "586bd6dbc39d7bbc6b4567897f7a470d49600774",
+      "staged_blob_sha": "586bd6dbc39d7bbc6b4567897f7a470d49600774",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-autocomplete-4",
+      "upstream_path": "apps/ui/public/r/p-autocomplete-4.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-autocomplete-4.json",
+      "upstream_blob_sha": "51d1e6f2b3a4d58057debd191a6af8af604794b4",
+      "staged_blob_sha": "51d1e6f2b3a4d58057debd191a6af8af604794b4",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-autocomplete-5",
+      "upstream_path": "apps/ui/public/r/p-autocomplete-5.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-autocomplete-5.json",
+      "upstream_blob_sha": "c37a46092b567b04ce625f7bf8ee63005ed57d9e",
+      "staged_blob_sha": "c37a46092b567b04ce625f7bf8ee63005ed57d9e",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-autocomplete-6",
+      "upstream_path": "apps/ui/public/r/p-autocomplete-6.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-autocomplete-6.json",
+      "upstream_blob_sha": "29c41711964a52a150db48b3d15173cc04b16428",
+      "staged_blob_sha": "29c41711964a52a150db48b3d15173cc04b16428",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-autocomplete-7",
+      "upstream_path": "apps/ui/public/r/p-autocomplete-7.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-autocomplete-7.json",
+      "upstream_blob_sha": "cc0c1a13f474cefd200ea286c60ea3fd3dea79ef",
+      "staged_blob_sha": "cc0c1a13f474cefd200ea286c60ea3fd3dea79ef",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-autocomplete-8",
+      "upstream_path": "apps/ui/public/r/p-autocomplete-8.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-autocomplete-8.json",
+      "upstream_blob_sha": "8b6690225e4e3c4b1111c556d70966f88138c552",
+      "staged_blob_sha": "8b6690225e4e3c4b1111c556d70966f88138c552",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-autocomplete-9",
+      "upstream_path": "apps/ui/public/r/p-autocomplete-9.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-autocomplete-9.json",
+      "upstream_blob_sha": "95479b2b3e15f257b0dbf049649f4f94bdb94fc2",
+      "staged_blob_sha": "95479b2b3e15f257b0dbf049649f4f94bdb94fc2",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-calendar-1",
+      "upstream_path": "apps/ui/public/r/p-calendar-1.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-calendar-1.json",
+      "upstream_blob_sha": "a7ad5cd687b95b913cf161125a3c6e7b214411ee",
+      "staged_blob_sha": "a7ad5cd687b95b913cf161125a3c6e7b214411ee",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-calendar-10",
+      "upstream_path": "apps/ui/public/r/p-calendar-10.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-calendar-10.json",
+      "upstream_blob_sha": "427307ab960d58a8a04f03d89ffe11b65af2dce8",
+      "staged_blob_sha": "427307ab960d58a8a04f03d89ffe11b65af2dce8",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-calendar-2",
+      "upstream_path": "apps/ui/public/r/p-calendar-2.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-calendar-2.json",
+      "upstream_blob_sha": "b67c76b2f2b4be1ea184a83bb5eaca75d4c079db",
+      "staged_blob_sha": "b67c76b2f2b4be1ea184a83bb5eaca75d4c079db",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-calendar-3",
+      "upstream_path": "apps/ui/public/r/p-calendar-3.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-calendar-3.json",
+      "upstream_blob_sha": "436917ab0614c7443a3c420277b2ff7a049ac0bd",
+      "staged_blob_sha": "436917ab0614c7443a3c420277b2ff7a049ac0bd",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-calendar-4",
+      "upstream_path": "apps/ui/public/r/p-calendar-4.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-calendar-4.json",
+      "upstream_blob_sha": "383bb26170b658a1ecbbfc0ddf2d8170247472f2",
+      "staged_blob_sha": "383bb26170b658a1ecbbfc0ddf2d8170247472f2",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-calendar-5",
+      "upstream_path": "apps/ui/public/r/p-calendar-5.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-calendar-5.json",
+      "upstream_blob_sha": "f8c74f531536a212b47fe1f86bc27d0a8cbd3ee2",
+      "staged_blob_sha": "f8c74f531536a212b47fe1f86bc27d0a8cbd3ee2",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-calendar-6",
+      "upstream_path": "apps/ui/public/r/p-calendar-6.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-calendar-6.json",
+      "upstream_blob_sha": "abad21a9ac030f665fba480d995427a16f0ab09b",
+      "staged_blob_sha": "abad21a9ac030f665fba480d995427a16f0ab09b",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-calendar-7",
+      "upstream_path": "apps/ui/public/r/p-calendar-7.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-calendar-7.json",
+      "upstream_blob_sha": "79f1cf28b231f907ef8e6cca346ab84b6bca4962",
+      "staged_blob_sha": "79f1cf28b231f907ef8e6cca346ab84b6bca4962",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-calendar-8",
+      "upstream_path": "apps/ui/public/r/p-calendar-8.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-calendar-8.json",
+      "upstream_blob_sha": "6ba64001c1b8622cb3003e1fb9005b0a252f2559",
+      "staged_blob_sha": "6ba64001c1b8622cb3003e1fb9005b0a252f2559",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-calendar-9",
+      "upstream_path": "apps/ui/public/r/p-calendar-9.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-calendar-9.json",
+      "upstream_blob_sha": "2ddc88f4166d220b2c449564064de3e4bb1566c6",
+      "staged_blob_sha": "2ddc88f4166d220b2c449564064de3e4bb1566c6",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-combobox-1",
+      "upstream_path": "apps/ui/public/r/p-combobox-1.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-combobox-1.json",
+      "upstream_blob_sha": "064c12a479e41abbd27eea5f0e40768c19ec3dae",
+      "staged_blob_sha": "064c12a479e41abbd27eea5f0e40768c19ec3dae",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-combobox-10",
+      "upstream_path": "apps/ui/public/r/p-combobox-10.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-combobox-10.json",
+      "upstream_blob_sha": "590505723c2bfccd5ce6913668f72455a7cfea7d",
+      "staged_blob_sha": "590505723c2bfccd5ce6913668f72455a7cfea7d",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-combobox-2",
+      "upstream_path": "apps/ui/public/r/p-combobox-2.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-combobox-2.json",
+      "upstream_blob_sha": "5a321f4303e425f6379f9df6bb59b41c0d335bcf",
+      "staged_blob_sha": "5a321f4303e425f6379f9df6bb59b41c0d335bcf",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-combobox-3",
+      "upstream_path": "apps/ui/public/r/p-combobox-3.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-combobox-3.json",
+      "upstream_blob_sha": "602e78d78a0a9dfcc5aea6aba33afd3905655bf4",
+      "staged_blob_sha": "602e78d78a0a9dfcc5aea6aba33afd3905655bf4",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-combobox-4",
+      "upstream_path": "apps/ui/public/r/p-combobox-4.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-combobox-4.json",
+      "upstream_blob_sha": "33c867686e39f09b3d0fa59d44c9ae430a8ed36d",
+      "staged_blob_sha": "33c867686e39f09b3d0fa59d44c9ae430a8ed36d",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-combobox-5",
+      "upstream_path": "apps/ui/public/r/p-combobox-5.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-combobox-5.json",
+      "upstream_blob_sha": "bed2a7960e1339d8fcff41c07840a5201b87db9b",
+      "staged_blob_sha": "bed2a7960e1339d8fcff41c07840a5201b87db9b",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-combobox-6",
+      "upstream_path": "apps/ui/public/r/p-combobox-6.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-combobox-6.json",
+      "upstream_blob_sha": "2c0b61151ad3e97d3199f4d967ada2c551ff9308",
+      "staged_blob_sha": "2c0b61151ad3e97d3199f4d967ada2c551ff9308",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-combobox-7",
+      "upstream_path": "apps/ui/public/r/p-combobox-7.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-combobox-7.json",
+      "upstream_blob_sha": "1516973310d25c8bf085defce490c8c4e6843d46",
+      "staged_blob_sha": "1516973310d25c8bf085defce490c8c4e6843d46",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-combobox-8",
+      "upstream_path": "apps/ui/public/r/p-combobox-8.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-combobox-8.json",
+      "upstream_blob_sha": "85a242b46bf5a2594e02ec08c44c53c0e93774c7",
+      "staged_blob_sha": "85a242b46bf5a2594e02ec08c44c53c0e93774c7",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-combobox-9",
+      "upstream_path": "apps/ui/public/r/p-combobox-9.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-combobox-9.json",
+      "upstream_blob_sha": "a20302fc01ddc3f8a3e955005e3c2aaa51f62374",
+      "staged_blob_sha": "a20302fc01ddc3f8a3e955005e3c2aaa51f62374",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-command-1",
+      "upstream_path": "apps/ui/public/r/p-command-1.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-command-1.json",
+      "upstream_blob_sha": "9b65c4ce7bcaa5f99289b98f1aea3ce6e3c50a99",
+      "staged_blob_sha": "9b65c4ce7bcaa5f99289b98f1aea3ce6e3c50a99",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-command-2",
+      "upstream_path": "apps/ui/public/r/p-command-2.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-command-2.json",
+      "upstream_blob_sha": "050f5986249e261c9526c99197dd2dfa52663d74",
+      "staged_blob_sha": "050f5986249e261c9526c99197dd2dfa52663d74",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-composer-1",
+      "upstream_path": "apps/ui/public/r/p-composer-1.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-composer-1.json",
+      "upstream_blob_sha": "323b1aae42ab891a45f80f0ee1fc3b857e2b0b77",
+      "staged_blob_sha": "323b1aae42ab891a45f80f0ee1fc3b857e2b0b77",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-composer-10",
+      "upstream_path": "apps/ui/public/r/p-composer-10.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-composer-10.json",
+      "upstream_blob_sha": "981451fd1eb13bbfcc14bc6b8e6e022d8900bf2c",
+      "staged_blob_sha": "981451fd1eb13bbfcc14bc6b8e6e022d8900bf2c",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-composer-11",
+      "upstream_path": "apps/ui/public/r/p-composer-11.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-composer-11.json",
+      "upstream_blob_sha": "d025971b78a1ec0eddc41e17a817b1bc264006d1",
+      "staged_blob_sha": "d025971b78a1ec0eddc41e17a817b1bc264006d1",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-composer-12",
+      "upstream_path": "apps/ui/public/r/p-composer-12.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-composer-12.json",
+      "upstream_blob_sha": "0009fc9cde4ba763f395dac88d7d0f6657f9d18f",
+      "staged_blob_sha": "0009fc9cde4ba763f395dac88d7d0f6657f9d18f",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-composer-13",
+      "upstream_path": "apps/ui/public/r/p-composer-13.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-composer-13.json",
+      "upstream_blob_sha": "8af92c2f21ae18ab2177c25c8cfd3c80d9fd78c3",
+      "staged_blob_sha": "8af92c2f21ae18ab2177c25c8cfd3c80d9fd78c3",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-composer-2",
+      "upstream_path": "apps/ui/public/r/p-composer-2.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-composer-2.json",
+      "upstream_blob_sha": "fc7559e918ed01f2d07972ca26cfa8df47946841",
+      "staged_blob_sha": "fc7559e918ed01f2d07972ca26cfa8df47946841",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-composer-3",
+      "upstream_path": "apps/ui/public/r/p-composer-3.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-composer-3.json",
+      "upstream_blob_sha": "083717101baf46c828d1c858f17e98a26be00d45",
+      "staged_blob_sha": "083717101baf46c828d1c858f17e98a26be00d45",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-composer-4",
+      "upstream_path": "apps/ui/public/r/p-composer-4.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-composer-4.json",
+      "upstream_blob_sha": "aedb22b4ff583e84d5b4bbc3b595a7216e5cc6a7",
+      "staged_blob_sha": "aedb22b4ff583e84d5b4bbc3b595a7216e5cc6a7",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-composer-5",
+      "upstream_path": "apps/ui/public/r/p-composer-5.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-composer-5.json",
+      "upstream_blob_sha": "b8712cc8c4f8adb053b00772eb2d25f432b2f991",
+      "staged_blob_sha": "b8712cc8c4f8adb053b00772eb2d25f432b2f991",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-composer-6",
+      "upstream_path": "apps/ui/public/r/p-composer-6.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-composer-6.json",
+      "upstream_blob_sha": "d6548b27009ddafa9c43fd5ce84f74562872a27f",
+      "staged_blob_sha": "d6548b27009ddafa9c43fd5ce84f74562872a27f",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-composer-7",
+      "upstream_path": "apps/ui/public/r/p-composer-7.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-composer-7.json",
+      "upstream_blob_sha": "640b1e3e4d27a0e7a6d12e2ddcdcac4a66bcafc9",
+      "staged_blob_sha": "640b1e3e4d27a0e7a6d12e2ddcdcac4a66bcafc9",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-composer-8",
+      "upstream_path": "apps/ui/public/r/p-composer-8.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-composer-8.json",
+      "upstream_blob_sha": "6029b3aca383204f27615d6874459ecaeadc36d9",
+      "staged_blob_sha": "6029b3aca383204f27615d6874459ecaeadc36d9",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-composer-9",
+      "upstream_path": "apps/ui/public/r/p-composer-9.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-composer-9.json",
+      "upstream_blob_sha": "2a00bda01b7c382d4370f4b15f82b854e8195095",
+      "staged_blob_sha": "2a00bda01b7c382d4370f4b15f82b854e8195095",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-date-picker-1",
+      "upstream_path": "apps/ui/public/r/p-date-picker-1.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-date-picker-1.json",
+      "upstream_blob_sha": "9396d6e1b0ed3c2962cc8df95498b8960e7d0150",
+      "staged_blob_sha": "9396d6e1b0ed3c2962cc8df95498b8960e7d0150",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-date-picker-2",
+      "upstream_path": "apps/ui/public/r/p-date-picker-2.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-date-picker-2.json",
+      "upstream_blob_sha": "fc2d5a8e88798c26c720e872ca9ddedc8ba86d74",
+      "staged_blob_sha": "fc2d5a8e88798c26c720e872ca9ddedc8ba86d74",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-date-picker-3",
+      "upstream_path": "apps/ui/public/r/p-date-picker-3.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-date-picker-3.json",
+      "upstream_blob_sha": "c395832a28580f507e101a00b71409f9f05105e7",
+      "staged_blob_sha": "c395832a28580f507e101a00b71409f9f05105e7",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-date-picker-4",
+      "upstream_path": "apps/ui/public/r/p-date-picker-4.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-date-picker-4.json",
+      "upstream_blob_sha": "9f52bb3abe76dce508be5e7e9a3f1bb193141f89",
+      "staged_blob_sha": "9f52bb3abe76dce508be5e7e9a3f1bb193141f89",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-date-picker-5",
+      "upstream_path": "apps/ui/public/r/p-date-picker-5.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-date-picker-5.json",
+      "upstream_blob_sha": "455afed77537c1e4a28f457f1875c5b0e8e87703",
+      "staged_blob_sha": "455afed77537c1e4a28f457f1875c5b0e8e87703",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-date-picker-6",
+      "upstream_path": "apps/ui/public/r/p-date-picker-6.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-date-picker-6.json",
+      "upstream_blob_sha": "2ac6451ca291249d1629d9f2ac122fb16a5e3f96",
+      "staged_blob_sha": "2ac6451ca291249d1629d9f2ac122fb16a5e3f96",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-date-picker-7",
+      "upstream_path": "apps/ui/public/r/p-date-picker-7.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-date-picker-7.json",
+      "upstream_blob_sha": "d4e9f6ffe76e80b95626cee9894c2e42e96b73e9",
+      "staged_blob_sha": "d4e9f6ffe76e80b95626cee9894c2e42e96b73e9",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-date-picker-8",
+      "upstream_path": "apps/ui/public/r/p-date-picker-8.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-date-picker-8.json",
+      "upstream_blob_sha": "f95ea588fb68e28515b69ffb11acd6f006c5ffdf",
+      "staged_blob_sha": "f95ea588fb68e28515b69ffb11acd6f006c5ffdf",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-date-picker-9",
+      "upstream_path": "apps/ui/public/r/p-date-picker-9.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-date-picker-9.json",
+      "upstream_blob_sha": "edfc3a96a2c9b9d129f22d3b7f9a091d34d905c1",
+      "staged_blob_sha": "edfc3a96a2c9b9d129f22d3b7f9a091d34d905c1",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-dialog-1",
+      "upstream_path": "apps/ui/public/r/p-dialog-1.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-dialog-1.json",
+      "upstream_blob_sha": "5276fdbadebc7468f6b1e3e4bf5778b43f284be4",
+      "staged_blob_sha": "5276fdbadebc7468f6b1e3e4bf5778b43f284be4",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-dialog-2",
+      "upstream_path": "apps/ui/public/r/p-dialog-2.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-dialog-2.json",
+      "upstream_blob_sha": "99367d913d95bd4b8a39d0c0633cff3b594580d8",
+      "staged_blob_sha": "99367d913d95bd4b8a39d0c0633cff3b594580d8",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-dialog-3",
+      "upstream_path": "apps/ui/public/r/p-dialog-3.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-dialog-3.json",
+      "upstream_blob_sha": "2904dba82547984317b3aa794e0f34562902b922",
+      "staged_blob_sha": "2904dba82547984317b3aa794e0f34562902b922",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-dialog-4",
+      "upstream_path": "apps/ui/public/r/p-dialog-4.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-dialog-4.json",
+      "upstream_blob_sha": "100d0db0ebed1fdce4956e29a2932a4295b7b5a0",
+      "staged_blob_sha": "100d0db0ebed1fdce4956e29a2932a4295b7b5a0",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-dialog-5",
+      "upstream_path": "apps/ui/public/r/p-dialog-5.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-dialog-5.json",
+      "upstream_blob_sha": "db7ad7a009e03418f510983f53d7cdffbe753360",
+      "staged_blob_sha": "db7ad7a009e03418f510983f53d7cdffbe753360",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-dialog-6",
+      "upstream_path": "apps/ui/public/r/p-dialog-6.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-dialog-6.json",
+      "upstream_blob_sha": "369e5e79a71c30e4d4dd44e2c74de222395406cb",
+      "staged_blob_sha": "369e5e79a71c30e4d4dd44e2c74de222395406cb",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-drawer-1",
+      "upstream_path": "apps/ui/public/r/p-drawer-1.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-drawer-1.json",
+      "upstream_blob_sha": "d75c6f1e46686cbf11bec56f9337fb88ecf776ab",
+      "staged_blob_sha": "d75c6f1e46686cbf11bec56f9337fb88ecf776ab",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-drawer-2",
+      "upstream_path": "apps/ui/public/r/p-drawer-2.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-drawer-2.json",
+      "upstream_blob_sha": "bca0dbe06b660c7f751c2c850d5ad6afe50fa153",
+      "staged_blob_sha": "bca0dbe06b660c7f751c2c850d5ad6afe50fa153",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-drawer-3",
+      "upstream_path": "apps/ui/public/r/p-drawer-3.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-drawer-3.json",
+      "upstream_blob_sha": "c08798b688e83370186ce53ec509d76d1e130670",
+      "staged_blob_sha": "c08798b688e83370186ce53ec509d76d1e130670",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-drawer-4",
+      "upstream_path": "apps/ui/public/r/p-drawer-4.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-drawer-4.json",
+      "upstream_blob_sha": "d7cdf53a0b427f1f2947c8ff53a0cb853250e9d9",
+      "staged_blob_sha": "d7cdf53a0b427f1f2947c8ff53a0cb853250e9d9",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-drawer-5",
+      "upstream_path": "apps/ui/public/r/p-drawer-5.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-drawer-5.json",
+      "upstream_blob_sha": "607d41a7405ae2cef051666a6b6bb070a2f93075",
+      "staged_blob_sha": "607d41a7405ae2cef051666a6b6bb070a2f93075",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-drawer-6",
+      "upstream_path": "apps/ui/public/r/p-drawer-6.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-drawer-6.json",
+      "upstream_blob_sha": "3a70b464326010669b10d73ffa7cfaa0fbc097e5",
+      "staged_blob_sha": "3a70b464326010669b10d73ffa7cfaa0fbc097e5",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-drawer-7",
+      "upstream_path": "apps/ui/public/r/p-drawer-7.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-drawer-7.json",
+      "upstream_blob_sha": "a6fc731c8a7d4ed514b5ee3f937ca4f2b0e40424",
+      "staged_blob_sha": "a6fc731c8a7d4ed514b5ee3f937ca4f2b0e40424",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-drawer-8",
+      "upstream_path": "apps/ui/public/r/p-drawer-8.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-drawer-8.json",
+      "upstream_blob_sha": "7aec4a74a73cde33e8f727566e1f5cc456e5aa71",
+      "staged_blob_sha": "7aec4a74a73cde33e8f727566e1f5cc456e5aa71",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-form-1",
+      "upstream_path": "apps/ui/public/r/p-form-1.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-form-1.json",
+      "upstream_blob_sha": "cc8c3a3a28e40db0d5d463a3745700e7edd76ff8",
+      "staged_blob_sha": "cc8c3a3a28e40db0d5d463a3745700e7edd76ff8",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-form-2",
+      "upstream_path": "apps/ui/public/r/p-form-2.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-form-2.json",
+      "upstream_blob_sha": "dd92b966368ca77c2346773f1de487065d500220",
+      "staged_blob_sha": "dd92b966368ca77c2346773f1de487065d500220",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-input-group-1",
+      "upstream_path": "apps/ui/public/r/p-input-group-1.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-input-group-1.json",
+      "upstream_blob_sha": "e50ddc7d529dad65202d68c89b4825086efb6f49",
+      "staged_blob_sha": "e50ddc7d529dad65202d68c89b4825086efb6f49",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-input-group-10",
+      "upstream_path": "apps/ui/public/r/p-input-group-10.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-input-group-10.json",
+      "upstream_blob_sha": "e367d761fc6b1e5277e5e3066b35c6219f946bff",
+      "staged_blob_sha": "e367d761fc6b1e5277e5e3066b35c6219f946bff",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-input-group-2",
+      "upstream_path": "apps/ui/public/r/p-input-group-2.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-input-group-2.json",
+      "upstream_blob_sha": "548f0fc0d860036879bc99168056a50bbefb6892",
+      "staged_blob_sha": "548f0fc0d860036879bc99168056a50bbefb6892",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-input-group-3",
+      "upstream_path": "apps/ui/public/r/p-input-group-3.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-input-group-3.json",
+      "upstream_blob_sha": "7670c49738445412a339c4e13269d58a0d704001",
+      "staged_blob_sha": "7670c49738445412a339c4e13269d58a0d704001",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-input-group-4",
+      "upstream_path": "apps/ui/public/r/p-input-group-4.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-input-group-4.json",
+      "upstream_blob_sha": "f4234439dc18f8176df52f201578a127b005b2fd",
+      "staged_blob_sha": "f4234439dc18f8176df52f201578a127b005b2fd",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-input-group-5",
+      "upstream_path": "apps/ui/public/r/p-input-group-5.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-input-group-5.json",
+      "upstream_blob_sha": "9af0a8d86e01d12e08fd240c3230c653ced0d139",
+      "staged_blob_sha": "9af0a8d86e01d12e08fd240c3230c653ced0d139",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-input-group-6",
+      "upstream_path": "apps/ui/public/r/p-input-group-6.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-input-group-6.json",
+      "upstream_blob_sha": "311ae1dc2e4c6bb96f24f381c4d51386ea1831e8",
+      "staged_blob_sha": "311ae1dc2e4c6bb96f24f381c4d51386ea1831e8",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-input-group-7",
+      "upstream_path": "apps/ui/public/r/p-input-group-7.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-input-group-7.json",
+      "upstream_blob_sha": "c1b1d6bc1faf5e87855f2fb2731c0ee83dda73b7",
+      "staged_blob_sha": "c1b1d6bc1faf5e87855f2fb2731c0ee83dda73b7",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-input-group-8",
+      "upstream_path": "apps/ui/public/r/p-input-group-8.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-input-group-8.json",
+      "upstream_blob_sha": "4758bc49090a435c9a872e7a8e3777b1f1cf2881",
+      "staged_blob_sha": "4758bc49090a435c9a872e7a8e3777b1f1cf2881",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-input-group-9",
+      "upstream_path": "apps/ui/public/r/p-input-group-9.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-input-group-9.json",
+      "upstream_blob_sha": "e1d458b3d430574381a7eabdeb222e5bfccccfba",
+      "staged_blob_sha": "e1d458b3d430574381a7eabdeb222e5bfccccfba",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-number-field-1",
+      "upstream_path": "apps/ui/public/r/p-number-field-1.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-number-field-1.json",
+      "upstream_blob_sha": "b1a263b145bdfb98f8c352288ad8889a1c34d527",
+      "staged_blob_sha": "b1a263b145bdfb98f8c352288ad8889a1c34d527",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-number-field-10",
+      "upstream_path": "apps/ui/public/r/p-number-field-10.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-number-field-10.json",
+      "upstream_blob_sha": "4461ad888e5c5e926eb17d1fe664819e374c572b",
+      "staged_blob_sha": "4461ad888e5c5e926eb17d1fe664819e374c572b",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-number-field-2",
+      "upstream_path": "apps/ui/public/r/p-number-field-2.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-number-field-2.json",
+      "upstream_blob_sha": "93d00b28374d0a54adacc2e5033ddd9dafab124e",
+      "staged_blob_sha": "93d00b28374d0a54adacc2e5033ddd9dafab124e",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-number-field-3",
+      "upstream_path": "apps/ui/public/r/p-number-field-3.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-number-field-3.json",
+      "upstream_blob_sha": "6730a28ee5f8d269afb51a85e62fd51476695854",
+      "staged_blob_sha": "6730a28ee5f8d269afb51a85e62fd51476695854",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-number-field-4",
+      "upstream_path": "apps/ui/public/r/p-number-field-4.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-number-field-4.json",
+      "upstream_blob_sha": "e15c9de4727221ce1705d5dccfbd3e39bc0c5081",
+      "staged_blob_sha": "e15c9de4727221ce1705d5dccfbd3e39bc0c5081",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-number-field-5",
+      "upstream_path": "apps/ui/public/r/p-number-field-5.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-number-field-5.json",
+      "upstream_blob_sha": "d2931d8a27b0233fd7a9f89f5bfe0135a69004e6",
+      "staged_blob_sha": "d2931d8a27b0233fd7a9f89f5bfe0135a69004e6",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-number-field-6",
+      "upstream_path": "apps/ui/public/r/p-number-field-6.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-number-field-6.json",
+      "upstream_blob_sha": "8a85544bb167566372cb4caab70bfd310ef3f5d8",
+      "staged_blob_sha": "8a85544bb167566372cb4caab70bfd310ef3f5d8",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-number-field-7",
+      "upstream_path": "apps/ui/public/r/p-number-field-7.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-number-field-7.json",
+      "upstream_blob_sha": "b7ab38312ca58ae0363936d4ecea2de69788de79",
+      "staged_blob_sha": "b7ab38312ca58ae0363936d4ecea2de69788de79",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-number-field-8",
+      "upstream_path": "apps/ui/public/r/p-number-field-8.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-number-field-8.json",
+      "upstream_blob_sha": "d7d9884c7ed8377b160737465d791b1a0d3de5c8",
+      "staged_blob_sha": "d7d9884c7ed8377b160737465d791b1a0d3de5c8",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-number-field-9",
+      "upstream_path": "apps/ui/public/r/p-number-field-9.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-number-field-9.json",
+      "upstream_blob_sha": "be034a87c573ee984af15aa081b4e0402382299b",
+      "staged_blob_sha": "be034a87c573ee984af15aa081b4e0402382299b",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-table-1",
+      "upstream_path": "apps/ui/public/r/p-table-1.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-table-1.json",
+      "upstream_blob_sha": "cb432ea27c33b80aa61e3308837d4f384906e0af",
+      "staged_blob_sha": "cb432ea27c33b80aa61e3308837d4f384906e0af",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-table-2",
+      "upstream_path": "apps/ui/public/r/p-table-2.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-table-2.json",
+      "upstream_blob_sha": "2590f56493cf8a5aab186e31b260ab68b9430ca4",
+      "staged_blob_sha": "2590f56493cf8a5aab186e31b260ab68b9430ca4",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-table-3",
+      "upstream_path": "apps/ui/public/r/p-table-3.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-table-3.json",
+      "upstream_blob_sha": "d81e78c69bfd93e896191fe03a6bdb4b6fc12e28",
+      "staged_blob_sha": "d81e78c69bfd93e896191fe03a6bdb4b6fc12e28",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-table-4",
+      "upstream_path": "apps/ui/public/r/p-table-4.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-table-4.json",
+      "upstream_blob_sha": "c364af1e79b4e3a94f3bc43abc26ead7d408aa7c",
+      "staged_blob_sha": "c364af1e79b4e3a94f3bc43abc26ead7d408aa7c",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-table-5",
+      "upstream_path": "apps/ui/public/r/p-table-5.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-table-5.json",
+      "upstream_blob_sha": "fcad8e51a0c361fefc936c25786887e5d4309840",
+      "staged_blob_sha": "fcad8e51a0c361fefc936c25786887e5d4309840",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-table-6",
+      "upstream_path": "apps/ui/public/r/p-table-6.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-table-6.json",
+      "upstream_blob_sha": "189e1e0fb2a6ec03c1b92e9e9b24e1ee0435700f",
+      "staged_blob_sha": "189e1e0fb2a6ec03c1b92e9e9b24e1ee0435700f",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-table-7",
+      "upstream_path": "apps/ui/public/r/p-table-7.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-table-7.json",
+      "upstream_blob_sha": "40d223970c8d49a958630949d9fa606d09f47201",
+      "staged_blob_sha": "40d223970c8d49a958630949d9fa606d09f47201",
+      "match": true
+    },
+    {
+      "id": "coss-ui-p-table-8",
+      "upstream_path": "apps/ui/public/r/p-table-8.json",
+      "library_path": "components/coss-ui/apps/ui/public/r/p-table-8.json",
+      "upstream_blob_sha": "baaac3c51c3fcb306d0a63ff84dbc5d8bb581fc5",
+      "staged_blob_sha": "baaac3c51c3fcb306d0a63ff84dbc5d8bb581fc5",
+      "match": true
+    }
+  ],
+  "dependency_closure": "not qualified",
+  "runtime": "not tested"
+}

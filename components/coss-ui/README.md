@@ -1,0 +1,3 @@
+# Coss UI — 2026-12-24
+
+100 exact source-containing registry packages from [cosscom/ui](https://github.com/cosscom/ui/tree/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/) at 30e2d2bc4fdfa71087dd9d14cb309323023e7fd2. MIT notice retained in ../../licenses/coss-ui-LICENSE.txt. Packages are under apps/ui/public/r/; each contains source in files[].content and declared registry/npm dependencies. This is the standalone MIT repository, not the broader mixed-license monorepo. Use the pinned source to resolve dependencies, review assets and map host design tokens. No builds or runtime tests performed. Do not assume packages are standalone. See ../../prompts/coss-ui-2026-12-24.md.

@@ -93,5 +93,10 @@
     "name": "Tailark",
     "url": "https://github.com/tailark/blocks",
     "policy": "MIT root LICENCE.md retained at 8139698115c1341bfd2e3e286c04bb4d8146f472; 100 exact Base UI single-file TSX blocks from Dusk, Mist and Veil. Local dependencies and external assets not bundled or qualified; gated Quartz excluded."
+  },
+  {
+    "name": "Coss UI",
+    "url": "https://github.com/cosscom/ui",
+    "policy": "Standalone repository MIT LICENSE verified at 30e2d2bc4fdfa71087dd9d14cb309323023e7fd2; 100 exact source-containing particle registry packages. Base UI/Tailwind v4; declared dependencies recorded, not bundled or runtime-qualified. Exclude broader mixed-license monorepo."
   }
 ]
