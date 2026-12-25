@@ -1,0 +1,227 @@
+[
+  {
+    "name": "select",
+    "path": "apps/docs/src/registry/ui/select.tsx",
+    "kind": "primitive",
+    "description": "A select component with multiple variants.",
+    "dependencies": [
+      "react-aria-components",
+      "@tailgrids/icons",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "ebce9d4b6bc881d01d35efee2819032db6229279",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/select.tsx"
+  },
+  {
+    "name": "separator",
+    "path": "apps/docs/src/registry/ui/separator.tsx",
+    "kind": "primitive",
+    "description": "A separator component to separate content.",
+    "dependencies": [
+      "class-variance-authority",
+      "react-aria-components",
+      "@/utils/cn"
+    ],
+    "sha": "5b749f02f38717dea8e602376d108c7b5f4741af",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/separator.tsx"
+  },
+  {
+    "name": "sheet",
+    "path": "apps/docs/src/registry/ui/sheet.tsx",
+    "kind": "primitive",
+    "description": "A sheet component that slides in from the edge of the screen, typically used for navigation or displaying additional content.",
+    "dependencies": [
+      "react-aria-components",
+      "@tailgrids/icons",
+      "class-variance-authority",
+      "registry:button",
+      "@/utils/cn",
+      "react",
+      "./button"
+    ],
+    "sha": "bd2edc1468819b87bc052a479d23d1d7dd2304f7",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/sheet.tsx"
+  },
+  {
+    "name": "sidebar",
+    "path": "apps/docs/src/registry/ui/sidebar.tsx",
+    "kind": "primitive",
+    "description": "A reusable, responsive, and accessible sidebar component.",
+    "dependencies": [
+      "class-variance-authority",
+      "react-aria-components",
+      "registry:input",
+      "registry:separator",
+      "registry:skeleton",
+      "@/utils/cn",
+      "react",
+      "./input",
+      "./separator",
+      "./skeleton"
+    ],
+    "sha": "c27282d1e285c104576c95a42659e1ffd297e12d",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/sidebar.tsx"
+  },
+  {
+    "name": "skeleton",
+    "path": "apps/docs/src/registry/ui/skeleton.tsx",
+    "kind": "primitive",
+    "description": "A component to indicate a loading state.",
+    "dependencies": [
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "f67ee36b8d988a05fee4229b186725d45c00b9d4",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/skeleton.tsx"
+  },
+  {
+    "name": "slider",
+    "path": "apps/docs/src/registry/ui/slider.tsx",
+    "kind": "primitive",
+    "description": "A slider component to select a value from a range.",
+    "dependencies": [
+      "react-aria-components",
+      "@/utils/cn"
+    ],
+    "sha": "bbce94483f366a958d52e3630e715c01957bb03f",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/slider.tsx"
+  },
+  {
+    "name": "social-button",
+    "path": "apps/docs/src/registry/ui/social-button.tsx",
+    "kind": "primitive",
+    "description": "A button component for social media actions.",
+    "dependencies": [
+      "registry:button",
+      "@/utils/cn",
+      "./button"
+    ],
+    "sha": "07acf0106eb77785aae02f266dd45db554094f8d",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/social-button.tsx"
+  },
+  {
+    "name": "table",
+    "path": "apps/docs/src/registry/ui/table.tsx",
+    "kind": "primitive",
+    "description": "A table component with multiple variants.",
+    "dependencies": [
+      "class-variance-authority",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "fcc90b88c8c61039f3dbcaa89cf06c834ee6649c",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/table.tsx"
+  },
+  {
+    "name": "tabs",
+    "path": "apps/docs/src/registry/ui/tabs.tsx",
+    "kind": "primitive",
+    "description": "A tabs component with multiple variants.",
+    "dependencies": [
+      "class-variance-authority",
+      "react-aria-components",
+      "registry:badge",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "655edc4e377b3f7e70a49209092bcc6a38bccd79",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/tabs.tsx"
+  },
+  {
+    "name": "text-area",
+    "path": "apps/docs/src/registry/ui/text-area.tsx",
+    "kind": "primitive",
+    "description": "A multiline text input component.",
+    "dependencies": [
+      "class-variance-authority",
+      "react-aria-components",
+      "@/utils/cn"
+    ],
+    "sha": "91327ded9561dcc4a8fea0afe5fff496aefcc984",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/text-area.tsx"
+  },
+  {
+    "name": "text-field",
+    "path": "apps/docs/src/registry/ui/text-field.tsx",
+    "kind": "primitive",
+    "description": "A wrapper for text inputs.",
+    "dependencies": [
+      "react-aria-components",
+      "@/utils/cn"
+    ],
+    "sha": "e2d46864f77b62bad02c7a54f0caab9fe425ae98",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/text-field.tsx"
+  },
+  {
+    "name": "time-field",
+    "path": "apps/docs/src/registry/ui/time-field.tsx",
+    "kind": "primitive",
+    "description": "A segment-based time input component.",
+    "dependencies": [
+      "react-aria-components",
+      "class-variance-authority",
+      "@/utils/cn"
+    ],
+    "sha": "6ca9e91f59ce90011a044a5a0a93c95ccbf9ee10",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/time-field.tsx"
+  },
+  {
+    "name": "time-picker",
+    "path": "apps/docs/src/registry/ui/time-picker.tsx",
+    "kind": "primitive",
+    "description": "A component to select a time.",
+    "dependencies": [
+      "react-aria-components",
+      "class-variance-authority",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "02e6b6aad65c038cc0866ddfd65415ca783761f3",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/time-picker.tsx"
+  },
+  {
+    "name": "toast",
+    "path": "apps/docs/src/registry/ui/toast.tsx",
+    "kind": "primitive",
+    "description": "A toast component for displaying notifications.",
+    "dependencies": [
+      "class-variance-authority",
+      "@tailgrids/icons",
+      "sonner",
+      "registry:avatar",
+      "registry:button",
+      "@/utils/cn",
+      "./avatar",
+      "./button"
+    ],
+    "sha": "418605a23d04b2b0f0f092e73ab7969fc86ad616",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/toast.tsx"
+  },
+  {
+    "name": "switch",
+    "path": "apps/docs/src/registry/ui/switch.tsx",
+    "kind": "primitive",
+    "description": "A switch component for toggling a setting on or off.",
+    "dependencies": [
+      "react-aria-components",
+      "class-variance-authority",
+      "@/utils/cn"
+    ],
+    "sha": "bbe8b924a41e7d357b783725478bf97ca71614c0",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/switch.tsx"
+  },
+  {
+    "name": "tooltip",
+    "path": "apps/docs/src/registry/ui/tooltip.tsx",
+    "kind": "primitive",
+    "description": "A tooltip component.",
+    "dependencies": [
+      "react-aria-components",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "a7473ca9f9b851a67495d5eee67ff311d34cceb3",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/tooltip.tsx"
+  }
+]

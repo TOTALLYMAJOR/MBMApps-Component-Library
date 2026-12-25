@@ -1,0 +1,200 @@
+[
+  {
+    "name": "collapsible",
+    "path": "apps/docs/src/registry/ui/collapsible.tsx",
+    "kind": "primitive",
+    "description": "A collapsible component that expands and collapses a section of content.",
+    "dependencies": [
+      "react-aria-components",
+      "@/utils/cn"
+    ],
+    "sha": "6bd7e28de8f847b3ff0b13ae372ccba5f12f2746",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/collapsible.tsx"
+  },
+  {
+    "name": "context-menu",
+    "path": "apps/docs/src/registry/ui/context-menu.tsx",
+    "kind": "primitive",
+    "description": "A context menu component with multiple variants.",
+    "dependencies": [
+      "react-aria-components",
+      "react-aria",
+      "@tailgrids/icons",
+      "class-variance-authority",
+      "@/utils/cn",
+      "react",
+      "react-aria/useContextMenu"
+    ],
+    "sha": "3397dc62b90013b3740bb98f06fb12adb4f1eb38",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/context-menu.tsx"
+  },
+  {
+    "name": "command",
+    "path": "apps/docs/src/registry/ui/command.tsx",
+    "kind": "primitive",
+    "description": "A command menu component with multiple variants.",
+    "dependencies": [
+      "react-aria-components",
+      "@tailgrids/icons",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "191c7a1bd60150f3dbd65fdfb4e56c04134aa20a",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/command.tsx"
+  },
+  {
+    "name": "date-field",
+    "path": "apps/docs/src/registry/ui/date-field.tsx",
+    "kind": "primitive",
+    "description": "A React date field component that lets users input a date.",
+    "dependencies": [
+      "class-variance-authority",
+      "react-aria-components",
+      "@/utils/cn"
+    ],
+    "sha": "29aa2f5a72a3177c76cb4b33862da396f8dbcf97",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/date-field.tsx"
+  },
+  {
+    "name": "date-picker",
+    "path": "apps/docs/src/registry/ui/date-picker.tsx",
+    "kind": "primitive",
+    "description": "A component to select a date.",
+    "dependencies": [
+      "react-aria-components",
+      "@tailgrids/icons",
+      "@/utils/cn"
+    ],
+    "sha": "5914e2816d4280230a0f9cee7c53944feefe872d",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/date-picker.tsx"
+  },
+  {
+    "name": "description",
+    "path": "apps/docs/src/registry/ui/description.tsx",
+    "kind": "primitive",
+    "description": "A description component that provides additional context or instructions for form fields.",
+    "dependencies": [
+      "react-aria-components",
+      "@/utils/cn"
+    ],
+    "sha": "80d939984daf4975d94290e5d1f59345594a3738",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/description.tsx"
+  },
+  {
+    "name": "dialog",
+    "path": "apps/docs/src/registry/ui/dialog.tsx",
+    "kind": "primitive",
+    "description": "A dialog component that display a modal overlay above the main page content.",
+    "dependencies": [
+      "react-aria-components",
+      "@tailgrids/icons",
+      "registry:button",
+      "@/utils/cn",
+      "react",
+      "./button"
+    ],
+    "sha": "84fc5671d073212b6fe3c876a0e24eb8d19292d2",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/dialog.tsx"
+  },
+  {
+    "name": "drawer",
+    "path": "apps/docs/src/registry/ui/drawer.tsx",
+    "kind": "primitive",
+    "description": "A drawer component that slides in from the edge of the screen, typically used for navigation or displaying additional content.",
+    "dependencies": [
+      "react-aria-components",
+      "@tailgrids/icons",
+      "class-variance-authority",
+      "framer-motion",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "6ddd2bda4fd99d510060f5a78481e62361c2ff89",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/drawer.tsx"
+  },
+  {
+    "name": "dropdown",
+    "path": "apps/docs/src/registry/ui/dropdown.tsx",
+    "kind": "primitive",
+    "description": "A dropdown component with multiple variants and support for icons.",
+    "dependencies": [
+      "react-aria-components",
+      "@tailgrids/icons",
+      "class-variance-authority",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "231052022211917ea1b5886a82772f326b5d70f6",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/dropdown.tsx"
+  },
+  {
+    "name": "field",
+    "path": "apps/docs/src/registry/ui/field.tsx",
+    "kind": "primitive",
+    "description": "A collection of components for building accessible and flexible form fields.",
+    "dependencies": [
+      "class-variance-authority",
+      "react-aria-components",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "c4e897296ae6e5cd24931155d8d9ce6b05e84e90",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/field.tsx"
+  },
+  {
+    "name": "hover-card",
+    "path": "apps/docs/src/registry/ui/hover-card.tsx",
+    "kind": "primitive",
+    "description": "A hover card component that displays information when the user hovers over an element.",
+    "dependencies": [
+      "react-aria-components",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "3948804f34d391f619f5bc2dc7af3e51f441f617",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/hover-card.tsx"
+  },
+  {
+    "name": "input",
+    "path": "apps/docs/src/registry/ui/input.tsx",
+    "kind": "primitive",
+    "description": "An input component with multiple variants and support for icons.",
+    "dependencies": [
+      "class-variance-authority",
+      "react-aria-components",
+      "@/utils/cn"
+    ],
+    "sha": "298ebc67b0e10029e1d37a2269d1873a84ff3e5b",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/input.tsx"
+  },
+  {
+    "name": "input-group",
+    "path": "apps/docs/src/registry/ui/input-group.tsx",
+    "kind": "primitive",
+    "description": "A flexible and accessible input group component that allows you to combine multiple input elements, such as text inputs, buttons, and icons, into a single cohesive unit.",
+    "dependencies": [
+      "react-aria-components",
+      "registry:input",
+      "registry:text-area",
+      "registry:button",
+      "@/utils/cn",
+      "./button",
+      "./input",
+      "./text-area"
+    ],
+    "sha": "14f2522cc14ad12fb43358d4091bd400e588b09e",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/input-group.tsx"
+  },
+  {
+    "name": "label",
+    "path": "apps/docs/src/registry/ui/label.tsx",
+    "kind": "primitive",
+    "description": "A label component for form fields.",
+    "dependencies": [
+      "react-aria-components",
+      "@/utils/cn"
+    ],
+    "sha": "ab2884a0224e5e5dd9b1875cfeac172b388bf58f",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/label.tsx"
+  }
+]

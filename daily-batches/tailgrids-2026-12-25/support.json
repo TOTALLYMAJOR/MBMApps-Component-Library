@@ -1,0 +1,57 @@
+[
+  {
+    "path": "apps/docs/public/r/registry.json",
+    "library_path": "components/tailgrids/apps/docs/public/r/registry.json",
+    "sha": "c5ab3074c50e6cc3fb0dcf9bc9beb35b6ca01de8"
+  },
+  {
+    "path": "LICENSE.md",
+    "library_path": "licenses/tailgrids-LICENSE.md",
+    "sha": "0bd8e857332f870dfd19737526841ce314dac45f"
+  },
+  {
+    "path": "apps/docs/src/registry/ui/combobox/combobox.tsx",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/combobox/combobox.tsx",
+    "sha": "f04949b8c472f6a3bb4c0bce5c5366577fb82bb8"
+  },
+  {
+    "path": "apps/docs/src/registry/ui/combobox/multi-combobox.tsx",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/combobox/multi-combobox.tsx",
+    "sha": "96239a5fcf0eed7b6ecc736f463e77a496098f11"
+  },
+  {
+    "path": "apps/docs/src/registry/ui/combobox/index.ts",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/combobox/index.ts",
+    "sha": "61a190f8b4483ac221f468381656abe0b2ee21a7"
+  },
+  {
+    "path": "apps/docs/src/registry/ui/spinner/index.tsx",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/spinner/index.tsx",
+    "sha": "1fd4b7f6a404b1aa9b322be452521de5fbb00e21"
+  },
+  {
+    "path": "apps/docs/src/registry/ui/spinner/default.tsx",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/spinner/default.tsx",
+    "sha": "d1e491bb33f02aa8419c488fb3efcbc14bc4142f"
+  },
+  {
+    "path": "apps/docs/src/registry/ui/spinner/dotted.tsx",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/spinner/dotted.tsx",
+    "sha": "45d9b3e792df1d5526ef1120a86ddfb48d53a8c3"
+  },
+  {
+    "path": "apps/docs/src/registry/ui/spinner/dotted-round.tsx",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/spinner/dotted-round.tsx",
+    "sha": "01311f2cd7816531619bcfc5e30ac95c35dc5558"
+  },
+  {
+    "path": "apps/docs/src/utils/cn.ts",
+    "library_path": "components/tailgrids/apps/docs/src/utils/cn.ts",
+    "sha": "365058cebd7d2bdb327ca1c081b16e4937e11050"
+  },
+  {
+    "path": "apps/docs/src/app/global.css",
+    "library_path": "components/tailgrids/apps/docs/src/app/global.css",
+    "sha": "65e7d257729ea0acaac5a07549cdb48701af4878"
+  }
+]

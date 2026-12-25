@@ -1,0 +1,189 @@
+[
+  {
+    "name": "select-controlled-multiple-preview",
+    "path": "apps/docs/src/components/preview/select/select-controlled-multiple-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids select usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/select",
+      "@/components/tailgrids/field",
+      "react",
+      "react-aria-components"
+    ],
+    "sha": "3bb4ab214f2481b68bf0e219519a928d39da80b6",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/select/select-controlled-multiple-preview.tsx"
+  },
+  {
+    "name": "combobox-avatar-preview",
+    "path": "apps/docs/src/components/preview/combobox/combobox-avatar-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids combobox usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/avatar",
+      "@/components/tailgrids/combobox",
+      "@/components/tailgrids/field"
+    ],
+    "sha": "3eabac8a8da358316586268177ffc111f1926a45",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/combobox/combobox-avatar-preview.tsx"
+  },
+  {
+    "name": "navigation-menu-positioner-preview",
+    "path": "apps/docs/src/components/preview/navigation-menu/navigation-menu-positioner-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids navigation-menu usage pattern",
+    "dependencies": [
+      "@/assets/logo/dark-mode.svg",
+      "@/assets/logo/light-mode.svg",
+      "@/components/tailgrids/navigation-menu",
+      "next/image",
+      "react"
+    ],
+    "sha": "37672612ec86659088f5c10b63714213e3f46ec1",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/navigation-menu/navigation-menu-positioner-preview.tsx"
+  },
+  {
+    "name": "context-menu-file-manager",
+    "path": "apps/docs/src/components/preview/context-menu/context-menu-file-manager.tsx",
+    "kind": "example",
+    "description": "TailGrids context-menu usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/context-menu",
+      "@tailgrids/icons"
+    ],
+    "sha": "ed73438d11923a841b1d55ea9666ae845d35863b",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/context-menu/context-menu-file-manager.tsx"
+  },
+  {
+    "name": "resizable-handle-preview",
+    "path": "apps/docs/src/components/preview/resizable/resizable-handle-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids resizable usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/resizable"
+    ],
+    "sha": "b0f56c06282ac687cb069f1f122571f3d31ad92d",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/resizable/resizable-handle-preview.tsx"
+  },
+  {
+    "name": "tabs-custom-preview",
+    "path": "apps/docs/src/components/preview/tabs/tabs-custom-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids tabs usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/tabs",
+      "@/components/tailgrids/switch",
+      "@/utils/cn",
+      "@tailgrids/icons"
+    ],
+    "sha": "b38f3b5e8a9e59a44900de80292aeb5ad1a9816d",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/tabs/tabs-custom-preview.tsx"
+  },
+  {
+    "name": "toast-avatar-preview",
+    "path": "apps/docs/src/components/preview/toast/toast-avatar-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids toast usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/toast",
+      "react"
+    ],
+    "sha": "d95e5acfbef3dfff221431ae141c63527c7d3e1b",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/toast/toast-avatar-preview.tsx"
+  },
+  {
+    "name": "calendar-controlled-preview",
+    "path": "apps/docs/src/components/preview/calendar/calendar-controlled-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids calendar usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/calendar",
+      "@internationalized/date",
+      "react"
+    ],
+    "sha": "cdc22f00d08222d26654844f35cfceaa7d5da16c",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/calendar/calendar-controlled-preview.tsx"
+  },
+  {
+    "name": "date-picker-basic-preview",
+    "path": "apps/docs/src/components/preview/date-picker/date-picker-basic-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids date-picker usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/date-field",
+      "@/components/tailgrids/date-picker",
+      "@/components/tailgrids/calendar",
+      "@/components/tailgrids/field",
+      "@internationalized/date",
+      "react",
+      "react-aria"
+    ],
+    "sha": "a2376f5d02810e7ac67d6d4e08bb7e7a986165ab",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/date-picker/date-picker-basic-preview.tsx"
+  },
+  {
+    "name": "range-calendar-cell-indicator-preview",
+    "path": "apps/docs/src/components/preview/range-calendar/range-calendar-cell-indicator-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids range-calendar usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/range-calendar",
+      "@internationalized/date"
+    ],
+    "sha": "2bf9b266b8070f119c79986ebd51a4cb21aabf6d",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/range-calendar/range-calendar-cell-indicator-preview.tsx"
+  },
+  {
+    "name": "table-full-bleed-preview",
+    "path": "apps/docs/src/components/preview/table/table-full-bleed-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids table usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/badge",
+      "@/components/tailgrids/table"
+    ],
+    "sha": "33f26eeee466793f4a4cf21627a7bf9ad8a77db0",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/table/table-full-bleed-preview.tsx"
+  },
+  {
+    "name": "chart-line-preview",
+    "path": "apps/docs/src/components/preview/chart/chart-line-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids chart usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/chart",
+      "recharts"
+    ],
+    "sha": "9e087485c34e24873860bfc4507bf8887e5280db",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/chart/chart-line-preview.tsx"
+  },
+  {
+    "name": "sidebar-collapsible-preview",
+    "path": "apps/docs/src/components/preview/sidebar/sidebar-collapsible-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids sidebar usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/button",
+      "@/components/tailgrids/sidebar",
+      "@tailgrids/icons",
+      "react"
+    ],
+    "sha": "03e25f304812fc0f62e2ad443163fb972a1c9a03",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/sidebar/sidebar-collapsible-preview.tsx"
+  },
+  {
+    "name": "dialog-collect-input-preview",
+    "path": "apps/docs/src/components/preview/dialog/dialog-collect-input-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids dialog usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/button",
+      "@/components/tailgrids/dialog",
+      "@/components/tailgrids/input",
+      "@/components/tailgrids/label",
+      "@/components/tailgrids/text-area",
+      "@/components/tailgrids/text-field"
+    ],
+    "sha": "89065b17ddb4d39b3eaef36796662045ba75678d",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/dialog/dialog-collect-input-preview.tsx"
+  }
+]

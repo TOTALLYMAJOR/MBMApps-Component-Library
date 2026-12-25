@@ -1,0 +1,196 @@
+[
+  {
+    "name": "link",
+    "path": "apps/docs/src/registry/ui/link.tsx",
+    "kind": "primitive",
+    "description": "A link component with multiple variants.",
+    "dependencies": [
+      "class-variance-authority",
+      "react-aria-components",
+      "@/utils/cn"
+    ],
+    "sha": "015fedccb5be3203cbabdcec83b286c251f417d4",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/link.tsx"
+  },
+  {
+    "name": "list",
+    "path": "apps/docs/src/registry/ui/list.tsx",
+    "kind": "primitive",
+    "description": "A list component with multiple variants.",
+    "dependencies": [
+      "class-variance-authority",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "252f220fdad881ee39d117a5dbc920f2ee5c2bcf",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/list.tsx"
+  },
+  {
+    "name": "menubar",
+    "path": "apps/docs/src/registry/ui/menubar.tsx",
+    "kind": "primitive",
+    "description": "A responsive menu bar component that provides a horizontal row of menu triggers, each opening a dropdown menu.",
+    "dependencies": [
+      "react-aria-components",
+      "@tailgrids/icons",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "5aea047c0c8d0aab73471685fa86ef9687f49339",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/menubar.tsx"
+  },
+  {
+    "name": "native-select",
+    "path": "apps/docs/src/registry/ui/native-select.tsx",
+    "kind": "primitive",
+    "description": "A native select component with success and error states.",
+    "dependencies": [
+      "@tailgrids/icons",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "a505bc43043472dfc0ebd71df68d446637b59b86",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/native-select.tsx"
+  },
+  {
+    "name": "navigation-menu",
+    "path": "apps/docs/src/registry/ui/navigation-menu.tsx",
+    "kind": "primitive",
+    "description": "A navigation menu component that provides a clear visual structure for the primary links of a website or application.",
+    "dependencies": [
+      "@base-ui/react",
+      "@tailgrids/icons",
+      "@/utils/cn",
+      "@base-ui/react/navigation-menu"
+    ],
+    "sha": "b8da597837236e435339fbfdf04322fe524245f9",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/navigation-menu.tsx"
+  },
+  {
+    "name": "number-field",
+    "path": "apps/docs/src/registry/ui/number-field.tsx",
+    "kind": "primitive",
+    "description": "A component for entering numeric values with increment and decrement buttons.",
+    "dependencies": [
+      "react-aria-components",
+      "class-variance-authority",
+      "@/utils/cn"
+    ],
+    "sha": "d94c17ac5a3c611f9a63538d517216bea08eaf93",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/number-field.tsx"
+  },
+  {
+    "name": "otp-input",
+    "path": "apps/docs/src/registry/ui/otp-input.tsx",
+    "kind": "primitive",
+    "description": "A component for entering one-time passwords.",
+    "dependencies": [
+      "input-otp",
+      "@tailgrids/icons",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "01fa880b9869700e11d83704b96cbdb56ce6e383",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/otp-input.tsx"
+  },
+  {
+    "name": "pagination",
+    "path": "apps/docs/src/registry/ui/pagination.tsx",
+    "kind": "primitive",
+    "description": "A component for navigating between pages.",
+    "dependencies": [
+      "class-variance-authority",
+      "react-aria-components",
+      "@tailgrids/icons",
+      "registry:button",
+      "@/utils/cn",
+      "react",
+      "./button"
+    ],
+    "sha": "380e9bb3fb226c8201b276f1ce74ef4cf391b527",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/pagination.tsx"
+  },
+  {
+    "name": "popover",
+    "path": "apps/docs/src/registry/ui/popover.tsx",
+    "kind": "primitive",
+    "description": "A popover component that displays content in a floating container.",
+    "dependencies": [
+      "react-aria-components",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "c8b303aacb50e93ca99e9b8feb44685c9b6ae737",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/popover.tsx"
+  },
+  {
+    "name": "progress",
+    "path": "apps/docs/src/registry/ui/progress.tsx",
+    "kind": "primitive",
+    "description": "A progress bar component with multiple variants.",
+    "dependencies": [
+      "react-aria-components",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "41a9af351928d06a98e149313d4d6ebf4207f22d",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/progress.tsx"
+  },
+  {
+    "name": "radio-input",
+    "path": "apps/docs/src/registry/ui/radio-input.tsx",
+    "kind": "primitive",
+    "description": "A radio group component with labels and multiple states.",
+    "dependencies": [
+      "react-aria-components",
+      "class-variance-authority",
+      "@/utils/cn"
+    ],
+    "sha": "184e909eda38c0b90eeefce781b0c9cfd00fa0ec",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/radio-input.tsx"
+  },
+  {
+    "name": "range-calendar",
+    "path": "apps/docs/src/registry/ui/range-calendar.tsx",
+    "kind": "primitive",
+    "description": "A calendar component for selecting a range of dates.",
+    "dependencies": [
+      "@tailgrids/icons",
+      "class-variance-authority",
+      "react-aria-components",
+      "@internationalized/date",
+      "registry:button",
+      "@/utils/cn",
+      "react",
+      "./button"
+    ],
+    "sha": "8f17f6442863574f26ad17a54d2e593b4087a78b",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/range-calendar.tsx"
+  },
+  {
+    "name": "resizable",
+    "path": "apps/docs/src/registry/ui/resizable.tsx",
+    "kind": "primitive",
+    "description": "Accessible resizable panel groups and layouts with keyboard support.",
+    "dependencies": [
+      "react-resizable-panels",
+      "@/utils/cn"
+    ],
+    "sha": "977a7b353ea5b33ade5d319b865b7db58720c45d",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/resizable.tsx"
+  },
+  {
+    "name": "scroll-area",
+    "path": "apps/docs/src/registry/ui/scroll-area.tsx",
+    "kind": "primitive",
+    "description": "A scroll area component to add scrollbars to an element.",
+    "dependencies": [
+      "class-variance-authority",
+      "@base-ui/react",
+      "@/utils/cn",
+      "@base-ui/react/scroll-area"
+    ],
+    "sha": "f702442f4f295f228892548712579c0d601bc0bc",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/scroll-area.tsx"
+  }
+]

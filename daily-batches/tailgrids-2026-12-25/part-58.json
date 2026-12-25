@@ -1,0 +1,192 @@
+[
+  {
+    "name": "calendar-cell-indicator-preview",
+    "path": "apps/docs/src/components/preview/calendar/calendar-cell-indicator-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids calendar usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/calendar",
+      "@internationalized/date"
+    ],
+    "sha": "98628eda8233227a6abff43b97b45054e76d70d1",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/calendar/calendar-cell-indicator-preview.tsx"
+  },
+  {
+    "name": "date-picker-availability-preview",
+    "path": "apps/docs/src/components/preview/date-picker/date-picker-availability-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids date-picker usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/calendar",
+      "@/components/tailgrids/date-field",
+      "@/components/tailgrids/date-picker",
+      "@/components/tailgrids/field",
+      "@internationalized/date",
+      "react",
+      "react-aria"
+    ],
+    "sha": "64e9f2d4cfb187d1bd8fcd46afab03915e479010",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/date-picker/date-picker-availability-preview.tsx"
+  },
+  {
+    "name": "range-calendar-allows-non-contiguous-preview",
+    "path": "apps/docs/src/components/preview/range-calendar/range-calendar-allows-non-contiguous-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids range-calendar usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/range-calendar",
+      "@internationalized/date",
+      "react-aria-components"
+    ],
+    "sha": "a48137e1649483ea265731b767129bb8c698bc3e",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/range-calendar/range-calendar-allows-non-contiguous-preview.tsx"
+  },
+  {
+    "name": "table-course-progress-preview",
+    "path": "apps/docs/src/components/preview/table/table-course-progress-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids table usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/table",
+      "@tailgrids/icons",
+      "next/image"
+    ],
+    "sha": "a4f002a253523ff7bd46a6ff910e6717b3f1ba82",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/table/table-course-progress-preview.tsx"
+  },
+  {
+    "name": "chart-bar-preview",
+    "path": "apps/docs/src/components/preview/chart/chart-bar-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids chart usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/chart",
+      "recharts"
+    ],
+    "sha": "c11298c01093f3a6e6fd5015e86fda1afe04e92f",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/chart/chart-bar-preview.tsx"
+  },
+  {
+    "name": "sidebar-basic-preview",
+    "path": "apps/docs/src/components/preview/sidebar/sidebar-basic-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids sidebar usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/sidebar",
+      "@tailgrids/icons",
+      "react",
+      "react-aria-components"
+    ],
+    "sha": "9672bbac1879c7507367f392794868753e86c2e3",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/sidebar/sidebar-basic-preview.tsx"
+  },
+  {
+    "name": "dialog-basic-preview",
+    "path": "apps/docs/src/components/preview/dialog/dialog-basic-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids dialog usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/button",
+      "@/components/tailgrids/dialog",
+      "@tailgrids/icons"
+    ],
+    "sha": "cc54dc9114658b1c5d4c5143b22f22d8d4242805",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/dialog/dialog-basic-preview.tsx"
+  },
+  {
+    "name": "alert-dialog-controlled-preview",
+    "path": "apps/docs/src/components/preview/alert-dialog/alert-dialog-controlled-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids alert-dialog usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/alert-dialog",
+      "@/components/tailgrids/button",
+      "react"
+    ],
+    "sha": "a9137acf4cfea9d4eb8ca58f83b4903eba9c1cab",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/alert-dialog/alert-dialog-controlled-preview.tsx"
+  },
+  {
+    "name": "drawer-preview",
+    "path": "apps/docs/src/components/preview/drawer/drawer-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids drawer usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/button",
+      "@/components/tailgrids/drawer"
+    ],
+    "sha": "6c720010fab361134723dffb4bcb3f41caa0b22a",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/drawer/drawer-preview.tsx"
+  },
+  {
+    "name": "command-dialog-preview",
+    "path": "apps/docs/src/components/preview/command/command-dialog-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids command usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/command",
+      "@tailgrids/icons",
+      "react"
+    ],
+    "sha": "4f01a16221c6006e44b47497a8d272c600fb2076",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/command/command-dialog-preview.tsx"
+  },
+  {
+    "name": "input-group-addon-preview",
+    "path": "apps/docs/src/components/preview/input-group/input-group-addon-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids input-group usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/input-group",
+      "@/components/tailgrids/field",
+      "@/components/tailgrids/text-field",
+      "@tailgrids/icons"
+    ],
+    "sha": "18ac7d77d25b0e8f64a813ae4a7a080dacfdaa89",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/input-group/input-group-addon-preview.tsx"
+  },
+  {
+    "name": "number-field-chevron-right",
+    "path": "apps/docs/src/components/preview/number-field/number-field-chevron-right.tsx",
+    "kind": "example",
+    "description": "TailGrids number-field usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/field",
+      "@/components/tailgrids/input",
+      "@/components/tailgrids/number-field",
+      "@/utils/cn",
+      "@tailgrids/icons"
+    ],
+    "sha": "70fb1bfb7840d4ab0fc0a65c422e04bd8e44d556",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/number-field/number-field-chevron-right.tsx"
+  },
+  {
+    "name": "text-field-controlled",
+    "path": "apps/docs/src/components/preview/text-field/text-field-controlled.tsx",
+    "kind": "example",
+    "description": "TailGrids text-field usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/field",
+      "@/components/tailgrids/input",
+      "@/components/tailgrids/text-field",
+      "react"
+    ],
+    "sha": "b42acbebdc2083e14b6379f148024f63df484f95",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/text-field/text-field-controlled.tsx"
+  },
+  {
+    "name": "time-picker-custom-trigger-preview",
+    "path": "apps/docs/src/components/preview/time-picker/time-picker-custom-trigger-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids time-picker usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/field",
+      "@/components/tailgrids/time-picker",
+      "@tailgrids/icons",
+      "react",
+      "react-aria"
+    ],
+    "sha": "7507267dfeacb02a0b5680825cb29a359ad56f1d",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/time-picker/time-picker-custom-trigger-preview.tsx"
+  }
+]

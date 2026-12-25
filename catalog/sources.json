@@ -98,5 +98,10 @@
     "name": "Coss UI",
     "url": "https://github.com/cosscom/ui",
     "policy": "Standalone repository MIT LICENSE verified at 30e2d2bc4fdfa71087dd9d14cb309323023e7fd2; 100 exact source-containing particle registry packages. Base UI/Tailwind v4; declared dependencies recorded, not bundled or runtime-qualified. Exclude broader mixed-license monorepo."
+  },
+  {
+    "name": "TailGrids",
+    "url": "https://github.com/TailGrids/tailgrids",
+    "policy": "MIT root LICENSE.md pinned at e3ccf6af42f1f8fb5bed463a74cd2b02d455d22f; 58 free single-file registry components and 42 documented usage patterns, with original registry, combobox/spinner bundles, cn helper and CSS retained. Premium blocks excluded. Dependency closure and runtime not qualified."
   }
 ]

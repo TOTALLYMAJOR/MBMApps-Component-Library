@@ -1,0 +1,184 @@
+[
+  {
+    "name": "alert-dialog-destructive-preview",
+    "path": "apps/docs/src/components/preview/alert-dialog/alert-dialog-destructive-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids alert-dialog usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/alert-dialog",
+      "@/components/tailgrids/button"
+    ],
+    "sha": "0d2d528ab1b70de75ceb5f0bbfd0e8c7d01aee1e",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/alert-dialog/alert-dialog-destructive-preview.tsx"
+  },
+  {
+    "name": "drawer-profile-preview",
+    "path": "apps/docs/src/components/preview/drawer/drawer-profile-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids drawer usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/avatar",
+      "@/components/tailgrids/button",
+      "@/components/tailgrids/drawer",
+      "@/components/tailgrids/separator",
+      "@tailgrids/icons"
+    ],
+    "sha": "c49d02130239666d39c6bcda86a68e7a2a8440a8",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/drawer/drawer-profile-preview.tsx"
+  },
+  {
+    "name": "command-menu-preview",
+    "path": "apps/docs/src/components/preview/command/command-menu-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids command usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/command",
+      "@tailgrids/icons"
+    ],
+    "sha": "64292fb9257dd5876da599ec1a99055ed189bbe4",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/command/command-menu-preview.tsx"
+  },
+  {
+    "name": "input-group-align-preview",
+    "path": "apps/docs/src/components/preview/input-group/input-group-align-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids input-group usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/input-group",
+      "@/components/tailgrids/field",
+      "@/components/tailgrids/text-field",
+      "react"
+    ],
+    "sha": "0acb6bce11bc6a514c27ba0569e5bafa1317c73a",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/input-group/input-group-align-preview.tsx"
+  },
+  {
+    "name": "number-field-controlled",
+    "path": "apps/docs/src/components/preview/number-field/number-field-controlled.tsx",
+    "kind": "example",
+    "description": "TailGrids number-field usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/field",
+      "@/components/tailgrids/input",
+      "@/components/tailgrids/number-field",
+      "@tailgrids/icons",
+      "react"
+    ],
+    "sha": "93fcc63093e5ea079085e84d648c5a0d221908cd",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/number-field/number-field-controlled.tsx"
+  },
+  {
+    "name": "text-field-uncontrolled",
+    "path": "apps/docs/src/components/preview/text-field/text-field-uncontrolled.tsx",
+    "kind": "example",
+    "description": "TailGrids text-field usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/field",
+      "@/components/tailgrids/input",
+      "@/components/tailgrids/text-field"
+    ],
+    "sha": "d730d1fb17d8e8bd1f2a46a016baab42d5bb7685",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/text-field/text-field-uncontrolled.tsx"
+  },
+  {
+    "name": "time-picker-label-preview",
+    "path": "apps/docs/src/components/preview/time-picker/time-picker-label-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids time-picker usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/button",
+      "@/components/tailgrids/field",
+      "@/components/tailgrids/time-picker",
+      "react",
+      "react-aria"
+    ],
+    "sha": "40529d88b92be6d87071c28d7fd20af3778964ca",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/time-picker/time-picker-label-preview.tsx"
+  },
+  {
+    "name": "select-controlled-preview",
+    "path": "apps/docs/src/components/preview/select/select-controlled-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids select usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/select",
+      "@/components/tailgrids/description",
+      "react",
+      "react-aria-components"
+    ],
+    "sha": "edc340352ef97dcb5f0ccdfb3961f45566710981",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/select/select-controlled-preview.tsx"
+  },
+  {
+    "name": "combobox-command-preview",
+    "path": "apps/docs/src/components/preview/combobox/combobox-command-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids combobox usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/combobox/combobox",
+      "@tailgrids/icons"
+    ],
+    "sha": "327c4782e3e093f768fb77b2616a472c73b71bbd",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/combobox/combobox-command-preview.tsx"
+  },
+  {
+    "name": "navigation-menu-preview",
+    "path": "apps/docs/src/components/preview/navigation-menu/navigation-menu-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids navigation-menu usage pattern",
+    "dependencies": [
+      "@/assets/logo/dark-mode.svg",
+      "@/assets/logo/light-mode.svg",
+      "@/components/tailgrids/navigation-menu",
+      "next/image"
+    ],
+    "sha": "5412dd59cee5cf1afda9a617efc7c3f2e064d4ec",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/navigation-menu/navigation-menu-preview.tsx"
+  },
+  {
+    "name": "context-menu-radio-checkbox",
+    "path": "apps/docs/src/components/preview/context-menu/context-menu-radio-checkbox.tsx",
+    "kind": "example",
+    "description": "TailGrids context-menu usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/context-menu",
+      "react"
+    ],
+    "sha": "cf89d86c6df5224f5cc0e81c3f176c6465887b93",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/context-menu/context-menu-radio-checkbox.tsx"
+  },
+  {
+    "name": "resizable-nested-preview",
+    "path": "apps/docs/src/components/preview/resizable/resizable-nested-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids resizable usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/resizable"
+    ],
+    "sha": "3abbde5b886110c2b1c133e49476a3bf3985616d",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/resizable/resizable-nested-preview.tsx"
+  },
+  {
+    "name": "tabs-horizontal-preview",
+    "path": "apps/docs/src/components/preview/tabs/tabs-horizontal-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids tabs usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/tabs",
+      "@tailgrids/icons"
+    ],
+    "sha": "9b0a0caf4fe9796760c51913c07f0cf82807dd93",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/tabs/tabs-horizontal-preview.tsx"
+  },
+  {
+    "name": "toast-preview",
+    "path": "apps/docs/src/components/preview/toast/toast-preview.tsx",
+    "kind": "example",
+    "description": "TailGrids toast usage pattern",
+    "dependencies": [
+      "@/components/tailgrids/toast"
+    ],
+    "sha": "11202e54499852faca2a2b6c8adde27b3e9471fb",
+    "library_path": "components/tailgrids/apps/docs/src/components/preview/toast/toast-preview.tsx"
+  }
+]

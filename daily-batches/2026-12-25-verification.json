@@ -1,0 +1,788 @@
+{
+  "date": "2026-12-25",
+  "upstream_repository": "TailGrids/tailgrids",
+  "upstream_revision": "e3ccf6af42f1f8fb5bed463a74cd2b02d455d22f",
+  "previous_library_commit": "6aa27bcbd5a790e8a7bf70ce37abae3ccea411f8",
+  "verification_method": "Compared pinned upstream Git tree blob SHA, fetched source SHA and staged destination Git tree blob SHA; independent remote readback required after publishing.",
+  "catalog_before": 1448,
+  "catalog_after": 1548,
+  "previous_records_preserved": 1448,
+  "distinct_new_source_hashes": 100,
+  "duplicates_against_existing_recorded_hashes": 0,
+  "source_bytes": 346762,
+  "primitive_count": 58,
+  "example_count": 42,
+  "source_matches": [
+    {
+      "path": "apps/docs/src/registry/ui/accordion.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/accordion.tsx",
+      "upstream_blob_sha": "310d7d2c7760d5b773ad6acf2df0a1f222e7406e",
+      "destination_blob_sha": "310d7d2c7760d5b773ad6acf2df0a1f222e7406e",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/alert.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/alert.tsx",
+      "upstream_blob_sha": "29cba65dbb050b7e7986bbba1e26b762057b247c",
+      "destination_blob_sha": "29cba65dbb050b7e7986bbba1e26b762057b247c",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/alert-dialog.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/alert-dialog.tsx",
+      "upstream_blob_sha": "e3f5bc9c04cb2e2a3ffc719a4badbd3eb8ebabbd",
+      "destination_blob_sha": "e3f5bc9c04cb2e2a3ffc719a4badbd3eb8ebabbd",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/aspect-ratio.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/aspect-ratio.tsx",
+      "upstream_blob_sha": "0bd4c20674d3e6d7f1e08dc2bbad82d155517dd1",
+      "destination_blob_sha": "0bd4c20674d3e6d7f1e08dc2bbad82d155517dd1",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/avatar.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/avatar.tsx",
+      "upstream_blob_sha": "020a006a21db9055819be47bb8b1464e6abfed5e",
+      "destination_blob_sha": "020a006a21db9055819be47bb8b1464e6abfed5e",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/badge.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/badge.tsx",
+      "upstream_blob_sha": "17d699d35121eb95f9eafeb6b44565795ff5da4e",
+      "destination_blob_sha": "17d699d35121eb95f9eafeb6b44565795ff5da4e",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/breadcrumbs.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/breadcrumbs.tsx",
+      "upstream_blob_sha": "08543712b7176365bc40aa4a3be7f8953e5026de",
+      "destination_blob_sha": "08543712b7176365bc40aa4a3be7f8953e5026de",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/button.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/button.tsx",
+      "upstream_blob_sha": "97f7f7e4932f9cd82ac6a3ee835d00212f8e90e6",
+      "destination_blob_sha": "97f7f7e4932f9cd82ac6a3ee835d00212f8e90e6",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/button-group.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/button-group.tsx",
+      "upstream_blob_sha": "f5634e7b3ab64c48634bb4bff1fa0c1adbe92c53",
+      "destination_blob_sha": "f5634e7b3ab64c48634bb4bff1fa0c1adbe92c53",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/calendar.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/calendar.tsx",
+      "upstream_blob_sha": "c18cf20adcc802e9b7f37a3d9156f055d4b31369",
+      "destination_blob_sha": "c18cf20adcc802e9b7f37a3d9156f055d4b31369",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/card.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/card.tsx",
+      "upstream_blob_sha": "57112a6f0f60ef7a31e2e6145ce700ec1c07c204",
+      "destination_blob_sha": "57112a6f0f60ef7a31e2e6145ce700ec1c07c204",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/carousel.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/carousel.tsx",
+      "upstream_blob_sha": "17eb26fec329d13fe1a85fc00424002852237a6e",
+      "destination_blob_sha": "17eb26fec329d13fe1a85fc00424002852237a6e",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/chart.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/chart.tsx",
+      "upstream_blob_sha": "6f0df1077b55ec86d520534f584f0ab520afab6d",
+      "destination_blob_sha": "6f0df1077b55ec86d520534f584f0ab520afab6d",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/checkbox.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/checkbox.tsx",
+      "upstream_blob_sha": "6ae2d888d9f3de712e8d41ac12cb6128db6a554e",
+      "destination_blob_sha": "6ae2d888d9f3de712e8d41ac12cb6128db6a554e",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/collapsible.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/collapsible.tsx",
+      "upstream_blob_sha": "6bd7e28de8f847b3ff0b13ae372ccba5f12f2746",
+      "destination_blob_sha": "6bd7e28de8f847b3ff0b13ae372ccba5f12f2746",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/context-menu.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/context-menu.tsx",
+      "upstream_blob_sha": "3397dc62b90013b3740bb98f06fb12adb4f1eb38",
+      "destination_blob_sha": "3397dc62b90013b3740bb98f06fb12adb4f1eb38",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/command.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/command.tsx",
+      "upstream_blob_sha": "191c7a1bd60150f3dbd65fdfb4e56c04134aa20a",
+      "destination_blob_sha": "191c7a1bd60150f3dbd65fdfb4e56c04134aa20a",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/date-field.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/date-field.tsx",
+      "upstream_blob_sha": "29aa2f5a72a3177c76cb4b33862da396f8dbcf97",
+      "destination_blob_sha": "29aa2f5a72a3177c76cb4b33862da396f8dbcf97",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/date-picker.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/date-picker.tsx",
+      "upstream_blob_sha": "5914e2816d4280230a0f9cee7c53944feefe872d",
+      "destination_blob_sha": "5914e2816d4280230a0f9cee7c53944feefe872d",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/description.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/description.tsx",
+      "upstream_blob_sha": "80d939984daf4975d94290e5d1f59345594a3738",
+      "destination_blob_sha": "80d939984daf4975d94290e5d1f59345594a3738",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/dialog.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/dialog.tsx",
+      "upstream_blob_sha": "84fc5671d073212b6fe3c876a0e24eb8d19292d2",
+      "destination_blob_sha": "84fc5671d073212b6fe3c876a0e24eb8d19292d2",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/drawer.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/drawer.tsx",
+      "upstream_blob_sha": "6ddd2bda4fd99d510060f5a78481e62361c2ff89",
+      "destination_blob_sha": "6ddd2bda4fd99d510060f5a78481e62361c2ff89",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/dropdown.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/dropdown.tsx",
+      "upstream_blob_sha": "231052022211917ea1b5886a82772f326b5d70f6",
+      "destination_blob_sha": "231052022211917ea1b5886a82772f326b5d70f6",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/field.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/field.tsx",
+      "upstream_blob_sha": "c4e897296ae6e5cd24931155d8d9ce6b05e84e90",
+      "destination_blob_sha": "c4e897296ae6e5cd24931155d8d9ce6b05e84e90",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/hover-card.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/hover-card.tsx",
+      "upstream_blob_sha": "3948804f34d391f619f5bc2dc7af3e51f441f617",
+      "destination_blob_sha": "3948804f34d391f619f5bc2dc7af3e51f441f617",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/input.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/input.tsx",
+      "upstream_blob_sha": "298ebc67b0e10029e1d37a2269d1873a84ff3e5b",
+      "destination_blob_sha": "298ebc67b0e10029e1d37a2269d1873a84ff3e5b",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/input-group.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/input-group.tsx",
+      "upstream_blob_sha": "14f2522cc14ad12fb43358d4091bd400e588b09e",
+      "destination_blob_sha": "14f2522cc14ad12fb43358d4091bd400e588b09e",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/label.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/label.tsx",
+      "upstream_blob_sha": "ab2884a0224e5e5dd9b1875cfeac172b388bf58f",
+      "destination_blob_sha": "ab2884a0224e5e5dd9b1875cfeac172b388bf58f",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/link.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/link.tsx",
+      "upstream_blob_sha": "015fedccb5be3203cbabdcec83b286c251f417d4",
+      "destination_blob_sha": "015fedccb5be3203cbabdcec83b286c251f417d4",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/list.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/list.tsx",
+      "upstream_blob_sha": "252f220fdad881ee39d117a5dbc920f2ee5c2bcf",
+      "destination_blob_sha": "252f220fdad881ee39d117a5dbc920f2ee5c2bcf",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/menubar.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/menubar.tsx",
+      "upstream_blob_sha": "5aea047c0c8d0aab73471685fa86ef9687f49339",
+      "destination_blob_sha": "5aea047c0c8d0aab73471685fa86ef9687f49339",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/native-select.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/native-select.tsx",
+      "upstream_blob_sha": "a505bc43043472dfc0ebd71df68d446637b59b86",
+      "destination_blob_sha": "a505bc43043472dfc0ebd71df68d446637b59b86",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/navigation-menu.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/navigation-menu.tsx",
+      "upstream_blob_sha": "b8da597837236e435339fbfdf04322fe524245f9",
+      "destination_blob_sha": "b8da597837236e435339fbfdf04322fe524245f9",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/number-field.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/number-field.tsx",
+      "upstream_blob_sha": "d94c17ac5a3c611f9a63538d517216bea08eaf93",
+      "destination_blob_sha": "d94c17ac5a3c611f9a63538d517216bea08eaf93",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/otp-input.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/otp-input.tsx",
+      "upstream_blob_sha": "01fa880b9869700e11d83704b96cbdb56ce6e383",
+      "destination_blob_sha": "01fa880b9869700e11d83704b96cbdb56ce6e383",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/pagination.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/pagination.tsx",
+      "upstream_blob_sha": "380e9bb3fb226c8201b276f1ce74ef4cf391b527",
+      "destination_blob_sha": "380e9bb3fb226c8201b276f1ce74ef4cf391b527",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/popover.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/popover.tsx",
+      "upstream_blob_sha": "c8b303aacb50e93ca99e9b8feb44685c9b6ae737",
+      "destination_blob_sha": "c8b303aacb50e93ca99e9b8feb44685c9b6ae737",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/progress.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/progress.tsx",
+      "upstream_blob_sha": "41a9af351928d06a98e149313d4d6ebf4207f22d",
+      "destination_blob_sha": "41a9af351928d06a98e149313d4d6ebf4207f22d",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/radio-input.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/radio-input.tsx",
+      "upstream_blob_sha": "184e909eda38c0b90eeefce781b0c9cfd00fa0ec",
+      "destination_blob_sha": "184e909eda38c0b90eeefce781b0c9cfd00fa0ec",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/range-calendar.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/range-calendar.tsx",
+      "upstream_blob_sha": "8f17f6442863574f26ad17a54d2e593b4087a78b",
+      "destination_blob_sha": "8f17f6442863574f26ad17a54d2e593b4087a78b",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/resizable.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/resizable.tsx",
+      "upstream_blob_sha": "977a7b353ea5b33ade5d319b865b7db58720c45d",
+      "destination_blob_sha": "977a7b353ea5b33ade5d319b865b7db58720c45d",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/scroll-area.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/scroll-area.tsx",
+      "upstream_blob_sha": "f702442f4f295f228892548712579c0d601bc0bc",
+      "destination_blob_sha": "f702442f4f295f228892548712579c0d601bc0bc",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/select.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/select.tsx",
+      "upstream_blob_sha": "ebce9d4b6bc881d01d35efee2819032db6229279",
+      "destination_blob_sha": "ebce9d4b6bc881d01d35efee2819032db6229279",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/separator.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/separator.tsx",
+      "upstream_blob_sha": "5b749f02f38717dea8e602376d108c7b5f4741af",
+      "destination_blob_sha": "5b749f02f38717dea8e602376d108c7b5f4741af",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/sheet.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/sheet.tsx",
+      "upstream_blob_sha": "bd2edc1468819b87bc052a479d23d1d7dd2304f7",
+      "destination_blob_sha": "bd2edc1468819b87bc052a479d23d1d7dd2304f7",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/sidebar.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/sidebar.tsx",
+      "upstream_blob_sha": "c27282d1e285c104576c95a42659e1ffd297e12d",
+      "destination_blob_sha": "c27282d1e285c104576c95a42659e1ffd297e12d",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/skeleton.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/skeleton.tsx",
+      "upstream_blob_sha": "f67ee36b8d988a05fee4229b186725d45c00b9d4",
+      "destination_blob_sha": "f67ee36b8d988a05fee4229b186725d45c00b9d4",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/slider.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/slider.tsx",
+      "upstream_blob_sha": "bbce94483f366a958d52e3630e715c01957bb03f",
+      "destination_blob_sha": "bbce94483f366a958d52e3630e715c01957bb03f",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/social-button.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/social-button.tsx",
+      "upstream_blob_sha": "07acf0106eb77785aae02f266dd45db554094f8d",
+      "destination_blob_sha": "07acf0106eb77785aae02f266dd45db554094f8d",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/table.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/table.tsx",
+      "upstream_blob_sha": "fcc90b88c8c61039f3dbcaa89cf06c834ee6649c",
+      "destination_blob_sha": "fcc90b88c8c61039f3dbcaa89cf06c834ee6649c",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/tabs.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/tabs.tsx",
+      "upstream_blob_sha": "655edc4e377b3f7e70a49209092bcc6a38bccd79",
+      "destination_blob_sha": "655edc4e377b3f7e70a49209092bcc6a38bccd79",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/text-area.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/text-area.tsx",
+      "upstream_blob_sha": "91327ded9561dcc4a8fea0afe5fff496aefcc984",
+      "destination_blob_sha": "91327ded9561dcc4a8fea0afe5fff496aefcc984",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/text-field.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/text-field.tsx",
+      "upstream_blob_sha": "e2d46864f77b62bad02c7a54f0caab9fe425ae98",
+      "destination_blob_sha": "e2d46864f77b62bad02c7a54f0caab9fe425ae98",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/time-field.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/time-field.tsx",
+      "upstream_blob_sha": "6ca9e91f59ce90011a044a5a0a93c95ccbf9ee10",
+      "destination_blob_sha": "6ca9e91f59ce90011a044a5a0a93c95ccbf9ee10",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/time-picker.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/time-picker.tsx",
+      "upstream_blob_sha": "02e6b6aad65c038cc0866ddfd65415ca783761f3",
+      "destination_blob_sha": "02e6b6aad65c038cc0866ddfd65415ca783761f3",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/toast.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/toast.tsx",
+      "upstream_blob_sha": "418605a23d04b2b0f0f092e73ab7969fc86ad616",
+      "destination_blob_sha": "418605a23d04b2b0f0f092e73ab7969fc86ad616",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/switch.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/switch.tsx",
+      "upstream_blob_sha": "bbe8b924a41e7d357b783725478bf97ca71614c0",
+      "destination_blob_sha": "bbe8b924a41e7d357b783725478bf97ca71614c0",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/tooltip.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/tooltip.tsx",
+      "upstream_blob_sha": "a7473ca9f9b851a67495d5eee67ff311d34cceb3",
+      "destination_blob_sha": "a7473ca9f9b851a67495d5eee67ff311d34cceb3",
+      "kind": "primitive"
+    },
+    {
+      "path": "apps/docs/src/components/preview/calendar/calendar-cell-indicator-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/calendar/calendar-cell-indicator-preview.tsx",
+      "upstream_blob_sha": "98628eda8233227a6abff43b97b45054e76d70d1",
+      "destination_blob_sha": "98628eda8233227a6abff43b97b45054e76d70d1",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/date-picker/date-picker-availability-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/date-picker/date-picker-availability-preview.tsx",
+      "upstream_blob_sha": "64e9f2d4cfb187d1bd8fcd46afab03915e479010",
+      "destination_blob_sha": "64e9f2d4cfb187d1bd8fcd46afab03915e479010",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/range-calendar/range-calendar-allows-non-contiguous-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/range-calendar/range-calendar-allows-non-contiguous-preview.tsx",
+      "upstream_blob_sha": "a48137e1649483ea265731b767129bb8c698bc3e",
+      "destination_blob_sha": "a48137e1649483ea265731b767129bb8c698bc3e",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/table/table-course-progress-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/table/table-course-progress-preview.tsx",
+      "upstream_blob_sha": "a4f002a253523ff7bd46a6ff910e6717b3f1ba82",
+      "destination_blob_sha": "a4f002a253523ff7bd46a6ff910e6717b3f1ba82",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/chart/chart-bar-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/chart/chart-bar-preview.tsx",
+      "upstream_blob_sha": "c11298c01093f3a6e6fd5015e86fda1afe04e92f",
+      "destination_blob_sha": "c11298c01093f3a6e6fd5015e86fda1afe04e92f",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/sidebar/sidebar-basic-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/sidebar/sidebar-basic-preview.tsx",
+      "upstream_blob_sha": "9672bbac1879c7507367f392794868753e86c2e3",
+      "destination_blob_sha": "9672bbac1879c7507367f392794868753e86c2e3",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/dialog/dialog-basic-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/dialog/dialog-basic-preview.tsx",
+      "upstream_blob_sha": "cc54dc9114658b1c5d4c5143b22f22d8d4242805",
+      "destination_blob_sha": "cc54dc9114658b1c5d4c5143b22f22d8d4242805",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/alert-dialog/alert-dialog-controlled-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/alert-dialog/alert-dialog-controlled-preview.tsx",
+      "upstream_blob_sha": "a9137acf4cfea9d4eb8ca58f83b4903eba9c1cab",
+      "destination_blob_sha": "a9137acf4cfea9d4eb8ca58f83b4903eba9c1cab",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/drawer/drawer-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/drawer/drawer-preview.tsx",
+      "upstream_blob_sha": "6c720010fab361134723dffb4bcb3f41caa0b22a",
+      "destination_blob_sha": "6c720010fab361134723dffb4bcb3f41caa0b22a",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/command/command-dialog-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/command/command-dialog-preview.tsx",
+      "upstream_blob_sha": "4f01a16221c6006e44b47497a8d272c600fb2076",
+      "destination_blob_sha": "4f01a16221c6006e44b47497a8d272c600fb2076",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/input-group/input-group-addon-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/input-group/input-group-addon-preview.tsx",
+      "upstream_blob_sha": "18ac7d77d25b0e8f64a813ae4a7a080dacfdaa89",
+      "destination_blob_sha": "18ac7d77d25b0e8f64a813ae4a7a080dacfdaa89",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/number-field/number-field-chevron-right.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/number-field/number-field-chevron-right.tsx",
+      "upstream_blob_sha": "70fb1bfb7840d4ab0fc0a65c422e04bd8e44d556",
+      "destination_blob_sha": "70fb1bfb7840d4ab0fc0a65c422e04bd8e44d556",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/text-field/text-field-controlled.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/text-field/text-field-controlled.tsx",
+      "upstream_blob_sha": "b42acbebdc2083e14b6379f148024f63df484f95",
+      "destination_blob_sha": "b42acbebdc2083e14b6379f148024f63df484f95",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/time-picker/time-picker-custom-trigger-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/time-picker/time-picker-custom-trigger-preview.tsx",
+      "upstream_blob_sha": "7507267dfeacb02a0b5680825cb29a359ad56f1d",
+      "destination_blob_sha": "7507267dfeacb02a0b5680825cb29a359ad56f1d",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/select/select-controlled-multiple-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/select/select-controlled-multiple-preview.tsx",
+      "upstream_blob_sha": "3bb4ab214f2481b68bf0e219519a928d39da80b6",
+      "destination_blob_sha": "3bb4ab214f2481b68bf0e219519a928d39da80b6",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/combobox/combobox-avatar-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/combobox/combobox-avatar-preview.tsx",
+      "upstream_blob_sha": "3eabac8a8da358316586268177ffc111f1926a45",
+      "destination_blob_sha": "3eabac8a8da358316586268177ffc111f1926a45",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/navigation-menu/navigation-menu-positioner-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/navigation-menu/navigation-menu-positioner-preview.tsx",
+      "upstream_blob_sha": "37672612ec86659088f5c10b63714213e3f46ec1",
+      "destination_blob_sha": "37672612ec86659088f5c10b63714213e3f46ec1",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/context-menu/context-menu-file-manager.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/context-menu/context-menu-file-manager.tsx",
+      "upstream_blob_sha": "ed73438d11923a841b1d55ea9666ae845d35863b",
+      "destination_blob_sha": "ed73438d11923a841b1d55ea9666ae845d35863b",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/resizable/resizable-handle-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/resizable/resizable-handle-preview.tsx",
+      "upstream_blob_sha": "b0f56c06282ac687cb069f1f122571f3d31ad92d",
+      "destination_blob_sha": "b0f56c06282ac687cb069f1f122571f3d31ad92d",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/tabs/tabs-custom-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/tabs/tabs-custom-preview.tsx",
+      "upstream_blob_sha": "b38f3b5e8a9e59a44900de80292aeb5ad1a9816d",
+      "destination_blob_sha": "b38f3b5e8a9e59a44900de80292aeb5ad1a9816d",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/toast/toast-avatar-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/toast/toast-avatar-preview.tsx",
+      "upstream_blob_sha": "d95e5acfbef3dfff221431ae141c63527c7d3e1b",
+      "destination_blob_sha": "d95e5acfbef3dfff221431ae141c63527c7d3e1b",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/calendar/calendar-controlled-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/calendar/calendar-controlled-preview.tsx",
+      "upstream_blob_sha": "cdc22f00d08222d26654844f35cfceaa7d5da16c",
+      "destination_blob_sha": "cdc22f00d08222d26654844f35cfceaa7d5da16c",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/date-picker/date-picker-basic-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/date-picker/date-picker-basic-preview.tsx",
+      "upstream_blob_sha": "a2376f5d02810e7ac67d6d4e08bb7e7a986165ab",
+      "destination_blob_sha": "a2376f5d02810e7ac67d6d4e08bb7e7a986165ab",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/range-calendar/range-calendar-cell-indicator-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/range-calendar/range-calendar-cell-indicator-preview.tsx",
+      "upstream_blob_sha": "2bf9b266b8070f119c79986ebd51a4cb21aabf6d",
+      "destination_blob_sha": "2bf9b266b8070f119c79986ebd51a4cb21aabf6d",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/table/table-full-bleed-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/table/table-full-bleed-preview.tsx",
+      "upstream_blob_sha": "33f26eeee466793f4a4cf21627a7bf9ad8a77db0",
+      "destination_blob_sha": "33f26eeee466793f4a4cf21627a7bf9ad8a77db0",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/chart/chart-line-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/chart/chart-line-preview.tsx",
+      "upstream_blob_sha": "9e087485c34e24873860bfc4507bf8887e5280db",
+      "destination_blob_sha": "9e087485c34e24873860bfc4507bf8887e5280db",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/sidebar/sidebar-collapsible-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/sidebar/sidebar-collapsible-preview.tsx",
+      "upstream_blob_sha": "03e25f304812fc0f62e2ad443163fb972a1c9a03",
+      "destination_blob_sha": "03e25f304812fc0f62e2ad443163fb972a1c9a03",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/dialog/dialog-collect-input-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/dialog/dialog-collect-input-preview.tsx",
+      "upstream_blob_sha": "89065b17ddb4d39b3eaef36796662045ba75678d",
+      "destination_blob_sha": "89065b17ddb4d39b3eaef36796662045ba75678d",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/alert-dialog/alert-dialog-destructive-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/alert-dialog/alert-dialog-destructive-preview.tsx",
+      "upstream_blob_sha": "0d2d528ab1b70de75ceb5f0bbfd0e8c7d01aee1e",
+      "destination_blob_sha": "0d2d528ab1b70de75ceb5f0bbfd0e8c7d01aee1e",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/drawer/drawer-profile-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/drawer/drawer-profile-preview.tsx",
+      "upstream_blob_sha": "c49d02130239666d39c6bcda86a68e7a2a8440a8",
+      "destination_blob_sha": "c49d02130239666d39c6bcda86a68e7a2a8440a8",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/command/command-menu-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/command/command-menu-preview.tsx",
+      "upstream_blob_sha": "64292fb9257dd5876da599ec1a99055ed189bbe4",
+      "destination_blob_sha": "64292fb9257dd5876da599ec1a99055ed189bbe4",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/input-group/input-group-align-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/input-group/input-group-align-preview.tsx",
+      "upstream_blob_sha": "0acb6bce11bc6a514c27ba0569e5bafa1317c73a",
+      "destination_blob_sha": "0acb6bce11bc6a514c27ba0569e5bafa1317c73a",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/number-field/number-field-controlled.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/number-field/number-field-controlled.tsx",
+      "upstream_blob_sha": "93fcc63093e5ea079085e84d648c5a0d221908cd",
+      "destination_blob_sha": "93fcc63093e5ea079085e84d648c5a0d221908cd",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/text-field/text-field-uncontrolled.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/text-field/text-field-uncontrolled.tsx",
+      "upstream_blob_sha": "d730d1fb17d8e8bd1f2a46a016baab42d5bb7685",
+      "destination_blob_sha": "d730d1fb17d8e8bd1f2a46a016baab42d5bb7685",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/time-picker/time-picker-label-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/time-picker/time-picker-label-preview.tsx",
+      "upstream_blob_sha": "40529d88b92be6d87071c28d7fd20af3778964ca",
+      "destination_blob_sha": "40529d88b92be6d87071c28d7fd20af3778964ca",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/select/select-controlled-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/select/select-controlled-preview.tsx",
+      "upstream_blob_sha": "edc340352ef97dcb5f0ccdfb3961f45566710981",
+      "destination_blob_sha": "edc340352ef97dcb5f0ccdfb3961f45566710981",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/combobox/combobox-command-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/combobox/combobox-command-preview.tsx",
+      "upstream_blob_sha": "327c4782e3e093f768fb77b2616a472c73b71bbd",
+      "destination_blob_sha": "327c4782e3e093f768fb77b2616a472c73b71bbd",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/navigation-menu/navigation-menu-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/navigation-menu/navigation-menu-preview.tsx",
+      "upstream_blob_sha": "5412dd59cee5cf1afda9a617efc7c3f2e064d4ec",
+      "destination_blob_sha": "5412dd59cee5cf1afda9a617efc7c3f2e064d4ec",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/context-menu/context-menu-radio-checkbox.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/context-menu/context-menu-radio-checkbox.tsx",
+      "upstream_blob_sha": "cf89d86c6df5224f5cc0e81c3f176c6465887b93",
+      "destination_blob_sha": "cf89d86c6df5224f5cc0e81c3f176c6465887b93",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/resizable/resizable-nested-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/resizable/resizable-nested-preview.tsx",
+      "upstream_blob_sha": "3abbde5b886110c2b1c133e49476a3bf3985616d",
+      "destination_blob_sha": "3abbde5b886110c2b1c133e49476a3bf3985616d",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/tabs/tabs-horizontal-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/tabs/tabs-horizontal-preview.tsx",
+      "upstream_blob_sha": "9b0a0caf4fe9796760c51913c07f0cf82807dd93",
+      "destination_blob_sha": "9b0a0caf4fe9796760c51913c07f0cf82807dd93",
+      "kind": "example"
+    },
+    {
+      "path": "apps/docs/src/components/preview/toast/toast-preview.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/components/preview/toast/toast-preview.tsx",
+      "upstream_blob_sha": "11202e54499852faca2a2b6c8adde27b3e9471fb",
+      "destination_blob_sha": "11202e54499852faca2a2b6c8adde27b3e9471fb",
+      "kind": "example"
+    }
+  ],
+  "support_matches": [
+    {
+      "path": "apps/docs/public/r/registry.json",
+      "library_path": "components/tailgrids/apps/docs/public/r/registry.json",
+      "sha": "c5ab3074c50e6cc3fb0dcf9bc9beb35b6ca01de8",
+      "destination_blob_sha": "c5ab3074c50e6cc3fb0dcf9bc9beb35b6ca01de8"
+    },
+    {
+      "path": "LICENSE.md",
+      "library_path": "licenses/tailgrids-LICENSE.md",
+      "sha": "0bd8e857332f870dfd19737526841ce314dac45f",
+      "destination_blob_sha": "0bd8e857332f870dfd19737526841ce314dac45f"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/combobox/combobox.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/combobox/combobox.tsx",
+      "sha": "f04949b8c472f6a3bb4c0bce5c5366577fb82bb8",
+      "destination_blob_sha": "f04949b8c472f6a3bb4c0bce5c5366577fb82bb8"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/combobox/multi-combobox.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/combobox/multi-combobox.tsx",
+      "sha": "96239a5fcf0eed7b6ecc736f463e77a496098f11",
+      "destination_blob_sha": "96239a5fcf0eed7b6ecc736f463e77a496098f11"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/combobox/index.ts",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/combobox/index.ts",
+      "sha": "61a190f8b4483ac221f468381656abe0b2ee21a7",
+      "destination_blob_sha": "61a190f8b4483ac221f468381656abe0b2ee21a7"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/spinner/index.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/spinner/index.tsx",
+      "sha": "1fd4b7f6a404b1aa9b322be452521de5fbb00e21",
+      "destination_blob_sha": "1fd4b7f6a404b1aa9b322be452521de5fbb00e21"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/spinner/default.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/spinner/default.tsx",
+      "sha": "d1e491bb33f02aa8419c488fb3efcbc14bc4142f",
+      "destination_blob_sha": "d1e491bb33f02aa8419c488fb3efcbc14bc4142f"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/spinner/dotted.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/spinner/dotted.tsx",
+      "sha": "45d9b3e792df1d5526ef1120a86ddfb48d53a8c3",
+      "destination_blob_sha": "45d9b3e792df1d5526ef1120a86ddfb48d53a8c3"
+    },
+    {
+      "path": "apps/docs/src/registry/ui/spinner/dotted-round.tsx",
+      "library_path": "components/tailgrids/apps/docs/src/registry/ui/spinner/dotted-round.tsx",
+      "sha": "01311f2cd7816531619bcfc5e30ac95c35dc5558",
+      "destination_blob_sha": "01311f2cd7816531619bcfc5e30ac95c35dc5558"
+    },
+    {
+      "path": "apps/docs/src/utils/cn.ts",
+      "library_path": "components/tailgrids/apps/docs/src/utils/cn.ts",
+      "sha": "365058cebd7d2bdb327ca1c081b16e4937e11050",
+      "destination_blob_sha": "365058cebd7d2bdb327ca1c081b16e4937e11050"
+    },
+    {
+      "path": "apps/docs/src/app/global.css",
+      "library_path": "components/tailgrids/apps/docs/src/app/global.css",
+      "sha": "65e7d257729ea0acaac5a07549cdb48701af4878",
+      "destination_blob_sha": "65e7d257729ea0acaac5a07549cdb48701af4878"
+    }
+  ],
+  "implementation_prompts": 100,
+  "runtime_qualified": false,
+  "dependency_closure_qualified": false
+}

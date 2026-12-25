@@ -1,0 +1,204 @@
+[
+  {
+    "name": "accordion",
+    "path": "apps/docs/src/registry/ui/accordion.tsx",
+    "kind": "primitive",
+    "description": "Fully accessible accordion component with multiple style variants",
+    "dependencies": [
+      "class-variance-authority",
+      "react-aria-components",
+      "@tailgrids/icons",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "310d7d2c7760d5b773ad6acf2df0a1f222e7406e",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/accordion.tsx"
+  },
+  {
+    "name": "alert",
+    "path": "apps/docs/src/registry/ui/alert.tsx",
+    "kind": "primitive",
+    "description": "A component to display important messages to the user, with support for different variants.",
+    "dependencies": [
+      "class-variance-authority",
+      "react-aria-components",
+      "@tailgrids/icons",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "29cba65dbb050b7e7986bbba1e26b762057b247c",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/alert.tsx"
+  },
+  {
+    "name": "alert-dialog",
+    "path": "apps/docs/src/registry/ui/alert-dialog.tsx",
+    "kind": "primitive",
+    "description": "A modal dialog that interrupts the user with important content and expects a response.",
+    "dependencies": [
+      "react-aria-components",
+      "registry:button",
+      "@/utils/cn",
+      "react",
+      "./button"
+    ],
+    "sha": "e3f5bc9c04cb2e2a3ffc719a4badbd3eb8ebabbd",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/alert-dialog.tsx"
+  },
+  {
+    "name": "aspect-ratio",
+    "path": "apps/docs/src/registry/ui/aspect-ratio.tsx",
+    "kind": "primitive",
+    "description": "Aspect ratio component to maintain the aspect ratio of an element.",
+    "dependencies": [
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "0bd4c20674d3e6d7f1e08dc2bbad82d155517dd1",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/aspect-ratio.tsx"
+  },
+  {
+    "name": "avatar",
+    "path": "apps/docs/src/registry/ui/avatar.tsx",
+    "kind": "primitive",
+    "description": "An image element with a fallback for representing a user.",
+    "dependencies": [
+      "@base-ui/react",
+      "@/utils/cn",
+      "@base-ui/react/avatar",
+      "react"
+    ],
+    "sha": "020a006a21db9055819be47bb8b1464e6abfed5e",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/avatar.tsx"
+  },
+  {
+    "name": "badge",
+    "path": "apps/docs/src/registry/ui/badge.tsx",
+    "kind": "primitive",
+    "description": "Badge component with multiple colors, sizes, and support for prefix/suffix icons.",
+    "dependencies": [
+      "class-variance-authority",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "17d699d35121eb95f9eafeb6b44565795ff5da4e",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/badge.tsx"
+  },
+  {
+    "name": "breadcrumbs",
+    "path": "apps/docs/src/registry/ui/breadcrumbs.tsx",
+    "kind": "primitive",
+    "description": "Breadcrumbs component with multiple variants and support for icons.",
+    "dependencies": [
+      "react-aria-components",
+      "@tailgrids/icons",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "08543712b7176365bc40aa4a3be7f8953e5026de",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/breadcrumbs.tsx"
+  },
+  {
+    "name": "button",
+    "path": "apps/docs/src/registry/ui/button.tsx",
+    "kind": "primitive",
+    "description": "Button component with multiple variants, sizes, and support for icons.",
+    "dependencies": [
+      "react-aria-components",
+      "class-variance-authority",
+      "@/utils/cn"
+    ],
+    "sha": "97f7f7e4932f9cd82ac6a3ee835d00212f8e90e6",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/button.tsx"
+  },
+  {
+    "name": "button-group",
+    "path": "apps/docs/src/registry/ui/button-group.tsx",
+    "kind": "primitive",
+    "description": "A component with multiple buttons grouped together.",
+    "dependencies": [
+      "class-variance-authority",
+      "registry:separator",
+      "@/utils/cn",
+      "react",
+      "./separator"
+    ],
+    "sha": "f5634e7b3ab64c48634bb4bff1fa0c1adbe92c53",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/button-group.tsx"
+  },
+  {
+    "name": "calendar",
+    "path": "apps/docs/src/registry/ui/calendar.tsx",
+    "kind": "primitive",
+    "description": "A calendar component with internationalization support.",
+    "dependencies": [
+      "react-aria-components",
+      "@tailgrids/icons",
+      "class-variance-authority",
+      "@internationalized/date",
+      "registry:button",
+      "@/utils/cn",
+      "react",
+      "./button"
+    ],
+    "sha": "c18cf20adcc802e9b7f37a3d9156f055d4b31369",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/calendar.tsx"
+  },
+  {
+    "name": "card",
+    "path": "apps/docs/src/registry/ui/card.tsx",
+    "kind": "primitive",
+    "description": "A card component with ultimate flexibility and customization.",
+    "dependencies": [
+      "class-variance-authority",
+      "@/utils/cn",
+      "react"
+    ],
+    "sha": "57112a6f0f60ef7a31e2e6145ce700ec1c07c204",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/card.tsx"
+  },
+  {
+    "name": "carousel",
+    "path": "apps/docs/src/registry/ui/carousel.tsx",
+    "kind": "primitive",
+    "description": "A powerful, flexible carousel component built with Embla Carousel.",
+    "dependencies": [
+      "embla-carousel-react",
+      "@tailgrids/icons",
+      "registry:button",
+      "@/utils/cn",
+      "react",
+      "./button"
+    ],
+    "sha": "17eb26fec329d13fe1a85fc00424002852237a6e",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/carousel.tsx"
+  },
+  {
+    "name": "chart",
+    "path": "apps/docs/src/registry/ui/chart.tsx",
+    "kind": "primitive",
+    "description": "A chart component with multiple variants.",
+    "dependencies": [
+      "class-variance-authority",
+      "recharts",
+      "@/utils/cn",
+      "react",
+      "recharts/types/component/DefaultLegendContent"
+    ],
+    "sha": "6f0df1077b55ec86d520534f584f0ab520afab6d",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/chart.tsx"
+  },
+  {
+    "name": "checkbox",
+    "path": "apps/docs/src/registry/ui/checkbox.tsx",
+    "kind": "primitive",
+    "description": "A checkbox component with label and multiple states.",
+    "dependencies": [
+      "react-aria-components",
+      "class-variance-authority",
+      "@tailgrids/icons",
+      "@/utils/cn"
+    ],
+    "sha": "6ae2d888d9f3de712e8d41ac12cb6128db6a554e",
+    "library_path": "components/tailgrids/apps/docs/src/registry/ui/checkbox.tsx"
+  }
+]
