@@ -108,5 +108,10 @@
     "name": "MBMApps",
     "url": "https://github.com/TOTALLYMAJOR/MBMApps-Component-Library/tree/main/components/mbmapps",
     "policy": "Record the Git blob and provenance for each first-party submission. Check downstream reuse rights separately."
+  },
+  {
+    "name": "Untitled UI React",
+    "url": "https://github.com/untitleduico/react",
+    "policy": "MIT LICENSE pinned at 1d8cefc22476528098fa5d2a3883b24a6aa33600; 95 source implementation/subcomponent files and five demonstration files; PRO and selected branded/payment files excluded; dependency closure and runtime not qualified."
   }
 ]
