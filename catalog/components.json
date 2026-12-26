@@ -58092,5 +58092,44 @@
     "acquired_at": "2026-12-25",
     "test_record": null,
     "implementation_kind": "example"
+  },
+  {
+    "id": "mbmapps-lunar-orbit",
+    "name": "Lunar Orbit",
+    "category": "backgrounds",
+    "description": "Text-free interactive WebGL 2 lunar scene with procedural terrain, an astronaut, drifting fragments and a silver particle cloud.",
+    "source": {
+      "canonical_url": "https://github.com/TOTALLYMAJOR/MBMApps-Component-Library/blob/main/components/mbmapps/lunar-orbit/MBMApps-Lunar.html",
+      "repository": "TOTALLYMAJOR/MBMApps-Component-Library",
+      "path": "components/mbmapps/lunar-orbit/MBMApps-Lunar.html",
+      "revision": null,
+      "source_code_url": "https://github.com/TOTALLYMAJOR/MBMApps-Component-Library/blob/main/components/mbmapps/lunar-orbit/MBMApps-Lunar.html",
+      "upstream_blob_sha": "b77126b51842b7ebc21c06e2134354a86dc02d09"
+    },
+    "framework": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "WebGL 2"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": null,
+      "evidence_url": null,
+      "notes": "First-party submission. No open-source license supplied. Confirm rights before downstream redistribution.",
+      "redistribution_allowed": null
+    },
+    "attribution": "MBMApps",
+    "preview_url": null,
+    "implementation_prompt": "Copy components/mbmapps/lunar-orbit/MBMApps-Lunar.html as a standalone static asset. Embed it in a titled iframe with scripts enabled. Preserve the icon controls, reduced-motion start and keyboard navigation. Check WebGL 2 support, device performance and scroll behavior in the destination.",
+    "status": "tested",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-25",
+    "test_record": {
+      "command": "node components/mbmapps/lunar-orbit/verify.cjs",
+      "sha256": "cb7b9191293b8a5bdbe9f448f63b8fc9b2488942d805e1b35156867f4c0588ad",
+      "result": "Passed offline checks and simulated interactions. Clear helmet sightlines at 180 of 180 samples.",
+      "limits": "Drawing is mocked in the Node checks. Destination integration and performance remain unqualified."
+    }
   }
 ]

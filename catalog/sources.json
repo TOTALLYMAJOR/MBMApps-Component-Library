@@ -103,5 +103,10 @@
     "name": "TailGrids",
     "url": "https://github.com/TailGrids/tailgrids",
     "policy": "MIT root LICENSE.md pinned at e3ccf6af42f1f8fb5bed463a74cd2b02d455d22f; 58 free single-file registry components and 42 documented usage patterns, with original registry, combobox/spinner bundles, cn helper and CSS retained. Premium blocks excluded. Dependency closure and runtime not qualified."
+  },
+  {
+    "name": "MBMApps",
+    "url": "https://github.com/TOTALLYMAJOR/MBMApps-Component-Library/tree/main/components/mbmapps",
+    "policy": "Record the Git blob and provenance for each first-party submission. Check downstream reuse rights separately."
   }
 ]
