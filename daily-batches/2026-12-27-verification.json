@@ -1,0 +1,621 @@
+{
+  "date": "2026-12-27",
+  "source": "particle-ui/particleui",
+  "revision": "c44dbd0d699ea116388d8e4c376a232dda1c57e8",
+  "base_commit": "f2ffb5126665a30b37b91e68d220b7fa50683cb1",
+  "new_records": 100,
+  "distinct_new_source_hashes": 100,
+  "staged_source_hash_matches": 100,
+  "counts": {
+    "blocks": 20,
+    "templates": 6,
+    "particles": 36,
+    "core": 38
+  },
+  "source_bytes": 358277,
+  "license_blob_sha": "db97876df1706372ff034037df85cca1f3c65796",
+  "unbundled_direct_registry_dependencies": [],
+  "runtime_qualified": false,
+  "files": [
+    {
+      "upstream_path": "registry/react/blocks/ai-chat.json",
+      "library_path": "components/particleui/registry/react/blocks/ai-chat.json",
+      "upstream_blob_sha": "f46771144545a91df881f8a559f4a26b7b3cd4cf",
+      "staged_blob_sha": "f46771144545a91df881f8a559f4a26b7b3cd4cf"
+    },
+    {
+      "upstream_path": "registry/react/blocks/auth-forgot-password.json",
+      "library_path": "components/particleui/registry/react/blocks/auth-forgot-password.json",
+      "upstream_blob_sha": "f1637d0979150bce9b0e4ca1f9ed1263bf7ffa22",
+      "staged_blob_sha": "f1637d0979150bce9b0e4ca1f9ed1263bf7ffa22"
+    },
+    {
+      "upstream_path": "registry/react/blocks/auth-sign-in.json",
+      "library_path": "components/particleui/registry/react/blocks/auth-sign-in.json",
+      "upstream_blob_sha": "5812e0beea20ed4f7b2c537dc09bbe3a5d6b663e",
+      "staged_blob_sha": "5812e0beea20ed4f7b2c537dc09bbe3a5d6b663e"
+    },
+    {
+      "upstream_path": "registry/react/blocks/auth-sign-up.json",
+      "library_path": "components/particleui/registry/react/blocks/auth-sign-up.json",
+      "upstream_blob_sha": "99f7eb8695b9abe464f186b4be532f32369bb9a1",
+      "staged_blob_sha": "99f7eb8695b9abe464f186b4be532f32369bb9a1"
+    },
+    {
+      "upstream_path": "registry/react/blocks/auth-verify-email.json",
+      "library_path": "components/particleui/registry/react/blocks/auth-verify-email.json",
+      "upstream_blob_sha": "7a0c7bb4031f57b2172b3a47c69a1a74078f5c75",
+      "staged_blob_sha": "7a0c7bb4031f57b2172b3a47c69a1a74078f5c75"
+    },
+    {
+      "upstream_path": "registry/react/blocks/cta-section.json",
+      "library_path": "components/particleui/registry/react/blocks/cta-section.json",
+      "upstream_blob_sha": "e1bf535b18229f5d5d1bbf001c090cf1a91ef59c",
+      "staged_blob_sha": "e1bf535b18229f5d5d1bbf001c090cf1a91ef59c"
+    },
+    {
+      "upstream_path": "registry/react/blocks/dashboard-analytics.json",
+      "library_path": "components/particleui/registry/react/blocks/dashboard-analytics.json",
+      "upstream_blob_sha": "ed6824cd6ca3f1a18c6b5257fefaf9605035b368",
+      "staged_blob_sha": "ed6824cd6ca3f1a18c6b5257fefaf9605035b368"
+    },
+    {
+      "upstream_path": "registry/react/blocks/faq.json",
+      "library_path": "components/particleui/registry/react/blocks/faq.json",
+      "upstream_blob_sha": "60a0f6e77e604eb2e76abaa823f9ce56d22499fd",
+      "staged_blob_sha": "60a0f6e77e604eb2e76abaa823f9ce56d22499fd"
+    },
+    {
+      "upstream_path": "registry/react/blocks/feature-alternating.json",
+      "library_path": "components/particleui/registry/react/blocks/feature-alternating.json",
+      "upstream_blob_sha": "4a3ab093a9b2844caf6f746135321ddb4f38f31a",
+      "staged_blob_sha": "4a3ab093a9b2844caf6f746135321ddb4f38f31a"
+    },
+    {
+      "upstream_path": "registry/react/blocks/feature-grid.json",
+      "library_path": "components/particleui/registry/react/blocks/feature-grid.json",
+      "upstream_blob_sha": "8a289743b8d4813648e8bf0ca5d9f610d585061b",
+      "staged_blob_sha": "8a289743b8d4813648e8bf0ca5d9f610d585061b"
+    },
+    {
+      "upstream_path": "registry/react/blocks/footer.json",
+      "library_path": "components/particleui/registry/react/blocks/footer.json",
+      "upstream_blob_sha": "e238f01fe95253fd1b63abfa626ca05b62d61d02",
+      "staged_blob_sha": "e238f01fe95253fd1b63abfa626ca05b62d61d02"
+    },
+    {
+      "upstream_path": "registry/react/blocks/hero-centered.json",
+      "library_path": "components/particleui/registry/react/blocks/hero-centered.json",
+      "upstream_blob_sha": "e4bd10aef40c80e067cc43e17e2505c84e788b9f",
+      "staged_blob_sha": "e4bd10aef40c80e067cc43e17e2505c84e788b9f"
+    },
+    {
+      "upstream_path": "registry/react/blocks/hero-split.json",
+      "library_path": "components/particleui/registry/react/blocks/hero-split.json",
+      "upstream_blob_sha": "37d190a50023de16f53973af8198a2ce973d099a",
+      "staged_blob_sha": "37d190a50023de16f53973af8198a2ce973d099a"
+    },
+    {
+      "upstream_path": "registry/react/blocks/how-it-works.json",
+      "library_path": "components/particleui/registry/react/blocks/how-it-works.json",
+      "upstream_blob_sha": "c9793798f39fcc7cf73adab4766c8bba1c7426d0",
+      "staged_blob_sha": "c9793798f39fcc7cf73adab4766c8bba1c7426d0"
+    },
+    {
+      "upstream_path": "registry/react/blocks/logo-cloud.json",
+      "library_path": "components/particleui/registry/react/blocks/logo-cloud.json",
+      "upstream_blob_sha": "9db992c854b6bed24d50464d504438e95b02e094",
+      "staged_blob_sha": "9db992c854b6bed24d50464d504438e95b02e094"
+    },
+    {
+      "upstream_path": "registry/react/blocks/newsletter.json",
+      "library_path": "components/particleui/registry/react/blocks/newsletter.json",
+      "upstream_blob_sha": "abb79ad311545e80c4cdff77422f26f0ee564b0c",
+      "staged_blob_sha": "abb79ad311545e80c4cdff77422f26f0ee564b0c"
+    },
+    {
+      "upstream_path": "registry/react/blocks/pricing.json",
+      "library_path": "components/particleui/registry/react/blocks/pricing.json",
+      "upstream_blob_sha": "0d71b6870ac97f727991b2c311a138aacb3f15f5",
+      "staged_blob_sha": "0d71b6870ac97f727991b2c311a138aacb3f15f5"
+    },
+    {
+      "upstream_path": "registry/react/blocks/settings-page.json",
+      "library_path": "components/particleui/registry/react/blocks/settings-page.json",
+      "upstream_blob_sha": "ec9ad6d8a466f8f403ec33894e2fce87388978d9",
+      "staged_blob_sha": "ec9ad6d8a466f8f403ec33894e2fce87388978d9"
+    },
+    {
+      "upstream_path": "registry/react/blocks/stats.json",
+      "library_path": "components/particleui/registry/react/blocks/stats.json",
+      "upstream_blob_sha": "3ebb12c6cdadf637077aad80dbb017e146242772",
+      "staged_blob_sha": "3ebb12c6cdadf637077aad80dbb017e146242772"
+    },
+    {
+      "upstream_path": "registry/react/blocks/testimonials.json",
+      "library_path": "components/particleui/registry/react/blocks/testimonials.json",
+      "upstream_blob_sha": "8d9ef4dd5e2acb218c2035881a75c11435c75c29",
+      "staged_blob_sha": "8d9ef4dd5e2acb218c2035881a75c11435c75c29"
+    },
+    {
+      "upstream_path": "registry/react/templates/auth.json",
+      "library_path": "components/particleui/registry/react/templates/auth.json",
+      "upstream_blob_sha": "edc6c65fcfc41af43f07cc9c10aa43fcfd198725",
+      "staged_blob_sha": "edc6c65fcfc41af43f07cc9c10aa43fcfd198725"
+    },
+    {
+      "upstream_path": "registry/react/templates/blog.json",
+      "library_path": "components/particleui/registry/react/templates/blog.json",
+      "upstream_blob_sha": "269043d56f85a4f12c57ef4233e091346897a820",
+      "staged_blob_sha": "269043d56f85a4f12c57ef4233e091346897a820"
+    },
+    {
+      "upstream_path": "registry/react/templates/docs-site.json",
+      "library_path": "components/particleui/registry/react/templates/docs-site.json",
+      "upstream_blob_sha": "ffd8b86f6368e3f7d4c507c007f3b44fba6744fa",
+      "staged_blob_sha": "ffd8b86f6368e3f7d4c507c007f3b44fba6744fa"
+    },
+    {
+      "upstream_path": "registry/react/templates/landing.json",
+      "library_path": "components/particleui/registry/react/templates/landing.json",
+      "upstream_blob_sha": "3e3fd2044975c78d66eede703d9afbb72377f91f",
+      "staged_blob_sha": "3e3fd2044975c78d66eede703d9afbb72377f91f"
+    },
+    {
+      "upstream_path": "registry/react/templates/pricing-page.json",
+      "library_path": "components/particleui/registry/react/templates/pricing-page.json",
+      "upstream_blob_sha": "8641e3a4a0e64557a5112d06cec1878e4430a5af",
+      "staged_blob_sha": "8641e3a4a0e64557a5112d06cec1878e4430a5af"
+    },
+    {
+      "upstream_path": "registry/react/templates/saas-dashboard.json",
+      "library_path": "components/particleui/registry/react/templates/saas-dashboard.json",
+      "upstream_blob_sha": "7682622efe4a7641d1588b43ac78676d08d202a5",
+      "staged_blob_sha": "7682622efe4a7641d1588b43ac78676d08d202a5"
+    },
+    {
+      "upstream_path": "registry/react/particles/animate-in.json",
+      "library_path": "components/particleui/registry/react/particles/animate-in.json",
+      "upstream_blob_sha": "34cafaef665f6dbc06e2a82a0e989247291d16ad",
+      "staged_blob_sha": "34cafaef665f6dbc06e2a82a0e989247291d16ad"
+    },
+    {
+      "upstream_path": "registry/react/particles/animated-list.json",
+      "library_path": "components/particleui/registry/react/particles/animated-list.json",
+      "upstream_blob_sha": "635c3157f30410d28d26a039e572cc80b003a8e8",
+      "staged_blob_sha": "635c3157f30410d28d26a039e572cc80b003a8e8"
+    },
+    {
+      "upstream_path": "registry/react/particles/badge-shine.json",
+      "library_path": "components/particleui/registry/react/particles/badge-shine.json",
+      "upstream_blob_sha": "0db44b7bd312b285b02a9aa7434daa455f391868",
+      "staged_blob_sha": "0db44b7bd312b285b02a9aa7434daa455f391868"
+    },
+    {
+      "upstream_path": "registry/react/particles/beam.json",
+      "library_path": "components/particleui/registry/react/particles/beam.json",
+      "upstream_blob_sha": "8495a83e1c4fe8079450928e86119c0cae617c50",
+      "staged_blob_sha": "8495a83e1c4fe8079450928e86119c0cae617c50"
+    },
+    {
+      "upstream_path": "registry/react/particles/blur-fade.json",
+      "library_path": "components/particleui/registry/react/particles/blur-fade.json",
+      "upstream_blob_sha": "09e2d44e37f6f9c629b6c53bc1e265e1f47b9db6",
+      "staged_blob_sha": "09e2d44e37f6f9c629b6c53bc1e265e1f47b9db6"
+    },
+    {
+      "upstream_path": "registry/react/particles/border-beam.json",
+      "library_path": "components/particleui/registry/react/particles/border-beam.json",
+      "upstream_blob_sha": "856781b4c272efb8ca6d18a5f15a16cadd20970a",
+      "staged_blob_sha": "856781b4c272efb8ca6d18a5f15a16cadd20970a"
+    },
+    {
+      "upstream_path": "registry/react/particles/confetti-button.json",
+      "library_path": "components/particleui/registry/react/particles/confetti-button.json",
+      "upstream_blob_sha": "1956d3ae77cd470c00afaace5273651e6f7c824a",
+      "staged_blob_sha": "1956d3ae77cd470c00afaace5273651e6f7c824a"
+    },
+    {
+      "upstream_path": "registry/react/particles/counter.json",
+      "library_path": "components/particleui/registry/react/particles/counter.json",
+      "upstream_blob_sha": "b24ff343834432b523962af07ea991114b5e0c00",
+      "staged_blob_sha": "b24ff343834432b523962af07ea991114b5e0c00"
+    },
+    {
+      "upstream_path": "registry/react/particles/flip-card.json",
+      "library_path": "components/particleui/registry/react/particles/flip-card.json",
+      "upstream_blob_sha": "9fca280874882d7ee261be79e10c3b19cd6a7e4d",
+      "staged_blob_sha": "9fca280874882d7ee261be79e10c3b19cd6a7e4d"
+    },
+    {
+      "upstream_path": "registry/react/particles/floating-dock.json",
+      "library_path": "components/particleui/registry/react/particles/floating-dock.json",
+      "upstream_blob_sha": "7a2e7a4692ac9428013c886465b48e9d3d92a006",
+      "staged_blob_sha": "7a2e7a4692ac9428013c886465b48e9d3d92a006"
+    },
+    {
+      "upstream_path": "registry/react/particles/glitch-text.json",
+      "library_path": "components/particleui/registry/react/particles/glitch-text.json",
+      "upstream_blob_sha": "73e32162e5a75629bc9b14a33f0ac11a6f41b2eb",
+      "staged_blob_sha": "73e32162e5a75629bc9b14a33f0ac11a6f41b2eb"
+    },
+    {
+      "upstream_path": "registry/react/particles/glow-card.json",
+      "library_path": "components/particleui/registry/react/particles/glow-card.json",
+      "upstream_blob_sha": "9bc1f689f0a92c667476ca27699f0b2b33295b8a",
+      "staged_blob_sha": "9bc1f689f0a92c667476ca27699f0b2b33295b8a"
+    },
+    {
+      "upstream_path": "registry/react/particles/glow-input.json",
+      "library_path": "components/particleui/registry/react/particles/glow-input.json",
+      "upstream_blob_sha": "10eebd3cd6d9df4237f04d622f187f95aecd0f6e",
+      "staged_blob_sha": "10eebd3cd6d9df4237f04d622f187f95aecd0f6e"
+    },
+    {
+      "upstream_path": "registry/react/particles/gradient-text.json",
+      "library_path": "components/particleui/registry/react/particles/gradient-text.json",
+      "upstream_blob_sha": "8e989169e15bb8634613b5a4f36aa705fdcc0ab9",
+      "staged_blob_sha": "8e989169e15bb8634613b5a4f36aa705fdcc0ab9"
+    },
+    {
+      "upstream_path": "registry/react/particles/letter-swap.json",
+      "library_path": "components/particleui/registry/react/particles/letter-swap.json",
+      "upstream_blob_sha": "b9ece9402e9fdf606a0ea41f33ccd1d5713b4ab6",
+      "staged_blob_sha": "b9ece9402e9fdf606a0ea41f33ccd1d5713b4ab6"
+    },
+    {
+      "upstream_path": "registry/react/particles/liquid-button.json",
+      "library_path": "components/particleui/registry/react/particles/liquid-button.json",
+      "upstream_blob_sha": "0a2b1fda562fae3e1562d220194f8f6dd6bee540",
+      "staged_blob_sha": "0a2b1fda562fae3e1562d220194f8f6dd6bee540"
+    },
+    {
+      "upstream_path": "registry/react/particles/magnetic-button.json",
+      "library_path": "components/particleui/registry/react/particles/magnetic-button.json",
+      "upstream_blob_sha": "2cbd785c9eded07cdfa387df5a5d956fb0f713a7",
+      "staged_blob_sha": "2cbd785c9eded07cdfa387df5a5d956fb0f713a7"
+    },
+    {
+      "upstream_path": "registry/react/particles/marquee.json",
+      "library_path": "components/particleui/registry/react/particles/marquee.json",
+      "upstream_blob_sha": "a16351fe6a8945c858119b4719e76ca6712b2424",
+      "staged_blob_sha": "a16351fe6a8945c858119b4719e76ca6712b2424"
+    },
+    {
+      "upstream_path": "registry/react/particles/meteors.json",
+      "library_path": "components/particleui/registry/react/particles/meteors.json",
+      "upstream_blob_sha": "6d06abc404626434691d63bb9d84d11131c1c9a2",
+      "staged_blob_sha": "6d06abc404626434691d63bb9d84d11131c1c9a2"
+    },
+    {
+      "upstream_path": "registry/react/particles/morphing-text.json",
+      "library_path": "components/particleui/registry/react/particles/morphing-text.json",
+      "upstream_blob_sha": "c1d8fd8e9e46771ce62308b94fcbd2f835ad942a",
+      "staged_blob_sha": "c1d8fd8e9e46771ce62308b94fcbd2f835ad942a"
+    },
+    {
+      "upstream_path": "registry/react/particles/neon-border.json",
+      "library_path": "components/particleui/registry/react/particles/neon-border.json",
+      "upstream_blob_sha": "b367fff4363c95debe1d4ac46235e461eb4da511",
+      "staged_blob_sha": "b367fff4363c95debe1d4ac46235e461eb4da511"
+    },
+    {
+      "upstream_path": "registry/react/particles/number-flow.json",
+      "library_path": "components/particleui/registry/react/particles/number-flow.json",
+      "upstream_blob_sha": "9aa7bead2b6a83792447666b861433dfc255e304",
+      "staged_blob_sha": "9aa7bead2b6a83792447666b861433dfc255e304"
+    },
+    {
+      "upstream_path": "registry/react/particles/retro-grid.json",
+      "library_path": "components/particleui/registry/react/particles/retro-grid.json",
+      "upstream_blob_sha": "e3787e7ead0fd89a3407d42c1d8e52e65350916a",
+      "staged_blob_sha": "e3787e7ead0fd89a3407d42c1d8e52e65350916a"
+    },
+    {
+      "upstream_path": "registry/react/particles/ripple.json",
+      "library_path": "components/particleui/registry/react/particles/ripple.json",
+      "upstream_blob_sha": "0474a6bdda5b795dc3a7b03a06ca9fd2d504e199",
+      "staged_blob_sha": "0474a6bdda5b795dc3a7b03a06ca9fd2d504e199"
+    },
+    {
+      "upstream_path": "registry/react/particles/scroll-progress.json",
+      "library_path": "components/particleui/registry/react/particles/scroll-progress.json",
+      "upstream_blob_sha": "4664124cc79691315052475b792e1a315e73e2fd",
+      "staged_blob_sha": "4664124cc79691315052475b792e1a315e73e2fd"
+    },
+    {
+      "upstream_path": "registry/react/particles/scroll-reveal.json",
+      "library_path": "components/particleui/registry/react/particles/scroll-reveal.json",
+      "upstream_blob_sha": "b08068fd295b52dcaea3b8b5ce5f423ca847d893",
+      "staged_blob_sha": "b08068fd295b52dcaea3b8b5ce5f423ca847d893"
+    },
+    {
+      "upstream_path": "registry/react/particles/shimmer-button.json",
+      "library_path": "components/particleui/registry/react/particles/shimmer-button.json",
+      "upstream_blob_sha": "5575a479aa527dc4bc09060292b12947b1b1023b",
+      "staged_blob_sha": "5575a479aa527dc4bc09060292b12947b1b1023b"
+    },
+    {
+      "upstream_path": "registry/react/particles/shine-border.json",
+      "library_path": "components/particleui/registry/react/particles/shine-border.json",
+      "upstream_blob_sha": "9a0449c908e5d2c73331aaf1ca8d735b1a818c31",
+      "staged_blob_sha": "9a0449c908e5d2c73331aaf1ca8d735b1a818c31"
+    },
+    {
+      "upstream_path": "registry/react/particles/sparkles-text.json",
+      "library_path": "components/particleui/registry/react/particles/sparkles-text.json",
+      "upstream_blob_sha": "ea2fc374f628bf5d688cb0f24d555c9f4caf0f70",
+      "staged_blob_sha": "ea2fc374f628bf5d688cb0f24d555c9f4caf0f70"
+    },
+    {
+      "upstream_path": "registry/react/particles/spotlight.json",
+      "library_path": "components/particleui/registry/react/particles/spotlight.json",
+      "upstream_blob_sha": "a08468a0f306313306d34c3ae84186a899714b58",
+      "staged_blob_sha": "a08468a0f306313306d34c3ae84186a899714b58"
+    },
+    {
+      "upstream_path": "registry/react/particles/text-reveal.json",
+      "library_path": "components/particleui/registry/react/particles/text-reveal.json",
+      "upstream_blob_sha": "983f62aa7e1ae05568e82ef4858078b11dd76f67",
+      "staged_blob_sha": "983f62aa7e1ae05568e82ef4858078b11dd76f67"
+    },
+    {
+      "upstream_path": "registry/react/particles/text-shimmer.json",
+      "library_path": "components/particleui/registry/react/particles/text-shimmer.json",
+      "upstream_blob_sha": "95c4e4518df3933a7a612cee4d4a3f49e938844a",
+      "staged_blob_sha": "95c4e4518df3933a7a612cee4d4a3f49e938844a"
+    },
+    {
+      "upstream_path": "registry/react/particles/tilt-card.json",
+      "library_path": "components/particleui/registry/react/particles/tilt-card.json",
+      "upstream_blob_sha": "84dcd24c96b966dbbccae82e25e8c6b15b040a05",
+      "staged_blob_sha": "84dcd24c96b966dbbccae82e25e8c6b15b040a05"
+    },
+    {
+      "upstream_path": "registry/react/particles/typewriter.json",
+      "library_path": "components/particleui/registry/react/particles/typewriter.json",
+      "upstream_blob_sha": "be10eb175e2e9ccf2dc42acb196327cdeee1cd43",
+      "staged_blob_sha": "be10eb175e2e9ccf2dc42acb196327cdeee1cd43"
+    },
+    {
+      "upstream_path": "registry/react/particles/wave-text.json",
+      "library_path": "components/particleui/registry/react/particles/wave-text.json",
+      "upstream_blob_sha": "9415fecd161bc909ae6e053cb259ea6c3f9eb6c4",
+      "staged_blob_sha": "9415fecd161bc909ae6e053cb259ea6c3f9eb6c4"
+    },
+    {
+      "upstream_path": "registry/react/particles/word-rotate.json",
+      "library_path": "components/particleui/registry/react/particles/word-rotate.json",
+      "upstream_blob_sha": "3e1a58ddab93bb4406985255bcce3699ea8e9400",
+      "staged_blob_sha": "3e1a58ddab93bb4406985255bcce3699ea8e9400"
+    },
+    {
+      "upstream_path": "registry/react/core/accordion.json",
+      "library_path": "components/particleui/registry/react/core/accordion.json",
+      "upstream_blob_sha": "e13ae99beb44185016278b6d5ae8c6d27cd80be6",
+      "staged_blob_sha": "e13ae99beb44185016278b6d5ae8c6d27cd80be6"
+    },
+    {
+      "upstream_path": "registry/react/core/alert-dialog.json",
+      "library_path": "components/particleui/registry/react/core/alert-dialog.json",
+      "upstream_blob_sha": "1728c2b02cb91e2def86b04105d4c03c47eaec21",
+      "staged_blob_sha": "1728c2b02cb91e2def86b04105d4c03c47eaec21"
+    },
+    {
+      "upstream_path": "registry/react/core/alert.json",
+      "library_path": "components/particleui/registry/react/core/alert.json",
+      "upstream_blob_sha": "4cd4215674b12703ed9b3719d5cfb71960fc8a93",
+      "staged_blob_sha": "4cd4215674b12703ed9b3719d5cfb71960fc8a93"
+    },
+    {
+      "upstream_path": "registry/react/core/avatar.json",
+      "library_path": "components/particleui/registry/react/core/avatar.json",
+      "upstream_blob_sha": "79c5ebb36d2007bd50327297c031104a5ba08cef",
+      "staged_blob_sha": "79c5ebb36d2007bd50327297c031104a5ba08cef"
+    },
+    {
+      "upstream_path": "registry/react/core/badge.json",
+      "library_path": "components/particleui/registry/react/core/badge.json",
+      "upstream_blob_sha": "8243cd5f29c1def55cc710c52a3240b4597a4004",
+      "staged_blob_sha": "8243cd5f29c1def55cc710c52a3240b4597a4004"
+    },
+    {
+      "upstream_path": "registry/react/core/breadcrumb.json",
+      "library_path": "components/particleui/registry/react/core/breadcrumb.json",
+      "upstream_blob_sha": "6bc371d8f7936739f7c093fa24ad1f5170ec5fe6",
+      "staged_blob_sha": "6bc371d8f7936739f7c093fa24ad1f5170ec5fe6"
+    },
+    {
+      "upstream_path": "registry/react/core/button.json",
+      "library_path": "components/particleui/registry/react/core/button.json",
+      "upstream_blob_sha": "3825cf9d190d1f52166791cdb1b64e705f4a804d",
+      "staged_blob_sha": "3825cf9d190d1f52166791cdb1b64e705f4a804d"
+    },
+    {
+      "upstream_path": "registry/react/core/calendar.json",
+      "library_path": "components/particleui/registry/react/core/calendar.json",
+      "upstream_blob_sha": "e8544a9a54fb40d8c32cedd82b84eaef0aafeb05",
+      "staged_blob_sha": "e8544a9a54fb40d8c32cedd82b84eaef0aafeb05"
+    },
+    {
+      "upstream_path": "registry/react/core/card.json",
+      "library_path": "components/particleui/registry/react/core/card.json",
+      "upstream_blob_sha": "70bc8a496ba68e560f2cb8d28902450fcd6c6096",
+      "staged_blob_sha": "70bc8a496ba68e560f2cb8d28902450fcd6c6096"
+    },
+    {
+      "upstream_path": "registry/react/core/checkbox.json",
+      "library_path": "components/particleui/registry/react/core/checkbox.json",
+      "upstream_blob_sha": "20c3d4f4802ac2ed1971c542f99a01ab9b7bb46b",
+      "staged_blob_sha": "20c3d4f4802ac2ed1971c542f99a01ab9b7bb46b"
+    },
+    {
+      "upstream_path": "registry/react/core/combobox.json",
+      "library_path": "components/particleui/registry/react/core/combobox.json",
+      "upstream_blob_sha": "51e95351e9db90279644837374c44b9b9e272a37",
+      "staged_blob_sha": "51e95351e9db90279644837374c44b9b9e272a37"
+    },
+    {
+      "upstream_path": "registry/react/core/command.json",
+      "library_path": "components/particleui/registry/react/core/command.json",
+      "upstream_blob_sha": "58acbaff8bc37741214c8d9eda660bcfe07a9f0f",
+      "staged_blob_sha": "58acbaff8bc37741214c8d9eda660bcfe07a9f0f"
+    },
+    {
+      "upstream_path": "registry/react/core/context-menu.json",
+      "library_path": "components/particleui/registry/react/core/context-menu.json",
+      "upstream_blob_sha": "26ac3ef795205cc86b0f70ec7093b55e5ed33359",
+      "staged_blob_sha": "26ac3ef795205cc86b0f70ec7093b55e5ed33359"
+    },
+    {
+      "upstream_path": "registry/react/core/data-table.json",
+      "library_path": "components/particleui/registry/react/core/data-table.json",
+      "upstream_blob_sha": "dedbd84c403979244d195e1ca1dac77c0501a2df",
+      "staged_blob_sha": "dedbd84c403979244d195e1ca1dac77c0501a2df"
+    },
+    {
+      "upstream_path": "registry/react/core/date-picker.json",
+      "library_path": "components/particleui/registry/react/core/date-picker.json",
+      "upstream_blob_sha": "f6a06c1aff4e60b16b05c3ec59ebd33898f4e42f",
+      "staged_blob_sha": "f6a06c1aff4e60b16b05c3ec59ebd33898f4e42f"
+    },
+    {
+      "upstream_path": "registry/react/core/dialog.json",
+      "library_path": "components/particleui/registry/react/core/dialog.json",
+      "upstream_blob_sha": "64b01ccab21c996b82250037d277d8cb0460ccfd",
+      "staged_blob_sha": "64b01ccab21c996b82250037d277d8cb0460ccfd"
+    },
+    {
+      "upstream_path": "registry/react/core/dropdown-menu.json",
+      "library_path": "components/particleui/registry/react/core/dropdown-menu.json",
+      "upstream_blob_sha": "245aa47ccc97ac59dcf3f4aaa68c847735a02a01",
+      "staged_blob_sha": "245aa47ccc97ac59dcf3f4aaa68c847735a02a01"
+    },
+    {
+      "upstream_path": "registry/react/core/form.json",
+      "library_path": "components/particleui/registry/react/core/form.json",
+      "upstream_blob_sha": "63fc005ea347f363c8cc1b9036277c43e5a19a2a",
+      "staged_blob_sha": "63fc005ea347f363c8cc1b9036277c43e5a19a2a"
+    },
+    {
+      "upstream_path": "registry/react/core/hover-card.json",
+      "library_path": "components/particleui/registry/react/core/hover-card.json",
+      "upstream_blob_sha": "5d731b859074920c410447eb774b798b59f76411",
+      "staged_blob_sha": "5d731b859074920c410447eb774b798b59f76411"
+    },
+    {
+      "upstream_path": "registry/react/core/input.json",
+      "library_path": "components/particleui/registry/react/core/input.json",
+      "upstream_blob_sha": "28da297489a291875b06bcfc43dd0985e5c32716",
+      "staged_blob_sha": "28da297489a291875b06bcfc43dd0985e5c32716"
+    },
+    {
+      "upstream_path": "registry/react/core/label.json",
+      "library_path": "components/particleui/registry/react/core/label.json",
+      "upstream_blob_sha": "21eafa7c131b88a4bb1a197ed7531eeec839a4a4",
+      "staged_blob_sha": "21eafa7c131b88a4bb1a197ed7531eeec839a4a4"
+    },
+    {
+      "upstream_path": "registry/react/core/navigation-menu.json",
+      "library_path": "components/particleui/registry/react/core/navigation-menu.json",
+      "upstream_blob_sha": "44944fdbc62f68157a003f3f664fc35192bef78b",
+      "staged_blob_sha": "44944fdbc62f68157a003f3f664fc35192bef78b"
+    },
+    {
+      "upstream_path": "registry/react/core/pagination.json",
+      "library_path": "components/particleui/registry/react/core/pagination.json",
+      "upstream_blob_sha": "e77bc977c24d08eefca0124ff44feff4fd38e175",
+      "staged_blob_sha": "e77bc977c24d08eefca0124ff44feff4fd38e175"
+    },
+    {
+      "upstream_path": "registry/react/core/popover.json",
+      "library_path": "components/particleui/registry/react/core/popover.json",
+      "upstream_blob_sha": "7a2afcf043b1a85872f0997e423f6764f7fbdeb5",
+      "staged_blob_sha": "7a2afcf043b1a85872f0997e423f6764f7fbdeb5"
+    },
+    {
+      "upstream_path": "registry/react/core/progress.json",
+      "library_path": "components/particleui/registry/react/core/progress.json",
+      "upstream_blob_sha": "a503c2354296b6cbb49fdb9dc37c3b7c4eb2587f",
+      "staged_blob_sha": "a503c2354296b6cbb49fdb9dc37c3b7c4eb2587f"
+    },
+    {
+      "upstream_path": "registry/react/core/radio-group.json",
+      "library_path": "components/particleui/registry/react/core/radio-group.json",
+      "upstream_blob_sha": "4761ff7dbab154a9a13f45cfe2092bc7def236cb",
+      "staged_blob_sha": "4761ff7dbab154a9a13f45cfe2092bc7def236cb"
+    },
+    {
+      "upstream_path": "registry/react/core/resizable.json",
+      "library_path": "components/particleui/registry/react/core/resizable.json",
+      "upstream_blob_sha": "683dab7330311b3f7569d800355281bf1782b3e4",
+      "staged_blob_sha": "683dab7330311b3f7569d800355281bf1782b3e4"
+    },
+    {
+      "upstream_path": "registry/react/core/scroll-area.json",
+      "library_path": "components/particleui/registry/react/core/scroll-area.json",
+      "upstream_blob_sha": "8d43e887b9d0cc2359ff3f110f14705d1c105884",
+      "staged_blob_sha": "8d43e887b9d0cc2359ff3f110f14705d1c105884"
+    },
+    {
+      "upstream_path": "registry/react/core/select.json",
+      "library_path": "components/particleui/registry/react/core/select.json",
+      "upstream_blob_sha": "63744ecbe0d110915ac8e62bdf581c97176872be",
+      "staged_blob_sha": "63744ecbe0d110915ac8e62bdf581c97176872be"
+    },
+    {
+      "upstream_path": "registry/react/core/separator.json",
+      "library_path": "components/particleui/registry/react/core/separator.json",
+      "upstream_blob_sha": "60796351a6b1087e6b08f94d8eb3a28f2ce5d9d2",
+      "staged_blob_sha": "60796351a6b1087e6b08f94d8eb3a28f2ce5d9d2"
+    },
+    {
+      "upstream_path": "registry/react/core/sheet.json",
+      "library_path": "components/particleui/registry/react/core/sheet.json",
+      "upstream_blob_sha": "7cfeaf06213e981b1c874c45bfddb5ccfc37f9b1",
+      "staged_blob_sha": "7cfeaf06213e981b1c874c45bfddb5ccfc37f9b1"
+    },
+    {
+      "upstream_path": "registry/react/core/skeleton.json",
+      "library_path": "components/particleui/registry/react/core/skeleton.json",
+      "upstream_blob_sha": "0d8707d91384d20b11d259445c5340f6e6f2f94b",
+      "staged_blob_sha": "0d8707d91384d20b11d259445c5340f6e6f2f94b"
+    },
+    {
+      "upstream_path": "registry/react/core/slider.json",
+      "library_path": "components/particleui/registry/react/core/slider.json",
+      "upstream_blob_sha": "3cbc6e77ba18ea8181842d2da2610dc85904a470",
+      "staged_blob_sha": "3cbc6e77ba18ea8181842d2da2610dc85904a470"
+    },
+    {
+      "upstream_path": "registry/react/core/sonner.json",
+      "library_path": "components/particleui/registry/react/core/sonner.json",
+      "upstream_blob_sha": "d2c493d0a6b607cffaac4b0b55ade4e402335a82",
+      "staged_blob_sha": "d2c493d0a6b607cffaac4b0b55ade4e402335a82"
+    },
+    {
+      "upstream_path": "registry/react/core/switch.json",
+      "library_path": "components/particleui/registry/react/core/switch.json",
+      "upstream_blob_sha": "777f68c2d8fc7f9d986cc308a8689fa8987a3c07",
+      "staged_blob_sha": "777f68c2d8fc7f9d986cc308a8689fa8987a3c07"
+    },
+    {
+      "upstream_path": "registry/react/core/table.json",
+      "library_path": "components/particleui/registry/react/core/table.json",
+      "upstream_blob_sha": "e622ab1d70720ca6f44a9c5f044bab6c6c4b6b8e",
+      "staged_blob_sha": "e622ab1d70720ca6f44a9c5f044bab6c6c4b6b8e"
+    },
+    {
+      "upstream_path": "registry/react/core/tabs.json",
+      "library_path": "components/particleui/registry/react/core/tabs.json",
+      "upstream_blob_sha": "8405e5a53b743a7e06338834231d60de5befc4e3",
+      "staged_blob_sha": "8405e5a53b743a7e06338834231d60de5befc4e3"
+    },
+    {
+      "upstream_path": "registry/react/core/textarea.json",
+      "library_path": "components/particleui/registry/react/core/textarea.json",
+      "upstream_blob_sha": "1db8698f9cbe04fc3b3a369a3e2668c25e2fe758",
+      "staged_blob_sha": "1db8698f9cbe04fc3b3a369a3e2668c25e2fe758"
+    }
+  ]
+}

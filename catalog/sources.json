@@ -113,5 +113,10 @@
     "name": "Untitled UI React",
     "url": "https://github.com/untitleduico/react",
     "policy": "MIT LICENSE pinned at 1d8cefc22476528098fa5d2a3883b24a6aa33600; 95 source implementation/subcomponent files and five demonstration files; PRO and selected branded/payment files excluded; dependency closure and runtime not qualified."
+  },
+  {
+    "name": "ParticleUI",
+    "url": "https://github.com/particle-ui/particleui",
+    "policy": "MIT root LICENSE pinned at c44dbd0d699ea116388d8e4c376a232dda1c57e8; 100 exact React registry packages with embedded code; pro directory and pro-tagged records excluded. Resolve declared registry and npm dependencies, theme, third-party rights and runtime separately."
   }
 ]

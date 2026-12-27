@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-27",
+  "base_catalog": "catalog/components.json",
+  "base_commit": "f2ffb5126665a30b37b91e68d220b7fa50683cb1",
+  "base_records": 1649,
+  "shard": "catalog/batches/2026-12-27-particleui.json",
+  "shard_records": 100,
+  "combined_records": 1749,
+  "combined_distinct_hashes": 1516,
+  "duplicate_ids": 0,
+  "duplicate_existing_source_hashes": 0,
+  "note": "Base catalog intentionally unchanged after large-payload write failed twice. Read base plus shard; merge locally before relying on single-file consumers."
+}
