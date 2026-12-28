@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-28",
+  "base_catalog": "catalog/components.json",
+  "previous_shards": [
+    "catalog/batches/2026-12-27-particleui.json"
+  ],
+  "shard": "catalog/batches/2026-12-28-motiq-devclub.json",
+  "base_records": 1649,
+  "previous_shard_records": 100,
+  "shard_records": 100,
+  "combined_records": 1849,
+  "combined_unique_ids": 1849,
+  "combined_distinct_hashes": 1616,
+  "duplicate_ids_against_previous": 0,
+  "duplicate_hashes_against_previous": 0,
+  "note": "Read base plus both dated shards, excluding manifests; base and previous shard unchanged."
+}

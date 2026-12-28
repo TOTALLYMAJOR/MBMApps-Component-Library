@@ -1,0 +1,680 @@
+{
+  "date": "2026-12-28",
+  "parent": "fb0d0f9e01a915e9aaa25a507fa70c7bb8afa72b",
+  "upstreams": [
+    {
+      "repo": "RMahammad/motiq",
+      "revision": "7b1cf5e596b53be801b2a13a2b015678b71f2d44",
+      "license": "MIT"
+    },
+    {
+      "repo": "devclub-nstru/component_library",
+      "revision": "0f584537c43ef42191f23de6ef60fdd0941b8b32",
+      "license": "MIT"
+    }
+  ],
+  "source_checks": [
+    {
+      "id": "motiq-ai-response-stream",
+      "path": "components/motiq/packages/registry/registry/ai/ai-response-stream.tsx",
+      "sha": "6a12e757979eb83ec35d7f38009bd51f383a779f",
+      "bytes": 20726
+    },
+    {
+      "id": "motiq-deployment-pipeline",
+      "path": "components/motiq/packages/registry/registry/developer-tools/deployment-pipeline.tsx",
+      "sha": "9c9b3390f61180240011babfeb04595e71625652",
+      "bytes": 17159
+    },
+    {
+      "id": "motiq-live-presence-stack",
+      "path": "components/motiq/packages/registry/registry/collaboration/live-presence-stack.tsx",
+      "sha": "88c22011f75b107881756db2705217e2175eeaf7",
+      "bytes": 15181
+    },
+    {
+      "id": "motiq-kpi-number-morph",
+      "path": "components/motiq/packages/registry/registry/data/kpi-number-morph.tsx",
+      "sha": "2668296597e527fd9c15027ae992a9c0cc17a362",
+      "bytes": 7526
+    },
+    {
+      "id": "motiq-tool-call-activity",
+      "path": "components/motiq/packages/registry/registry/ai/tool-call-activity.tsx",
+      "sha": "839611f4346e4b07666106eb8314f9266fa15200",
+      "bytes": 36146
+    },
+    {
+      "id": "motiq-live-log-stream",
+      "path": "components/motiq/packages/registry/registry/developer-tools/live-log-stream.tsx",
+      "sha": "65af8f97baa36f82889d71fbd33b9f4d4d0f7813",
+      "bytes": 26919
+    },
+    {
+      "id": "motiq-activity-stream",
+      "path": "components/motiq/packages/registry/registry/collaboration/activity-stream.tsx",
+      "sha": "9dea8ada953c0bf27cddd7711da35c374ad06d13",
+      "bytes": 32701
+    },
+    {
+      "id": "motiq-streaming-data-rows",
+      "path": "components/motiq/packages/registry/registry/data/streaming-data-rows.tsx",
+      "sha": "54e0b8233b895abe6f38ebd93d78816de7d1c2aa",
+      "bytes": 28506
+    },
+    {
+      "id": "motiq-luminous-topography",
+      "path": "components/motiq/packages/registry/registry/backgrounds/luminous-topography.tsx",
+      "sha": "b00ead13dbc2275e73f790c98781a5abe6bfdfac",
+      "bytes": 16712
+    },
+    {
+      "id": "motiq-workflow-topology-field",
+      "path": "components/motiq/packages/registry/registry/backgrounds/workflow-topology-field.tsx",
+      "sha": "52ff6815095f0537970fbc803065b0625dc2d270",
+      "bytes": 53339
+    },
+    {
+      "id": "motiq-queue-pulse-lanes",
+      "path": "components/motiq/packages/registry/registry/backgrounds/queue-pulse-lanes.tsx",
+      "sha": "f0105dd54c4b5477c17919cba471f98db218c6e9",
+      "bytes": 41661
+    },
+    {
+      "id": "motiq-adaptive-safe-zone-grid",
+      "path": "components/motiq/packages/registry/registry/backgrounds/adaptive-safe-zone-grid.tsx",
+      "sha": "b773e5adc22cddafb79e7c2849571e942a470f6a",
+      "bytes": 48910
+    },
+    {
+      "id": "motiq-runtime-signal-map",
+      "path": "components/motiq/packages/registry/registry/backgrounds/runtime-signal-map.tsx",
+      "sha": "41f3891bd0560de3e701e9d243c85f385f1c1479",
+      "bytes": 53822
+    },
+    {
+      "id": "motiq-event-propagation-matrix",
+      "path": "components/motiq/packages/registry/registry/backgrounds/event-propagation-matrix.tsx",
+      "sha": "3923917a793b5a7df7d878f68737260917738d6e",
+      "bytes": 51816
+    },
+    {
+      "id": "motiq-data-contour-surface",
+      "path": "components/motiq/packages/registry/registry/backgrounds/data-contour-surface.tsx",
+      "sha": "d2f34cc371d24a452fe915532333b52f00cafc62",
+      "bytes": 41929
+    },
+    {
+      "id": "motiq-agent-operations-hero",
+      "path": "components/motiq/packages/registry/registry/blocks/agent-operations-hero.tsx",
+      "sha": "7c6ceac196956b5f58cf3e961c89da874576ed11",
+      "bytes": 37923
+    },
+    {
+      "id": "motiq-deployment-control-hero",
+      "path": "components/motiq/packages/registry/registry/blocks/deployment-control-hero.tsx",
+      "sha": "06ec92a451d85842a771e49cb678496fbd2fadb6",
+      "bytes": 37454
+    },
+    {
+      "id": "motiq-live-data-command-hero",
+      "path": "components/motiq/packages/registry/registry/blocks/live-data-command-hero.tsx",
+      "sha": "e8eaf1e252e0d79cdebca88b07afd4ad4788d04b",
+      "bytes": 42068
+    },
+    {
+      "id": "motiq-collaborative-launch-hero",
+      "path": "components/motiq/packages/registry/registry/blocks/collaborative-launch-hero.tsx",
+      "sha": "66f556099c163cd05416467e5689b58861144629",
+      "bytes": 37948
+    },
+    {
+      "id": "motiq-source-citation-rail",
+      "path": "components/motiq/packages/registry/registry/ai/source-citation-rail.tsx",
+      "sha": "daba2469de4e0a7aab7b7ebc8d64a37d47c28c75",
+      "bytes": 32408
+    },
+    {
+      "id": "motiq-api-request-inspector",
+      "path": "components/motiq/packages/registry/registry/developer-tools/api-request-inspector.tsx",
+      "sha": "b151b190a8fa38bcc15e8380c7efd0e38d1899aa",
+      "bytes": 47292
+    },
+    {
+      "id": "motiq-approval-workflow",
+      "path": "components/motiq/packages/registry/registry/collaboration/approval-workflow.tsx",
+      "sha": "0aa2cf0251a80e330eb7feb008dfa5760a80580b",
+      "bytes": 48113
+    },
+    {
+      "id": "motiq-filter-result-transition",
+      "path": "components/motiq/packages/registry/registry/data/filter-result-transition.tsx",
+      "sha": "57bce976b8e39232e6e224e23da7b39b4d014fa0",
+      "bytes": 19387
+    },
+    {
+      "id": "motiq-swipe-action-row",
+      "path": "components/motiq/packages/registry/registry/mobile/swipe-action-row.tsx",
+      "sha": "4324b7851fc2ceefc2cda7a20443fca12a9b601b",
+      "bytes": 27194
+    },
+    {
+      "id": "motiq-agent-run-timeline",
+      "path": "components/motiq/packages/registry/registry/ai/agent-run-timeline.tsx",
+      "sha": "e47ffaf70d56f42338e42bfa55366163ad8e6be5",
+      "bytes": 47425
+    },
+    {
+      "id": "motiq-environment-switcher",
+      "path": "components/motiq/packages/registry/registry/developer-tools/environment-switcher.tsx",
+      "sha": "8a4f15512644ab52af94ea2721544dc00a988361",
+      "bytes": 47933
+    },
+    {
+      "id": "motiq-comment-thread",
+      "path": "components/motiq/packages/registry/registry/collaboration/comment-thread.tsx",
+      "sha": "e7d296462611d04d1b563a19e580fff4c25aad6e",
+      "bytes": 55197
+    },
+    {
+      "id": "motiq-data-refresh-state",
+      "path": "components/motiq/packages/registry/registry/data/data-refresh-state.tsx",
+      "sha": "77b1587f38e4a4beff109e5aac7dbb588dc80dda",
+      "bytes": 35458
+    },
+    {
+      "id": "motiq-mobile-filter-sheet",
+      "path": "components/motiq/packages/registry/registry/mobile/mobile-filter-sheet.tsx",
+      "sha": "e50e68353b2be86f912dba9ecc399f369372e00f",
+      "bytes": 51693
+    },
+    {
+      "id": "motiq-prompt-composer",
+      "path": "components/motiq/packages/registry/registry/ai/prompt-composer.tsx",
+      "sha": "18bb0017a92aeb39d707c7ee3864ae1357a14032",
+      "bytes": 37658
+    },
+    {
+      "id": "motiq-webhook-event-stream",
+      "path": "components/motiq/packages/registry/registry/developer-tools/webhook-event-stream.tsx",
+      "sha": "9937dba36ac14a45a79b2e6eb79e89cabbbcfa59",
+      "bytes": 50522
+    },
+    {
+      "id": "motiq-mention-suggestions",
+      "path": "components/motiq/packages/registry/registry/collaboration/mention-suggestions.tsx",
+      "sha": "1a8f9937223ef03129a146659a45a47de8d25ea5",
+      "bytes": 29858
+    },
+    {
+      "id": "motiq-data-quality-status",
+      "path": "components/motiq/packages/registry/registry/data/data-quality-status.tsx",
+      "sha": "3bfebee23b1c4162475e62d82aaae00cbe483f1a",
+      "bytes": 23288
+    },
+    {
+      "id": "motiq-keyboard-safe-form",
+      "path": "components/motiq/packages/registry/registry/mobile/keyboard-safe-form.tsx",
+      "sha": "fb1965b9e2fffc4e7d2a7170079d7f35b12feffc",
+      "bytes": 23074
+    },
+    {
+      "id": "motiq-file-upload-pipeline",
+      "path": "components/motiq/packages/registry/registry/file/file-upload-pipeline.tsx",
+      "sha": "de6151ae8e414f45e421393a0e1b6fe8571d7b21",
+      "bytes": 33043
+    },
+    {
+      "id": "motiq-product-variant-selector",
+      "path": "components/motiq/packages/registry/registry/commerce/product-variant-selector.tsx",
+      "sha": "236b946599a27e6f7ab0479312bb6023eb63ed25",
+      "bytes": 35592
+    },
+    {
+      "id": "motiq-passkey-setup-flow",
+      "path": "components/motiq/packages/registry/registry/security/passkey-setup-flow.tsx",
+      "sha": "d5b6ab523046bd7217c4981aaed8f8fbef199849",
+      "bytes": 29915
+    },
+    {
+      "id": "motiq-message-delivery-states",
+      "path": "components/motiq/packages/registry/registry/communication/message-delivery-states.tsx",
+      "sha": "0d12762bdebf04d67821473c79b6c921b2501673",
+      "bytes": 23150
+    },
+    {
+      "id": "motiq-kanban-card-movement",
+      "path": "components/motiq/packages/registry/registry/productivity/kanban-card-movement.tsx",
+      "sha": "65d18611eebdd2ad1e7a9c388c3539e6498db0e9",
+      "bytes": 38252
+    },
+    {
+      "id": "motiq-multi-file-queue",
+      "path": "components/motiq/packages/registry/registry/file/multi-file-queue.tsx",
+      "sha": "2630046afb7d60f60749e2af7f88701e069395f0",
+      "bytes": 37619
+    },
+    {
+      "id": "motiq-cart-item-transition",
+      "path": "components/motiq/packages/registry/registry/commerce/cart-item-transition.tsx",
+      "sha": "289194e725dcb6b4614bcc1901caf2b28f144eac",
+      "bytes": 34551
+    },
+    {
+      "id": "motiq-two-factor-setup-flow",
+      "path": "components/motiq/packages/registry/registry/security/two-factor-setup-flow.tsx",
+      "sha": "5924739eff63f4015082cb70c301af6f2f660612",
+      "bytes": 44349
+    },
+    {
+      "id": "motiq-typing-and-presence",
+      "path": "components/motiq/packages/registry/registry/communication/typing-and-presence.tsx",
+      "sha": "d2df3fdeb41340ada6cc61ece890ddc25b1813e7",
+      "bytes": 29811
+    },
+    {
+      "id": "motiq-task-dependency-map",
+      "path": "components/motiq/packages/registry/registry/productivity/task-dependency-map.tsx",
+      "sha": "1b5dcedbfb5b326861842d5a5b4fd546a171431c",
+      "bytes": 57318
+    },
+    {
+      "id": "motiq-processing-timeline",
+      "path": "components/motiq/packages/registry/registry/file/processing-timeline.tsx",
+      "sha": "00c7b1c5c3cf2bea0a1d29fcb4d206c5b0545311",
+      "bytes": 42264
+    },
+    {
+      "id": "motiq-checkout-progress",
+      "path": "components/motiq/packages/registry/registry/commerce/checkout-progress.tsx",
+      "sha": "d6c158b89acee5f66b5d9c9e0c8c371edeaa1476",
+      "bytes": 36925
+    },
+    {
+      "id": "motiq-session-security-center",
+      "path": "components/motiq/packages/registry/registry/security/session-security-center.tsx",
+      "sha": "bae122eb66f32173e645268e50607d488dbabd21",
+      "bytes": 55022
+    },
+    {
+      "id": "motiq-thread-expansion",
+      "path": "components/motiq/packages/registry/registry/communication/thread-expansion.tsx",
+      "sha": "a2c7359e4852d0674bf6ceb41bd408d26920a928",
+      "bytes": 37145
+    },
+    {
+      "id": "motiq-project-timeline",
+      "path": "components/motiq/packages/registry/registry/productivity/project-timeline.tsx",
+      "sha": "919454cbe2076802383fe8849dbaf1b355b7ecf9",
+      "bytes": 59343
+    },
+    {
+      "id": "motiq-ai-agent-workspace",
+      "path": "components/motiq/packages/registry/registry/blocks/ai-agent-workspace.tsx",
+      "sha": "c2f077cea215594cbaeb89d110d1b254a4b8751f",
+      "bytes": 28919
+    },
+    {
+      "id": "motiq-deployment-command-center",
+      "path": "components/motiq/packages/registry/registry/blocks/deployment-command-center.tsx",
+      "sha": "48c40e7562f849cf8e66d5c1da008a7d5d60dc4e",
+      "bytes": 24829
+    },
+    {
+      "id": "motiq-collaborative-review-workspace",
+      "path": "components/motiq/packages/registry/registry/blocks/collaborative-review-workspace.tsx",
+      "sha": "69ea844b9b785c4fbeec5db955602eb0878f78e7",
+      "bytes": 32783
+    },
+    {
+      "id": "motiq-live-operations-dashboard",
+      "path": "components/motiq/packages/registry/registry/blocks/live-operations-dashboard.tsx",
+      "sha": "735d3b539f40630a098bca8173163e13bffd8396",
+      "bytes": 32085
+    },
+    {
+      "id": "motiq-kinetic-emphasis",
+      "path": "components/motiq/packages/registry/registry/text/kinetic-emphasis.tsx",
+      "sha": "29ca8904dcddfc17b0bd21fb1ce989851ea1a2b9",
+      "bytes": 15351
+    },
+    {
+      "id": "motiq-blur-text",
+      "path": "components/motiq/packages/registry/registry/text/blur-text.tsx",
+      "sha": "f73b459cb9b95fd49480d019d8cb8d1c937ee52e",
+      "bytes": 2202
+    },
+    {
+      "id": "motiq-spotlight-card",
+      "path": "components/motiq/packages/registry/registry/creative/spotlight-card.tsx",
+      "sha": "f52742e576b0db867991543cde495269ee05c69c",
+      "bytes": 2562
+    },
+    {
+      "id": "motiq-animated-dialog",
+      "path": "components/motiq/packages/registry/registry/animated-shadcn/animated-dialog.tsx",
+      "sha": "ce5f9bca82fe330be42b8a3977304b458d7cad41",
+      "bytes": 11259
+    },
+    {
+      "id": "motiq-animated-tabs",
+      "path": "components/motiq/packages/registry/registry/animated-shadcn/animated-tabs.tsx",
+      "sha": "31042e3255ef2765706ede5807d1b30708301aba",
+      "bytes": 8519
+    },
+    {
+      "id": "motiq-animated-accordion",
+      "path": "components/motiq/packages/registry/registry/animated-shadcn/animated-accordion.tsx",
+      "sha": "905e0ee3d7258f0ab16f4687a8a382f1ee84f3cb",
+      "bytes": 5824
+    },
+    {
+      "id": "motiq-animated-button",
+      "path": "components/motiq/packages/registry/registry/animated-shadcn/animated-button.tsx",
+      "sha": "e3c0ef307071e9698bf51bd1d1c89ac70fdd85c4",
+      "bytes": 5979
+    },
+    {
+      "id": "motiq-rotating-text",
+      "path": "components/motiq/packages/registry/registry/text/rotating-text.tsx",
+      "sha": "544116a92c8e26bbc16281993eae8091a305d3fd",
+      "bytes": 3171
+    },
+    {
+      "id": "motiq-animated-list",
+      "path": "components/motiq/packages/registry/registry/creative/animated-list.tsx",
+      "sha": "b0f047f65420f48d73cf23b6ee41decf7c818fe7",
+      "bytes": 2627
+    },
+    {
+      "id": "motiq-animated-grid",
+      "path": "components/motiq/packages/registry/registry/backgrounds/animated-grid.tsx",
+      "sha": "a8f5488ea77a68f84e2e07a6f08024e47fafd7cb",
+      "bytes": 4412
+    },
+    {
+      "id": "motiq-loom-draft",
+      "path": "components/motiq/packages/registry/registry/backgrounds/loom-draft.tsx",
+      "sha": "0e93db8c6f7c602ad3e0fb8f9bc3e271c858c11e",
+      "bytes": 23269
+    },
+    {
+      "id": "motiq-copperplate-hatch",
+      "path": "components/motiq/packages/registry/registry/backgrounds/copperplate-hatch.tsx",
+      "sha": "a42f670829dd3d16e019102cc072747f150dd6e4",
+      "bytes": 19964
+    },
+    {
+      "id": "motiq-chart-recorder",
+      "path": "components/motiq/packages/registry/registry/backgrounds/chart-recorder.tsx",
+      "sha": "42d820653e41b8f0b0c532112f7a8f1ff7fc8692",
+      "bytes": 26838
+    },
+    {
+      "id": "motiq-riso-registration",
+      "path": "components/motiq/packages/registry/registry/backgrounds/riso-registration.tsx",
+      "sha": "76a28b80b9bcb562af602e3a0c6152e921813c69",
+      "bytes": 17894
+    },
+    {
+      "id": "motiq-core-strata",
+      "path": "components/motiq/packages/registry/registry/backgrounds/core-strata.tsx",
+      "sha": "c11e9445af370ffad06ef67e0e4992e1e06d76d2",
+      "bytes": 19563
+    },
+    {
+      "id": "motiq-animated-icons",
+      "path": "components/motiq/packages/registry/registry/icons/animated-icons.tsx",
+      "sha": "228217d83221edf89b08f463ca304c5f52eae2f5",
+      "bytes": 5910
+    },
+    {
+      "id": "motiq-magnetic-dock",
+      "path": "components/motiq/packages/registry/registry/cursor/magnetic-dock.tsx",
+      "sha": "6795ad1023a93d01a6513ee6ee362efc90a4a2ed",
+      "bytes": 15405
+    },
+    {
+      "id": "motiq-cursor-comet",
+      "path": "components/motiq/packages/registry/registry/cursor/cursor-comet.tsx",
+      "sha": "77f27032c847e418b7aa39127024d53d10a0ac86",
+      "bytes": 17358
+    },
+    {
+      "id": "motiq-lens-card",
+      "path": "components/motiq/packages/registry/registry/cursor/lens-card.tsx",
+      "sha": "11e2726372a06863e54434eb9d5cca129d8eff5a",
+      "bytes": 15434
+    },
+    {
+      "id": "motiq-torch-reveal",
+      "path": "components/motiq/packages/registry/registry/cursor/torch-reveal.tsx",
+      "sha": "232baba3b5bbb110db4d791c2494d8f43dc07185",
+      "bytes": 11195
+    },
+    {
+      "id": "motiq-gooey-actions",
+      "path": "components/motiq/packages/registry/registry/cursor/gooey-actions.tsx",
+      "sha": "e47c9763770d3bb5771a6f88d77f0abd438e06a5",
+      "bytes": 23161
+    },
+    {
+      "id": "motiq-decrypt-text",
+      "path": "components/motiq/packages/registry/registry/text/decrypt-text.tsx",
+      "sha": "1a13f935b4592e833fadddf6fa88e03bb3025a88",
+      "bytes": 13196
+    },
+    {
+      "id": "motiq-proximity-type",
+      "path": "components/motiq/packages/registry/registry/text/proximity-type.tsx",
+      "sha": "75aeb59afe23c115dbf52850a0d1f620d28170eb",
+      "bytes": 10848
+    },
+    {
+      "id": "motiq-split-flap",
+      "path": "components/motiq/packages/registry/registry/text/split-flap.tsx",
+      "sha": "cae93706a71d3ea3905f903425b7dca41cb7a2e4",
+      "bytes": 19974
+    },
+    {
+      "id": "motiq-liquid-fill-headline",
+      "path": "components/motiq/packages/registry/registry/text/liquid-fill-headline.tsx",
+      "sha": "7f22222e7115de64d9c35c05ceddcfcb37498486",
+      "bytes": 14164
+    },
+    {
+      "id": "motiq-word-cascade",
+      "path": "components/motiq/packages/registry/registry/text/word-cascade.tsx",
+      "sha": "93d0716742e7872cca0476983d61c608be0e48c7",
+      "bytes": 11511
+    },
+    {
+      "id": "motiq-holo-card",
+      "path": "components/motiq/packages/registry/registry/creative/holo-card.tsx",
+      "sha": "d347edae2e628f7e6597a0873b4f5255490636eb",
+      "bytes": 15545
+    },
+    {
+      "id": "motiq-border-beam-panel",
+      "path": "components/motiq/packages/registry/registry/creative/border-beam-panel.tsx",
+      "sha": "f0c094aa946fded2020b474e00fdb451be2478ff",
+      "bytes": 8951
+    },
+    {
+      "id": "motiq-card-stack-deck",
+      "path": "components/motiq/packages/registry/registry/creative/card-stack-deck.tsx",
+      "sha": "80374c1cfc3962390b22ed228eafc180d35bccca",
+      "bytes": 18186
+    },
+    {
+      "id": "motiq-glass-refraction-panel",
+      "path": "components/motiq/packages/registry/registry/creative/glass-refraction-panel.tsx",
+      "sha": "e4d367b46444d38c6849fbea285e13b66ecc872b",
+      "bytes": 18117
+    },
+    {
+      "id": "motiq-aurora-panel",
+      "path": "components/motiq/packages/registry/registry/creative/aurora-panel.tsx",
+      "sha": "ce3f8525361c314aa37337c1421898558d081fda",
+      "bytes": 15488
+    },
+    {
+      "id": "motiq-sticky-zoom-hero",
+      "path": "components/motiq/packages/registry/registry/scroll/sticky-zoom-hero.tsx",
+      "sha": "b43430aa6bfb9cfa2c04dfdc1df35fc75909cd12",
+      "bytes": 16730
+    },
+    {
+      "id": "motiq-depth-parallax-scene",
+      "path": "components/motiq/packages/registry/registry/scroll/depth-parallax-scene.tsx",
+      "sha": "3a72c5926345bd5dfe003e37b0cf141153f731f5",
+      "bytes": 11155
+    },
+    {
+      "id": "motiq-mask-wipe-sections",
+      "path": "components/motiq/packages/registry/registry/scroll/mask-wipe-sections.tsx",
+      "sha": "2cbf01f8e61d85e248aa8ac893bf8fff9a76a986",
+      "bytes": 18452
+    },
+    {
+      "id": "motiq-scroll-count-stats",
+      "path": "components/motiq/packages/registry/registry/scroll/scroll-count-stats.tsx",
+      "sha": "1db56700089c3ee035beab71e5fc237c4ab1403a",
+      "bytes": 20700
+    },
+    {
+      "id": "motiq-velocity-skew-feed",
+      "path": "components/motiq/packages/registry/registry/scroll/velocity-skew-feed.tsx",
+      "sha": "f15d035d8546053906b1db0863805ae78000e29b",
+      "bytes": 12286
+    },
+    {
+      "id": "motiq-orbital-gallery",
+      "path": "components/motiq/packages/registry/registry/media/orbital-gallery.tsx",
+      "sha": "89b4cd5a54b2ed0ee7d30e033ea1db3e26b11a2e",
+      "bytes": 19698
+    },
+    {
+      "id": "motiq-flow-warp-image",
+      "path": "components/motiq/packages/registry/registry/media/flow-warp-image.tsx",
+      "sha": "8c54078b4631403e345fe3649fdb1a8ae2b7ff4e",
+      "bytes": 16893
+    },
+    {
+      "id": "motiq-velocity-marquee",
+      "path": "components/motiq/packages/registry/registry/media/velocity-marquee.tsx",
+      "sha": "397f86165dd954077acd7a6a20c091e57870ef11",
+      "bytes": 10619
+    },
+    {
+      "id": "motiq-filmstrip-scrub",
+      "path": "components/motiq/packages/registry/registry/media/filmstrip-scrub.tsx",
+      "sha": "855e638bba2835d9cbf99e22fa901aa98e186c6f",
+      "bytes": 15739
+    },
+    {
+      "id": "motiq-compare-reveal",
+      "path": "components/motiq/packages/registry/registry/media/compare-reveal.tsx",
+      "sha": "5dc26c5c2cdeac53a66758e06f32be06cc311492",
+      "bytes": 14185
+    },
+    {
+      "id": "devclub-access-request",
+      "path": "components/devclub/public/r/access-request.json",
+      "sha": "392ce6908c58d695b2058adf11f3d1a275475aea",
+      "bytes": 38048
+    },
+    {
+      "id": "devclub-confirm-morph",
+      "path": "components/devclub/public/r/confirm-morph.json",
+      "sha": "d69ffc6ad15eab1c7924da8b349d340b3e90581c",
+      "bytes": 36501
+    },
+    {
+      "id": "devclub-morph-search",
+      "path": "components/devclub/public/r/morph-search.json",
+      "sha": "3914152b23ccc48ff20e7fc62356683507d72cd3",
+      "bytes": 41054
+    },
+    {
+      "id": "devclub-orbit-gallery",
+      "path": "components/devclub/public/r/orbit-gallery.json",
+      "sha": "878bc12c99e455282fd709b2f7ca2da0ae169754",
+      "bytes": 25721
+    },
+    {
+      "id": "devclub-dither",
+      "path": "components/devclub/public/r/dither.json",
+      "sha": "32c9b977332835ae63f04f4f1c1476fd246f4809",
+      "bytes": 11921
+    },
+    {
+      "id": "devclub-date-range-picker",
+      "path": "components/devclub/public/r/date-range-picker.json",
+      "sha": "63570f8cc008b99b469ddb6df31af2a8de312bb9",
+      "bytes": 35316
+    }
+  ],
+  "support_checks": [
+    {
+      "path": "components/motiq/packages/registry/registry.json",
+      "sha": "aa3b47b0fa2b44da53c0b984f2c3b2466ecdea6e"
+    },
+    {
+      "path": "components/motiq/packages/registry/registry/lib/utils.ts",
+      "sha": "f56a4579206ccfcddcd98e9f58aa78f18aed486a"
+    },
+    {
+      "path": "components/motiq/packages/registry/registry/lib/motion.ts",
+      "sha": "62e061f75a3f895fba9c04a678f9a6d6219fd6d1"
+    },
+    {
+      "path": "licenses/motiq-LICENSE.txt",
+      "sha": "672e7564eaf69dca141c18a9deae86c28bede6f9"
+    },
+    {
+      "path": "licenses/devclub-LICENSE.txt",
+      "sha": "d9bf137a156b35526be36d077f1bd1edb1f5cd5c"
+    }
+  ],
+  "old_blob_paths_preserved": true,
+  "prior_records": 1749,
+  "new_records": 100,
+  "source_matches": 100,
+  "prompt_count": 100,
+  "duplicate_ids": 0,
+  "duplicate_hashes": 0,
+  "missing_devclub_direct_registry_packages": [
+    "utils",
+    "avatar"
+  ],
+  "dependency_closure": "not qualified",
+  "runtime_tests": "not run",
+  "categories": {
+    "motiq/ai": 7,
+    "motiq/developer-tools": 7,
+    "motiq/collaboration": 7,
+    "motiq/data-motion": 6,
+    "motiq/backgrounds": 13,
+    "motiq/data": 1,
+    "motiq/mobile": 3,
+    "motiq/file": 3,
+    "motiq/commerce": 3,
+    "motiq/security": 3,
+    "motiq/communication": 3,
+    "motiq/productivity": 3,
+    "motiq/text": 8,
+    "motiq/creative": 7,
+    "motiq/animated-shadcn": 4,
+    "motiq/icons": 1,
+    "motiq/cursor": 5,
+    "motiq/scroll": 5,
+    "motiq/media": 5,
+    "devclub/security": 1,
+    "devclub/interaction": 1,
+    "devclub/search": 1,
+    "devclub/gallery": 1,
+    "devclub/backgrounds": 1,
+    "devclub/scheduling": 1
+  }
+}
