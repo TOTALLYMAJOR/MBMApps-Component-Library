@@ -1,0 +1,517 @@
+{
+  "date": "2026-12-29",
+  "source_revision": "bcd3fa386441493f1c19be9f73cf3be8f0971bcb",
+  "verified_against_staged_tree": "7ee0eed17a29c3aee920b1ade764265570f70716",
+  "primary_source_matches": 100,
+  "distinct_primary_hashes": 100,
+  "companion_source_matches": 15,
+  "license_match": true,
+  "upstream_catalog_match": true,
+  "primary_bytes": 1517298,
+  "declared_closure_files": 487,
+  "missing_declared_files": 372,
+  "runtime_tested": false,
+  "records": [
+    {
+      "id": "cottoncandy-agent-tasks-app",
+      "path": "components/cottoncandy/components/mu/system/apps/agent-tasks-app/AgentTasksApp.tsx",
+      "upstream_blob_sha": "6ce8606a10aa5d70a8316e09890b793ad6815591"
+    },
+    {
+      "id": "cottoncandy-mu-approval-card",
+      "path": "components/cottoncandy/components/mu/system/mu-approval-card/ApprovalCard.tsx",
+      "upstream_blob_sha": "de9e6d85d6da4e5d5ea097525367853f7dce79ac"
+    },
+    {
+      "id": "cottoncandy-approvals-block",
+      "path": "components/cottoncandy/components/mu/system/blocks/approvals-block/ApprovalsBlock.tsx",
+      "upstream_blob_sha": "d88158d836c7b337cb6f5ef83aeeb969c8d6b623"
+    },
+    {
+      "id": "cottoncandy-tasks-block",
+      "path": "components/cottoncandy/components/mu/system/blocks/tasks-block/TasksBlock.tsx",
+      "upstream_blob_sha": "4ffd00cc95eb749d9110464fdce8a9a165de035c"
+    },
+    {
+      "id": "cottoncandy-mu-plan-list",
+      "path": "components/cottoncandy/components/mu/system/mu-plan-list/PlanList.tsx",
+      "upstream_blob_sha": "043d375a5a5a395895a0e593659ea6d3a070ddb7"
+    },
+    {
+      "id": "cottoncandy-mu-prompt-composer",
+      "path": "components/cottoncandy/components/mu/system/mu-prompt-composer/PromptComposer.tsx",
+      "upstream_blob_sha": "4bd570e884d2ec9c2a04410fe108bda3a274f67c"
+    },
+    {
+      "id": "cottoncandy-attachment-chip",
+      "path": "components/cottoncandy/components/mu/system/attachment-chip/AttachmentChip.tsx",
+      "upstream_blob_sha": "22323e5ce12b9fb467cb7be4ac87a93614693d8d"
+    },
+    {
+      "id": "cottoncandy-queue-switch",
+      "path": "components/cottoncandy/components/mu/system/queue-switch/QueueSwitch.tsx",
+      "upstream_blob_sha": "cb060b03ba29b4239e159bbd335cb057f1245470"
+    },
+    {
+      "id": "cottoncandy-settings-layout-block",
+      "path": "components/cottoncandy/components/mu/system/blocks/settings-layout-block/SettingsLayoutBlock.tsx",
+      "upstream_blob_sha": "c540b73d5ab5338fbd2b39434b2477989961bfa1"
+    },
+    {
+      "id": "cottoncandy-profile-block",
+      "path": "components/cottoncandy/components/mu/system/blocks/profile-block/ProfileBlock.tsx",
+      "upstream_blob_sha": "8d9a7e152b4cfd5709b55d2f1b35c73ce909546d"
+    },
+    {
+      "id": "cottoncandy-appearance-block",
+      "path": "components/cottoncandy/components/mu/system/blocks/appearance-block/AppearanceBlock.tsx",
+      "upstream_blob_sha": "3e7f045625051c5520f39cbb857a25eee961af6e"
+    },
+    {
+      "id": "cottoncandy-workspace-general-block",
+      "path": "components/cottoncandy/components/mu/system/blocks/workspace-general-block/WorkspaceGeneralBlock.tsx",
+      "upstream_blob_sha": "230f1d1a214defef398ff74634423653e00f29e1"
+    },
+    {
+      "id": "cottoncandy-danger-zone-block",
+      "path": "components/cottoncandy/components/mu/system/blocks/danger-zone-block/DangerZoneBlock.tsx",
+      "upstream_blob_sha": "243bfc39100c47607dcf2b1a7d10437ceb6fd021"
+    },
+    {
+      "id": "cottoncandy-top-bar-block",
+      "path": "components/cottoncandy/components/mu/system/blocks/top-bar-block/TopBarBlock.tsx",
+      "upstream_blob_sha": "f3f6cf4b5401177a4ba410cf8ccf0942edd538a8"
+    },
+    {
+      "id": "cottoncandy-sidebar-block",
+      "path": "components/cottoncandy/components/mu/system/blocks/sidebar-block/SidebarBlock.tsx",
+      "upstream_blob_sha": "3386c6458ee855e49b6cdd19f47178281f9894c3"
+    },
+    {
+      "id": "cottoncandy-nav-rail-block",
+      "path": "components/cottoncandy/components/mu/system/blocks/nav-rail-block/NavRailBlock.tsx",
+      "upstream_blob_sha": "3a4dcf4e7eb95ea7b1465477975990c896fbd299"
+    },
+    {
+      "id": "cottoncandy-app-frame-block",
+      "path": "components/cottoncandy/components/mu/system/blocks/app-frame-block/AppFrameBlock.tsx",
+      "upstream_blob_sha": "d7ebf891e0df2b48aba4dd05af35d1481c1969bd"
+    },
+    {
+      "id": "cottoncandy-core-key",
+      "path": "components/cottoncandy/components/mu/system/core/key/Key.tsx",
+      "upstream_blob_sha": "5d89795672f4824344c1a313bab12ad9039e2210"
+    },
+    {
+      "id": "cottoncandy-core-copy-key",
+      "path": "components/cottoncandy/components/mu/system/core/copy-key/CopyKey.tsx",
+      "upstream_blob_sha": "c90328b2b0c15df2b0de3489cd855d4758558b9b"
+    },
+    {
+      "id": "cottoncandy-core-link",
+      "path": "components/cottoncandy/components/mu/system/core/link/Link.tsx",
+      "upstream_blob_sha": "dd5dde5fa52d752156b597b5f8c4babac685af00"
+    },
+    {
+      "id": "cottoncandy-core-toolbar",
+      "path": "components/cottoncandy/components/mu/system/core/toolbar/Toolbar.tsx",
+      "upstream_blob_sha": "c27d118f453c6d8787ba0df6c330a29a1d142995"
+    },
+    {
+      "id": "cottoncandy-core-save-bar",
+      "path": "components/cottoncandy/components/mu/system/core/save-bar/SaveBar.tsx",
+      "upstream_blob_sha": "f5929dab3465bfc16d630126fd7197e30d1d6b01"
+    },
+    {
+      "id": "cottoncandy-theme-switch",
+      "path": "components/cottoncandy/components/mu/system/theme-switch/ThemeSwitch.tsx",
+      "upstream_blob_sha": "9a5ec780b42559e2e2c60842d1026baae6ce7773"
+    },
+    {
+      "id": "cottoncandy-core-keycap",
+      "path": "components/cottoncandy/components/mu/system/core/keycap/Keycap.tsx",
+      "upstream_blob_sha": "5f506835a511d588ef9e7ec08e724cc7c8bee7a5"
+    },
+    {
+      "id": "cottoncandy-core-field",
+      "path": "components/cottoncandy/components/mu/system/core/field/Field.tsx",
+      "upstream_blob_sha": "67639711fce423fe938d84caefce09d8ebff5d08"
+    },
+    {
+      "id": "cottoncandy-core-textarea",
+      "path": "components/cottoncandy/components/mu/system/core/textarea/Textarea.tsx",
+      "upstream_blob_sha": "a96fc0fd92dfeb22cad7f37d38a91004cc130acc"
+    },
+    {
+      "id": "cottoncandy-core-number-field",
+      "path": "components/cottoncandy/components/mu/system/core/number-field/NumberField.tsx",
+      "upstream_blob_sha": "f6cd333db92579f8ac868b3f72efb7de1e51d6a2"
+    },
+    {
+      "id": "cottoncandy-core-date-field",
+      "path": "components/cottoncandy/components/mu/system/core/date-field/DateField.tsx",
+      "upstream_blob_sha": "dda2584b76c33033e16b78a232173153590594a3"
+    },
+    {
+      "id": "cottoncandy-core-date-range-field",
+      "path": "components/cottoncandy/components/mu/system/core/date-range-field/DateRangeField.tsx",
+      "upstream_blob_sha": "211c5897087cf2eca7a8678e9bd746691c9a67e5"
+    },
+    {
+      "id": "cottoncandy-core-time-field",
+      "path": "components/cottoncandy/components/mu/system/core/time-field/TimeField.tsx",
+      "upstream_blob_sha": "0bb9f42c99f252bfdc1e82f550ce969eb7219e08"
+    },
+    {
+      "id": "cottoncandy-core-secret-field",
+      "path": "components/cottoncandy/components/mu/system/core/secret-field/SecretField.tsx",
+      "upstream_blob_sha": "9ed79c2ab7e73ffe1f2dc5b28a79b5b85b65c3b1"
+    },
+    {
+      "id": "cottoncandy-password-strength",
+      "path": "components/cottoncandy/components/mu/system/password-strength/PasswordStrength.tsx",
+      "upstream_blob_sha": "a88ba55d0662d3bccb294914ac3bf47a8aec84f2"
+    },
+    {
+      "id": "cottoncandy-core-otp-field",
+      "path": "components/cottoncandy/components/mu/system/core/otp-field/OtpField.tsx",
+      "upstream_blob_sha": "fcaa9c081ab62e4cc89b3f79a8782fc2c35aa305"
+    },
+    {
+      "id": "cottoncandy-core-tag-field",
+      "path": "components/cottoncandy/components/mu/system/core/tag-field/TagField.tsx",
+      "upstream_blob_sha": "12d7585df58b60b485a0007ebbd32ceff46b16e0"
+    },
+    {
+      "id": "cottoncandy-search-field",
+      "path": "components/cottoncandy/components/mu/system/search-field/SearchField.tsx",
+      "upstream_blob_sha": "d0a88dd3ddd5a5d993f920388495864570a7b449"
+    },
+    {
+      "id": "cottoncandy-title-field",
+      "path": "components/cottoncandy/components/mu/system/title-field/TitleField.tsx",
+      "upstream_blob_sha": "67d8cdfb7a4eda5e81e5fb3c0d977e0d264713e7"
+    },
+    {
+      "id": "cottoncandy-core-file-pick",
+      "path": "components/cottoncandy/components/mu/system/core/file-pick/FilePick.tsx",
+      "upstream_blob_sha": "ea8118579a73fe69adb629b90ff4d4a049d1ddab"
+    },
+    {
+      "id": "cottoncandy-avatar-upload",
+      "path": "components/cottoncandy/components/mu/system/avatar-upload/AvatarUpload.tsx",
+      "upstream_blob_sha": "e0082f555fd9838dc8b635864c395793f11815d3"
+    },
+    {
+      "id": "cottoncandy-core-select",
+      "path": "components/cottoncandy/components/mu/system/core/select/Select.tsx",
+      "upstream_blob_sha": "4087d54c8d34e4d3d82cb6134944c6a7dbe79d0a"
+    },
+    {
+      "id": "cottoncandy-core-combobox",
+      "path": "components/cottoncandy/components/mu/system/core/combobox/Combobox.tsx",
+      "upstream_blob_sha": "e48bfdc26cd2ef87c8494bdd567735fd17ac1dec"
+    },
+    {
+      "id": "cottoncandy-core-checkbox",
+      "path": "components/cottoncandy/components/mu/system/core/checkbox/Checkbox.tsx",
+      "upstream_blob_sha": "1731c57c7680e4ba99d9d21360c60e5b68b9feb5"
+    },
+    {
+      "id": "cottoncandy-core-radio-group",
+      "path": "components/cottoncandy/components/mu/system/core/radio-group/RadioGroup.tsx",
+      "upstream_blob_sha": "620a7d9eec00d40b0ba45951e80968349525b0d4"
+    },
+    {
+      "id": "cottoncandy-core-radio-columns",
+      "path": "components/cottoncandy/components/mu/system/core/radio-columns/RadioColumns.tsx",
+      "upstream_blob_sha": "cd7414eeadd3fbe404584d3febced1d13e5fb4e3"
+    },
+    {
+      "id": "cottoncandy-core-calendar",
+      "path": "components/cottoncandy/components/mu/system/core/calendar/Calendar.tsx",
+      "upstream_blob_sha": "b6f3658c6a2f2afc9be90a3964944930e2f9f73e"
+    },
+    {
+      "id": "cottoncandy-choice-row",
+      "path": "components/cottoncandy/components/mu/system/choice-row/ChoiceRow.tsx",
+      "upstream_blob_sha": "ccfe36ec4c3e8ab1d80b3c39af5da91935bca07f"
+    },
+    {
+      "id": "cottoncandy-core-switch",
+      "path": "components/cottoncandy/components/mu/system/core/switch/Switch.tsx",
+      "upstream_blob_sha": "7e81f86133165b3b5d8073450bfc38746d216654"
+    },
+    {
+      "id": "cottoncandy-core-segmented",
+      "path": "components/cottoncandy/components/mu/system/core/segmented/Segmented.tsx",
+      "upstream_blob_sha": "9a02ea8442b6624b5edf55302abd6142aeea78d2"
+    },
+    {
+      "id": "cottoncandy-core-slider",
+      "path": "components/cottoncandy/components/mu/system/core/slider/Slider.tsx",
+      "upstream_blob_sha": "1a24d8dc5cdc8adaa0148fde68a34a9b3b98991a"
+    },
+    {
+      "id": "cottoncandy-core-plane",
+      "path": "components/cottoncandy/components/mu/system/core/plane/Plane.tsx",
+      "upstream_blob_sha": "20bc971ab01c02cbe80bd04d05e142665c45fdd4"
+    },
+    {
+      "id": "cottoncandy-core-tabs",
+      "path": "components/cottoncandy/components/mu/system/core/tabs/Tabs.tsx",
+      "upstream_blob_sha": "8d6c4efe1dab3127fc81ebbc0397c9d9863258e2"
+    },
+    {
+      "id": "cottoncandy-breadcrumb",
+      "path": "components/cottoncandy/components/mu/system/breadcrumb/Breadcrumb.tsx",
+      "upstream_blob_sha": "a15231d6735610c4db3251aa2a7d24656d669eb1"
+    },
+    {
+      "id": "cottoncandy-contents-list",
+      "path": "components/cottoncandy/components/mu/system/contents-list/ContentsList.tsx",
+      "upstream_blob_sha": "d6e75d1b879451f84ff7efd98e1cc32e85a9c433"
+    },
+    {
+      "id": "cottoncandy-nav-item",
+      "path": "components/cottoncandy/components/mu/system/nav-item/NavItem.tsx",
+      "upstream_blob_sha": "8548b288a110218038334cde0f0b3c72477f6c64"
+    },
+    {
+      "id": "cottoncandy-tab-bar",
+      "path": "components/cottoncandy/components/mu/system/tab-bar/TabBar.tsx",
+      "upstream_blob_sha": "1deb2231af64b62dfa47c7794d1e8ee66e01068a"
+    },
+    {
+      "id": "cottoncandy-user-menu",
+      "path": "components/cottoncandy/components/mu/system/user-menu/UserMenu.tsx",
+      "upstream_blob_sha": "b21df08945236f8790ab0e687d6cf29e394718dd"
+    },
+    {
+      "id": "cottoncandy-workspace-switcher",
+      "path": "components/cottoncandy/components/mu/system/workspace-switcher/WorkspaceSwitcher.tsx",
+      "upstream_blob_sha": "cd59f19203179afe7bf5d1264300d05d2f118ac1"
+    },
+    {
+      "id": "cottoncandy-core-menu",
+      "path": "components/cottoncandy/components/mu/system/core/menu/Menu.tsx",
+      "upstream_blob_sha": "5e214b897124b8ce2ab14bb4a242a7b55cf4b096"
+    },
+    {
+      "id": "cottoncandy-core-context-menu",
+      "path": "components/cottoncandy/components/mu/system/core/context-menu/ContextMenu.tsx",
+      "upstream_blob_sha": "8407f267f854942b79eb143c705fe363d4b305cf"
+    },
+    {
+      "id": "cottoncandy-core-dialog",
+      "path": "components/cottoncandy/components/mu/system/core/dialog/Dialog.tsx",
+      "upstream_blob_sha": "aa798cdaa69f89d1642d38795ac470fed82feb6e"
+    },
+    {
+      "id": "cottoncandy-core-sheet",
+      "path": "components/cottoncandy/components/mu/system/core/sheet/Sheet.tsx",
+      "upstream_blob_sha": "3f4524b6e1b5e6697c72269f4cf84a81f937e71a"
+    },
+    {
+      "id": "cottoncandy-core-popover",
+      "path": "components/cottoncandy/components/mu/system/core/popover/Popover.tsx",
+      "upstream_blob_sha": "d2e1f35dd5e8b256097fb6980722a27a13ce23ad"
+    },
+    {
+      "id": "cottoncandy-core-tooltip",
+      "path": "components/cottoncandy/components/mu/system/core/tooltip/Tooltip.tsx",
+      "upstream_blob_sha": "d0097c35378ee4738fd33397dffc003f57533296"
+    },
+    {
+      "id": "cottoncandy-core-toast",
+      "path": "components/cottoncandy/components/mu/system/core/toast/Toast.tsx",
+      "upstream_blob_sha": "9d571f97232b7981fbc850443cf5de1b9baeed85"
+    },
+    {
+      "id": "cottoncandy-shortcut-sheet",
+      "path": "components/cottoncandy/components/mu/system/shortcut-sheet/ShortcutSheet.tsx",
+      "upstream_blob_sha": "20e875aa0e3f4ccfffc9551996e3f122be844e5e"
+    },
+    {
+      "id": "cottoncandy-data-table",
+      "path": "components/cottoncandy/components/mu/system/data-table/DataTable.tsx",
+      "upstream_blob_sha": "c148b4c03de6b8b33bbe15cba269cd57f7e0c15d"
+    },
+    {
+      "id": "cottoncandy-filter-bar",
+      "path": "components/cottoncandy/components/mu/system/filter-bar/FilterBar.tsx",
+      "upstream_blob_sha": "6a0cd88875d83042bdd9d2ca20bf4a34d51b7684"
+    },
+    {
+      "id": "cottoncandy-core-table-parts",
+      "path": "components/cottoncandy/components/mu/system/core/table-parts/TableParts.tsx",
+      "upstream_blob_sha": "adc55914f5ab349f5a641720a960521de5080813"
+    },
+    {
+      "id": "cottoncandy-core-list",
+      "path": "components/cottoncandy/components/mu/system/core/list/List.tsx",
+      "upstream_blob_sha": "e5bfcfd5d5745a9386a45059d2f2c5e60d27b4cf"
+    },
+    {
+      "id": "cottoncandy-core-tree",
+      "path": "components/cottoncandy/components/mu/system/core/tree/Tree.tsx",
+      "upstream_blob_sha": "b303e107efcad90107da3c1393bcb399c2880aa9"
+    },
+    {
+      "id": "cottoncandy-core-row",
+      "path": "components/cottoncandy/components/mu/system/core/row/Row.tsx",
+      "upstream_blob_sha": "f99fec01c43ddddaef8d7ee7037b2e38c55b5b16"
+    },
+    {
+      "id": "cottoncandy-checklist",
+      "path": "components/cottoncandy/components/mu/system/checklist/Checklist.tsx",
+      "upstream_blob_sha": "cbb36a9241bc0554576a067e9fde67e691ea3e42"
+    },
+    {
+      "id": "cottoncandy-settings-row",
+      "path": "components/cottoncandy/components/mu/system/settings-row/SettingsRow.tsx",
+      "upstream_blob_sha": "65c2279284e904c811d05a6031991d6b79711825"
+    },
+    {
+      "id": "cottoncandy-core-rule-row",
+      "path": "components/cottoncandy/components/mu/system/core/rule-row/RuleRow.tsx",
+      "upstream_blob_sha": "60281a36fba06cc6bd4114fe781cfbbcaa23a033"
+    },
+    {
+      "id": "cottoncandy-core-column-tools",
+      "path": "components/cottoncandy/components/mu/system/core/column-tools/ColumnTools.tsx",
+      "upstream_blob_sha": "b72e4d6f44a3d23c70612dc5f65ab647fc42e7df"
+    },
+    {
+      "id": "cottoncandy-core-column-grip",
+      "path": "components/cottoncandy/components/mu/system/core/column-grip/ColumnGrip.tsx",
+      "upstream_blob_sha": "246eb2cfdbcd7ab5183c45d77cfc770392c9a312"
+    },
+    {
+      "id": "cottoncandy-core-list-grip",
+      "path": "components/cottoncandy/components/mu/system/core/list-grip/ListGrip.tsx",
+      "upstream_blob_sha": "b4abf03fc53031d7dc2156ab4064cf31b91fec88"
+    },
+    {
+      "id": "cottoncandy-core-section-head",
+      "path": "components/cottoncandy/components/mu/system/core/section-head/SectionHead.tsx",
+      "upstream_blob_sha": "63d6d57b985503e5e7526e60a438e6fd2016c94c"
+    },
+    {
+      "id": "cottoncandy-core-row-window",
+      "path": "components/cottoncandy/components/mu/system/core/row-window/RowWindow.tsx",
+      "upstream_blob_sha": "e1a70736cb40a605303d266bf01d109b94bf5f52"
+    },
+    {
+      "id": "cottoncandy-core-tab-menu",
+      "path": "components/cottoncandy/components/mu/system/core/tab-menu/TabMenu.tsx",
+      "upstream_blob_sha": "e2ed950c241d4fa54e7c7f4c37c8db8bfab337ea"
+    },
+    {
+      "id": "cottoncandy-core-column-head",
+      "path": "components/cottoncandy/components/mu/system/core/column-head/ColumnHead.tsx",
+      "upstream_blob_sha": "4a003af2fb61eedf6d07f524c5b5679fee1c2426"
+    },
+    {
+      "id": "cottoncandy-core-cells",
+      "path": "components/cottoncandy/components/mu/system/core/cells/Cells.tsx",
+      "upstream_blob_sha": "d8973f610972e751f170cad06f10b21675fe23d1"
+    },
+    {
+      "id": "cottoncandy-mu-line-chart",
+      "path": "components/cottoncandy/components/mu/system/mu-line-chart/MuLineChart.tsx",
+      "upstream_blob_sha": "917718ffbbafb93aa4ddbbb88409fc113bcaa718"
+    },
+    {
+      "id": "cottoncandy-mu-area-chart",
+      "path": "components/cottoncandy/components/mu/system/mu-area-chart/MuAreaChart.tsx",
+      "upstream_blob_sha": "1c5fa62f9ac4d720bb607852b42be892e5226ac4"
+    },
+    {
+      "id": "cottoncandy-mu-grouped-bars",
+      "path": "components/cottoncandy/components/mu/system/mu-grouped-bars/MuGroupedBars.tsx",
+      "upstream_blob_sha": "aca2de6646143df58691c38d173309f8b74e7486"
+    },
+    {
+      "id": "cottoncandy-mu-progress-ring",
+      "path": "components/cottoncandy/components/mu/system/mu-progress-ring/MuProgressRing.tsx",
+      "upstream_blob_sha": "ed745ccd73c83c51856070073d95387411906fd6"
+    },
+    {
+      "id": "cottoncandy-insight-card",
+      "path": "components/cottoncandy/components/mu/system/insight-card/InsightCard.tsx",
+      "upstream_blob_sha": "aa8c2730723ca87fde1fd5485847f94753bd065b"
+    },
+    {
+      "id": "cottoncandy-tick-bar",
+      "path": "components/cottoncandy/components/mu/system/tick-bar/TickBar.tsx",
+      "upstream_blob_sha": "a76a4c448a5aca4eaf7f3d8cb81f9971d79d2753"
+    },
+    {
+      "id": "cottoncandy-core-progress",
+      "path": "components/cottoncandy/components/mu/system/core/progress/Progress.tsx",
+      "upstream_blob_sha": "f1bfd6dbd453c3cbaa746ba343a64ecb58cec265"
+    },
+    {
+      "id": "cottoncandy-money-amount",
+      "path": "components/cottoncandy/components/mu/system/money-amount/MoneyAmount.tsx",
+      "upstream_blob_sha": "cb77f5168c7d2310f16e81f2cd38e4b8bfeecd2d"
+    },
+    {
+      "id": "cottoncandy-paper-page",
+      "path": "components/cottoncandy/components/mu/system/paper-page/PaperPage.tsx",
+      "upstream_blob_sha": "e24f1b4a847b4c6ccb42d7d797ea9696d180d425"
+    },
+    {
+      "id": "cottoncandy-core-timer",
+      "path": "components/cottoncandy/components/mu/system/core/timer/Timer.tsx",
+      "upstream_blob_sha": "05f19f763cb43a5be326d2abe9a9cef9857074cd"
+    },
+    {
+      "id": "cottoncandy-timer-control",
+      "path": "components/cottoncandy/components/mu/system/timer-control/TimerControl.tsx",
+      "upstream_blob_sha": "1a74922c461dbab5de33b1183b56576345f85f0b"
+    },
+    {
+      "id": "cottoncandy-time-entry-row",
+      "path": "components/cottoncandy/components/mu/system/time-entry-row/TimeEntryRow.tsx",
+      "upstream_blob_sha": "f54667ebdf577878f653b23d57bf871efda9c31a"
+    },
+    {
+      "id": "cottoncandy-core-span-bar",
+      "path": "components/cottoncandy/components/mu/system/core/span-bar/SpanBar.tsx",
+      "upstream_blob_sha": "d55710b323043083104753506a57cdd381c64652"
+    },
+    {
+      "id": "cottoncandy-banner",
+      "path": "components/cottoncandy/components/mu/system/banner/Banner.tsx",
+      "upstream_blob_sha": "c84ad5bd759fc234b7b2a001c47888324a41387f"
+    },
+    {
+      "id": "cottoncandy-empty-view",
+      "path": "components/cottoncandy/components/mu/system/empty-view/EmptyView.tsx",
+      "upstream_blob_sha": "2e9ef724f3496e5e3026968db8093595b544d6d3"
+    },
+    {
+      "id": "cottoncandy-core-badge",
+      "path": "components/cottoncandy/components/mu/system/core/badge/Badge.tsx",
+      "upstream_blob_sha": "ae7076a9f1259d9da05e3219ad473c25df3d37c1"
+    },
+    {
+      "id": "cottoncandy-core-chip",
+      "path": "components/cottoncandy/components/mu/system/core/chip/Chip.tsx",
+      "upstream_blob_sha": "6e6a89cba710ddacb637d0ee87dd775c8101a8a0"
+    },
+    {
+      "id": "cottoncandy-core-chip-row",
+      "path": "components/cottoncandy/components/mu/system/core/chip-row/ChipRow.tsx",
+      "upstream_blob_sha": "90171c8a97a45e15ff459289de77e03071a3fb5b"
+    },
+    {
+      "id": "cottoncandy-core-marks",
+      "path": "components/cottoncandy/components/mu/system/core/marks/Marks.tsx",
+      "upstream_blob_sha": "33745ea7f0d402ff4e9c0d83b666ac231537a82d"
+    }
+  ],
+  "note": "Prepublication tree verification. Remote commit readback is separately required."
+}

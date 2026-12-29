@@ -1,0 +1,3183 @@
+{
+  "repository": "stochastichimp/cottoncandy",
+  "revision": "bcd3fa386441493f1c19be9f73cf3be8f0971bcb",
+  "license_blob": "fc6a57cd46ed4e29ba8991529e6cabf8ef9c03a1",
+  "selected_ids": [
+    "agent-tasks-app",
+    "mu-approval-card",
+    "approvals-block",
+    "tasks-block",
+    "mu-plan-list",
+    "mu-prompt-composer",
+    "attachment-chip",
+    "queue-switch",
+    "settings-layout-block",
+    "profile-block",
+    "appearance-block",
+    "workspace-general-block",
+    "danger-zone-block",
+    "top-bar-block",
+    "sidebar-block",
+    "nav-rail-block",
+    "app-frame-block",
+    "core-key",
+    "core-copy-key",
+    "core-link",
+    "core-toolbar",
+    "core-save-bar",
+    "theme-switch",
+    "core-keycap",
+    "core-field",
+    "core-textarea",
+    "core-number-field",
+    "core-date-field",
+    "core-date-range-field",
+    "core-time-field",
+    "core-secret-field",
+    "password-strength",
+    "core-otp-field",
+    "core-tag-field",
+    "search-field",
+    "title-field",
+    "core-file-pick",
+    "avatar-upload",
+    "core-select",
+    "core-combobox",
+    "core-checkbox",
+    "core-radio-group",
+    "core-radio-columns",
+    "core-calendar",
+    "choice-row",
+    "core-switch",
+    "core-segmented",
+    "core-slider",
+    "core-plane",
+    "core-tabs",
+    "breadcrumb",
+    "contents-list",
+    "nav-item",
+    "tab-bar",
+    "user-menu",
+    "workspace-switcher",
+    "core-menu",
+    "core-context-menu",
+    "core-dialog",
+    "core-sheet",
+    "core-popover",
+    "core-tooltip",
+    "core-toast",
+    "shortcut-sheet",
+    "data-table",
+    "filter-bar",
+    "core-table-parts",
+    "core-list",
+    "core-tree",
+    "core-row",
+    "checklist",
+    "settings-row",
+    "core-rule-row",
+    "core-column-tools",
+    "core-column-grip",
+    "core-list-grip",
+    "core-section-head",
+    "core-row-window",
+    "core-tab-menu",
+    "core-column-head",
+    "core-cells",
+    "mu-line-chart",
+    "mu-area-chart",
+    "mu-grouped-bars",
+    "mu-progress-ring",
+    "insight-card",
+    "tick-bar",
+    "core-progress",
+    "money-amount",
+    "paper-page",
+    "core-timer",
+    "timer-control",
+    "time-entry-row",
+    "core-span-bar",
+    "banner",
+    "empty-view",
+    "core-badge",
+    "core-chip",
+    "core-chip-row",
+    "core-marks"
+  ],
+  "declared_dependency_ids": [
+    "agent-tasks-app",
+    "app-frame-block",
+    "appearance-block",
+    "approvals-block",
+    "attachment-chip",
+    "avatar-upload",
+    "banner",
+    "breadcrumb",
+    "checklist",
+    "choice-row",
+    "contents-list",
+    "core-action",
+    "core-announcer",
+    "core-answer",
+    "core-answer-card",
+    "core-area-menu",
+    "core-avatar",
+    "core-badge",
+    "core-calendar",
+    "core-card",
+    "core-card-header",
+    "core-cell-clip",
+    "core-cell-plan",
+    "core-cells",
+    "core-chart",
+    "core-chat-data",
+    "core-checkbox",
+    "core-chip",
+    "core-chip-row",
+    "core-col-filter",
+    "core-col-tally",
+    "core-column-grip",
+    "core-column-head",
+    "core-column-tools",
+    "core-combobox",
+    "core-context-menu",
+    "core-copy-key",
+    "core-cut",
+    "core-date-field",
+    "core-date-range-field",
+    "core-dates",
+    "core-day-words",
+    "core-dialog",
+    "core-disclosure",
+    "core-field",
+    "core-file-pick",
+    "core-filter",
+    "core-float",
+    "core-fold",
+    "core-format",
+    "core-grow-row",
+    "core-icon",
+    "core-input",
+    "core-join",
+    "core-key",
+    "core-keycap",
+    "core-lanes",
+    "core-language",
+    "core-light",
+    "core-link",
+    "core-list",
+    "core-list-grip",
+    "core-marks",
+    "core-menu",
+    "core-motion",
+    "core-move-history",
+    "core-number-field",
+    "core-orb",
+    "core-otp-field",
+    "core-plane",
+    "core-plate",
+    "core-popover",
+    "core-progress",
+    "core-radio-columns",
+    "core-radio-group",
+    "core-reorder",
+    "core-resizable-split",
+    "core-row",
+    "core-row-window",
+    "core-rule-row",
+    "core-save-bar",
+    "core-screen",
+    "core-scroll-area",
+    "core-secret-field",
+    "core-section-head",
+    "core-segmented",
+    "core-select",
+    "core-separator",
+    "core-shade",
+    "core-sheet",
+    "core-skeleton",
+    "core-skip-link",
+    "core-slider",
+    "core-span-bar",
+    "core-states",
+    "core-swap-slot",
+    "core-switch",
+    "core-tab-menu",
+    "core-table-more",
+    "core-table-parts",
+    "core-table-tree",
+    "core-tabs",
+    "core-tag-field",
+    "core-textarea",
+    "core-time-field",
+    "core-timer",
+    "core-toast",
+    "core-tokens",
+    "core-toolbar",
+    "core-tooltip",
+    "core-tree",
+    "core-unseen",
+    "core-well",
+    "danger-zone-block",
+    "data-table",
+    "empty-view",
+    "entity-row",
+    "filter-bar",
+    "insight-card",
+    "money-amount",
+    "mu-approval-card",
+    "mu-area-chart",
+    "mu-grouped-bars",
+    "mu-line-chart",
+    "mu-plan-list",
+    "mu-progress-ring",
+    "mu-prompt-composer",
+    "nav-item",
+    "nav-rail-block",
+    "paper-page",
+    "password-strength",
+    "profile-block",
+    "queue-switch",
+    "search-field",
+    "settings-layout-block",
+    "settings-row",
+    "shortcut-sheet",
+    "sidebar-block",
+    "tab-bar",
+    "tasks-block",
+    "theme-switch",
+    "tick-bar",
+    "time-entry-row",
+    "timer-control",
+    "title-field",
+    "top-bar-block",
+    "user-menu",
+    "workspace-general-block",
+    "workspace-switcher"
+  ],
+  "files": [
+    {
+      "path": "components/mu/system/apps/agent-tasks-app/AgentTasksApp.tsx",
+      "sha": "6ce8606a10aa5d70a8316e09890b793ad6815591",
+      "bytes": 32469,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/apps/agent-tasks-app/JobPane.tsx",
+      "sha": "fe3dd5edeece7c32394f379cad085f634ad01aa5",
+      "bytes": 9609,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/apps/agent-tasks-app/Moves.tsx",
+      "sha": "15acf347d195a629873900855bf4901f94f25bf0",
+      "bytes": 5303,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/apps/agent-tasks-app/agent-tasks-app.css",
+      "sha": "d3cceed7b6f265ab4408e25687dc4f566cb3265e",
+      "bytes": 15205,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/apps/agent-tasks-app/language.ts",
+      "sha": "9bdb8b0b40fe4b327ea90582e66005fc22e99bc8",
+      "bytes": 1073,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/apps/agent-tasks-app/links.ts",
+      "sha": "0f5506d0d7a3a7027ff2b3625effa26804b36341",
+      "bytes": 1304,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/apps/agent-tasks-app/sample-agents.ts",
+      "sha": "3536fdd36d9014f4b7fd86fc4066f573a49aba74",
+      "bytes": 20554,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/apps/agent-tasks-app/words/ja.ts",
+      "sha": "1803c7533c492e56a4c41512fa1a440c2a2adcf2",
+      "bytes": 6871,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/apps/agent-tasks-app/words/with-ja.ts",
+      "sha": "2963be30db5ec7cf5dd15610d6c66be2b2ee3478",
+      "bytes": 2049,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/apps/agent-tasks-app/words/with-zh-Hans.ts",
+      "sha": "e9ca4dd95c7a9d322ef097507e846bf29db770b7",
+      "bytes": 2224,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/apps/agent-tasks-app/words/zh-Hans.ts",
+      "sha": "bfa9f0fe0f0664237a7aac082e310de7dfadc0cf",
+      "bytes": 5882,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/attachment-chip/AttachmentChip.tsx",
+      "sha": "22323e5ce12b9fb467cb7be4ac87a93614693d8d",
+      "bytes": 4530,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/attachment-chip/attachment-chip.css",
+      "sha": "6871d31a02207f7dbc592ab90dc33eec0ad4cf2a",
+      "bytes": 3018,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/attachment-chip/words/ja.ts",
+      "sha": "d7117df32970410801e82ea77b1b63cebfe0a015",
+      "bytes": 437,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/attachment-chip/words/zh-Hans.ts",
+      "sha": "2031355e3b2dde116b52c53ce7731bdec8898cd0",
+      "bytes": 416,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/avatar-upload/AvatarUpload.tsx",
+      "sha": "e0082f555fd9838dc8b635864c395793f11815d3",
+      "bytes": 18510,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/avatar-upload/avatar-upload.css",
+      "sha": "3e83613ff7b52a7d1116bc3cf3d98cf2919dc434",
+      "bytes": 5503,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/avatar-upload/words/ja.ts",
+      "sha": "ce2bbb8dd988e0c029170ca5a02e89052484b676",
+      "bytes": 1517,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/avatar-upload/words/zh-Hans.ts",
+      "sha": "711ef7f83988ea4354131bfdc845856f847366fc",
+      "bytes": 1253,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/banner/Banner.tsx",
+      "sha": "c84ad5bd759fc234b7b2a001c47888324a41387f",
+      "bytes": 13940,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/banner/banner.css",
+      "sha": "510ed6ed13b3a037dc0df02f95d6a5684cdf7f7a",
+      "bytes": 7933,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/banner/words/ja.ts",
+      "sha": "0e80788fe6f5b8989fd22bf5abf2f85bf26e1abd",
+      "bytes": 1065,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/banner/words/zh-Hans.ts",
+      "sha": "e66e072fe9d034d6c630e06df2972495b7fd4b0f",
+      "bytes": 879,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/app-frame-block/AppFrameBlock.tsx",
+      "sha": "d7ebf891e0df2b48aba4dd05af35d1481c1969bd",
+      "bytes": 38217,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/blocks/app-frame-block/app-frame-block.css",
+      "sha": "602036d8a28bff227203a9d5827612eb2e78d4f0",
+      "bytes": 21569,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/app-frame-block/words/ja.ts",
+      "sha": "da62e2da58671c902f4856f9f7909bdd91bf5ebb",
+      "bytes": 979,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/app-frame-block/words/zh-Hans.ts",
+      "sha": "86444aee21b24f87727ac4c32a73f14582361058",
+      "bytes": 835,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/appearance-block/AppearanceBlock.tsx",
+      "sha": "3e7f045625051c5520f39cbb857a25eee961af6e",
+      "bytes": 13451,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/blocks/appearance-block/appearance-block.css",
+      "sha": "18d2d67c9b0db819bb411697cd4934d555619f52",
+      "bytes": 1107,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/appearance-block/words/ja.ts",
+      "sha": "2db9481943ebba5a8ff8dbb12f7f9755f9fc34bf",
+      "bytes": 2124,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/appearance-block/words/zh-Hans.ts",
+      "sha": "875930867fbff608d338e488fa7ad0c927b58399",
+      "bytes": 1654,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/appearance-block/worn.ts",
+      "sha": "19110ae36d1be963eb69a6d1abedad98458d5bc7",
+      "bytes": 5264,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/approvals-block/ApprovalsBlock.tsx",
+      "sha": "d88158d836c7b337cb6f5ef83aeeb969c8d6b623",
+      "bytes": 33143,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/blocks/approvals-block/approvals-block.css",
+      "sha": "f23d8e7479683cac6500a668374d0ca6b2594ec2",
+      "bytes": 14511,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/blocks/approvals-block/words/ja.ts",
+      "sha": "7d1745b6382de3e6866b7e83edcff294f2d1819b",
+      "bytes": 2179,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/blocks/approvals-block/words/zh-Hans.ts",
+      "sha": "7d0ed726dc1f8555622ea3b019633824bd1606f1",
+      "bytes": 1822,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/danger-zone-block/DangerZoneBlock.tsx",
+      "sha": "243bfc39100c47607dcf2b1a7d10437ceb6fd021",
+      "bytes": 11890,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/blocks/danger-zone-block/danger-zone-block.css",
+      "sha": "d0c67cc07edde9841be5052743d86aaa2998be40",
+      "bytes": 537,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/danger-zone-block/words/ja.ts",
+      "sha": "195c8dfd30b289b9291679f3ddce5b8df1a60059",
+      "bytes": 1726,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/danger-zone-block/words/zh-Hans.ts",
+      "sha": "b67b05b5a34f5c8779f3e35d83b7460b4b8871cd",
+      "bytes": 1378,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/nav-rail-block/NavRailBlock.tsx",
+      "sha": "3a4dcf4e7eb95ea7b1465477975990c896fbd299",
+      "bytes": 20985,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/blocks/nav-rail-block/nav-rail-block.css",
+      "sha": "ac4484861506dc47f9b70151156072e96139add9",
+      "bytes": 6411,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/nav-rail-block/words/ja.ts",
+      "sha": "697f41f042cc7ab2cbafc04f1733b84f8fdfc422",
+      "bytes": 696,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/nav-rail-block/words/zh-Hans.ts",
+      "sha": "8137e01def8b9de3f9a8b8f71c17f5aa83d139fd",
+      "bytes": 600,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/profile-block/ProfileBlock.tsx",
+      "sha": "8d9a7e152b4cfd5709b55d2f1b35c73ce909546d",
+      "bytes": 14589,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/blocks/profile-block/profile-block.css",
+      "sha": "1d50173e0dd20fc649291bb2daa9ec6967c69cdd",
+      "bytes": 1696,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/profile-block/words/ja.ts",
+      "sha": "5869e7a0e8be515ae2eb036b1f04ddc9f72c5f10",
+      "bytes": 1685,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/profile-block/words/zh-Hans.ts",
+      "sha": "2c561a36e91b9d6ba536dcea89793f9806bf1d0f",
+      "bytes": 1446,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/settings-layout-block/SettingsLayoutBlock.tsx",
+      "sha": "c540b73d5ab5338fbd2b39434b2477989961bfa1",
+      "bytes": 35731,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/blocks/settings-layout-block/settings-layout-block.css",
+      "sha": "be6cdadea9bb857bdef1834bb25586c5a54d6b9c",
+      "bytes": 15883,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/settings-layout-block/words/ja.ts",
+      "sha": "1867e23d60222d51763494c22a5bfa69f62bdfa1",
+      "bytes": 899,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/settings-layout-block/words/zh-Hans.ts",
+      "sha": "693d632893152f715072c5c7174c867b18a5e2e1",
+      "bytes": 800,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/sidebar-block/ChatMenu.tsx",
+      "sha": "9a7634594e6d1603311d02719f1245e19342acae",
+      "bytes": 10333,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/sidebar-block/ChatThreads.tsx",
+      "sha": "6a5d67899026890252d9d5a5ac30258279db98af",
+      "bytes": 6112,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/sidebar-block/FolderMenu.tsx",
+      "sha": "fc7126f94dc311b37238a1bf153bd7815aec17a9",
+      "bytes": 5945,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/sidebar-block/ListView.tsx",
+      "sha": "d24941fa81a6b3bf3dbe427844d3293ec7cd13c4",
+      "bytes": 3946,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/sidebar-block/SidebarBlock.tsx",
+      "sha": "3386c6458ee855e49b6cdd19f47178281f9894c3",
+      "bytes": 29447,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/blocks/sidebar-block/sidebar-block.css",
+      "sha": "ed0f478f5b3a005d97f0f50ddf7df5e2f87de2de",
+      "bytes": 6336,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/sidebar-block/words/ja.ts",
+      "sha": "72516dd1198a0baf2866b1f2ce27a475e5c2f6a6",
+      "bytes": 2942,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/sidebar-block/words/zh-Hans.ts",
+      "sha": "175b841267a9fa6ff9fb60a2d868d9ba0df553b3",
+      "bytes": 2378,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/tasks-block/TasksBlock.tsx",
+      "sha": "4ffd00cc95eb749d9110464fdce8a9a165de035c",
+      "bytes": 28044,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/blocks/tasks-block/tasks-block.css",
+      "sha": "d759ebf29c78803adf7e473c1c3a262c989c110b",
+      "bytes": 9508,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/tasks-block/words/ja.ts",
+      "sha": "cd474b9c703d508927735ac672b44339f6f0c9e3",
+      "bytes": 1375,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/tasks-block/words/zh-Hans.ts",
+      "sha": "42e3e64bcfd66dc8c6431312719e459961f74edc",
+      "bytes": 1132,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/top-bar-block/TopBarBlock.tsx",
+      "sha": "f3f6cf4b5401177a4ba410cf8ccf0942edd538a8",
+      "bytes": 10218,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/blocks/top-bar-block/top-bar-block.css",
+      "sha": "bfc0c8d34deb517ecbbe15997b9afc249beaf0dc",
+      "bytes": 7193,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/top-bar-block/words/ja.ts",
+      "sha": "312297eb5f8cce5eaa00c8ac4b4976f82f291539",
+      "bytes": 588,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/top-bar-block/words/zh-Hans.ts",
+      "sha": "c9f05d55f0933d49cc25d737c3ed8347d2d32781",
+      "bytes": 531,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/workspace-general-block/WorkspaceGeneralBlock.tsx",
+      "sha": "230f1d1a214defef398ff74634423653e00f29e1",
+      "bytes": 16712,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/blocks/workspace-general-block/words/ja.ts",
+      "sha": "cde638021c89b8fdc417020afd393367bfb8459e",
+      "bytes": 1945,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/workspace-general-block/words/zh-Hans.ts",
+      "sha": "10efa283acb0d96271a6a404789a3f260d743fe7",
+      "bytes": 1652,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/blocks/workspace-general-block/workspace-general-block.css",
+      "sha": "1c196342cae374541442fb92c213aabc1bdcdf9f",
+      "bytes": 1751,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/breadcrumb/Breadcrumb.tsx",
+      "sha": "a15231d6735610c4db3251aa2a7d24656d669eb1",
+      "bytes": 10312,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/breadcrumb/breadcrumb.css",
+      "sha": "bae6d44f8b70263bd779d116298792658d5bd9fc",
+      "bytes": 7854,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/breadcrumb/words/ja.ts",
+      "sha": "af24366b1c66f637073b9a540dfb92005a960b85",
+      "bytes": 475,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/breadcrumb/words/zh-Hans.ts",
+      "sha": "f656b8b28abc9f68da999f41ab578774fda0e5d5",
+      "bytes": 478,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/checklist/Checklist.tsx",
+      "sha": "cbb36a9241bc0554576a067e9fde67e691ea3e42",
+      "bytes": 22133,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/checklist/checklist.css",
+      "sha": "e60f459ad24ec7dd60773a6afeebd620eb48559d",
+      "bytes": 6811,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/checklist/words/ja.ts",
+      "sha": "7c6b7d364bb5c564de8e9f163b46f5c64afef51b",
+      "bytes": 2026,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/checklist/words/zh-Hans.ts",
+      "sha": "11f41d04bd8b8b3cba2e310d04f471d215437032",
+      "bytes": 1567,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/choice-row/ChoiceRow.tsx",
+      "sha": "ccfe36ec4c3e8ab1d80b3c39af5da91935bca07f",
+      "bytes": 3745,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/choice-row/choice-row.css",
+      "sha": "852427c29e000b8d39954743a3e820990b913eb2",
+      "bytes": 849,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/contents-list/ContentsList.tsx",
+      "sha": "d6e75d1b879451f84ff7efd98e1cc32e85a9c433",
+      "bytes": 18979,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/contents-list/contents-list.css",
+      "sha": "55f06eddcf470f446c0bec065949c5c7f86e88a5",
+      "bytes": 6832,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/contents-list/reading.ts",
+      "sha": "55dc74752dde19ed233150f6e667565c1bc8c756",
+      "bytes": 1102,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/contents-list/words/ja.ts",
+      "sha": "9facec7c4a9712baf12a07b7ad91aac870c19d39",
+      "bytes": 536,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/contents-list/words/zh-Hans.ts",
+      "sha": "fe3104a107badd951d5883328e2df07cbda7e08a",
+      "bytes": 539,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/action.ts",
+      "sha": "f75cdc3b9e5523d3c755b421ba5f0268c3eed53d",
+      "bytes": 6578,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/action/words/ja.ts",
+      "sha": "ad9b1acded75795dc817a90afbdaac11242c5c83",
+      "bytes": 417,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/action/words/zh-Hans.ts",
+      "sha": "c99fce50cf78b30fd2f41ed6c769653cce542cb3",
+      "bytes": 402,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/announcer/Announcer.tsx",
+      "sha": "cee78996c560656808abcd0645c499fed72e4b3a",
+      "bytes": 4716,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/announcer/announcer.css",
+      "sha": "bcbae5477e4fe7a3c4567f385c930e59b1c37298",
+      "bytes": 413,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/answer-card/AnswerCard.tsx",
+      "sha": "1b4634fa067c63836f2e51ec5879d3734993b885",
+      "bytes": 10898,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/answer-card/answer-card.css",
+      "sha": "e80cf00423bb5d1b4183d6397232dbb64104ccee",
+      "bytes": 2028,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/answer.css",
+      "sha": "a26b4c1b9bbc05d814d358d1ac8f3e77b8c21046",
+      "bytes": 1718,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/answer.tsx",
+      "sha": "cbcb35e4fb83fe33172132ac98a1b46411c65597",
+      "bytes": 6053,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/area-menu.tsx",
+      "sha": "3adcba019857386eb24c7b30f44d487eb6542560",
+      "bytes": 3679,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/avatar/Avatar.tsx",
+      "sha": "fafd15485af3949d8e7e96d18456028864d457b4",
+      "bytes": 15184,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/avatar/avatar.css",
+      "sha": "bc6e0ed8c3cee3268abdca451100bc169b5bd29f",
+      "bytes": 10032,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/avatar/words/ja.ts",
+      "sha": "b6b907995fac169df5df7aa65cd6e95062d4ccee",
+      "bytes": 831,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/avatar/words/zh-Hans.ts",
+      "sha": "298a6a4a689ec8fbdfc73e7a3d9ffdaa6e3431e5",
+      "bytes": 816,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/badge/Badge.tsx",
+      "sha": "ae7076a9f1259d9da05e3219ad473c25df3d37c1",
+      "bytes": 10178,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/badge/badge.css",
+      "sha": "8ca11c1088ebe701a45f966d2698e9b631ddb964",
+      "bytes": 8492,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/calendar/Calendar.tsx",
+      "sha": "b6f3658c6a2f2afc9be90a3964944930e2f9f73e",
+      "bytes": 31778,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/calendar/calendar.css",
+      "sha": "160e4e2d68b2a9c3fe5636ae65ccfa0eeed070fe",
+      "bytes": 18379,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/calendar/words/ja.ts",
+      "sha": "edfa9daef52be181be60f9bb08d768fd4dab8cdc",
+      "bytes": 1028,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/calendar/words/zh-Hans.ts",
+      "sha": "06cbeea7b118691e5578eaa6aeb70b331006cdc2",
+      "bytes": 983,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/card-header/CardHeader.tsx",
+      "sha": "bcb25c85d6503e6ef485c301d5c8fda991ef7b89",
+      "bytes": 6621,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/card-header/card-header.css",
+      "sha": "d1e66c29437d8a364acde7498df249bbcde22c55",
+      "bytes": 4932,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/card/Card.tsx",
+      "sha": "9c0e260d3aedeae173446e63ea51405bda43bf0d",
+      "bytes": 2762,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/card/card.css",
+      "sha": "62e177e863f0e74a122a3228362695cc47d0cd88",
+      "bytes": 3710,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/cell-clip.ts",
+      "sha": "c4db0bb0a9b33a2034afb13d32bc7250f00595ef",
+      "bytes": 4183,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/cell-plan.ts",
+      "sha": "44c2164d9094d02f7d365851e3d02eccd4b8832a",
+      "bytes": 19261,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/cells/Cells.tsx",
+      "sha": "d8973f610972e751f170cad06f10b21675fe23d1",
+      "bytes": 13105,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/cells/cells.css",
+      "sha": "b093ad6217ebddb2b1c3bf1629cc9c70f60c16c9",
+      "bytes": 5618,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/cells/words/ja.ts",
+      "sha": "130859e70d22d4e978b1e410f796cec85f54c452",
+      "bytes": 906,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/cells/words/zh-Hans.ts",
+      "sha": "219405fe4e2abdcc17d08650eb7b266f978f216a",
+      "bytes": 753,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/chart.css",
+      "sha": "e6b5a50db3439fe027f4969b53c2904f2761e0dd",
+      "bytes": 18659,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/chart.tsx",
+      "sha": "5cf9629a4a19c6fe1f71fc9096f01ca5287e9621",
+      "bytes": 57739,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/chat-data.ts",
+      "sha": "cf25f13e8a7665c30753be9169758d0278b28889",
+      "bytes": 11440,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/checkbox/Checkbox.tsx",
+      "sha": "1731c57c7680e4ba99d9d21360c60e5b68b9feb5",
+      "bytes": 6886,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/checkbox/checkbox.css",
+      "sha": "c6966abfd596e7418ec29a37128cda338f929ebe",
+      "bytes": 6994,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/chip-row/ChipRow.tsx",
+      "sha": "90171c8a97a45e15ff459289de77e03071a3fb5b",
+      "bytes": 6447,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/chip-row/chip-row.css",
+      "sha": "266ed3e3b11fc838e467a5ab1009378788fc7f48",
+      "bytes": 1124,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/chip-row/words/ja.ts",
+      "sha": "23b1cdac40954e4537fea9d7bd756022b64615bc",
+      "bytes": 429,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/chip-row/words/zh-Hans.ts",
+      "sha": "35e7db153c315dfe3643291f02699c7910119cc9",
+      "bytes": 429,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/chip/Chip.tsx",
+      "sha": "6e6a89cba710ddacb637d0ee87dd775c8101a8a0",
+      "bytes": 10181,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/chip/chip.css",
+      "sha": "b58abc8161ed929d90ca2429f8c80c9c3b4992cb",
+      "bytes": 8617,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/chip/words/ja.ts",
+      "sha": "4df288b4bb8cafefa7e3837bccbcca5170db687f",
+      "bytes": 388,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/chip/words/zh-Hans.ts",
+      "sha": "57af21227c4bea70ab401082c4d0ae9b0090dc83",
+      "bytes": 403,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/col-filter.tsx",
+      "sha": "eea5e731fef355f9f2b08a32d3ae5b5484df0810",
+      "bytes": 7199,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/col-filter/words/ja.ts",
+      "sha": "238a6f0045b0c99c85e4b07ec4384a48ae52decb",
+      "bytes": 471,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/col-filter/words/zh-Hans.ts",
+      "sha": "bd7ff6d69043612684080b764dd48658c3a915a6",
+      "bytes": 471,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/col-tally.tsx",
+      "sha": "622dee856ee15a103cbf1cfea1becc8081072558",
+      "bytes": 4078,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/col-tally/words/ja.ts",
+      "sha": "e73fbbeacb4a0779e9bc29fedda730e474b2a666",
+      "bytes": 389,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/col-tally/words/zh-Hans.ts",
+      "sha": "746dde8db630341cdafe4d9d1ae768b4c85e3c72",
+      "bytes": 407,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/column-grip/ColumnGrip.tsx",
+      "sha": "246eb2cfdbcd7ab5183c45d77cfc770392c9a312",
+      "bytes": 4906,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/column-grip/column-grip.css",
+      "sha": "b9ba785887a383f6f2f18303b210ceb7f55ff385",
+      "bytes": 2098,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/column-grip/words/ja.ts",
+      "sha": "2a73a3b849197e454998daa58909dd4d94471fda",
+      "bytes": 376,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/column-grip/words/zh-Hans.ts",
+      "sha": "ff8076a5e2a9d043fc7b9052eb7421145776df3e",
+      "bytes": 391,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/column-head/ColumnHead.tsx",
+      "sha": "4a003af2fb61eedf6d07f524c5b5679fee1c2426",
+      "bytes": 11202,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/column-head/column-head.css",
+      "sha": "ffcee668db293f6234d54227307eda96550ad02c",
+      "bytes": 4553,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/column-head/words/ja.ts",
+      "sha": "d439f3d589564a586e399a77a84b9cd1e4ba4635",
+      "bytes": 498,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/column-head/words/zh-Hans.ts",
+      "sha": "424aec458ae5dfa831ba988d35f611bfd3187026",
+      "bytes": 492,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/column-tools/ColumnTools.tsx",
+      "sha": "b72e4d6f44a3d23c70612dc5f65ab647fc42e7df",
+      "bytes": 9543,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/column-tools/column-tools.css",
+      "sha": "cc25b558361f8232e742f8882337c7ebf5a15177",
+      "bytes": 6834,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/column-tools/words/ja.ts",
+      "sha": "592369e873106e58897f19f2709a794faff4ea84",
+      "bytes": 731,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/column-tools/words/zh-Hans.ts",
+      "sha": "5a41a261e3cf70d50ce72e5f8aaa11193a3e85ed",
+      "bytes": 676,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/combobox/Combobox.tsx",
+      "sha": "e48bfdc26cd2ef87c8494bdd567735fd17ac1dec",
+      "bytes": 24207,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/combobox/combobox.css",
+      "sha": "10bd8da230bc57ea1afdb9ba234d546eb2539789",
+      "bytes": 4398,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/combobox/words/ja.ts",
+      "sha": "30195b37164fee6361d9ee09d42995755fd575b8",
+      "bytes": 629,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/combobox/words/zh-Hans.ts",
+      "sha": "769edc88129ade2128ef072c6b6b1a5df67ec587",
+      "bytes": 587,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/context-menu/ContextMenu.tsx",
+      "sha": "8407f267f854942b79eb143c705fe363d4b305cf",
+      "bytes": 6109,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/context-menu/context-menu.css",
+      "sha": "cd20c710ef3d62e045899a7c349ab401a2e7a68d",
+      "bytes": 1348,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/copy-key/CopyKey.tsx",
+      "sha": "c90328b2b0c15df2b0de3489cd855d4758558b9b",
+      "bytes": 9903,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/copy-key/copy-key.css",
+      "sha": "33b6cd38801dbde0814f85716d9289f964ef8b89",
+      "bytes": 3746,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/copy-key/words/ja.ts",
+      "sha": "6ca5322f5ea93acbe25be5b6e02daadc312e450b",
+      "bytes": 433,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/copy-key/words/zh-Hans.ts",
+      "sha": "3b00184769c15ef2f7d402b4b39208e6586efaac",
+      "bytes": 424,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/cut.css",
+      "sha": "7f5651cd8a4ead2f6b9968500f53d4d095e63177",
+      "bytes": 2103,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/cut.tsx",
+      "sha": "6725f241df9cb9938b5c77f832087171a5057814",
+      "bytes": 5619,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/date-field/DateField.tsx",
+      "sha": "dda2584b76c33033e16b78a232173153590594a3",
+      "bytes": 15994,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/date-field/date-field.css",
+      "sha": "1df0eca0f1188263df37eff8e951a9b280640165",
+      "bytes": 2968,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/date-field/words/ja.ts",
+      "sha": "a29f0eb8c9f44055f65ac8921ee152d636e473ee",
+      "bytes": 1109,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/date-field/words/zh-Hans.ts",
+      "sha": "9bced8716b3f99680a7f4ea7d19ec27f8f189dc4",
+      "bytes": 1005,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/date-range-field/DateRangeField.tsx",
+      "sha": "211c5897087cf2eca7a8678e9bd746691c9a67e5",
+      "bytes": 15771,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/date-range-field/date-range-field.css",
+      "sha": "e443feffe675c7dc3600e4de1f55f26181afe1c5",
+      "bytes": 1899,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/date-range-field/words/ja.ts",
+      "sha": "175e697e42599115ad4679ddf57e3405efaf87ee",
+      "bytes": 1286,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/date-range-field/words/zh-Hans.ts",
+      "sha": "eb353d7e5b537a2ef62fb03992f9da6a198d9c1a",
+      "bytes": 1163,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/dates.ts",
+      "sha": "d50bfe8de190368ba79b5b68835d7935d7a2bc27",
+      "bytes": 11598,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/day-words.ts",
+      "sha": "eb0d45446e2b3e8d24817d65a4cc0e4e1c4d0ce1",
+      "bytes": 7650,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/dialog/Dialog.tsx",
+      "sha": "aa798cdaa69f89d1642d38795ac470fed82feb6e",
+      "bytes": 25103,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/dialog/dialog.css",
+      "sha": "62f3d45653c8b0757661d0fb8b63fe1535b3aa3b",
+      "bytes": 10949,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/dialog/words/ja.ts",
+      "sha": "735626b9591c4fcabc7ea2fbedc495030a1fd159",
+      "bytes": 495,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/dialog/words/zh-Hans.ts",
+      "sha": "644407c6dfa8fbe0a58d0bfefe291eef33fb6b81",
+      "bytes": 474,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/disclosure/Disclosure.tsx",
+      "sha": "02ee991045809daacfe2894d6e91fbc17082dee3",
+      "bytes": 11385,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/disclosure/disclosure.css",
+      "sha": "d40f31f73f4ac5df90d0c8e8fe77362e835e97ca",
+      "bytes": 9763,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/disclosure/words/ja.ts",
+      "sha": "33d2510f569a15828344d4db6513aa9f59984d22",
+      "bytes": 436,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/disclosure/words/zh-Hans.ts",
+      "sha": "7007169a3758be8f14f59438e64368356ee270cc",
+      "bytes": 454,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/field/Field.tsx",
+      "sha": "67639711fce423fe938d84caefce09d8ebff5d08",
+      "bytes": 15764,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/field/field.css",
+      "sha": "23fd32e45fb5e8f3a89d184d1abd4085076951c5",
+      "bytes": 11724,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/field/words/ja.ts",
+      "sha": "9e0f8df57f15c951e80a703eeb07228f35efd29f",
+      "bytes": 351,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/field/words/zh-Hans.ts",
+      "sha": "33608fcf9552e650ca556f2ae56748cbf3b3d765",
+      "bytes": 369,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/file-pick/FilePick.tsx",
+      "sha": "ea8118579a73fe69adb629b90ff4d4a049d1ddab",
+      "bytes": 8022,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/file-pick/file-pick.css",
+      "sha": "3e3e2e3dc2e4f373a61aac6587a9cf7afd4be967",
+      "bytes": 3136,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/file-pick/words/ja.ts",
+      "sha": "8b293e6e70e3b159894f1716f30ed2242b281bf2",
+      "bytes": 782,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/file-pick/words/zh-Hans.ts",
+      "sha": "3e7f6abc8361e76f73b1329bc5931b517d616403",
+      "bytes": 679,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/filter.ts",
+      "sha": "b06fd5ad61498da965e95c50d94d5b9fe80b00b0",
+      "bytes": 24494,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/float.css",
+      "sha": "53e842440658f988ead65b322343ed4a549e41e6",
+      "bytes": 8354,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/float.tsx",
+      "sha": "9c350b1f5083cc2c9af5ff6bdff3b20f11e8d626",
+      "bytes": 16930,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/fold.ts",
+      "sha": "4eb19639e8d83b1bb290f1e37546fd011d53cffb",
+      "bytes": 6542,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/format.ts",
+      "sha": "17f3f95b87e0b93a769269d335e0efb08572da66",
+      "bytes": 20462,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/grow-row/GrowRow.tsx",
+      "sha": "f96dd976639cf97ea4262440918adfc1f2061cee",
+      "bytes": 1940,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/grow-row/grow-row.css",
+      "sha": "f9e3b2cd78ab178023ae7e17750dd1cd0b4226c9",
+      "bytes": 1730,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/icon/FileSign.tsx",
+      "sha": "6acb3a7fee28a370d14a8ae7989ac984efd4d4b7",
+      "bytes": 1628,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/icon/Icon.tsx",
+      "sha": "78b7fa9df59cb8c19198793fe86462533c5458b1",
+      "bytes": 3235,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/icon/icon.css",
+      "sha": "224798e98cd1287d4448c850c9fe2a71cbec6026",
+      "bytes": 1488,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/icon/icons.ts",
+      "sha": "b4e63551b03ebb3cc569a026842a359267c698b9",
+      "bytes": 641,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/input.ts",
+      "sha": "c0beeaef372359084540a717caf336ccf1b0d319",
+      "bytes": 12581,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/join/Join.tsx",
+      "sha": "fb1bb46d2adfb0fb6fea8d605a352cc7ec0eac99",
+      "bytes": 3356,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/join/JoinDown.tsx",
+      "sha": "80bdf8d4869ac7c1a050fd2ce46a9697a67ee171",
+      "bytes": 5279,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/join/join.css",
+      "sha": "fbb0192aeb55bf5a16f4a3b456c17ac5f69422af",
+      "bytes": 2948,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/join/outline.ts",
+      "sha": "e44dabe80a64069ec8aa5c80da7672a73342318c",
+      "bytes": 2545,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/key/Key.tsx",
+      "sha": "5d89795672f4824344c1a313bab12ad9039e2210",
+      "bytes": 28913,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/key/key.css",
+      "sha": "1e61f87a9ae8a9f415ee87a484d58075a3222514",
+      "bytes": 22428,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/key/words/ja.ts",
+      "sha": "4524e06c4089a0eaefc45a59b9637c9aa62b0b54",
+      "bytes": 450,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/key/words/zh-Hans.ts",
+      "sha": "9b28f9079f74295a6dfc88180f567a54ca715d06",
+      "bytes": 441,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/keycap/Keycap.tsx",
+      "sha": "5f506835a511d588ef9e7ec08e724cc7c8bee7a5",
+      "bytes": 5145,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/keycap/keycap.css",
+      "sha": "20be0e793b94c6a2f3573e80dedcccd0e0f85e2e",
+      "bytes": 4801,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/lanes.ts",
+      "sha": "73eacae16bbed8baf2656021b83e5c4de03f6b02",
+      "bytes": 9805,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/language.css",
+      "sha": "1d90e0655ced8ecc276ff47ec99175c139b722cd",
+      "bytes": 1673,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/language.tsx",
+      "sha": "071c49b34b5137381b1e0674317c5cf4f43c165a",
+      "bytes": 5650,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/light.ts",
+      "sha": "e189be6f4b145b68949c192653a0cad1be5c1dc5",
+      "bytes": 8918,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/link/Link.tsx",
+      "sha": "dd5dde5fa52d752156b597b5f8c4babac685af00",
+      "bytes": 3148,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/link/link.css",
+      "sha": "d6c77b1fd7760a57ad473c8614b40e2ef01d02ab",
+      "bytes": 2922,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/link/words/ja.ts",
+      "sha": "bb891602880a7221ee5cc9a466a52d4d852569f6",
+      "bytes": 371,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/link/words/zh-Hans.ts",
+      "sha": "b2a76bbb3c8e3cc6e5107d9b32a10c3283e8dad6",
+      "bytes": 383,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/list-grip/ListGrip.tsx",
+      "sha": "b4abf03fc53031d7dc2156ab4064cf31b91fec88",
+      "bytes": 6376,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/list-grip/list-grip.css",
+      "sha": "2a5ca4eb390337c19b34e31e5e981f179b5019c5",
+      "bytes": 795,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/list-grip/words/ja.ts",
+      "sha": "c60d8774a16e995e6b9bcb666bc3212a0f7c5e03",
+      "bytes": 519,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/list-grip/words/zh-Hans.ts",
+      "sha": "166041f9369bcd4165e09d22e882ad5982b4f64f",
+      "bytes": 519,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/list/List.tsx",
+      "sha": "e5bfcfd5d5745a9386a45059d2f2c5e60d27b4cf",
+      "bytes": 20554,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/list/list.css",
+      "sha": "95ba9ea1ac938ccd0b7725526eecabe31e7ffcc4",
+      "bytes": 10062,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/locale.tsx",
+      "sha": "5d8a81db414b86b2b6b832dc111a1606c7c64acc",
+      "bytes": 1407,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/marks/Marks.tsx",
+      "sha": "33745ea7f0d402ff4e9c0d83b666ac231537a82d",
+      "bytes": 7552,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/marks/marks.css",
+      "sha": "307a50b82076dbc86da5702d7d9d77b69171476f",
+      "bytes": 2983,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/menu/Menu.tsx",
+      "sha": "5e214b897124b8ce2ab14bb4a242a7b55cf4b096",
+      "bytes": 16056,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/menu/menu.css",
+      "sha": "7d431d32a24ef6118ef4055f9f8c76885c679d8a",
+      "bytes": 10126,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/motion.ts",
+      "sha": "a073d4e1fe18f132e4bd575a354aeeb29e817cae",
+      "bytes": 8511,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/move-history.ts",
+      "sha": "8af1fb35a9628408c74fe408fb0f8c4fab22a727",
+      "bytes": 4893,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/move-history/words/ja.ts",
+      "sha": "afa0dabc795bb9cee394a0a0e920c43a26182938",
+      "bytes": 433,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/move-history/words/zh-Hans.ts",
+      "sha": "1a97e0ca7379cbdddfc5d01769f8d0ec8701f2c1",
+      "bytes": 427,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/number-field/NumberField.tsx",
+      "sha": "f6cd333db92579f8ac868b3f72efb7de1e51d6a2",
+      "bytes": 13612,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/number-field/number-field.css",
+      "sha": "2b0a82144b028c942e1e9bb69b7a4a1b4f681788",
+      "bytes": 1826,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/number-field/words/ja.ts",
+      "sha": "af52651751b04d7dec8ffaefe84ed7fc65231722",
+      "bytes": 704,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/number-field/words/zh-Hans.ts",
+      "sha": "13464679cc84fe2d0a97702adfd3e2711743eec2",
+      "bytes": 665,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/orb/Orb.tsx",
+      "sha": "992f8d7115103a3ff252cdd36878ef42634ac09f",
+      "bytes": 6735,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/orb/orb.css",
+      "sha": "9366e9b1080a9278297943c47f76f9ba04e256fb",
+      "bytes": 6725,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/orb/words/ja.ts",
+      "sha": "8d8a1c2138735064143ffd7c52b345630d68d3d4",
+      "bytes": 510,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/orb/words/zh-Hans.ts",
+      "sha": "8f8455c482add7949942cc07d47eb06515759653",
+      "bytes": 531,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/otp-field/OtpField.tsx",
+      "sha": "fcaa9c081ab62e4cc89b3f79a8782fc2c35aa305",
+      "bytes": 17810,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/otp-field/otp-field.css",
+      "sha": "9d2e1491d55a878d6b8a0360458d99eba6d98b39",
+      "bytes": 7128,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/otp-field/words/ja.ts",
+      "sha": "c7acdc0e39b35dee4b33cc105b88235f62d04487",
+      "bytes": 691,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/otp-field/words/zh-Hans.ts",
+      "sha": "94d1372e69b3c50195b8637ee33ac696539a05f7",
+      "bytes": 637,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/plane/Plane.tsx",
+      "sha": "20bc971ab01c02cbe80bd04d05e142665c45fdd4",
+      "bytes": 6981,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/plane/plane.css",
+      "sha": "32306fb65d827b99a44e247438424011ede8ecbf",
+      "bytes": 2037,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/plate/Plate.tsx",
+      "sha": "c5b35f677c710c49e2c0326bcfab8dee685de9d6",
+      "bytes": 2756,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/plate/hue.ts",
+      "sha": "81e094b89c82a9d79359fad6c31478fd06e3ce14",
+      "bytes": 707,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/plate/plate.css",
+      "sha": "eb212415889b995e3115c97f6a17157195ffef17",
+      "bytes": 2964,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/popover/Popover.tsx",
+      "sha": "d2e1f35dd5e8b256097fb6980722a27a13ce23ad",
+      "bytes": 16814,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/popover/popover.css",
+      "sha": "a3f6b2a3fc8d9959f729511dc5a00588972474b2",
+      "bytes": 5225,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/progress/Progress.tsx",
+      "sha": "f1bfd6dbd453c3cbaa746ba343a64ecb58cec265",
+      "bytes": 17111,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/progress/progress.css",
+      "sha": "988aebd4d47bbaa1a20dfbae37b1be5b3083f0bd",
+      "bytes": 12439,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/progress/words/ja.ts",
+      "sha": "a0ec7159a447fba8b09fc2e20cd41635745ad3a6",
+      "bytes": 436,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/progress/words/zh-Hans.ts",
+      "sha": "a10192243b432501e02ce9bee3b38757d2d10e72",
+      "bytes": 442,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/radio-columns/RadioColumns.tsx",
+      "sha": "cd7414eeadd3fbe404584d3febced1d13e5fb4e3",
+      "bytes": 8379,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/radio-columns/radio-columns.css",
+      "sha": "8965f12dc6f09f52778e2684650b8b6ef7bfe83d",
+      "bytes": 4356,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/radio-group/RadioGroup.tsx",
+      "sha": "620a7d9eec00d40b0ba45951e80968349525b0d4",
+      "bytes": 14972,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/radio-group/radio-group.css",
+      "sha": "562b50acbc9cc008556a1e3c0909df2af3049f37",
+      "bytes": 15288,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/reorder.ts",
+      "sha": "f914c8bde38115ae66be3b38d1d71e1232392b21",
+      "bytes": 31030,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/reorder/words/ja.ts",
+      "sha": "8df31977e4d6ee661d89b81d815e2a42468de233",
+      "bytes": 594,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/reorder/words/zh-Hans.ts",
+      "sha": "4e2cb8ac336052f7620f3e2de74fbaab2011b126",
+      "bytes": 570,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/resizable-split/ResizableSplit.tsx",
+      "sha": "17547800bede547893531d4f196b24901001cc42",
+      "bytes": 11165,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/resizable-split/resizable-split.css",
+      "sha": "2e3f1d8039636402e9c675d4237aec5ed69d3885",
+      "bytes": 5182,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/resizable-split/words/ja.ts",
+      "sha": "d512cc64c138c63d6f47b1eaa88a4ab30c4622a6",
+      "bytes": 411,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/resizable-split/words/zh-Hans.ts",
+      "sha": "32d674338b86fae3f17ffaea736c7af8505ae69c",
+      "bytes": 417,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/row-window/RowWindow.tsx",
+      "sha": "e1a70736cb40a605303d266bf01d109b94bf5f52",
+      "bytes": 6455,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/row/Row.tsx",
+      "sha": "f99fec01c43ddddaef8d7ee7037b2e38c55b5b16",
+      "bytes": 10272,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/row/row.css",
+      "sha": "858b978938db35e1f767f1e7687bf70032727bd5",
+      "bytes": 13538,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/rule-row/RuleRow.tsx",
+      "sha": "60281a36fba06cc6bd4114fe781cfbbcaa23a033",
+      "bytes": 14455,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/rule-row/rule-row.css",
+      "sha": "8bc02b3c2161a76f869b0f3eb04b429dc1a1ea78",
+      "bytes": 2391,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/rule-row/words/ja.ts",
+      "sha": "899b3ebfe3633116f2cb19ea013acc2378f6183d",
+      "bytes": 1319,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/rule-row/words/zh-Hans.ts",
+      "sha": "cdd7b780031f4207b5bee3abcdf8a9dc0704906a",
+      "bytes": 1249,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/save-bar/SaveBar.tsx",
+      "sha": "f5929dab3465bfc16d630126fd7197e30d1d6b01",
+      "bytes": 11207,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/save-bar/save-bar.css",
+      "sha": "428f2197baa64e1dffb0020ae36f9630eb5fc3c7",
+      "bytes": 4794,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/save-bar/words/ja.ts",
+      "sha": "8dd35c23233a461572288309360ef3cf9d83a721",
+      "bytes": 630,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/save-bar/words/zh-Hans.ts",
+      "sha": "4831880a6e4ec267474296e9c683b855f328761c",
+      "bytes": 597,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/screen/Screen.tsx",
+      "sha": "8bbd17830fd7b637666c1d8b0222105b2fb9d493",
+      "bytes": 6011,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/screen/screen.css",
+      "sha": "ce293a78a915ad940d9de02961c3e0ffbe45d302",
+      "bytes": 1034,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/scroll-area/ScrollArea.tsx",
+      "sha": "81774cdb5df4801cb8d6ed74f3b3784fe41ccca9",
+      "bytes": 4481,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/scroll-area/scroll-area.css",
+      "sha": "9ede37c67ed29e0963529c09dc82bd4bf7123685",
+      "bytes": 4803,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/secret-field/SecretField.tsx",
+      "sha": "9ed79c2ab7e73ffe1f2dc5b28a79b5b85b65c3b1",
+      "bytes": 8609,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/secret-field/secret-field.css",
+      "sha": "ae462601ea26c60a2b41c9192dcc3c73fc709a09",
+      "bytes": 1175,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/secret-field/words/ja.ts",
+      "sha": "5952978d3f890dfb04dfcad9d9017bab59ac369f",
+      "bytes": 826,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/secret-field/words/zh-Hans.ts",
+      "sha": "90db0fbd52cf3cb4b4fda50536ab66de58913916",
+      "bytes": 718,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/section-head/SectionHead.tsx",
+      "sha": "63d6d57b985503e5e7526e60a438e6fd2016c94c",
+      "bytes": 6047,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/section-head/section-head.css",
+      "sha": "d9b6324afe97a6d7b7580a9c6623881c788f6145",
+      "bytes": 5008,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/section-head/words/ja.ts",
+      "sha": "8184a2ca19f4ad9f8f623b6b4eb2dd456d98c974",
+      "bytes": 448,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/section-head/words/zh-Hans.ts",
+      "sha": "e82ccf4b9cb8ca667731b33420bfabdcd6b936c3",
+      "bytes": 457,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/segmented/Segmented.tsx",
+      "sha": "9a02ea8442b6624b5edf55302abd6142aeea78d2",
+      "bytes": 13345,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/segmented/segmented.css",
+      "sha": "c521206ce1b111dc338ade87b10c3685aaa0a757",
+      "bytes": 10107,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/select/Select.tsx",
+      "sha": "4087d54c8d34e4d3d82cb6134944c6a7dbe79d0a",
+      "bytes": 15065,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/select/select.css",
+      "sha": "c3c06b870d9a65a3087e4a93c11f964aec4e5235",
+      "bytes": 5667,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/select/words/ja.ts",
+      "sha": "5d4b3e936feefc444e2f951e05e4fb38c14621bc",
+      "bytes": 361,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/select/words/zh-Hans.ts",
+      "sha": "6b4116599e523657a90492ba9ffbad8a7e23e7bc",
+      "bytes": 376,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/separator/Separator.tsx",
+      "sha": "59027e7d065714a7ceba3a837e17e8f7263370fc",
+      "bytes": 1459,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/separator/separator.css",
+      "sha": "f23fcb86b59680bbb3a275fa7a720b6554234e96",
+      "bytes": 934,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/shade.ts",
+      "sha": "da6eda37381d03ea47c8c7dca39a93e0126d929a",
+      "bytes": 1304,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/sheet/Sheet.tsx",
+      "sha": "3f4524b6e1b5e6697c72269f4cf84a81f937e71a",
+      "bytes": 15296,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/sheet/sheet.css",
+      "sha": "deed7a857b35f9c4ecc27c0deff4dbffd444a159",
+      "bytes": 12846,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/sheet/words/ja.ts",
+      "sha": "07e4d209cb7e426156e088ffa207b2b2653d407e",
+      "bytes": 371,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/sheet/words/zh-Hans.ts",
+      "sha": "330ccf0373af529b59449f110eeddc404e668b4b",
+      "bytes": 386,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/skeleton/Skeleton.tsx",
+      "sha": "9a536cc40b2c3beaf0989d6bfd1f05d968687493",
+      "bytes": 9452,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/skeleton/skeleton.css",
+      "sha": "76081762da8db6788726489863e977473b6fbe53",
+      "bytes": 5843,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/skeleton/words/ja.ts",
+      "sha": "0168bdf80ab71d6a76fe4f405a3d596c4cc14643",
+      "bytes": 502,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/skeleton/words/zh-Hans.ts",
+      "sha": "5fe21936e5bb01c6ff3f9f1dcae0d689c13b146c",
+      "bytes": 475,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/skip-link/SkipLink.tsx",
+      "sha": "41a529388e2d7ecbdff821280c7969abd0bc43d4",
+      "bytes": 2777,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/skip-link/skip-link.css",
+      "sha": "add3a751f1a2c8ee585c499b98862f3700d501f8",
+      "bytes": 1722,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/skip-link/words/ja.ts",
+      "sha": "cfcefe34484e8143a6aca8407411dbad52ec20ff",
+      "bytes": 388,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/skip-link/words/zh-Hans.ts",
+      "sha": "7fad32844a54fb91a6005fe77f4157e67933dcfd",
+      "bytes": 385,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/slider/Slider.tsx",
+      "sha": "1a24d8dc5cdc8adaa0148fde68a34a9b3b98991a",
+      "bytes": 16308,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/slider/slider.css",
+      "sha": "2688596c9b6792e07966bb07bee5f5b7fbce3b8f",
+      "bytes": 8867,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/slider/words/ja.ts",
+      "sha": "65aeb1396c9c6a6083595b1673f7810b8d4bfadd",
+      "bytes": 387,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/slider/words/zh-Hans.ts",
+      "sha": "971de47c90a9082ace6d5cab6fcd9d58c4a4db00",
+      "bytes": 405,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/span-bar/SpanBar.tsx",
+      "sha": "d55710b323043083104753506a57cdd381c64652",
+      "bytes": 8311,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/span-bar/span-bar.css",
+      "sha": "9c08f7e032cc643bc6c4e3288226e0ffef706292",
+      "bytes": 4799,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/states.ts",
+      "sha": "b144938aa30bc23bb1c32ad14848bc43ba00d8f3",
+      "bytes": 2105,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/swap-slot/SwapSlot.tsx",
+      "sha": "d1d8489b40ead2556d95e358daedf8fe120c0adb",
+      "bytes": 1073,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/swap-slot/swap-slot.css",
+      "sha": "5671f059e6ef2bf3168127cf86ed4182a6fa6890",
+      "bytes": 858,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/switch/Switch.tsx",
+      "sha": "7e81f86133165b3b5d8073450bfc38746d216654",
+      "bytes": 9155,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/switch/switch.css",
+      "sha": "09674736c62ff7ffff12c284781e1d548d90f0cb",
+      "bytes": 11039,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/tab-menu/TabMenu.tsx",
+      "sha": "e2ed950c241d4fa54e7c7f4c37c8db8bfab337ea",
+      "bytes": 7952,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/tab-menu/tab-menu.css",
+      "sha": "d42bf4f61b1d160e5ddcdcac209ad7147c54b10b",
+      "bytes": 2079,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/tab-menu/words/ja.ts",
+      "sha": "f2752356e4f51c1383d1cf8977e4391c0347b4e9",
+      "bytes": 409,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/tab-menu/words/zh-Hans.ts",
+      "sha": "ca3010b36d92c2e555d02ffe916b9866b331551a",
+      "bytes": 406,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/table-more.tsx",
+      "sha": "69dafd8a17ed3ef17599f0f62d8d392086423d08",
+      "bytes": 3583,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/table-more/words/ja.ts",
+      "sha": "78f5e2ae9c6ee72f54722495cee4579907c2e1c2",
+      "bytes": 415,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/table-more/words/zh-Hans.ts",
+      "sha": "02e547e1bce4d82aed09e8472fef5a317fa4a82f",
+      "bytes": 427,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/table-parts/TableParts.tsx",
+      "sha": "adc55914f5ab349f5a641720a960521de5080813",
+      "bytes": 9533,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/table-parts/table-parts.css",
+      "sha": "45048fdb68c72f5636b7be053eedcb8fa73b8a9a",
+      "bytes": 6467,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/table-tree.tsx",
+      "sha": "e91b75a2408ef2221b3cae4b82666c807395e3a1",
+      "bytes": 5139,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/table-tree/words/ja.ts",
+      "sha": "93a93e01c865b81310a59dd97977fa8a8bc5e7e1",
+      "bytes": 428,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/table-tree/words/zh-Hans.ts",
+      "sha": "9c91342f52faf81b9dd5c13f24d1674704f4049d",
+      "bytes": 434,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/tabs/Tabs.tsx",
+      "sha": "8d6c4efe1dab3127fc81ebbc0397c9d9863258e2",
+      "bytes": 14882,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/tabs/tabs.css",
+      "sha": "cd9d01c4561d9d5bd647c86888897844d2289d2f",
+      "bytes": 13425,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/tabs/words/ja.ts",
+      "sha": "4b076446784c538191433e75f186fb68e120a685",
+      "bytes": 400,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/tabs/words/zh-Hans.ts",
+      "sha": "ca23855ca667b30436e3db3ad43ea6a2aea32cb3",
+      "bytes": 415,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/tag-field/TagField.tsx",
+      "sha": "12d7585df58b60b485a0007ebbd32ceff46b16e0",
+      "bytes": 10146,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/tag-field/tag-field.css",
+      "sha": "4a49b8d678a6543b18a95f89c9a537dd40dde734",
+      "bytes": 856,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/tag-field/words/ja.ts",
+      "sha": "9fe0d0a00491c334d361ec870ccb42a92759179b",
+      "bytes": 670,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/tag-field/words/zh-Hans.ts",
+      "sha": "3c59c9216edc42c6c2a2d8e35de6f486a048c43b",
+      "bytes": 618,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/textarea/Textarea.tsx",
+      "sha": "a96fc0fd92dfeb22cad7f37d38a91004cc130acc",
+      "bytes": 4057,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/textarea/textarea.css",
+      "sha": "d3134a8c24872d86d2c413eb88727a47c29004f6",
+      "bytes": 2341,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/time-field/TimeField.tsx",
+      "sha": "0bb9f42c99f252bfdc1e82f550ce969eb7219e08",
+      "bytes": 16403,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/time-field/time-field.css",
+      "sha": "5f2ad8dfc0ddd0145569bf901775ed186380601d",
+      "bytes": 1634,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/time-field/words/ja.ts",
+      "sha": "a1f37ed4684ea7ce2e820c0d504eec77c6745d77",
+      "bytes": 528,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/time-field/words/zh-Hans.ts",
+      "sha": "1cde93f1003af7b9deca6a0dff0c0230241363a7",
+      "bytes": 519,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/timer/Timer.tsx",
+      "sha": "05f19f763cb43a5be326d2abe9a9cef9857074cd",
+      "bytes": 11871,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/timer/clock.ts",
+      "sha": "9a1057217d62d239a8a3d04c9f032669650b5b47",
+      "bytes": 2941,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/timer/timer.css",
+      "sha": "e804f7a253c93f0dff4cf03fe785b946bb5bc0f2",
+      "bytes": 1977,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/timer/words/ja.ts",
+      "sha": "48367a2b9c5e95469b99b266f3fd9973c0edd9bc",
+      "bytes": 413,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/timer/words/zh-Hans.ts",
+      "sha": "50121b78ce8c97bccaf25a5e0b4f97d5751e475a",
+      "bytes": 425,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/toast/Toast.tsx",
+      "sha": "9d571f97232b7981fbc850443cf5de1b9baeed85",
+      "bytes": 22003,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/toast/toast.css",
+      "sha": "fbe618ec5a6723c96dec8813b0a30b5b1935ad05",
+      "bytes": 8248,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/toast/words/ja.ts",
+      "sha": "580ee5800f036ed6d5522dead988642ff12ec882",
+      "bytes": 430,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/toast/words/zh-Hans.ts",
+      "sha": "95b2a2f4054a48afe9b2917eee511d575637c1df",
+      "bytes": 418,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/tokens.css",
+      "sha": "0c572e0ce04cece116fac0daeb1d1aaefe53dcb8",
+      "bytes": 64459,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/toolbar/Toolbar.tsx",
+      "sha": "c27d118f453c6d8787ba0df6c330a29a1d142995",
+      "bytes": 5904,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/toolbar/toolbar.css",
+      "sha": "6953c1f67675c31384a1d4a5c743c4095ea34e2d",
+      "bytes": 3928,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/tooltip/Tooltip.tsx",
+      "sha": "d0097c35378ee4738fd33397dffc003f57533296",
+      "bytes": 8840,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/tooltip/layer.tsx",
+      "sha": "0ff41e41038756e63d1cb1aca2ffb05aab71319b",
+      "bytes": 3397,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/tooltip/tip.ts",
+      "sha": "848588bcff9c413d0ab83eac09901326e0c74487",
+      "bytes": 20558,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/tooltip/tooltip.css",
+      "sha": "eb9659b9ec8fd3fc9bb261600166eed3e289d5d2",
+      "bytes": 3975,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/tree/Tree.tsx",
+      "sha": "b303e107efcad90107da3c1393bcb399c2880aa9",
+      "bytes": 13119,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/core/tree/tree.css",
+      "sha": "baa0662c37ec6ab3b12dd880ade55ddeddd0e615",
+      "bytes": 5827,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/tree/words/ja.ts",
+      "sha": "eb0150e3ac9ddc91ddee973d70514f010aa30e7d",
+      "bytes": 420,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/tree/words/zh-Hans.ts",
+      "sha": "cb668a7711bc80ce722f58738f496f2bce5bf8dc",
+      "bytes": 420,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/unseen.css",
+      "sha": "42bb29f063a55463ee5cf455ae469e65c9cbd38b",
+      "bytes": 543,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/unseen.tsx",
+      "sha": "0cac38d445fe37b858d84cf7d0dd497f4c497c90",
+      "bytes": 1163,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/well/Well.tsx",
+      "sha": "2a2c3a5c0816d5c1a424ca53b221b506773a5f96",
+      "bytes": 1632,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/core/well/well.css",
+      "sha": "56202fee3fa6e374077ebbe3cf34d1f667a82c8a",
+      "bytes": 818,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/data-table/DataTable.tsx",
+      "sha": "c148b4c03de6b8b33bbe15cba269cd57f7e0c15d",
+      "bytes": 69156,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/data-table/data-table.css",
+      "sha": "bf74f63635f6615b1f9539eaa3f8542608040b5d",
+      "bytes": 29895,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/data-table/words/ja.ts",
+      "sha": "9a64295d632161a773f4359e8fd92762fe1b8ece",
+      "bytes": 1234,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/data-table/words/zh-Hans.ts",
+      "sha": "cebe215f9fa5db6c259edc8c1ad0fb21cf79c556",
+      "bytes": 1120,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/empty-view/EmptyView.tsx",
+      "sha": "2e9ef724f3496e5e3026968db8093595b544d6d3",
+      "bytes": 6673,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/empty-view/empty-view.css",
+      "sha": "37c98750d3b12cd958ba1dddd08bdcb617bcb39c",
+      "bytes": 2900,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/empty-view/words/ja.ts",
+      "sha": "72d9454f0d7493775f3500fba748825ea8203610",
+      "bytes": 564,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/empty-view/words/zh-Hans.ts",
+      "sha": "f1452a2edc5412e3e3d0f9a54086496910084c0e",
+      "bytes": 513,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/entity-row/AgentFace.tsx",
+      "sha": "cba45be00046045b7547e74de3bce76267479345",
+      "bytes": 3185,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/entity-row/EntityRow.tsx",
+      "sha": "2608f3dd9cd66752203bf3a6f7fbbab7a6f0d658",
+      "bytes": 11623,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/entity-row/carry.ts",
+      "sha": "791d0d26b69b87dc4dbe548b11fc31b3571bfddc",
+      "bytes": 4971,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/entity-row/entity-row.css",
+      "sha": "67abec0dfd1c628e5ee4f1e881b7a52653614aff",
+      "bytes": 9219,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/entity-row/words/ja.ts",
+      "sha": "43f82181b5dc663d874d969adc76be82e3d7c653",
+      "bytes": 398,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/entity-row/words/zh-Hans.ts",
+      "sha": "cea9aa4103cd406328361090655d1d3cad37a9e6",
+      "bytes": 410,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/filter-bar/FilterBar.tsx",
+      "sha": "6a0cd88875d83042bdd9d2ca20bf4a34d51b7684",
+      "bytes": 11430,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/filter-bar/filter-bar.css",
+      "sha": "cd16293d5299b6a512047a3fbab293211eb4155e",
+      "bytes": 2866,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/filter-bar/words/ja.ts",
+      "sha": "a43759a7e91b8880393f5e47aba08e7915bf3ea6",
+      "bytes": 1770,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/filter-bar/words/zh-Hans.ts",
+      "sha": "2ac9ff4ed4f48928263afbce7b560d5bb19ea283",
+      "bytes": 1653,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/insight-card/InsightCard.tsx",
+      "sha": "aa8c2730723ca87fde1fd5485847f94753bd065b",
+      "bytes": 17127,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/insight-card/insight-card.css",
+      "sha": "e424c987df7e8f6eda25e5268121ddf4713ead0c",
+      "bytes": 14356,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/money-amount/MoneyAmount.tsx",
+      "sha": "cb77f5168c7d2310f16e81f2cd38e4b8bfeecd2d",
+      "bytes": 4744,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/money-amount/money-amount.css",
+      "sha": "153a898ac21646d292f35c7651c4e1243e670435",
+      "bytes": 2305,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/money-amount/words/ja.ts",
+      "sha": "fbb5a25b9db80a079bc37ecab424f31ac11005d4",
+      "bytes": 466,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/money-amount/words/zh-Hans.ts",
+      "sha": "bb06cfded772bbdfbd795242458fc697d8c8cc0a",
+      "bytes": 484,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/mu-approval-card/ApprovalCard.tsx",
+      "sha": "de9e6d85d6da4e5d5ea097525367853f7dce79ac",
+      "bytes": 60180,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/mu-approval-card/approval-card.css",
+      "sha": "427214d757d15eabe439a431047043f117a6e3b8",
+      "bytes": 24977,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/mu-approval-card/words/ja.ts",
+      "sha": "ac394c34b1452c0e6c0300686e89026ee7affc6b",
+      "bytes": 2838,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/mu-approval-card/words/zh-Hans.ts",
+      "sha": "9327ca758ae08cfa6e0441460ea415b6ba2d8e91",
+      "bytes": 2360,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/mu-area-chart/MuAreaChart.tsx",
+      "sha": "1c5fa62f9ac4d720bb607852b42be892e5226ac4",
+      "bytes": 13654,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/mu-area-chart/mu-area-chart.css",
+      "sha": "85ac4d82d84c9862865329f4d637bb8b62c9f99f",
+      "bytes": 748,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/mu-area-chart/words/ja.ts",
+      "sha": "655096aa489ffb150360e5e5b0c99fe3f136955d",
+      "bytes": 462,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/mu-area-chart/words/zh-Hans.ts",
+      "sha": "e1ec208c9a3a956ca9d3d40f89afe25000e50e1e",
+      "bytes": 459,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/mu-grouped-bars/MuGroupedBars.tsx",
+      "sha": "aca2de6646143df58691c38d173309f8b74e7486",
+      "bytes": 14166,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/mu-grouped-bars/mu-grouped-bars.css",
+      "sha": "52ddd3d66150883b9986f8453dcf8d646afe3876",
+      "bytes": 1086,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/mu-grouped-bars/words/ja.ts",
+      "sha": "cfd9ca8f188d192761e18f21aa4bf2a4d1e8a78a",
+      "bytes": 466,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/mu-grouped-bars/words/zh-Hans.ts",
+      "sha": "7167ed4dec6ba6ada83259cd86e81689a94ea41e",
+      "bytes": 463,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/mu-line-chart/MuLineChart.tsx",
+      "sha": "917718ffbbafb93aa4ddbbb88409fc113bcaa718",
+      "bytes": 25946,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/mu-line-chart/mu-line-chart.css",
+      "sha": "88543ff1b97c67d3273dddbdf668eb0ec62f4748",
+      "bytes": 2317,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/mu-line-chart/words/ja.ts",
+      "sha": "bd51ceb8d1ae7ff7088b3c456720ff2593b38576",
+      "bytes": 626,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/mu-line-chart/words/zh-Hans.ts",
+      "sha": "3e4c69372fc851c4f6b18cf08329ab8ffa9fafa9",
+      "bytes": 581,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/mu-plan-list/PlanList.tsx",
+      "sha": "043d375a5a5a395895a0e593659ea6d3a070ddb7",
+      "bytes": 14235,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/mu-plan-list/plan-list.css",
+      "sha": "ccf2183611842a886973a3b716b2c30b22d73a91",
+      "bytes": 7893,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/mu-plan-list/words/ja.ts",
+      "sha": "85a9c1b0ed83c61035b8d1fa36fbc3065696b536",
+      "bytes": 792,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/mu-plan-list/words/zh-Hans.ts",
+      "sha": "aa40bb43425b6da498ae73ac8fc2b6dece50d83e",
+      "bytes": 789,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/mu-progress-ring/MuProgressRing.tsx",
+      "sha": "ed745ccd73c83c51856070073d95387411906fd6",
+      "bytes": 7323,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/mu-progress-ring/mu-progress-ring.css",
+      "sha": "cbd47a9956124f31cd7243757d0ae4cf42b25431",
+      "bytes": 1976,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/mu-progress-ring/words/ja.ts",
+      "sha": "ea945fae4eb8d43b5a18b9751c6f57b366272e69",
+      "bytes": 389,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/mu-progress-ring/words/zh-Hans.ts",
+      "sha": "5fe9f3982f1d6166aab25c8e2894d014fd984217",
+      "bytes": 410,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/mu-prompt-composer/PromptComposer.tsx",
+      "sha": "4bd570e884d2ec9c2a04410fe108bda3a274f67c",
+      "bytes": 27270,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/mu-prompt-composer/prompt-composer.css",
+      "sha": "64ad18bdc02728258983d1ef87e8e6d5a3ed3f7f",
+      "bytes": 10397,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/mu-prompt-composer/words/ja.ts",
+      "sha": "8364b5fac45ea33cac318ec8c9e42d0e4f355291",
+      "bytes": 1221,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/mu-prompt-composer/words/zh-Hans.ts",
+      "sha": "181860d8caf2adffc8b1e52ec3cc90e95e1b4106",
+      "bytes": 1074,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/nav-item/NavItem.tsx",
+      "sha": "8548b288a110218038334cde0f0b3c72477f6c64",
+      "bytes": 5113,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/nav-item/nav-item.css",
+      "sha": "7197fb9b924422133f3e6781cccb93704fbbe7da",
+      "bytes": 1727,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/paper-page/PaperCurrency.tsx",
+      "sha": "aec2624025c1a531a3c284f8126845931e8d8e32",
+      "bytes": 3766,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/paper-page/PaperPage.tsx",
+      "sha": "e24f1b4a847b4c6ccb42d7d797ea9696d180d425",
+      "bytes": 35780,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/paper-page/PaperThumb.tsx",
+      "sha": "d3aa4c72f134ed735a59f9e6f04cb05493028527",
+      "bytes": 1502,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/paper-page/paper-page.css",
+      "sha": "de1fe5e1b5dee8dce7880a1bb48750c4cdb732dd",
+      "bytes": 19434,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/paper-page/words/ja.ts",
+      "sha": "fd892aeb5495661a6792575242fa3e02871fbf87",
+      "bytes": 887,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/paper-page/words/zh-Hans.ts",
+      "sha": "63af859a8fb477bd897c9785ebccd947d07d7aa6",
+      "bytes": 782,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/password-strength/PasswordStrength.tsx",
+      "sha": "a88ba55d0662d3bccb294914ac3bf47a8aec84f2",
+      "bytes": 6484,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/password-strength/password-strength.css",
+      "sha": "a99431bfd00ff4b60be4285832ca49d697b60ef8",
+      "bytes": 2532,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/password-strength/words/ja.ts",
+      "sha": "687a52339d064451d8471d7c221d0426b646448e",
+      "bytes": 666,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/password-strength/words/zh-Hans.ts",
+      "sha": "474a7723288c94d75450200a8dc76a3ea9c52d1a",
+      "bytes": 629,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/queue-switch/QueueSwitch.tsx",
+      "sha": "cb060b03ba29b4239e159bbd335cb057f1245470",
+      "bytes": 2974,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/queue-switch/queue-switch.css",
+      "sha": "fdd40f2bf01aa5c44985b2c26603d58a4f3503ba",
+      "bytes": 933,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/queue-switch/words/ja.ts",
+      "sha": "75e6902a4377850ca59b3085ddd70e5c7e62ebf5",
+      "bytes": 445,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/queue-switch/words/zh-Hans.ts",
+      "sha": "b56ffeedd98a7fc175909e7f9d3cb0c9f1b99b80",
+      "bytes": 439,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/search-field/SearchField.tsx",
+      "sha": "d0a88dd3ddd5a5d993f920388495864570a7b449",
+      "bytes": 15598,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/search-field/search-field.css",
+      "sha": "c6bd672c3bcdf8bc299916147bf68e6c6c79db89",
+      "bytes": 4596,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/search-field/words/ja.ts",
+      "sha": "1ee237c715e57689c8947855d4643db9d63e14ba",
+      "bytes": 444,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/search-field/words/zh-Hans.ts",
+      "sha": "42e887e4fb056c0cee6ee3b0c8f53d98f5679e2c",
+      "bytes": 450,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/settings-row/SavingRows.tsx",
+      "sha": "7268d8c65cd5396ec8658990828ed63146cf0c35",
+      "bytes": 4025,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/settings-row/SettingsRow.tsx",
+      "sha": "65c2279284e904c811d05a6031991d6b79711825",
+      "bytes": 10431,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/settings-row/settings-row.css",
+      "sha": "97fb43183b0cce72a2400528da4412770b61ed9b",
+      "bytes": 9050,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/settings-row/words/ja.ts",
+      "sha": "a924115446ac571f42d1c4c670a63db1758870ff",
+      "bytes": 360,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/settings-row/words/zh-Hans.ts",
+      "sha": "bbf41597f9797b5a47ac34a52260782cb795d79e",
+      "bytes": 375,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/shortcut-sheet/ShortcutSheet.tsx",
+      "sha": "20e875aa0e3f4ccfffc9551996e3f122be844e5e",
+      "bytes": 13730,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/shortcut-sheet/fixtures.ts",
+      "sha": "23e61d84a0e7b4f224fdce7e9ed2ca587040eb71",
+      "bytes": 4486,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/shortcut-sheet/shortcut-sheet.css",
+      "sha": "8395267ffb43934d4195ff1b6f31f242ce6610dc",
+      "bytes": 3231,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/shortcut-sheet/words/ja.ts",
+      "sha": "9ed66639b5c01049475887f597843e5ddd192e65",
+      "bytes": 1015,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/shortcut-sheet/words/zh-Hans.ts",
+      "sha": "561ac00e2afec72d1a6af33172206030bc122d55",
+      "bytes": 868,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/tab-bar/TabBar.tsx",
+      "sha": "1deb2231af64b62dfa47c7794d1e8ee66e01068a",
+      "bytes": 10042,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/tab-bar/tab-bar.css",
+      "sha": "5f931584e125e49a5ffab28602c3931617c6866a",
+      "bytes": 5591,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/tab-bar/words/ja.ts",
+      "sha": "c3994273c3a3d082b6325ed59b70aeec3d3faa78",
+      "bytes": 373,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/tab-bar/words/zh-Hans.ts",
+      "sha": "a866282db4f97263c257d2a07911ab3c0f74c2a5",
+      "bytes": 388,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/theme-switch/ThemeSwitch.tsx",
+      "sha": "9a5ec780b42559e2e2c60842d1026baae6ce7773",
+      "bytes": 13162,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/theme-switch/theme-switch.css",
+      "sha": "a82ced057da5dd1655a4926bffef0bc171fc009c",
+      "bytes": 4727,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/theme-switch/theme.ts",
+      "sha": "a1136c6b002b1dc8cca032fb29b5ddcf67a619d1",
+      "bytes": 1618,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/theme-switch/words/ja.ts",
+      "sha": "77b074739d14ad11a38ace9fb8161f3b5f86c917",
+      "bytes": 576,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/theme-switch/words/zh-Hans.ts",
+      "sha": "5941a1e0bf1ab9a38e5bb08331ee55d53309a0c4",
+      "bytes": 537,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/tick-bar/TickBar.tsx",
+      "sha": "a76a4c448a5aca4eaf7f3d8cb81f9971d79d2753",
+      "bytes": 15884,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/tick-bar/tick-bar.css",
+      "sha": "19462988c837b975f867867f1ed326527806e5d2",
+      "bytes": 11202,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/tick-bar/words/ja.ts",
+      "sha": "7eb3eefcb997af623ec2d5271e2fd30f9684c76e",
+      "bytes": 489,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/tick-bar/words/zh-Hans.ts",
+      "sha": "1f98eb9192115010114ea3f92996120a1fd5ac4d",
+      "bytes": 507,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/time-entry-row/TimeEntryRow.tsx",
+      "sha": "f54667ebdf577878f653b23d57bf871efda9c31a",
+      "bytes": 11930,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/time-entry-row/length.ts",
+      "sha": "85fd595534351c54003a729215ae5e06a1e9e164",
+      "bytes": 2044,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/time-entry-row/time-entry-row.css",
+      "sha": "2a8756e9f5d34f3f306575355a7d9bfe225c4777",
+      "bytes": 5099,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/time-entry-row/words/ja.ts",
+      "sha": "6851419a245f131c4845986e05ae9ffcb611572d",
+      "bytes": 1090,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/time-entry-row/words/zh-Hans.ts",
+      "sha": "197e25db3ae4c02f45e4d63dbd9fc93807be23bf",
+      "bytes": 964,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/timer-control/TimerChip.tsx",
+      "sha": "f6aacf0fd6eb44be85429ad973c1231c56c85ef0",
+      "bytes": 3399,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/timer-control/TimerControl.tsx",
+      "sha": "1a74922c461dbab5de33b1183b56576345f85f0b",
+      "bytes": 12438,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/timer-control/timer-control.css",
+      "sha": "f0c0f5e74ea5226e77a4bb38567d29e5d6488aed",
+      "bytes": 5217,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/timer-control/words/ja.ts",
+      "sha": "e32625a6c717c9c6e850dfe82d35998699be4416",
+      "bytes": 1278,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/timer-control/words/zh-Hans.ts",
+      "sha": "940584560b12595f9c6630037bfd397916e64be8",
+      "bytes": 1095,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/title-field/TitleField.tsx",
+      "sha": "67d8cdfb7a4eda5e81e5fb3c0d977e0d264713e7",
+      "bytes": 11880,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/title-field/title-field.css",
+      "sha": "023d93c26825b396d481b24fabc71dd6b175fbee",
+      "bytes": 7989,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/title-field/words/ja.ts",
+      "sha": "e0b25df7580910fac2a5365c3c9d58e21ee55151",
+      "bytes": 603,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/title-field/words/zh-Hans.ts",
+      "sha": "d180a24325f0ec781ac92858ecfe2fc92ec47caf",
+      "bytes": 555,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/user-menu/UserMenu.tsx",
+      "sha": "b21df08945236f8790ab0e687d6cf29e394718dd",
+      "bytes": 17139,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/user-menu/user-menu.css",
+      "sha": "2fd87538bcf6ee991130311144d2aa3196b10a04",
+      "bytes": 4436,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/user-menu/words/ja.ts",
+      "sha": "445e2a8e86609de9c4bbaf9dc09f00a016929e12",
+      "bytes": 834,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/user-menu/words/zh-Hans.ts",
+      "sha": "78149157d44e2a21c9bb646a6d322e0d1a23d0b6",
+      "bytes": 720,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/workspace-switcher/WorkspaceSwitcher.tsx",
+      "sha": "cd59f19203179afe7bf5d1264300d05d2f118ac1",
+      "bytes": 18007,
+      "acquired": true
+    },
+    {
+      "path": "components/mu/system/workspace-switcher/words/ja.ts",
+      "sha": "39a854fa4a796c5d8f36623acf93583abf3065ee",
+      "bytes": 1008,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/workspace-switcher/words/zh-Hans.ts",
+      "sha": "8aac4d8cd62cdcf0a6a71563ac706a6c9d11db93",
+      "bytes": 801,
+      "acquired": false
+    },
+    {
+      "path": "components/mu/system/workspace-switcher/workspace-switcher.css",
+      "sha": "a5fb7108de8dde7651d06959bdb5b1359a303ce7",
+      "bytes": 3860,
+      "acquired": false
+    }
+  ],
+  "note": "Use a separate checkout of the pinned revision to resolve missing files. Registry declaration closure is not proof of transitive import closure."
+}
