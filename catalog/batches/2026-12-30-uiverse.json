@@ -12,7 +12,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/JohnnyCSilva_jolly-elephant-67.html",
       "upstream_blob_sha": "0019adeac6dd9990f16bcc5519dcf24b73dad347",
       "library_path": "components/uiverse/Cards/JohnnyCSilva_jolly-elephant-67.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 7333
     },
     "framework": [
@@ -36,7 +36,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -52,7 +54,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Shoh2008_serious-badger-45.html",
       "upstream_blob_sha": "0062bddae0991b57e46eec2e7547a914ba030d67",
       "library_path": "components/uiverse/Cards/Shoh2008_serious-badger-45.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 2556
     },
     "framework": [
@@ -76,7 +78,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -92,7 +96,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/emmanuelh-dev_ugly-fly-91.html",
       "upstream_blob_sha": "0081df60a32419c03617111adcda1688ed74f4c1",
       "library_path": "components/uiverse/Cards/emmanuelh-dev_ugly-fly-91.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 5259
     },
     "framework": [
@@ -116,7 +120,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -132,7 +138,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Javierrocadev_pretty-wasp-36.html",
       "upstream_blob_sha": "00b983b5053735ef6464d54bfad37a7e81fa9644",
       "library_path": "components/uiverse/Cards/Javierrocadev_pretty-wasp-36.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 3785
     },
     "framework": [
@@ -156,7 +162,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -172,7 +180,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Madflows_great-chipmunk-4.html",
       "upstream_blob_sha": "0106dd94dc83bcd2d12b8302a2e89787f8408d2e",
       "library_path": "components/uiverse/Cards/Madflows_great-chipmunk-4.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 2586
     },
     "framework": [
@@ -196,7 +204,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -212,7 +222,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/alexruix_cold-cat-38.html",
       "upstream_blob_sha": "0121bfbd6237840490c1348bf3b90ead77b54071",
       "library_path": "components/uiverse/Cards/alexruix_cold-cat-38.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1005
     },
     "framework": [
@@ -236,7 +246,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -252,7 +264,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/vinodjangid07_silent-emu-97.html",
       "upstream_blob_sha": "0139f938ed980dd988abe4fb7d2f33b1bb5bdfa1",
       "library_path": "components/uiverse/Cards/vinodjangid07_silent-emu-97.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 5941
     },
     "framework": [
@@ -276,7 +288,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -292,7 +306,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/gagan-gv_afraid-otter-91.html",
       "upstream_blob_sha": "017be82a45d4b65b26097cec51e0d8a5db8b9392",
       "library_path": "components/uiverse/Cards/gagan-gv_afraid-otter-91.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 5241
     },
     "framework": [
@@ -316,7 +330,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -332,7 +348,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/laminelawal_white-wombat-4.html",
       "upstream_blob_sha": "01884c73b8e6e2dc7f1832ad0dfd80344841e3ac",
       "library_path": "components/uiverse/Cards/laminelawal_white-wombat-4.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 3651
     },
     "framework": [
@@ -356,7 +372,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -372,7 +390,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/vinodjangid07_ordinary-crab-91.html",
       "upstream_blob_sha": "03d7a3f3564094d55d4860de6ea5fabc594af6cc",
       "library_path": "components/uiverse/Cards/vinodjangid07_ordinary-crab-91.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 6684
     },
     "framework": [
@@ -396,7 +414,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -412,7 +432,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/abrahamcalsin_grumpy-ape-40.html",
       "upstream_blob_sha": "01a6f74b44863d37d6e1c8279012de95c72e3e94",
       "library_path": "components/uiverse/Cards/abrahamcalsin_grumpy-ape-40.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 5729
     },
     "framework": [
@@ -436,7 +456,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -452,7 +474,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Kemboi-Dun_slimy-chicken-73.html",
       "upstream_blob_sha": "0206455965ab61b53f72bd39bdc17049e99182cd",
       "library_path": "components/uiverse/Cards/Kemboi-Dun_slimy-chicken-73.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1174
     },
     "framework": [
@@ -476,7 +498,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -492,7 +516,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Cornerstone-04_moody-treefrog-55.html",
       "upstream_blob_sha": "02a9e9691cd625d52bfbb37c44e9b48a8e9f33db",
       "library_path": "components/uiverse/Cards/Cornerstone-04_moody-treefrog-55.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 865
     },
     "framework": [
@@ -516,7 +540,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -532,7 +558,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/srinivasaiml_lucky-cat-7.html",
       "upstream_blob_sha": "02e8c22f58f37abebda8ae52dd951c7440529c7a",
       "library_path": "components/uiverse/Cards/srinivasaiml_lucky-cat-7.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1354
     },
     "framework": [
@@ -556,7 +582,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -572,7 +600,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Smit-Prajapati_moody-rat-79.html",
       "upstream_blob_sha": "02ed59b5c49abde3983b070cd9a25984740d5010",
       "library_path": "components/uiverse/Cards/Smit-Prajapati_moody-rat-79.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 5845
     },
     "framework": [
@@ -596,7 +624,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -612,7 +642,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Admin12121_purple-parrot-82.html",
       "upstream_blob_sha": "0393fde0d015f55660614a90b9f61febf900a313",
       "library_path": "components/uiverse/Cards/Admin12121_purple-parrot-82.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 4110
     },
     "framework": [
@@ -636,7 +666,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -652,7 +684,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Uncannypotato69_tiny-squid-86.html",
       "upstream_blob_sha": "04434cd32fa9044f80498857ea6fc42b2fec69ea",
       "library_path": "components/uiverse/Cards/Uncannypotato69_tiny-squid-86.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 6568
     },
     "framework": [
@@ -676,7 +708,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -692,7 +726,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Javierrocadev_stupid-baboon-34.html",
       "upstream_blob_sha": "03e1a8d5e9822cbb7989d40ac3c7164310168244",
       "library_path": "components/uiverse/Cards/Javierrocadev_stupid-baboon-34.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 4471
     },
     "framework": [
@@ -716,7 +750,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -732,7 +768,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/ElSombrero2_tricky-robin-67.html",
       "upstream_blob_sha": "051f5f8db0340b05218814bfdb3cd042b3a01daf",
       "library_path": "components/uiverse/Cards/ElSombrero2_tricky-robin-67.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 6814
     },
     "framework": [
@@ -756,7 +792,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -772,7 +810,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/vamsidevendrakumar_soft-shrimp-94.html",
       "upstream_blob_sha": "053573c3c481c3ebe13cdbde46f415e2b8a89e9b",
       "library_path": "components/uiverse/Cards/vamsidevendrakumar_soft-shrimp-94.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1183
     },
     "framework": [
@@ -796,7 +834,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -812,7 +852,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/EmmaxPlay_curvy-stingray-36.html",
       "upstream_blob_sha": "060aae65694a50903f7611967624c62275db1e9e",
       "library_path": "components/uiverse/Cards/EmmaxPlay_curvy-stingray-36.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 838
     },
     "framework": [
@@ -836,7 +876,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -852,7 +894,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Thomasfadi_fast-puma-64.html",
       "upstream_blob_sha": "073b0623f3545bbd17445f1dbc3e9123132dde6c",
       "library_path": "components/uiverse/Cards/Thomasfadi_fast-puma-64.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 4286
     },
     "framework": [
@@ -876,7 +918,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -892,7 +936,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Lmickk2_wonderful-robin-20.html",
       "upstream_blob_sha": "07aa7a2ec72c61b6df6e0490c1b9af825536223d",
       "library_path": "components/uiverse/Cards/Lmickk2_wonderful-robin-20.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 5082
     },
     "framework": [
@@ -916,7 +960,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -932,7 +978,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/csozidev_bad-chipmunk-3.html",
       "upstream_blob_sha": "088ed07db6ceccfb93288dd99a6359e16ca8b3cc",
       "library_path": "components/uiverse/Cards/csozidev_bad-chipmunk-3.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 781
     },
     "framework": [
@@ -956,7 +1002,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -972,7 +1020,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/IWhat1_curvy-fox-39.html",
       "upstream_blob_sha": "08bdd9b4546a3f52a3c751e51764d6d2f15419a0",
       "library_path": "components/uiverse/Cards/IWhat1_curvy-fox-39.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 6744
     },
     "framework": [
@@ -996,7 +1044,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1012,7 +1062,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/escannord_pretty-eagle-45.html",
       "upstream_blob_sha": "010d5b36602d621492d96187919d0c81d97b8739",
       "library_path": "components/uiverse/Patterns/escannord_pretty-eagle-45.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1158
     },
     "framework": [
@@ -1036,7 +1086,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1052,7 +1104,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/vikas7754_grumpy-owl-55.html",
       "upstream_blob_sha": "033ed140196227e8f6ca4bd953b5449ea144d565",
       "library_path": "components/uiverse/Patterns/vikas7754_grumpy-owl-55.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 2546
     },
     "framework": [
@@ -1076,7 +1128,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1092,7 +1146,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/mobinkakei_tidy-cheetah-71.html",
       "upstream_blob_sha": "058c2d6310609ffa78e877e768493ed4ea51d979",
       "library_path": "components/uiverse/Patterns/mobinkakei_tidy-cheetah-71.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 4221
     },
     "framework": [
@@ -1116,7 +1170,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1132,7 +1188,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/themrsami_old-snail-13.html",
       "upstream_blob_sha": "0eccdefe56234877d085399ed3e6253d77151a19",
       "library_path": "components/uiverse/Patterns/themrsami_old-snail-13.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 445
     },
     "framework": [
@@ -1156,7 +1212,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1172,7 +1230,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/csemszepp_smart-ladybug-43.html",
       "upstream_blob_sha": "1198dc4144a6b7ba95d6a3f37aac0950c7d38d83",
       "library_path": "components/uiverse/Patterns/csemszepp_smart-ladybug-43.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1164
     },
     "framework": [
@@ -1196,7 +1254,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1212,7 +1272,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/AspenBranch_thin-bulldog-22.html",
       "upstream_blob_sha": "15cbe5521146351e6b25f2226116530a1ca57a61",
       "library_path": "components/uiverse/Patterns/AspenBranch_thin-bulldog-22.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 563
     },
     "framework": [
@@ -1236,7 +1296,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1252,7 +1314,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/kennyotsu_terrible-sloth-75.html",
       "upstream_blob_sha": "18dd86ab8f8222ec795525f422e52905747dc13b",
       "library_path": "components/uiverse/Patterns/kennyotsu_terrible-sloth-75.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 949
     },
     "framework": [
@@ -1276,7 +1338,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1292,7 +1356,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/PriyanshuGupta28_rare-cow-19.html",
       "upstream_blob_sha": "199d0d27bb1cbcbb7cf4099c5c72e9809757e381",
       "library_path": "components/uiverse/Patterns/PriyanshuGupta28_rare-cow-19.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 610
     },
     "framework": [
@@ -1316,7 +1380,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1332,7 +1398,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/ayman-ashine_wicked-tiger-22.html",
       "upstream_blob_sha": "1d940cde10835140c6d4b4d200a2d3cf6297c12e",
       "library_path": "components/uiverse/Patterns/ayman-ashine_wicked-tiger-22.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 442
     },
     "framework": [
@@ -1356,7 +1422,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1372,7 +1440,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/alexruix_blue-kangaroo-55.html",
       "upstream_blob_sha": "200e86c8acccfa79f545a08f43f8adfa7d512d76",
       "library_path": "components/uiverse/Patterns/alexruix_blue-kangaroo-55.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 590
     },
     "framework": [
@@ -1396,7 +1464,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1412,7 +1482,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/adamgiebl_curvy-earwig-79.html",
       "upstream_blob_sha": "2fd7d0effd50e7dd7c42bdad8e288268aa28f0be",
       "library_path": "components/uiverse/Patterns/adamgiebl_curvy-earwig-79.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 639
     },
     "framework": [
@@ -1436,7 +1506,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1452,7 +1524,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/elijahgummer_hungry-bullfrog-10.html",
       "upstream_blob_sha": "30f12f82fcb32651ac4820e126d6a9cb4a951656",
       "library_path": "components/uiverse/Patterns/elijahgummer_hungry-bullfrog-10.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 842
     },
     "framework": [
@@ -1476,7 +1548,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1492,7 +1566,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/SouravBandyopadhyay_foolish-mole-21.html",
       "upstream_blob_sha": "37d065da8ba748fb87f7208f760e324a3f8f8d97",
       "library_path": "components/uiverse/Patterns/SouravBandyopadhyay_foolish-mole-21.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 412
     },
     "framework": [
@@ -1516,7 +1590,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1532,7 +1608,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/uiverse-astronaut_splendid-goat-87.html",
       "upstream_blob_sha": "390bd4f7f848debbb3351583d11078f642ccfd66",
       "library_path": "components/uiverse/Patterns/uiverse-astronaut_splendid-goat-87.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 476
     },
     "framework": [
@@ -1556,7 +1632,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1572,7 +1650,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/Juanes200122_tame-wasp-3.html",
       "upstream_blob_sha": "4623dd5f576be8207eff7da4817896f233305c21",
       "library_path": "components/uiverse/Patterns/Juanes200122_tame-wasp-3.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 451
     },
     "framework": [
@@ -1596,7 +1674,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1612,7 +1692,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/artvelog_splendid-quail-83.html",
       "upstream_blob_sha": "4c65337ae2514c0ac0c26d23e133a2f03f4e835a",
       "library_path": "components/uiverse/Patterns/artvelog_splendid-quail-83.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 424
     },
     "framework": [
@@ -1636,7 +1716,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1652,7 +1734,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/aadium_fluffy-dolphin-60.html",
       "upstream_blob_sha": "5261469c314ef0835785ef58b34dc94bb52b03d2",
       "library_path": "components/uiverse/Patterns/aadium_fluffy-dolphin-60.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 513
     },
     "framework": [
@@ -1676,7 +1758,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1692,7 +1776,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/Efrain2112_modern-skunk-55.html",
       "upstream_blob_sha": "5f97b073898322545506a3bf7d84791fb8f9b3c3",
       "library_path": "components/uiverse/Patterns/Efrain2112_modern-skunk-55.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 908
     },
     "framework": [
@@ -1716,7 +1800,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1732,7 +1818,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/BadlyWrittenStylesheet_fluffy-bear-71.html",
       "upstream_blob_sha": "727595ed4d7fbd250bb41268715e78fe802e774c",
       "library_path": "components/uiverse/Patterns/BadlyWrittenStylesheet_fluffy-bear-71.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 560
     },
     "framework": [
@@ -1756,7 +1842,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1772,7 +1860,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/jeremyssocial_afraid-sheep-52.html",
       "upstream_blob_sha": "7fcd02d5455659f5f58b8d431f3ab6601967c93c",
       "library_path": "components/uiverse/Patterns/jeremyssocial_afraid-sheep-52.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 756
     },
     "framework": [
@@ -1796,7 +1884,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1812,7 +1902,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/bociKond_strong-mayfly-90.html",
       "upstream_blob_sha": "81d8e780a0b51f649518b465506d446038898244",
       "library_path": "components/uiverse/Patterns/bociKond_strong-mayfly-90.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1513
     },
     "framework": [
@@ -1836,7 +1926,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1852,7 +1944,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/Deri-Kurniawan_spicy-ladybug-25.html",
       "upstream_blob_sha": "9017fa8e3f6dfa1d2f98ed4bd86ab882c0b1e921",
       "library_path": "components/uiverse/Patterns/Deri-Kurniawan_spicy-ladybug-25.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 536
     },
     "framework": [
@@ -1876,7 +1968,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1892,7 +1986,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/Cybercom682_smooth-parrot-55.html",
       "upstream_blob_sha": "9e0877c930fc7ba0fb7630ff58d8c811683887a6",
       "library_path": "components/uiverse/Patterns/Cybercom682_smooth-parrot-55.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 787
     },
     "framework": [
@@ -1916,7 +2010,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1932,7 +2028,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/AmruthGowda91200_rotten-catfish-64.html",
       "upstream_blob_sha": "a289ec3a7dec22e0b1a07a1d549f6951993b5613",
       "library_path": "components/uiverse/Patterns/AmruthGowda91200_rotten-catfish-64.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 707
     },
     "framework": [
@@ -1956,7 +2052,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -1972,7 +2070,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/iSweat-exe_ancient-bulldog-55.html",
       "upstream_blob_sha": "b94dfb970f9c12210031312267499d828568fe57",
       "library_path": "components/uiverse/Patterns/iSweat-exe_ancient-bulldog-55.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 679
     },
     "framework": [
@@ -1996,7 +2094,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2012,7 +2112,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/AnthonyPreite_cowardly-cougar-44.html",
       "upstream_blob_sha": "0117bd7f391e3609cb1580570cc752cddcafdd0e",
       "library_path": "components/uiverse/Forms/AnthonyPreite_cowardly-cougar-44.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 2931
     },
     "framework": [
@@ -2036,7 +2136,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2052,7 +2154,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/themrsami_orange-cat-97.html",
       "upstream_blob_sha": "04f403689d820c53d8e3890ed180cfdb8ada2c9a",
       "library_path": "components/uiverse/Forms/themrsami_orange-cat-97.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1222
     },
     "framework": [
@@ -2076,7 +2178,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2092,7 +2196,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/boryanakrasteva_average-bear-68.html",
       "upstream_blob_sha": "075348c532da8a0277df7630adb8bb398a77cd40",
       "library_path": "components/uiverse/Forms/boryanakrasteva_average-bear-68.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1242
     },
     "framework": [
@@ -2116,7 +2220,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2132,7 +2238,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/ahmed150up_fuzzy-mole-98.html",
       "upstream_blob_sha": "07f73409a73d24e5ec408e19b64a4dde1d5efa06",
       "library_path": "components/uiverse/Forms/ahmed150up_fuzzy-mole-98.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1444
     },
     "framework": [
@@ -2156,7 +2262,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2172,7 +2280,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/RashadGhzi_fat-husky-58.html",
       "upstream_blob_sha": "091dcf2c01b809541fd79e46314b20b66d842273",
       "library_path": "components/uiverse/Forms/RashadGhzi_fat-husky-58.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 4762
     },
     "framework": [
@@ -2196,7 +2304,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2212,7 +2322,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/reshades_pink-bobcat-64.html",
       "upstream_blob_sha": "09f31e3a988fb37de6f3d05a6af7258e8946b4cb",
       "library_path": "components/uiverse/Forms/reshades_pink-bobcat-64.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 2372
     },
     "framework": [
@@ -2236,7 +2346,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2252,7 +2364,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/zanina-yassine_light-dragonfly-12.html",
       "upstream_blob_sha": "0b40f37cdc4d65130e7aab502ba60ed2d0b1ccbb",
       "library_path": "components/uiverse/Forms/zanina-yassine_light-dragonfly-12.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 10140
     },
     "framework": [
@@ -2276,7 +2388,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2292,7 +2406,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/omar-alghaish_fluffy-cougar-42.html",
       "upstream_blob_sha": "0e8207ab07dc0f2cedd3400e6ede96e92a9a42b3",
       "library_path": "components/uiverse/Forms/omar-alghaish_fluffy-cougar-42.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1286
     },
     "framework": [
@@ -2316,7 +2430,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2332,7 +2448,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/bociKond_dull-mole-77.html",
       "upstream_blob_sha": "12939f1b8b0c6bedb235db3d3aa8ec8f0ed00e4a",
       "library_path": "components/uiverse/Forms/bociKond_dull-mole-77.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1873
     },
     "framework": [
@@ -2356,7 +2472,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2372,7 +2490,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/KhelVers_honest-lionfish-67.html",
       "upstream_blob_sha": "145f2bcd3ea9a3cd817d7750f9bf061c65b68ebd",
       "library_path": "components/uiverse/Forms/KhelVers_honest-lionfish-67.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 10911
     },
     "framework": [
@@ -2396,7 +2514,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2412,7 +2532,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/gharsh11032000_funny-badger-91.html",
       "upstream_blob_sha": "17c5e2d770acead591fe336fca775d6f74a3ffb1",
       "library_path": "components/uiverse/Forms/gharsh11032000_funny-badger-91.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 2430
     },
     "framework": [
@@ -2436,7 +2556,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2452,7 +2574,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/sahilxkhadka_breezy-liger-0.html",
       "upstream_blob_sha": "183a084011e8f85700ed86d7c06330dd21daf678",
       "library_path": "components/uiverse/Forms/sahilxkhadka_breezy-liger-0.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1554
     },
     "framework": [
@@ -2476,7 +2598,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2492,7 +2616,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/iZOXVL_silly-moth-15.html",
       "upstream_blob_sha": "19eba674dd43cb5b44fffe898189ec8968098492",
       "library_path": "components/uiverse/Forms/iZOXVL_silly-moth-15.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 2694
     },
     "framework": [
@@ -2516,7 +2640,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2532,7 +2658,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/mi-series_funny-husky-80.html",
       "upstream_blob_sha": "1a813a528a6fd0e2570f174a06dba8a02715298e",
       "library_path": "components/uiverse/Forms/mi-series_funny-husky-80.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 3206
     },
     "framework": [
@@ -2556,7 +2682,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2572,7 +2700,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/Mr-Roy-alt_fat-kangaroo-51.html",
       "upstream_blob_sha": "1bc538b88df96cd5a3656df72557bc237d1b6bd2",
       "library_path": "components/uiverse/Forms/Mr-Roy-alt_fat-kangaroo-51.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1813
     },
     "framework": [
@@ -2596,7 +2724,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2612,7 +2742,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/anniekoop_nasty-impala-89.html",
       "upstream_blob_sha": "01ac0e8d4e60196e0fa25765af40568cca4afa7f",
       "library_path": "components/uiverse/Inputs/anniekoop_nasty-impala-89.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 477
     },
     "framework": [
@@ -2636,7 +2766,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2652,7 +2784,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/denswastaken_stupid-jellyfish-26.html",
       "upstream_blob_sha": "022c37bf0ac6eacf5ecc924863e590a277967270",
       "library_path": "components/uiverse/Inputs/denswastaken_stupid-jellyfish-26.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1500
     },
     "framework": [
@@ -2676,7 +2808,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2692,7 +2826,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/ayman-ashine_plastic-parrot-88.html",
       "upstream_blob_sha": "02f404c9492a27d7e0b88eac07329f36cd128954",
       "library_path": "components/uiverse/Inputs/ayman-ashine_plastic-parrot-88.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 421
     },
     "framework": [
@@ -2716,7 +2850,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2732,7 +2868,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/mRcOol7_white-wombat-51.html",
       "upstream_blob_sha": "04a1284b12bb8f293c6ad89ca671111ac5cb7e98",
       "library_path": "components/uiverse/Inputs/mRcOol7_white-wombat-51.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 3202
     },
     "framework": [
@@ -2756,7 +2892,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2772,7 +2910,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/ClawHack1_honest-fox-62.html",
       "upstream_blob_sha": "064a5d94d3365b9e46959f382701380b91b73733",
       "library_path": "components/uiverse/Inputs/ClawHack1_honest-fox-62.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 931
     },
     "framework": [
@@ -2796,7 +2934,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2812,7 +2952,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/Galahhad_lovely-termite-57.html",
       "upstream_blob_sha": "07a76e186757761aa2d17a2585a76bd840f7536d",
       "library_path": "components/uiverse/Inputs/Galahhad_lovely-termite-57.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 4870
     },
     "framework": [
@@ -2836,7 +2976,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2852,7 +2994,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/G4b413l_mean-stingray-9.html",
       "upstream_blob_sha": "0868b64417fc587969b71f9cf43d09c1336c41ad",
       "library_path": "components/uiverse/Inputs/G4b413l_mean-stingray-9.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1510
     },
     "framework": [
@@ -2876,7 +3018,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2892,7 +3036,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/vinodjangid07_good-grasshopper-52.html",
       "upstream_blob_sha": "094ca101b0aa904eb996f44d9a8001f1ef0218c5",
       "library_path": "components/uiverse/Inputs/vinodjangid07_good-grasshopper-52.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 2028
     },
     "framework": [
@@ -2916,7 +3060,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2932,7 +3078,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/LightAndy1_spicy-gecko-96.html",
       "upstream_blob_sha": "0976f1e04ff3f16b1a02da38c8d9bd2ac64f2984",
       "library_path": "components/uiverse/Inputs/LightAndy1_spicy-gecko-96.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 597
     },
     "framework": [
@@ -2956,7 +3102,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -2972,7 +3120,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/JaydipPrajapati1910_shy-turkey-95.html",
       "upstream_blob_sha": "09dd94057f959608a53a1e0db3ab27e5909d81ec",
       "library_path": "components/uiverse/Inputs/JaydipPrajapati1910_shy-turkey-95.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 539
     },
     "framework": [
@@ -2996,7 +3144,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3012,7 +3162,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/1osm_pretty-frog-15.html",
       "upstream_blob_sha": "0b27ba313c51869be32b12f639cc2b0a50bac901",
       "library_path": "components/uiverse/Inputs/1osm_pretty-frog-15.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1501
     },
     "framework": [
@@ -3036,7 +3186,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3052,7 +3204,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/Minka1902_neat-bear-54.html",
       "upstream_blob_sha": "0c1a4def77103fe52685c3b38654e6d8b794043c",
       "library_path": "components/uiverse/Inputs/Minka1902_neat-bear-54.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1499
     },
     "framework": [
@@ -3076,7 +3228,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3092,7 +3246,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/seyed-mohsen-mousavi_chatty-frog-63.html",
       "upstream_blob_sha": "0decf07cc79be4d806f4cc744cf3bdb27fce75bf",
       "library_path": "components/uiverse/Inputs/seyed-mohsen-mousavi_chatty-frog-63.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 2917
     },
     "framework": [
@@ -3116,7 +3270,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3132,7 +3288,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/Desarrollo3HQ5_yellow-goat-19.html",
       "upstream_blob_sha": "0e744c647711d9e3ba6e68576a940ee76d44fdbc",
       "library_path": "components/uiverse/Inputs/Desarrollo3HQ5_yellow-goat-19.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 542
     },
     "framework": [
@@ -3156,7 +3312,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3172,7 +3330,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/mowalee_wet-bobcat-17.html",
       "upstream_blob_sha": "10a725cd97982169a3fe9d1f5db480abd144ad75",
       "library_path": "components/uiverse/Inputs/mowalee_wet-bobcat-17.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1255
     },
     "framework": [
@@ -3196,7 +3354,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3212,7 +3372,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/seyed-mohsen-mousavi_weak-parrot-44.html",
       "upstream_blob_sha": "00f644b44958865c7dcc3cd0f82ffe934cb2b96c",
       "library_path": "components/uiverse/Buttons/seyed-mohsen-mousavi_weak-parrot-44.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 829
     },
     "framework": [
@@ -3236,7 +3396,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3252,7 +3414,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/wang3616359git_bright-turkey-74.html",
       "upstream_blob_sha": "010083e6c2cb6fdd0146f9212ef75be46764fa58",
       "library_path": "components/uiverse/Buttons/wang3616359git_bright-turkey-74.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1657
     },
     "framework": [
@@ -3276,7 +3438,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3292,7 +3456,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/r7chardgh_shaggy-octopus-89.html",
       "upstream_blob_sha": "010b5007df7edef3a1f1d72d80897858104993c5",
       "library_path": "components/uiverse/Buttons/r7chardgh_shaggy-octopus-89.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 843
     },
     "framework": [
@@ -3316,7 +3480,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3332,7 +3498,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/ramdaniAli_mean-cobra-4.html",
       "upstream_blob_sha": "012b4ab0e1d53bceceba4a2af26fb6ee1d8c52eb",
       "library_path": "components/uiverse/Buttons/ramdaniAli_mean-cobra-4.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1079
     },
     "framework": [
@@ -3356,7 +3522,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3372,7 +3540,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/cssbuttons-io_plastic-mule-29.html",
       "upstream_blob_sha": "013cdb596866767dd9c8ca002087b6b01da2233f",
       "library_path": "components/uiverse/Buttons/cssbuttons-io_plastic-mule-29.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1540
     },
     "framework": [
@@ -3396,7 +3564,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3412,7 +3582,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/adamgiebl_curly-wombat-58.html",
       "upstream_blob_sha": "016ac3cf5e88c78a7cb93a34984a1aae16868c28",
       "library_path": "components/uiverse/Buttons/adamgiebl_curly-wombat-58.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1000
     },
     "framework": [
@@ -3436,7 +3606,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3452,7 +3624,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mawi-man_curvy-tiger-34.html",
       "upstream_blob_sha": "0219c1d4b166f3cf70f680a294ad348123da3f44",
       "library_path": "components/uiverse/Buttons/mawi-man_curvy-tiger-34.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1904
     },
     "framework": [
@@ -3476,7 +3648,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3492,7 +3666,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/absoluteSTrange_tame-hound-16.html",
       "upstream_blob_sha": "025f33517c3db15b8885348ffae5b448e2de6745",
       "library_path": "components/uiverse/Buttons/absoluteSTrange_tame-hound-16.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 579
     },
     "framework": [
@@ -3516,7 +3690,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3532,7 +3708,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/tarantino421_slimy-newt-73.html",
       "upstream_blob_sha": "0267b9c2d695d6f04c7de366683387337dd9f1c6",
       "library_path": "components/uiverse/Buttons/tarantino421_slimy-newt-73.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 2416
     },
     "framework": [
@@ -3556,7 +3732,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3572,7 +3750,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mrhyddenn_unlucky-wolverine-36.html",
       "upstream_blob_sha": "02683070f4cf54c82da6a8d7d20d4a0a4c3056db",
       "library_path": "components/uiverse/Buttons/mrhyddenn_unlucky-wolverine-36.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 762
     },
     "framework": [
@@ -3596,7 +3774,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3612,7 +3792,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/alexruix_nervous-sheep-18.html",
       "upstream_blob_sha": "000bd09b751806ed6ebcef8728c56e2d746d4814",
       "library_path": "components/uiverse/loaders/alexruix_nervous-sheep-18.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 756
     },
     "framework": [
@@ -3636,7 +3816,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3652,7 +3834,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Cybercom682_slippery-bulldog-47.html",
       "upstream_blob_sha": "0027a69aca4a79f21ecec85f12b21674b4541dff",
       "library_path": "components/uiverse/loaders/Cybercom682_slippery-bulldog-47.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 1587
     },
     "framework": [
@@ -3676,7 +3858,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3692,7 +3876,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/bundui_fat-jellyfish-70.html",
       "upstream_blob_sha": "00cd8100c7a2534ad51b1990f9f4883bbc82f257",
       "library_path": "components/uiverse/loaders/bundui_fat-jellyfish-70.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 2100
     },
     "framework": [
@@ -3716,7 +3900,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3732,7 +3918,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Subaashbala_average-horse-18.html",
       "upstream_blob_sha": "015627b6aa0daa8499681adf3fc23614a5e61019",
       "library_path": "components/uiverse/loaders/Subaashbala_average-horse-18.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 10684
     },
     "framework": [
@@ -3756,7 +3942,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3772,7 +3960,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Shoh2008_thin-turkey-8.html",
       "upstream_blob_sha": "01a299b638dca74d04501329efbd3fa8535a2461",
       "library_path": "components/uiverse/loaders/Shoh2008_thin-turkey-8.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 729
     },
     "framework": [
@@ -3796,7 +3984,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3812,7 +4002,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/gagan-gv_nervous-wasp-20.html",
       "upstream_blob_sha": "01cd54a2e52d422446cfecb44995ae9c17dcc920",
       "library_path": "components/uiverse/loaders/gagan-gv_nervous-wasp-20.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 990
     },
     "framework": [
@@ -3836,7 +4026,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3852,7 +4044,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/vinodjangid07_sweet-jellyfish-62.html",
       "upstream_blob_sha": "01d0b83f9a75345ae380e1ad8f5a0e3333f9cbe4",
       "library_path": "components/uiverse/loaders/vinodjangid07_sweet-jellyfish-62.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 5348
     },
     "framework": [
@@ -3876,7 +4068,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3892,7 +4086,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Deri-Kurniawan_hot-bullfrog-96.html",
       "upstream_blob_sha": "02333505078d042fceacfe3e4da5efa8bd6dd6e1",
       "library_path": "components/uiverse/loaders/Deri-Kurniawan_hot-bullfrog-96.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 441
     },
     "framework": [
@@ -3916,7 +4110,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3932,7 +4128,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Praashoo7_giant-mole-65.html",
       "upstream_blob_sha": "0275f4bc25e865d2e3511287346e31f90a4e891b",
       "library_path": "components/uiverse/loaders/Praashoo7_giant-mole-65.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 2579
     },
     "framework": [
@@ -3956,7 +4152,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   },
   {
@@ -3972,7 +4170,7 @@
       "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Nawsome_terrible-dog-7.html",
       "upstream_blob_sha": "029a4160aba516f249e51b232b330e8d82a678f9",
       "library_path": "components/uiverse/loaders/Nawsome_terrible-dog-7.html",
-      "hash_subject": "upstream Git blob",
+      "hash_subject": "exact upstream HTML bytes matched to staged Git blob",
       "bytes": 3319
     },
     "framework": [
@@ -3996,7 +4194,9 @@
       "state": "source_only",
       "runtime_tested": false,
       "source_content_reviewed": true,
-      "screening": "basic static screen only; no security or dependency audit"
+      "screening": "basic static screen only; no security or dependency audit",
+      "dependency_review": "pending",
+      "security_review": "basic pattern screen only"
     }
   }
 ]

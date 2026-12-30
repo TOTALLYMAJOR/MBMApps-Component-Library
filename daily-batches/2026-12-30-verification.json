@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "original_main": "cce684a77c5e8a29ad58750aac8c778aa023d5d6",
+  "staging_commit": "f0c69e4451626bb28f206e3e9f9f4bca5de138e8",
+  "source_revision": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "source_blob_matches": 100,
+  "previous_files_preserved": 2023,
+  "previous_file_count": 2023,
+  "original_license_blob_match": true,
+  "new_unique_source_hashes": 100,
+  "duplicate_new_source_hashes_against_previous": 0,
+  "excluded_candidates": [
+    "Cards/0senno_warm-cheetah-38.html",
+    "Cards/i_vickykrishna_bitter-ladybug-48.html"
+  ],
+  "exclusion_reason": "external asset or active code patterns flagged during basic screening; substituted two other cards",
+  "runtime_tests": "not performed",
+  "verification": "pre-publication staged Git tree; final main readback performed separately"
+}
