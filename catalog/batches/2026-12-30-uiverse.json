@@ -3,7 +3,7 @@
     "id": "uiverse-cards-johnnycsilva_jolly-elephant-67",
     "name": "Uiverse card — jolly-elephant-67",
     "category": "uiverse/cards",
-    "description": "Pinned Cards source; individual behavior not yet qualified.",
+    "description": "Observed source: inline SVG, embedded CSS. Upstream tags: gradient, card.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/JohnnyCSilva_jolly-elephant-67.html",
       "repository": "uiverse-io/galaxy",
@@ -27,22 +27,23 @@
     },
     "attribution": "JohnnyCSilva (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/JohnnyCSilva/jolly-elephant-67",
-    "implementation_prompt": "Evaluate Uiverse card — jolly-elephant-67 by JohnnyCSilva. Inspect components/uiverse/Cards/JohnnyCSilva_jolly-elephant-67.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse card — jolly-elephant-67 by JohnnyCSilva. Inspect components/uiverse/Cards/JohnnyCSilva_jolly-elephant-67.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: inline SVG, embedded CSS. Upstream design cues: gradient, card.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-cards-shoh2008_serious-badger-45",
     "name": "Uiverse card — serious-badger-45",
     "category": "uiverse/cards",
-    "description": "Pinned Cards source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, inline SVG, embedded CSS. Upstream tags: card.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Shoh2008_serious-badger-45.html",
       "repository": "uiverse-io/galaxy",
@@ -66,22 +67,23 @@
     },
     "attribution": "Shoh2008 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/Shoh2008/serious-badger-45",
-    "implementation_prompt": "Evaluate Uiverse card — serious-badger-45 by Shoh2008. Inspect components/uiverse/Cards/Shoh2008_serious-badger-45.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse card — serious-badger-45 by Shoh2008. Inspect components/uiverse/Cards/Shoh2008_serious-badger-45.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, inline SVG, embedded CSS. Upstream design cues: card. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-cards-emmanuelh-dev_ugly-fly-91",
     "name": "Uiverse card — ugly-fly-91",
     "category": "uiverse/cards",
-    "description": "Pinned Cards source; individual behavior not yet qualified.",
+    "description": "Observed source: inline SVG. Upstream tags: instagram, card, tailwind.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/emmanuelh-dev_ugly-fly-91.html",
       "repository": "uiverse-io/galaxy",
@@ -105,22 +107,23 @@
     },
     "attribution": "emmanuelh-dev (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/emmanuelh-dev/ugly-fly-91",
-    "implementation_prompt": "Evaluate Uiverse card — ugly-fly-91 by emmanuelh-dev. Inspect components/uiverse/Cards/emmanuelh-dev_ugly-fly-91.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse card — ugly-fly-91 by emmanuelh-dev. Inspect components/uiverse/Cards/emmanuelh-dev_ugly-fly-91.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: inline SVG. Upstream design cues: instagram, card, tailwind.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-cards-javierrocadev_pretty-wasp-36",
     "name": "Uiverse card — pretty-wasp-36",
     "category": "uiverse/cards",
-    "description": "Pinned Cards source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, inline SVG, embedded CSS. Upstream tags: hover, card animation, article.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Javierrocadev_pretty-wasp-36.html",
       "repository": "uiverse-io/galaxy",
@@ -144,22 +147,23 @@
     },
     "attribution": "Javierrocadev (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/Javierrocadev/pretty-wasp-36",
-    "implementation_prompt": "Evaluate Uiverse card — pretty-wasp-36 by Javierrocadev. Inspect components/uiverse/Cards/Javierrocadev_pretty-wasp-36.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse card — pretty-wasp-36 by Javierrocadev. Inspect components/uiverse/Cards/Javierrocadev_pretty-wasp-36.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, inline SVG, embedded CSS. Upstream design cues: hover, card animation, article. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-cards-madflows_great-chipmunk-4",
     "name": "Uiverse card — great-chipmunk-4",
     "category": "uiverse/cards",
-    "description": "Pinned Cards source; individual behavior not yet qualified.",
+    "description": "Observed source: inline SVG, embedded CSS. Upstream tags: card.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Madflows_great-chipmunk-4.html",
       "repository": "uiverse-io/galaxy",
@@ -183,22 +187,23 @@
     },
     "attribution": "Madflows (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/Madflows/great-chipmunk-4",
-    "implementation_prompt": "Evaluate Uiverse card — great-chipmunk-4 by Madflows. Inspect components/uiverse/Cards/Madflows_great-chipmunk-4.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse card — great-chipmunk-4 by Madflows. Inspect components/uiverse/Cards/Madflows_great-chipmunk-4.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: inline SVG, embedded CSS. Upstream design cues: card.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-cards-alexruix_cold-cat-38",
     "name": "Uiverse card — cold-cat-38",
     "category": "uiverse/cards",
-    "description": "Pinned Cards source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: card.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/alexruix_cold-cat-38.html",
       "repository": "uiverse-io/galaxy",
@@ -222,22 +227,23 @@
     },
     "attribution": "alexruix (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/alexruix/cold-cat-38",
-    "implementation_prompt": "Evaluate Uiverse card — cold-cat-38 by alexruix. Inspect components/uiverse/Cards/alexruix_cold-cat-38.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse card — cold-cat-38 by alexruix. Inspect components/uiverse/Cards/alexruix_cold-cat-38.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: card.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-cards-vinodjangid07_silent-emu-97",
     "name": "Uiverse card — silent-emu-97",
     "category": "uiverse/cards",
-    "description": "Pinned Cards source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, inline SVG, embedded CSS, input markup. Upstream tags: gradient, card, social media, radio, rate, rating, feedback, icons.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/vinodjangid07_silent-emu-97.html",
       "repository": "uiverse-io/galaxy",
@@ -261,22 +267,23 @@
     },
     "attribution": "vinodjangid07 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/vinodjangid07/silent-emu-97",
-    "implementation_prompt": "Evaluate Uiverse card — silent-emu-97 by vinodjangid07. Inspect components/uiverse/Cards/vinodjangid07_silent-emu-97.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse card — silent-emu-97 by vinodjangid07. Inspect components/uiverse/Cards/vinodjangid07_silent-emu-97.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, inline SVG, embedded CSS, input markup. Upstream design cues: gradient, card, social media, radio, rate, rating, feedback, icons. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-cards-gagan-gv_afraid-otter-91",
     "name": "Uiverse card — afraid-otter-91",
     "category": "uiverse/cards",
-    "description": "Pinned Cards source; individual behavior not yet qualified.",
+    "description": "Observed source: inline SVG, embedded CSS. Upstream tags: card, hover, smooth, about me.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/gagan-gv_afraid-otter-91.html",
       "repository": "uiverse-io/galaxy",
@@ -300,22 +307,23 @@
     },
     "attribution": "gagan-gv (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/gagan-gv/afraid-otter-91",
-    "implementation_prompt": "Evaluate Uiverse card — afraid-otter-91 by gagan-gv. Inspect components/uiverse/Cards/gagan-gv_afraid-otter-91.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse card — afraid-otter-91 by gagan-gv. Inspect components/uiverse/Cards/gagan-gv_afraid-otter-91.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: inline SVG, embedded CSS. Upstream design cues: card, hover, smooth, about me.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-cards-laminelawal_white-wombat-4",
     "name": "Uiverse card — white-wombat-4",
     "category": "uiverse/cards",
-    "description": "Pinned Cards source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, embedded CSS. Upstream tags: card, iphone, widget.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/laminelawal_white-wombat-4.html",
       "repository": "uiverse-io/galaxy",
@@ -339,15 +347,16 @@
     },
     "attribution": "laminelawal (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/laminelawal/white-wombat-4",
-    "implementation_prompt": "Evaluate Uiverse card — white-wombat-4 by laminelawal. Inspect components/uiverse/Cards/laminelawal_white-wombat-4.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse card — white-wombat-4 by laminelawal. Inspect components/uiverse/Cards/laminelawal_white-wombat-4.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, embedded CSS. Upstream design cues: card, iphone, widget. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
@@ -393,7 +402,7 @@
     "id": "uiverse-cards-abrahamcalsin_grumpy-ape-40",
     "name": "Uiverse card — grumpy-ape-40",
     "category": "uiverse/cards",
-    "description": "Pinned Cards source; individual behavior not yet qualified.",
+    "description": "Observed source: inline SVG, embedded CSS. Upstream tags: card.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/abrahamcalsin_grumpy-ape-40.html",
       "repository": "uiverse-io/galaxy",
@@ -417,22 +426,23 @@
     },
     "attribution": "abrahamcalsin (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/abrahamcalsin/grumpy-ape-40",
-    "implementation_prompt": "Evaluate Uiverse card — grumpy-ape-40 by abrahamcalsin. Inspect components/uiverse/Cards/abrahamcalsin_grumpy-ape-40.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse card — grumpy-ape-40 by abrahamcalsin. Inspect components/uiverse/Cards/abrahamcalsin_grumpy-ape-40.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: inline SVG, embedded CSS. Upstream design cues: card.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-cards-kemboi-dun_slimy-chicken-73",
     "name": "Uiverse card — slimy-chicken-73",
     "category": "uiverse/cards",
-    "description": "Pinned Cards source; individual behavior not yet qualified.",
+    "description": "Observed source: inline SVG, embedded CSS. Upstream tags: simple, minimalist, card, hover.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Kemboi-Dun_slimy-chicken-73.html",
       "repository": "uiverse-io/galaxy",
@@ -456,15 +466,16 @@
     },
     "attribution": "Kemboi-Dun (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/Kemboi-Dun/slimy-chicken-73",
-    "implementation_prompt": "Evaluate Uiverse card — slimy-chicken-73 by Kemboi-Dun. Inspect components/uiverse/Cards/Kemboi-Dun_slimy-chicken-73.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse card — slimy-chicken-73 by Kemboi-Dun. Inspect components/uiverse/Cards/Kemboi-Dun_slimy-chicken-73.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: inline SVG, embedded CSS. Upstream design cues: simple, minimalist, card, hover.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
