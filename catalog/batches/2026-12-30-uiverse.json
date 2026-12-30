@@ -2881,7 +2881,7 @@
     "id": "uiverse-inputs-vinodjangid07_good-grasshopper-52",
     "name": "Uiverse input — good-grasshopper-52",
     "category": "uiverse/inputs",
-    "description": "Pinned Inputs source; individual behavior not yet qualified.",
+    "description": "Observed source: inline SVG, embedded CSS, input markup. Upstream tags: input, Microphone, search, search bar.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/vinodjangid07_good-grasshopper-52.html",
       "repository": "uiverse-io/galaxy",
@@ -2905,22 +2905,23 @@
     },
     "attribution": "vinodjangid07 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/vinodjangid07/good-grasshopper-52",
-    "implementation_prompt": "Evaluate Uiverse input — good-grasshopper-52 by vinodjangid07. Inspect components/uiverse/Inputs/vinodjangid07_good-grasshopper-52.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse input — good-grasshopper-52 by vinodjangid07. Inspect components/uiverse/Inputs/vinodjangid07_good-grasshopper-52.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: inline SVG, embedded CSS, input markup. Upstream design cues: input, Microphone, search, search bar.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-inputs-lightandy1_spicy-gecko-96",
     "name": "Uiverse input — spicy-gecko-96",
     "category": "uiverse/inputs",
-    "description": "Pinned Inputs source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, embedded CSS, input markup. Upstream tags: simple, animation, login, email, input, dark.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/LightAndy1_spicy-gecko-96.html",
       "repository": "uiverse-io/galaxy",
@@ -2944,22 +2945,23 @@
     },
     "attribution": "LightAndy1 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/LightAndy1/spicy-gecko-96",
-    "implementation_prompt": "Evaluate Uiverse input — spicy-gecko-96 by LightAndy1. Inspect components/uiverse/Inputs/LightAndy1_spicy-gecko-96.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse input — spicy-gecko-96 by LightAndy1. Inspect components/uiverse/Inputs/LightAndy1_spicy-gecko-96.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, embedded CSS, input markup. Upstream design cues: simple, animation, login, email, input, dark. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-inputs-jaydipprajapati1910_shy-turkey-95",
     "name": "Uiverse input — shy-turkey-95",
     "category": "uiverse/inputs",
-    "description": "Pinned Inputs source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, embedded CSS, input markup. Upstream tags: animation, input.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/JaydipPrajapati1910_shy-turkey-95.html",
       "repository": "uiverse-io/galaxy",
@@ -2983,22 +2985,23 @@
     },
     "attribution": "JaydipPrajapati1910 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/JaydipPrajapati1910/shy-turkey-95",
-    "implementation_prompt": "Evaluate Uiverse input — shy-turkey-95 by JaydipPrajapati1910. Inspect components/uiverse/Inputs/JaydipPrajapati1910_shy-turkey-95.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse input — shy-turkey-95 by JaydipPrajapati1910. Inspect components/uiverse/Inputs/JaydipPrajapati1910_shy-turkey-95.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, embedded CSS, input markup. Upstream design cues: animation, input. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-inputs-1osm_pretty-frog-15",
     "name": "Uiverse input — pretty-frog-15",
     "category": "uiverse/inputs",
-    "description": "Pinned Inputs source; individual behavior not yet qualified.",
+    "description": "Observed source: inline SVG, embedded CSS, input markup. Upstream tags: input, message, send.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/1osm_pretty-frog-15.html",
       "repository": "uiverse-io/galaxy",
@@ -3022,22 +3025,23 @@
     },
     "attribution": "1osm (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/1osm/pretty-frog-15",
-    "implementation_prompt": "Evaluate Uiverse input — pretty-frog-15 by 1osm. Inspect components/uiverse/Inputs/1osm_pretty-frog-15.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse input — pretty-frog-15 by 1osm. Inspect components/uiverse/Inputs/1osm_pretty-frog-15.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: inline SVG, embedded CSS, input markup. Upstream design cues: input, message, send.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-inputs-minka1902_neat-bear-54",
     "name": "Uiverse input — neat-bear-54",
     "category": "uiverse/inputs",
-    "description": "Pinned Inputs source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS, input markup. Upstream tags: input, code, click, border, html, css, css effect.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/Minka1902_neat-bear-54.html",
       "repository": "uiverse-io/galaxy",
@@ -3061,22 +3065,23 @@
     },
     "attribution": "Minka1902 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/Minka1902/neat-bear-54",
-    "implementation_prompt": "Evaluate Uiverse input — neat-bear-54 by Minka1902. Inspect components/uiverse/Inputs/Minka1902_neat-bear-54.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse input — neat-bear-54 by Minka1902. Inspect components/uiverse/Inputs/Minka1902_neat-bear-54.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS, input markup. Upstream design cues: input, code, click, border, html, css, css effect.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-inputs-seyed-mohsen-mousavi_chatty-frog-63",
     "name": "Uiverse input — chatty-frog-63",
     "category": "uiverse/inputs",
-    "description": "Pinned Inputs source; individual behavior not yet qualified.",
+    "description": "Observed source: inline SVG, embedded CSS, input markup. Upstream tags: input, sound, level.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/seyed-mohsen-mousavi_chatty-frog-63.html",
       "repository": "uiverse-io/galaxy",
@@ -3100,22 +3105,23 @@
     },
     "attribution": "seyed-mohsen-mousavi (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/seyed-mohsen-mousavi/chatty-frog-63",
-    "implementation_prompt": "Evaluate Uiverse input — chatty-frog-63 by seyed-mohsen-mousavi. Inspect components/uiverse/Inputs/seyed-mohsen-mousavi_chatty-frog-63.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse input — chatty-frog-63 by seyed-mohsen-mousavi. Inspect components/uiverse/Inputs/seyed-mohsen-mousavi_chatty-frog-63.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: inline SVG, embedded CSS, input markup. Upstream design cues: input, sound, level.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-inputs-desarrollo3hq5_yellow-goat-19",
     "name": "Uiverse input — yellow-goat-19",
     "category": "uiverse/inputs",
-    "description": "Pinned Inputs source; individual behavior not yet qualified.",
+    "description": "Observed source: inline SVG, input markup. Upstream tags: simple, login, form, input, account.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/Desarrollo3HQ5_yellow-goat-19.html",
       "repository": "uiverse-io/galaxy",
@@ -3139,22 +3145,23 @@
     },
     "attribution": "Desarrollo3HQ5 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/Desarrollo3HQ5/yellow-goat-19",
-    "implementation_prompt": "Evaluate Uiverse input — yellow-goat-19 by Desarrollo3HQ5. Inspect components/uiverse/Inputs/Desarrollo3HQ5_yellow-goat-19.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse input — yellow-goat-19 by Desarrollo3HQ5. Inspect components/uiverse/Inputs/Desarrollo3HQ5_yellow-goat-19.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: inline SVG, input markup. Upstream design cues: simple, login, form, input, account.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-inputs-mowalee_wet-bobcat-17",
     "name": "Uiverse input — wet-bobcat-17",
     "category": "uiverse/inputs",
-    "description": "Pinned Inputs source; individual behavior not yet qualified.",
+    "description": "Observed source: inline SVG, input markup. Upstream tags: simple, input, tailwind, tailwindcss.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/mowalee_wet-bobcat-17.html",
       "repository": "uiverse-io/galaxy",
@@ -3178,22 +3185,23 @@
     },
     "attribution": "mowalee (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/mowalee/wet-bobcat-17",
-    "implementation_prompt": "Evaluate Uiverse input — wet-bobcat-17 by mowalee. Inspect components/uiverse/Inputs/mowalee_wet-bobcat-17.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse input — wet-bobcat-17 by mowalee. Inspect components/uiverse/Inputs/mowalee_wet-bobcat-17.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: inline SVG, input markup. Upstream design cues: simple, input, tailwind, tailwindcss.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-buttons-seyed-mohsen-mousavi_weak-parrot-44",
     "name": "Uiverse button — weak-parrot-44",
     "category": "uiverse/buttons",
-    "description": "Pinned Buttons source; individual behavior not yet qualified.",
+    "description": "Observed source: inline SVG. Upstream tags: gradient, button, hover.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/seyed-mohsen-mousavi_weak-parrot-44.html",
       "repository": "uiverse-io/galaxy",
@@ -3217,22 +3225,23 @@
     },
     "attribution": "seyed-mohsen-mousavi (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/seyed-mohsen-mousavi/weak-parrot-44",
-    "implementation_prompt": "Evaluate Uiverse button — weak-parrot-44 by seyed-mohsen-mousavi. Inspect components/uiverse/Buttons/seyed-mohsen-mousavi_weak-parrot-44.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse button — weak-parrot-44 by seyed-mohsen-mousavi. Inspect components/uiverse/Buttons/seyed-mohsen-mousavi_weak-parrot-44.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: inline SVG. Upstream design cues: gradient, button, hover.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-buttons-wang3616359git_bright-turkey-74",
     "name": "Uiverse button — bright-turkey-74",
     "category": "uiverse/buttons",
-    "description": "Pinned Buttons source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, embedded CSS. Upstream tags: button.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/wang3616359git_bright-turkey-74.html",
       "repository": "uiverse-io/galaxy",
@@ -3256,22 +3265,23 @@
     },
     "attribution": "wang3616359git (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/wang3616359git/bright-turkey-74",
-    "implementation_prompt": "Evaluate Uiverse button — bright-turkey-74 by wang3616359git. Inspect components/uiverse/Buttons/wang3616359git_bright-turkey-74.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse button — bright-turkey-74 by wang3616359git. Inspect components/uiverse/Buttons/wang3616359git_bright-turkey-74.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, embedded CSS. Upstream design cues: button. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-buttons-r7chardgh_shaggy-octopus-89",
     "name": "Uiverse button — shaggy-octopus-89",
     "category": "uiverse/buttons",
-    "description": "Pinned Buttons source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, embedded CSS. Upstream tags: button, hover, glitch.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/r7chardgh_shaggy-octopus-89.html",
       "repository": "uiverse-io/galaxy",
@@ -3295,22 +3305,23 @@
     },
     "attribution": "r7chardgh (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/r7chardgh/shaggy-octopus-89",
-    "implementation_prompt": "Evaluate Uiverse button — shaggy-octopus-89 by r7chardgh. Inspect components/uiverse/Buttons/r7chardgh_shaggy-octopus-89.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse button — shaggy-octopus-89 by r7chardgh. Inspect components/uiverse/Buttons/r7chardgh_shaggy-octopus-89.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, embedded CSS. Upstream design cues: button, hover, glitch. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-buttons-ramdaniali_mean-cobra-4",
     "name": "Uiverse button — mean-cobra-4",
     "category": "uiverse/buttons",
-    "description": "Pinned Buttons source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: button.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/ramdaniAli_mean-cobra-4.html",
       "repository": "uiverse-io/galaxy",
@@ -3334,22 +3345,23 @@
     },
     "attribution": "ramdaniAli (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/ramdaniAli/mean-cobra-4",
-    "implementation_prompt": "Evaluate Uiverse button — mean-cobra-4 by ramdaniAli. Inspect components/uiverse/Buttons/ramdaniAli_mean-cobra-4.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse button — mean-cobra-4 by ramdaniAli. Inspect components/uiverse/Buttons/ramdaniAli_mean-cobra-4.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: button.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-buttons-cssbuttons-io_plastic-mule-29",
     "name": "Uiverse button — plastic-mule-29",
     "category": "uiverse/buttons",
-    "description": "Pinned Buttons source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: button.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/cssbuttons-io_plastic-mule-29.html",
       "repository": "uiverse-io/galaxy",
@@ -3373,22 +3385,23 @@
     },
     "attribution": "cssbuttons-io (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/cssbuttons-io/plastic-mule-29",
-    "implementation_prompt": "Evaluate Uiverse button — plastic-mule-29 by cssbuttons-io. Inspect components/uiverse/Buttons/cssbuttons-io_plastic-mule-29.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse button — plastic-mule-29 by cssbuttons-io. Inspect components/uiverse/Buttons/cssbuttons-io_plastic-mule-29.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: button.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-buttons-adamgiebl_curly-wombat-58",
     "name": "Uiverse button — curly-wombat-58",
     "category": "uiverse/buttons",
-    "description": "Pinned Buttons source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: button.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/adamgiebl_curly-wombat-58.html",
       "repository": "uiverse-io/galaxy",
@@ -3412,22 +3425,23 @@
     },
     "attribution": "adamgiebl (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/adamgiebl/curly-wombat-58",
-    "implementation_prompt": "Evaluate Uiverse button — curly-wombat-58 by adamgiebl. Inspect components/uiverse/Buttons/adamgiebl_curly-wombat-58.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse button — curly-wombat-58 by adamgiebl. Inspect components/uiverse/Buttons/adamgiebl_curly-wombat-58.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: button.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-buttons-mawi-man_curvy-tiger-34",
     "name": "Uiverse button — curvy-tiger-34",
     "category": "uiverse/buttons",
-    "description": "Pinned Buttons source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, embedded CSS. Upstream tags: button, interactive, hover effects, ui components, css animations, ripple effect, glassy, modern design.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mawi-man_curvy-tiger-34.html",
       "repository": "uiverse-io/galaxy",
@@ -3451,15 +3465,16 @@
     },
     "attribution": "mawi-man (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/mawi-man/curvy-tiger-34",
-    "implementation_prompt": "Evaluate Uiverse button — curvy-tiger-34 by mawi-man. Inspect components/uiverse/Buttons/mawi-man_curvy-tiger-34.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse button — curvy-tiger-34 by mawi-man. Inspect components/uiverse/Buttons/mawi-man_curvy-tiger-34.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, embedded CSS. Upstream design cues: button, interactive, hover effects, ui components, css animations, ripple effect, glassy, modern design. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
