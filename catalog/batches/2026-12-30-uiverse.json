@@ -1081,7 +1081,7 @@
     "id": "uiverse-patterns-mobinkakei_tidy-cheetah-71",
     "name": "Uiverse background — tidy-cheetah-71",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, embedded CSS. Upstream tags: simple, blue, black, pattern.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/mobinkakei_tidy-cheetah-71.html",
       "repository": "uiverse-io/galaxy",
@@ -1105,22 +1105,23 @@
     },
     "attribution": "mobinkakei (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/mobinkakei/tidy-cheetah-71",
-    "implementation_prompt": "Evaluate Uiverse background — tidy-cheetah-71 by mobinkakei. Inspect components/uiverse/Patterns/mobinkakei_tidy-cheetah-71.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — tidy-cheetah-71 by mobinkakei. Inspect components/uiverse/Patterns/mobinkakei_tidy-cheetah-71.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, embedded CSS. Upstream design cues: simple, blue, black, pattern. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-themrsami_old-snail-13",
     "name": "Uiverse background — old-snail-13",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: simple, purple, creative, themrsami, pattern.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/themrsami_old-snail-13.html",
       "repository": "uiverse-io/galaxy",
@@ -1144,22 +1145,23 @@
     },
     "attribution": "themrsami (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/themrsami/old-snail-13",
-    "implementation_prompt": "Evaluate Uiverse background — old-snail-13 by themrsami. Inspect components/uiverse/Patterns/themrsami_old-snail-13.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — old-snail-13 by themrsami. Inspect components/uiverse/Patterns/themrsami_old-snail-13.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: simple, purple, creative, themrsami, pattern.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-csemszepp_smart-ladybug-43",
     "name": "Uiverse background — smart-ladybug-43",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: simple, material design, pattern, honeycomb.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/csemszepp_smart-ladybug-43.html",
       "repository": "uiverse-io/galaxy",
@@ -1183,22 +1185,23 @@
     },
     "attribution": "csemszepp (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/csemszepp/smart-ladybug-43",
-    "implementation_prompt": "Evaluate Uiverse background — smart-ladybug-43 by csemszepp. Inspect components/uiverse/Patterns/csemszepp_smart-ladybug-43.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — smart-ladybug-43 by csemszepp. Inspect components/uiverse/Patterns/csemszepp_smart-ladybug-43.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: simple, material design, pattern, honeycomb.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-aspenbranch_thin-bulldog-22",
     "name": "Uiverse background — thin-bulldog-22",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: simple, white, pattern.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/AspenBranch_thin-bulldog-22.html",
       "repository": "uiverse-io/galaxy",
@@ -1222,22 +1225,23 @@
     },
     "attribution": "AspenBranch (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/AspenBranch/thin-bulldog-22",
-    "implementation_prompt": "Evaluate Uiverse background — thin-bulldog-22 by AspenBranch. Inspect components/uiverse/Patterns/AspenBranch_thin-bulldog-22.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — thin-bulldog-22 by AspenBranch. Inspect components/uiverse/Patterns/AspenBranch_thin-bulldog-22.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: simple, white, pattern.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-kennyotsu_terrible-sloth-75",
     "name": "Uiverse background — terrible-sloth-75",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: simple, pink, pattern, dog bone.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/kennyotsu_terrible-sloth-75.html",
       "repository": "uiverse-io/galaxy",
@@ -1261,22 +1265,23 @@
     },
     "attribution": "kennyotsu (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/kennyotsu/terrible-sloth-75",
-    "implementation_prompt": "Evaluate Uiverse background — terrible-sloth-75 by kennyotsu. Inspect components/uiverse/Patterns/kennyotsu_terrible-sloth-75.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — terrible-sloth-75 by kennyotsu. Inspect components/uiverse/Patterns/kennyotsu_terrible-sloth-75.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: simple, pink, pattern, dog bone.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-priyanshugupta28_rare-cow-19",
     "name": "Uiverse background — rare-cow-19",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: simple, material design, pattern.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/PriyanshuGupta28_rare-cow-19.html",
       "repository": "uiverse-io/galaxy",
@@ -1300,22 +1305,23 @@
     },
     "attribution": "PriyanshuGupta28 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/PriyanshuGupta28/rare-cow-19",
-    "implementation_prompt": "Evaluate Uiverse background — rare-cow-19 by PriyanshuGupta28. Inspect components/uiverse/Patterns/PriyanshuGupta28_rare-cow-19.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — rare-cow-19 by PriyanshuGupta28. Inspect components/uiverse/Patterns/PriyanshuGupta28_rare-cow-19.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: simple, material design, pattern.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-ayman-ashine_wicked-tiger-22",
     "name": "Uiverse background — wicked-tiger-22",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: 3d, creative, pattern.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/ayman-ashine_wicked-tiger-22.html",
       "repository": "uiverse-io/galaxy",
@@ -1339,22 +1345,23 @@
     },
     "attribution": "ayman-ashine (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/ayman-ashine/wicked-tiger-22",
-    "implementation_prompt": "Evaluate Uiverse background — wicked-tiger-22 by ayman-ashine. Inspect components/uiverse/Patterns/ayman-ashine_wicked-tiger-22.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — wicked-tiger-22 by ayman-ashine. Inspect components/uiverse/Patterns/ayman-ashine_wicked-tiger-22.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: 3d, creative, pattern.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-alexruix_blue-kangaroo-55",
     "name": "Uiverse background — blue-kangaroo-55",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: simple, green, arrow, pattern.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/alexruix_blue-kangaroo-55.html",
       "repository": "uiverse-io/galaxy",
@@ -1378,22 +1385,23 @@
     },
     "attribution": "alexruix (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/alexruix/blue-kangaroo-55",
-    "implementation_prompt": "Evaluate Uiverse background — blue-kangaroo-55 by alexruix. Inspect components/uiverse/Patterns/alexruix_blue-kangaroo-55.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — blue-kangaroo-55 by alexruix. Inspect components/uiverse/Patterns/alexruix_blue-kangaroo-55.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: simple, green, arrow, pattern.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-adamgiebl_curvy-earwig-79",
     "name": "Uiverse background — curvy-earwig-79",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: grid, pattern, checkered, chess.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/adamgiebl_curvy-earwig-79.html",
       "repository": "uiverse-io/galaxy",
@@ -1417,22 +1425,23 @@
     },
     "attribution": "adamgiebl (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/adamgiebl/curvy-earwig-79",
-    "implementation_prompt": "Evaluate Uiverse background — curvy-earwig-79 by adamgiebl. Inspect components/uiverse/Patterns/adamgiebl_curvy-earwig-79.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — curvy-earwig-79 by adamgiebl. Inspect components/uiverse/Patterns/adamgiebl_curvy-earwig-79.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: grid, pattern, checkered, chess.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-elijahgummer_hungry-bullfrog-10",
     "name": "Uiverse background — hungry-bullfrog-10",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: simple, material design, green, blue, minimalist, gradient, pattern.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/elijahgummer_hungry-bullfrog-10.html",
       "repository": "uiverse-io/galaxy",
@@ -1456,22 +1465,23 @@
     },
     "attribution": "elijahgummer (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/elijahgummer/hungry-bullfrog-10",
-    "implementation_prompt": "Evaluate Uiverse background — hungry-bullfrog-10 by elijahgummer. Inspect components/uiverse/Patterns/elijahgummer_hungry-bullfrog-10.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — hungry-bullfrog-10 by elijahgummer. Inspect components/uiverse/Patterns/elijahgummer_hungry-bullfrog-10.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: simple, material design, green, blue, minimalist, gradient, pattern.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-souravbandyopadhyay_foolish-mole-21",
     "name": "Uiverse background — foolish-mole-21",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: simple, material design, blue, smooth, share, pattern.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/SouravBandyopadhyay_foolish-mole-21.html",
       "repository": "uiverse-io/galaxy",
@@ -1495,22 +1505,23 @@
     },
     "attribution": "SouravBandyopadhyay (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/SouravBandyopadhyay/foolish-mole-21",
-    "implementation_prompt": "Evaluate Uiverse background — foolish-mole-21 by SouravBandyopadhyay. Inspect components/uiverse/Patterns/SouravBandyopadhyay_foolish-mole-21.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — foolish-mole-21 by SouravBandyopadhyay. Inspect components/uiverse/Patterns/SouravBandyopadhyay_foolish-mole-21.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: simple, material design, blue, smooth, share, pattern.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-uiverse-astronaut_splendid-goat-87",
     "name": "Uiverse background — splendid-goat-87",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: gray, pattern, chess, checked, squares.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/uiverse-astronaut_splendid-goat-87.html",
       "repository": "uiverse-io/galaxy",
@@ -1534,22 +1545,23 @@
     },
     "attribution": "uiverse-astronaut (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/uiverse-astronaut/splendid-goat-87",
-    "implementation_prompt": "Evaluate Uiverse background — splendid-goat-87 by uiverse-astronaut. Inspect components/uiverse/Patterns/uiverse-astronaut_splendid-goat-87.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — splendid-goat-87 by uiverse-astronaut. Inspect components/uiverse/Patterns/uiverse-astronaut_splendid-goat-87.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: gray, pattern, chess, checked, squares.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-juanes200122_tame-wasp-3",
     "name": "Uiverse background — tame-wasp-3",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: simple, blue, pattern.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/Juanes200122_tame-wasp-3.html",
       "repository": "uiverse-io/galaxy",
@@ -1573,22 +1585,23 @@
     },
     "attribution": "Juanes200122 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/Juanes200122/tame-wasp-3",
-    "implementation_prompt": "Evaluate Uiverse background — tame-wasp-3 by Juanes200122. Inspect components/uiverse/Patterns/Juanes200122_tame-wasp-3.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — tame-wasp-3 by Juanes200122. Inspect components/uiverse/Patterns/Juanes200122_tame-wasp-3.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: simple, blue, pattern.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-artvelog_splendid-quail-83",
     "name": "Uiverse background — splendid-quail-83",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: paper, light, modern, pattern.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/artvelog_splendid-quail-83.html",
       "repository": "uiverse-io/galaxy",
@@ -1612,22 +1625,23 @@
     },
     "attribution": "artvelog (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/artvelog/splendid-quail-83",
-    "implementation_prompt": "Evaluate Uiverse background — splendid-quail-83 by artvelog. Inspect components/uiverse/Patterns/artvelog_splendid-quail-83.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — splendid-quail-83 by artvelog. Inspect components/uiverse/Patterns/artvelog_splendid-quail-83.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: paper, light, modern, pattern.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-aadium_fluffy-dolphin-60",
     "name": "Uiverse background — fluffy-dolphin-60",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: gradients, pattern, six, hexagons.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/aadium_fluffy-dolphin-60.html",
       "repository": "uiverse-io/galaxy",
@@ -1651,15 +1665,16 @@
     },
     "attribution": "aadium (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/aadium/fluffy-dolphin-60",
-    "implementation_prompt": "Evaluate Uiverse background — fluffy-dolphin-60 by aadium. Inspect components/uiverse/Patterns/aadium_fluffy-dolphin-60.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — fluffy-dolphin-60 by aadium. Inspect components/uiverse/Patterns/aadium_fluffy-dolphin-60.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: gradients, pattern, six, hexagons.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
