@@ -360,20 +360,20 @@
     }
   },
   {
-    "id": "uiverse-cards-0senno_warm-cheetah-38",
-    "name": "Uiverse card — warm-cheetah-38",
+    "id": "uiverse-cards-vinodjangid07_ordinary-crab-91",
+    "name": "Uiverse card — ordinary-crab-91",
     "category": "uiverse/cards",
-    "description": "Pinned Cards source; individual behavior not yet qualified.",
+    "description": "Observed source: inline SVG, embedded CSS, input markup. Upstream tags: form, card, hover, radio, gender, buttons.",
     "source": {
-      "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/0senno_warm-cheetah-38.html",
+      "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/vinodjangid07_ordinary-crab-91.html",
       "repository": "uiverse-io/galaxy",
-      "path": "Cards/0senno_warm-cheetah-38.html",
+      "path": "Cards/vinodjangid07_ordinary-crab-91.html",
       "revision": "adbd2adde0a299a3956ea288fb444ec01891ca41",
-      "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/0senno_warm-cheetah-38.html",
-      "upstream_blob_sha": "0199d01536b86bac780f29bca3506c8a7b6bc86d",
-      "library_path": "components/uiverse/Cards/0senno_warm-cheetah-38.html",
+      "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/vinodjangid07_ordinary-crab-91.html",
+      "upstream_blob_sha": "03d7a3f3564094d55d4860de6ea5fabc594af6cc",
+      "library_path": "components/uiverse/Cards/vinodjangid07_ordinary-crab-91.html",
       "hash_subject": "upstream Git blob",
-      "bytes": 6125
+      "bytes": 6684
     },
     "framework": [
       "HTML/CSS (upstream collection)"
@@ -385,17 +385,18 @@
       "notes": "Original repository license retained; separate asset and dependency rights need review.",
       "redistribution_allowed": true
     },
-    "attribution": "0senno (filename-derived), Uiverse.io; retain original attribution and license.",
-    "preview_url": "https://uiverse.io/0senno/warm-cheetah-38",
-    "implementation_prompt": "Evaluate Uiverse card — warm-cheetah-38 by 0senno. Inspect components/uiverse/Cards/0senno_warm-cheetah-38.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "attribution": "vinodjangid07 (filename-derived), Uiverse.io; retain original attribution and license.",
+    "preview_url": "https://uiverse.io/vinodjangid07/ordinary-crab-91",
+    "implementation_prompt": "Evaluate Uiverse card — ordinary-crab-91 by vinodjangid07. Inspect components/uiverse/Cards/vinodjangid07_ordinary-crab-91.html at its pinned source. Present actual host content or product information; preserve semantic structure and hierarchy. Design cues: form, card, hover, radio, gender, buttons. Preserve author and MIT notice; scope CSS, map host tokens, inspect assets and dependencies before use, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
@@ -679,20 +680,20 @@
     }
   },
   {
-    "id": "uiverse-cards-i_vickykrishna_bitter-ladybug-48",
-    "name": "Uiverse card — bitter-ladybug-48",
+    "id": "uiverse-cards-javierrocadev_stupid-baboon-34",
+    "name": "Uiverse card — stupid-baboon-34",
     "category": "uiverse/cards",
-    "description": "Pinned Cards source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, inline SVG, embedded CSS. Upstream tags: card, star, moon, rotate, keyframes, rocket.",
     "source": {
-      "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/i_vickykrishna_bitter-ladybug-48.html",
+      "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Javierrocadev_stupid-baboon-34.html",
       "repository": "uiverse-io/galaxy",
-      "path": "Cards/i_vickykrishna_bitter-ladybug-48.html",
+      "path": "Cards/Javierrocadev_stupid-baboon-34.html",
       "revision": "adbd2adde0a299a3956ea288fb444ec01891ca41",
-      "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/i_vickykrishna_bitter-ladybug-48.html",
-      "upstream_blob_sha": "04fb22ee2c663cea92d6f91006dd11b9d69670db",
-      "library_path": "components/uiverse/Cards/i_vickykrishna_bitter-ladybug-48.html",
+      "source_code_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/Javierrocadev_stupid-baboon-34.html",
+      "upstream_blob_sha": "03e1a8d5e9822cbb7989d40ac3c7164310168244",
+      "library_path": "components/uiverse/Cards/Javierrocadev_stupid-baboon-34.html",
       "hash_subject": "upstream Git blob",
-      "bytes": 6712
+      "bytes": 4471
     },
     "framework": [
       "HTML/CSS (upstream collection)"
@@ -704,17 +705,18 @@
       "notes": "Original repository license retained; separate asset and dependency rights need review.",
       "redistribution_allowed": true
     },
-    "attribution": "i_vickykrishna (filename-derived), Uiverse.io; retain original attribution and license.",
-    "preview_url": "https://uiverse.io/i_vickykrishna/bitter-ladybug-48",
-    "implementation_prompt": "Evaluate Uiverse card — bitter-ladybug-48 by i_vickykrishna. Inspect components/uiverse/Cards/i_vickykrishna_bitter-ladybug-48.html at its pinned source. Present actual host content or product information; keep the title, primary action and data hierarchy clear. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "attribution": "Javierrocadev (filename-derived), Uiverse.io; retain original attribution and license.",
+    "preview_url": "https://uiverse.io/Javierrocadev/stupid-baboon-34",
+    "implementation_prompt": "Evaluate Uiverse card — stupid-baboon-34 by Javierrocadev. Inspect components/uiverse/Cards/Javierrocadev_stupid-baboon-34.html at its pinned source. Present actual host content or product information; preserve semantic structure and hierarchy. Design cues: card, star, moon, rotate, keyframes, rocket. Support reduced motion. Preserve author and MIT notice; scope CSS, map host tokens, inspect assets and dependencies before use, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
