@@ -3481,7 +3481,7 @@
     "id": "uiverse-buttons-absolutestrange_tame-hound-16",
     "name": "Uiverse button — tame-hound-16",
     "category": "uiverse/buttons",
-    "description": "Pinned Buttons source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: button.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/absoluteSTrange_tame-hound-16.html",
       "repository": "uiverse-io/galaxy",
@@ -3505,22 +3505,23 @@
     },
     "attribution": "absoluteSTrange (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/absoluteSTrange/tame-hound-16",
-    "implementation_prompt": "Evaluate Uiverse button — tame-hound-16 by absoluteSTrange. Inspect components/uiverse/Buttons/absoluteSTrange_tame-hound-16.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse button — tame-hound-16 by absoluteSTrange. Inspect components/uiverse/Buttons/absoluteSTrange_tame-hound-16.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: button.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-buttons-tarantino421_slimy-newt-73",
     "name": "Uiverse button — slimy-newt-73",
     "category": "uiverse/buttons",
-    "description": "Pinned Buttons source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, embedded CSS. Upstream tags: button, hover button, snow.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/tarantino421_slimy-newt-73.html",
       "repository": "uiverse-io/galaxy",
@@ -3544,22 +3545,23 @@
     },
     "attribution": "tarantino421 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/tarantino421/slimy-newt-73",
-    "implementation_prompt": "Evaluate Uiverse button — slimy-newt-73 by tarantino421. Inspect components/uiverse/Buttons/tarantino421_slimy-newt-73.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse button — slimy-newt-73 by tarantino421. Inspect components/uiverse/Buttons/tarantino421_slimy-newt-73.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, embedded CSS. Upstream design cues: button, hover button, snow. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-buttons-mrhyddenn_unlucky-wolverine-36",
     "name": "Uiverse button — unlucky-wolverine-36",
     "category": "uiverse/buttons",
-    "description": "Pinned Buttons source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, embedded CSS. Upstream tags: button.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mrhyddenn_unlucky-wolverine-36.html",
       "repository": "uiverse-io/galaxy",
@@ -3583,22 +3585,23 @@
     },
     "attribution": "mrhyddenn (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/mrhyddenn/unlucky-wolverine-36",
-    "implementation_prompt": "Evaluate Uiverse button — unlucky-wolverine-36 by mrhyddenn. Inspect components/uiverse/Buttons/mrhyddenn_unlucky-wolverine-36.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse button — unlucky-wolverine-36 by mrhyddenn. Inspect components/uiverse/Buttons/mrhyddenn_unlucky-wolverine-36.html at its pinned source. Bind authorized host action, with semantic button and disabled/pending behavior. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, embedded CSS. Upstream design cues: button. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-loaders-alexruix_nervous-sheep-18",
     "name": "Uiverse loader — nervous-sheep-18",
     "category": "uiverse/loaders",
-    "description": "Pinned loaders source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, embedded CSS. Upstream tags: loader, bars.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/alexruix_nervous-sheep-18.html",
       "repository": "uiverse-io/galaxy",
@@ -3622,22 +3625,23 @@
     },
     "attribution": "alexruix (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/alexruix/nervous-sheep-18",
-    "implementation_prompt": "Evaluate Uiverse loader — nervous-sheep-18 by alexruix. Inspect components/uiverse/loaders/alexruix_nervous-sheep-18.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse loader — nervous-sheep-18 by alexruix. Inspect components/uiverse/loaders/alexruix_nervous-sheep-18.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, embedded CSS. Upstream design cues: loader, bars. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-loaders-cybercom682_slippery-bulldog-47",
     "name": "Uiverse loader — slippery-bulldog-47",
     "category": "uiverse/loaders",
-    "description": "Pinned loaders source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, embedded CSS. Upstream tags: animation, loader, magnet.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Cybercom682_slippery-bulldog-47.html",
       "repository": "uiverse-io/galaxy",
@@ -3661,22 +3665,23 @@
     },
     "attribution": "Cybercom682 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/Cybercom682/slippery-bulldog-47",
-    "implementation_prompt": "Evaluate Uiverse loader — slippery-bulldog-47 by Cybercom682. Inspect components/uiverse/loaders/Cybercom682_slippery-bulldog-47.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse loader — slippery-bulldog-47 by Cybercom682. Inspect components/uiverse/loaders/Cybercom682_slippery-bulldog-47.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, embedded CSS. Upstream design cues: animation, loader, magnet. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-loaders-bundui_fat-jellyfish-70",
     "name": "Uiverse loader — fat-jellyfish-70",
     "category": "uiverse/loaders",
-    "description": "Pinned loaders source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, inline SVG. Upstream tags: card, loader, placeholder, card template, card animation, tailwindcss, skeleton.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/bundui_fat-jellyfish-70.html",
       "repository": "uiverse-io/galaxy",
@@ -3700,22 +3705,23 @@
     },
     "attribution": "bundui (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/bundui/fat-jellyfish-70",
-    "implementation_prompt": "Evaluate Uiverse loader — fat-jellyfish-70 by bundui. Inspect components/uiverse/loaders/bundui_fat-jellyfish-70.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse loader — fat-jellyfish-70 by bundui. Inspect components/uiverse/loaders/bundui_fat-jellyfish-70.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, inline SVG. Upstream design cues: card, loader, placeholder, card template, card animation, tailwindcss, skeleton. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-loaders-subaashbala_average-horse-18",
     "name": "Uiverse loader — average-horse-18",
     "category": "uiverse/loaders",
-    "description": "Pinned loaders source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, inline SVG, embedded CSS. Upstream tags: loader.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Subaashbala_average-horse-18.html",
       "repository": "uiverse-io/galaxy",
@@ -3739,22 +3745,23 @@
     },
     "attribution": "Subaashbala (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/Subaashbala/average-horse-18",
-    "implementation_prompt": "Evaluate Uiverse loader — average-horse-18 by Subaashbala. Inspect components/uiverse/loaders/Subaashbala_average-horse-18.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse loader — average-horse-18 by Subaashbala. Inspect components/uiverse/loaders/Subaashbala_average-horse-18.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, inline SVG, embedded CSS. Upstream design cues: loader. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-loaders-shoh2008_thin-turkey-8",
     "name": "Uiverse loader — thin-turkey-8",
     "category": "uiverse/loaders",
-    "description": "Pinned loaders source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, embedded CSS. Upstream tags: loader.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Shoh2008_thin-turkey-8.html",
       "repository": "uiverse-io/galaxy",
@@ -3778,22 +3785,23 @@
     },
     "attribution": "Shoh2008 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/Shoh2008/thin-turkey-8",
-    "implementation_prompt": "Evaluate Uiverse loader — thin-turkey-8 by Shoh2008. Inspect components/uiverse/loaders/Shoh2008_thin-turkey-8.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse loader — thin-turkey-8 by Shoh2008. Inspect components/uiverse/loaders/Shoh2008_thin-turkey-8.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, embedded CSS. Upstream design cues: loader. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-loaders-gagan-gv_nervous-wasp-20",
     "name": "Uiverse loader — nervous-wasp-20",
     "category": "uiverse/loaders",
-    "description": "Pinned loaders source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, embedded CSS. Upstream tags: loading, loader, glow.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/gagan-gv_nervous-wasp-20.html",
       "repository": "uiverse-io/galaxy",
@@ -3817,22 +3825,23 @@
     },
     "attribution": "gagan-gv (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/gagan-gv/nervous-wasp-20",
-    "implementation_prompt": "Evaluate Uiverse loader — nervous-wasp-20 by gagan-gv. Inspect components/uiverse/loaders/gagan-gv_nervous-wasp-20.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse loader — nervous-wasp-20 by gagan-gv. Inspect components/uiverse/loaders/gagan-gv_nervous-wasp-20.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, embedded CSS. Upstream design cues: loading, loader, glow. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-loaders-vinodjangid07_sweet-jellyfish-62",
     "name": "Uiverse loader — sweet-jellyfish-62",
     "category": "uiverse/loaders",
-    "description": "Pinned loaders source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, inline SVG, embedded CSS. Upstream tags: animation, loading, loader.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/vinodjangid07_sweet-jellyfish-62.html",
       "repository": "uiverse-io/galaxy",
@@ -3856,22 +3865,23 @@
     },
     "attribution": "vinodjangid07 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/vinodjangid07/sweet-jellyfish-62",
-    "implementation_prompt": "Evaluate Uiverse loader — sweet-jellyfish-62 by vinodjangid07. Inspect components/uiverse/loaders/vinodjangid07_sweet-jellyfish-62.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse loader — sweet-jellyfish-62 by vinodjangid07. Inspect components/uiverse/loaders/vinodjangid07_sweet-jellyfish-62.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, inline SVG, embedded CSS. Upstream design cues: animation, loading, loader. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-loaders-deri-kurniawan_hot-bullfrog-96",
     "name": "Uiverse loader — hot-bullfrog-96",
     "category": "uiverse/loaders",
-    "description": "Pinned loaders source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion. Upstream tags: animation, minimalist, loading, loader, smooth, glow, animated, loading animation.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Deri-Kurniawan_hot-bullfrog-96.html",
       "repository": "uiverse-io/galaxy",
@@ -3895,22 +3905,23 @@
     },
     "attribution": "Deri-Kurniawan (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/Deri-Kurniawan/hot-bullfrog-96",
-    "implementation_prompt": "Evaluate Uiverse loader — hot-bullfrog-96 by Deri-Kurniawan. Inspect components/uiverse/loaders/Deri-Kurniawan_hot-bullfrog-96.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse loader — hot-bullfrog-96 by Deri-Kurniawan. Inspect components/uiverse/loaders/Deri-Kurniawan_hot-bullfrog-96.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion. Upstream design cues: animation, minimalist, loading, loader, smooth, glow, animated, loading animation. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-loaders-praashoo7_giant-mole-65",
     "name": "Uiverse loader — giant-mole-65",
     "category": "uiverse/loaders",
-    "description": "Pinned loaders source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, embedded CSS. Upstream tags: animation, loading, loader.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Praashoo7_giant-mole-65.html",
       "repository": "uiverse-io/galaxy",
@@ -3934,22 +3945,23 @@
     },
     "attribution": "Praashoo7 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/Praashoo7/giant-mole-65",
-    "implementation_prompt": "Evaluate Uiverse loader — giant-mole-65 by Praashoo7. Inspect components/uiverse/loaders/Praashoo7_giant-mole-65.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse loader — giant-mole-65 by Praashoo7. Inspect components/uiverse/loaders/Praashoo7_giant-mole-65.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, embedded CSS. Upstream design cues: animation, loading, loader. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-loaders-nawsome_terrible-dog-7",
     "name": "Uiverse loader — terrible-dog-7",
     "category": "uiverse/loaders",
-    "description": "Pinned loaders source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, inline SVG, embedded CSS. Upstream tags: loader.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/loaders/Nawsome_terrible-dog-7.html",
       "repository": "uiverse-io/galaxy",
@@ -3973,15 +3985,16 @@
     },
     "attribution": "Nawsome (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/Nawsome/terrible-dog-7",
-    "implementation_prompt": "Evaluate Uiverse loader — terrible-dog-7 by Nawsome. Inspect components/uiverse/loaders/Nawsome_terrible-dog-7.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse loader — terrible-dog-7 by Nawsome. Inspect components/uiverse/loaders/Nawsome_terrible-dog-7.html at its pinned source. Show real pending state, add accessible status and never infer completion from animation. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, inline SVG, embedded CSS. Upstream design cues: loader. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   }
 ]
