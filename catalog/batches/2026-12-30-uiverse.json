@@ -1681,7 +1681,7 @@
     "id": "uiverse-patterns-efrain2112_modern-skunk-55",
     "name": "Uiverse background — modern-skunk-55",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: simple, white, pattern.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/Efrain2112_modern-skunk-55.html",
       "repository": "uiverse-io/galaxy",
@@ -1705,22 +1705,23 @@
     },
     "attribution": "Efrain2112 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/Efrain2112/modern-skunk-55",
-    "implementation_prompt": "Evaluate Uiverse background — modern-skunk-55 by Efrain2112. Inspect components/uiverse/Patterns/Efrain2112_modern-skunk-55.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — modern-skunk-55 by Efrain2112. Inspect components/uiverse/Patterns/Efrain2112_modern-skunk-55.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: simple, white, pattern.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-badlywrittenstylesheet_fluffy-bear-71",
     "name": "Uiverse background — fluffy-bear-71",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: simple, gradient, modern, light&dark, clean, pattern.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/BadlyWrittenStylesheet_fluffy-bear-71.html",
       "repository": "uiverse-io/galaxy",
@@ -1744,22 +1745,23 @@
     },
     "attribution": "BadlyWrittenStylesheet (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/BadlyWrittenStylesheet/fluffy-bear-71",
-    "implementation_prompt": "Evaluate Uiverse background — fluffy-bear-71 by BadlyWrittenStylesheet. Inspect components/uiverse/Patterns/BadlyWrittenStylesheet_fluffy-bear-71.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — fluffy-bear-71 by BadlyWrittenStylesheet. Inspect components/uiverse/Patterns/BadlyWrittenStylesheet_fluffy-bear-71.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: simple, gradient, modern, light&dark, clean, pattern.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-jeremyssocial_afraid-sheep-52",
     "name": "Uiverse background — afraid-sheep-52",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, embedded CSS. Upstream tags: dark, animated, pattern.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/jeremyssocial_afraid-sheep-52.html",
       "repository": "uiverse-io/galaxy",
@@ -1783,22 +1785,23 @@
     },
     "attribution": "jeremyssocial (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/jeremyssocial/afraid-sheep-52",
-    "implementation_prompt": "Evaluate Uiverse background — afraid-sheep-52 by jeremyssocial. Inspect components/uiverse/Patterns/jeremyssocial_afraid-sheep-52.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — afraid-sheep-52 by jeremyssocial. Inspect components/uiverse/Patterns/jeremyssocial_afraid-sheep-52.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, embedded CSS. Upstream design cues: dark, animated, pattern. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-bocikond_strong-mayfly-90",
     "name": "Uiverse background — strong-mayfly-90",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: simple, pink, white, pattern.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/bociKond_strong-mayfly-90.html",
       "repository": "uiverse-io/galaxy",
@@ -1822,22 +1825,23 @@
     },
     "attribution": "bociKond (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/bociKond/strong-mayfly-90",
-    "implementation_prompt": "Evaluate Uiverse background — strong-mayfly-90 by bociKond. Inspect components/uiverse/Patterns/bociKond_strong-mayfly-90.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — strong-mayfly-90 by bociKond. Inspect components/uiverse/Patterns/bociKond_strong-mayfly-90.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: simple, pink, white, pattern.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-deri-kurniawan_spicy-ladybug-25",
     "name": "Uiverse background — spicy-ladybug-25",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: simple, material design, pattern.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/Deri-Kurniawan_spicy-ladybug-25.html",
       "repository": "uiverse-io/galaxy",
@@ -1861,22 +1865,23 @@
     },
     "attribution": "Deri-Kurniawan (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/Deri-Kurniawan/spicy-ladybug-25",
-    "implementation_prompt": "Evaluate Uiverse background — spicy-ladybug-25 by Deri-Kurniawan. Inspect components/uiverse/Patterns/Deri-Kurniawan_spicy-ladybug-25.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — spicy-ladybug-25 by Deri-Kurniawan. Inspect components/uiverse/Patterns/Deri-Kurniawan_spicy-ladybug-25.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: simple, material design, pattern.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-cybercom682_smooth-parrot-55",
     "name": "Uiverse background — smooth-parrot-55",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: simple, green, retro, pattern, analog.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/Cybercom682_smooth-parrot-55.html",
       "repository": "uiverse-io/galaxy",
@@ -1900,22 +1905,23 @@
     },
     "attribution": "Cybercom682 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/Cybercom682/smooth-parrot-55",
-    "implementation_prompt": "Evaluate Uiverse background — smooth-parrot-55 by Cybercom682. Inspect components/uiverse/Patterns/Cybercom682_smooth-parrot-55.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — smooth-parrot-55 by Cybercom682. Inspect components/uiverse/Patterns/Cybercom682_smooth-parrot-55.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: simple, green, retro, pattern, analog.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-amruthgowda91200_rotten-catfish-64",
     "name": "Uiverse background — rotten-catfish-64",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: simple, blue, minimalist, html, css, pattern.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/AmruthGowda91200_rotten-catfish-64.html",
       "repository": "uiverse-io/galaxy",
@@ -1939,22 +1945,23 @@
     },
     "attribution": "AmruthGowda91200 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/AmruthGowda91200/rotten-catfish-64",
-    "implementation_prompt": "Evaluate Uiverse background — rotten-catfish-64 by AmruthGowda91200. Inspect components/uiverse/Patterns/AmruthGowda91200_rotten-catfish-64.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — rotten-catfish-64 by AmruthGowda91200. Inspect components/uiverse/Patterns/AmruthGowda91200_rotten-catfish-64.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: simple, blue, minimalist, html, css, pattern.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-patterns-isweat-exe_ancient-bulldog-55",
     "name": "Uiverse background — ancient-bulldog-55",
     "category": "uiverse/patterns",
-    "description": "Pinned Patterns source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS. Upstream tags: material design, glassmorphism, success, pattern, background, 3D.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Patterns/iSweat-exe_ancient-bulldog-55.html",
       "repository": "uiverse-io/galaxy",
@@ -1978,22 +1985,23 @@
     },
     "attribution": "iSweat-exe (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/iSweat-exe/ancient-bulldog-55",
-    "implementation_prompt": "Evaluate Uiverse background — ancient-bulldog-55 by iSweat-exe. Inspect components/uiverse/Patterns/iSweat-exe_ancient-bulldog-55.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse background — ancient-bulldog-55 by iSweat-exe. Inspect components/uiverse/Patterns/iSweat-exe_ancient-bulldog-55.html at its pinned source. Adapt as a decorative hero or section background; protect foreground contrast and interaction; profile animation and repaint cost. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS. Upstream design cues: material design, glassmorphism, success, pattern, background, 3D.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-forms-anthonypreite_cowardly-cougar-44",
     "name": "Uiverse form — cowardly-cougar-44",
     "category": "uiverse/forms",
-    "description": "Pinned Forms source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS, input markup. Upstream tags: green, form, dark, Login, Spotify, duo-ton.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/AnthonyPreite_cowardly-cougar-44.html",
       "repository": "uiverse-io/galaxy",
@@ -2017,22 +2025,23 @@
     },
     "attribution": "AnthonyPreite (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/AnthonyPreite/cowardly-cougar-44",
-    "implementation_prompt": "Evaluate Uiverse form — cowardly-cougar-44 by AnthonyPreite. Inspect components/uiverse/Forms/AnthonyPreite_cowardly-cougar-44.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse form — cowardly-cougar-44 by AnthonyPreite. Inspect components/uiverse/Forms/AnthonyPreite_cowardly-cougar-44.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS, input markup. Upstream design cues: green, form, dark, Login, Spotify, duo-ton.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-forms-themrsami_orange-cat-97",
     "name": "Uiverse form — orange-cat-97",
     "category": "uiverse/forms",
-    "description": "Pinned Forms source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, input markup. Upstream tags: animation, login, form, modern, transition, click effect, input effect.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/themrsami_orange-cat-97.html",
       "repository": "uiverse-io/galaxy",
@@ -2056,22 +2065,23 @@
     },
     "attribution": "themrsami (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/themrsami/orange-cat-97",
-    "implementation_prompt": "Evaluate Uiverse form — orange-cat-97 by themrsami. Inspect components/uiverse/Forms/themrsami_orange-cat-97.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse form — orange-cat-97 by themrsami. Inspect components/uiverse/Forms/themrsami_orange-cat-97.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, input markup. Upstream design cues: animation, login, form, modern, transition, click effect, input effect. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-forms-boryanakrasteva_average-bear-68",
     "name": "Uiverse form — average-bear-68",
     "category": "uiverse/forms",
-    "description": "Pinned Forms source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS, input markup. Upstream tags: form.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/boryanakrasteva_average-bear-68.html",
       "repository": "uiverse-io/galaxy",
@@ -2095,22 +2105,23 @@
     },
     "attribution": "boryanakrasteva (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/boryanakrasteva/average-bear-68",
-    "implementation_prompt": "Evaluate Uiverse form — average-bear-68 by boryanakrasteva. Inspect components/uiverse/Forms/boryanakrasteva_average-bear-68.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse form — average-bear-68 by boryanakrasteva. Inspect components/uiverse/Forms/boryanakrasteva_average-bear-68.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS, input markup. Upstream design cues: form.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-forms-ahmed150up_fuzzy-mole-98",
     "name": "Uiverse form — fuzzy-mole-98",
     "category": "uiverse/forms",
-    "description": "Pinned Forms source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS, input markup. Upstream tags: login, form.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/ahmed150up_fuzzy-mole-98.html",
       "repository": "uiverse-io/galaxy",
@@ -2134,22 +2145,23 @@
     },
     "attribution": "ahmed150up (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/ahmed150up/fuzzy-mole-98",
-    "implementation_prompt": "Evaluate Uiverse form — fuzzy-mole-98 by ahmed150up. Inspect components/uiverse/Forms/ahmed150up_fuzzy-mole-98.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse form — fuzzy-mole-98 by ahmed150up. Inspect components/uiverse/Forms/ahmed150up_fuzzy-mole-98.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS, input markup. Upstream design cues: login, form.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-forms-rashadghzi_fat-husky-58",
     "name": "Uiverse form — fat-husky-58",
     "category": "uiverse/forms",
-    "description": "Pinned Forms source; individual behavior not yet qualified.",
+    "description": "Observed source: inline SVG, input markup. Upstream tags: simple, social, form, modern, tailwindcss.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/RashadGhzi_fat-husky-58.html",
       "repository": "uiverse-io/galaxy",
@@ -2173,22 +2185,23 @@
     },
     "attribution": "RashadGhzi (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/RashadGhzi/fat-husky-58",
-    "implementation_prompt": "Evaluate Uiverse form — fat-husky-58 by RashadGhzi. Inspect components/uiverse/Forms/RashadGhzi_fat-husky-58.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse form — fat-husky-58 by RashadGhzi. Inspect components/uiverse/Forms/RashadGhzi_fat-husky-58.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: inline SVG, input markup. Upstream design cues: simple, social, form, modern, tailwindcss.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-forms-reshades_pink-bobcat-64",
     "name": "Uiverse form — pink-bobcat-64",
     "category": "uiverse/forms",
-    "description": "Pinned Forms source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, inline SVG, embedded CSS, input markup. Upstream tags: OTP, form, animated, clean, verify, Verification.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/reshades_pink-bobcat-64.html",
       "repository": "uiverse-io/galaxy",
@@ -2212,22 +2225,23 @@
     },
     "attribution": "reshades (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/reshades/pink-bobcat-64",
-    "implementation_prompt": "Evaluate Uiverse form — pink-bobcat-64 by reshades. Inspect components/uiverse/Forms/reshades_pink-bobcat-64.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse form — pink-bobcat-64 by reshades. Inspect components/uiverse/Forms/reshades_pink-bobcat-64.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, inline SVG, embedded CSS, input markup. Upstream design cues: OTP, form, animated, clean, verify, Verification. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-forms-zanina-yassine_light-dragonfly-12",
     "name": "Uiverse form — light-dragonfly-12",
     "category": "uiverse/forms",
-    "description": "Pinned Forms source; individual behavior not yet qualified.",
+    "description": "Observed source: inline SVG, embedded CSS, input markup. Upstream tags: login, sign-in, form.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/zanina-yassine_light-dragonfly-12.html",
       "repository": "uiverse-io/galaxy",
@@ -2251,15 +2265,16 @@
     },
     "attribution": "zanina-yassine (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/zanina-yassine/light-dragonfly-12",
-    "implementation_prompt": "Evaluate Uiverse form — light-dragonfly-12 by zanina-yassine. Inspect components/uiverse/Forms/zanina-yassine_light-dragonfly-12.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse form — light-dragonfly-12 by zanina-yassine. Inspect components/uiverse/Forms/zanina-yassine_light-dragonfly-12.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: inline SVG, embedded CSS, input markup. Upstream design cues: login, sign-in, form.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
