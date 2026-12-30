@@ -2281,7 +2281,7 @@
     "id": "uiverse-forms-omar-alghaish_fluffy-cougar-42",
     "name": "Uiverse form — fluffy-cougar-42",
     "category": "uiverse/forms",
-    "description": "Pinned Forms source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS, input markup. Upstream tags: login, form.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/omar-alghaish_fluffy-cougar-42.html",
       "repository": "uiverse-io/galaxy",
@@ -2305,22 +2305,23 @@
     },
     "attribution": "omar-alghaish (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/omar-alghaish/fluffy-cougar-42",
-    "implementation_prompt": "Evaluate Uiverse form — fluffy-cougar-42 by omar-alghaish. Inspect components/uiverse/Forms/omar-alghaish_fluffy-cougar-42.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse form — fluffy-cougar-42 by omar-alghaish. Inspect components/uiverse/Forms/omar-alghaish_fluffy-cougar-42.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS, input markup. Upstream design cues: login, form.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-forms-bocikond_dull-mole-77",
     "name": "Uiverse form — dull-mole-77",
     "category": "uiverse/forms",
-    "description": "Pinned Forms source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS, input markup. Upstream tags: form, hover, focus, submit, label.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/bociKond_dull-mole-77.html",
       "repository": "uiverse-io/galaxy",
@@ -2344,22 +2345,23 @@
     },
     "attribution": "bociKond (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/bociKond/dull-mole-77",
-    "implementation_prompt": "Evaluate Uiverse form — dull-mole-77 by bociKond. Inspect components/uiverse/Forms/bociKond_dull-mole-77.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse form — dull-mole-77 by bociKond. Inspect components/uiverse/Forms/bociKond_dull-mole-77.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS, input markup. Upstream design cues: form, hover, focus, submit, label.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-forms-khelvers_honest-lionfish-67",
     "name": "Uiverse form — honest-lionfish-67",
     "category": "uiverse/forms",
-    "description": "Pinned Forms source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, inline SVG, embedded CSS, input markup. Upstream tags: form, input, login.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/KhelVers_honest-lionfish-67.html",
       "repository": "uiverse-io/galaxy",
@@ -2383,22 +2385,23 @@
     },
     "attribution": "KhelVers (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/KhelVers/honest-lionfish-67",
-    "implementation_prompt": "Evaluate Uiverse form — honest-lionfish-67 by KhelVers. Inspect components/uiverse/Forms/KhelVers_honest-lionfish-67.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse form — honest-lionfish-67 by KhelVers. Inspect components/uiverse/Forms/KhelVers_honest-lionfish-67.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, inline SVG, embedded CSS, input markup. Upstream design cues: form, input, login. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-forms-gharsh11032000_funny-badger-91",
     "name": "Uiverse form — funny-badger-91",
     "category": "uiverse/forms",
-    "description": "Pinned Forms source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS, input markup. Upstream tags: form, password, simple form, forgot password.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/gharsh11032000_funny-badger-91.html",
       "repository": "uiverse-io/galaxy",
@@ -2422,22 +2425,23 @@
     },
     "attribution": "gharsh11032000 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/gharsh11032000/funny-badger-91",
-    "implementation_prompt": "Evaluate Uiverse form — funny-badger-91 by gharsh11032000. Inspect components/uiverse/Forms/gharsh11032000_funny-badger-91.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse form — funny-badger-91 by gharsh11032000. Inspect components/uiverse/Forms/gharsh11032000_funny-badger-91.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS, input markup. Upstream design cues: form, password, simple form, forgot password.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-forms-sahilxkhadka_breezy-liger-0",
     "name": "Uiverse form — breezy-liger-0",
     "category": "uiverse/forms",
-    "description": "Pinned Forms source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS, input markup. Upstream tags: facebook, form, login , loginform.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/sahilxkhadka_breezy-liger-0.html",
       "repository": "uiverse-io/galaxy",
@@ -2461,22 +2465,23 @@
     },
     "attribution": "sahilxkhadka (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/sahilxkhadka/breezy-liger-0",
-    "implementation_prompt": "Evaluate Uiverse form — breezy-liger-0 by sahilxkhadka. Inspect components/uiverse/Forms/sahilxkhadka_breezy-liger-0.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse form — breezy-liger-0 by sahilxkhadka. Inspect components/uiverse/Forms/sahilxkhadka_breezy-liger-0.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS, input markup. Upstream design cues: facebook, form, login , loginform.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-forms-izoxvl_silly-moth-15",
     "name": "Uiverse form — silly-moth-15",
     "category": "uiverse/forms",
-    "description": "Pinned Forms source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, input markup. Upstream tags: simple, material design, login, purple, minimalist, button, form, card.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/iZOXVL_silly-moth-15.html",
       "repository": "uiverse-io/galaxy",
@@ -2500,22 +2505,23 @@
     },
     "attribution": "iZOXVL (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/iZOXVL/silly-moth-15",
-    "implementation_prompt": "Evaluate Uiverse form — silly-moth-15 by iZOXVL. Inspect components/uiverse/Forms/iZOXVL_silly-moth-15.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse form — silly-moth-15 by iZOXVL. Inspect components/uiverse/Forms/iZOXVL_silly-moth-15.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, input markup. Upstream design cues: simple, material design, login, purple, minimalist, button, form, card. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-forms-mi-series_funny-husky-80",
     "name": "Uiverse form — funny-husky-80",
     "category": "uiverse/forms",
-    "description": "Pinned Forms source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS, input markup. Upstream tags: material design, minimalist, form, checkbox, password, minimal, #button, password generator.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/mi-series_funny-husky-80.html",
       "repository": "uiverse-io/galaxy",
@@ -2539,22 +2545,23 @@
     },
     "attribution": "mi-series (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/mi-series/funny-husky-80",
-    "implementation_prompt": "Evaluate Uiverse form — funny-husky-80 by mi-series. Inspect components/uiverse/Forms/mi-series_funny-husky-80.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse form — funny-husky-80 by mi-series. Inspect components/uiverse/Forms/mi-series_funny-husky-80.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS, input markup. Upstream design cues: material design, minimalist, form, checkbox, password, minimal, #button, password generator.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-forms-mr-roy-alt_fat-kangaroo-51",
     "name": "Uiverse form — fat-kangaroo-51",
     "category": "uiverse/forms",
-    "description": "Pinned Forms source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS, input markup. Upstream tags: form, sign-up.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Forms/Mr-Roy-alt_fat-kangaroo-51.html",
       "repository": "uiverse-io/galaxy",
@@ -2578,22 +2585,23 @@
     },
     "attribution": "Mr-Roy-alt (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/Mr-Roy-alt/fat-kangaroo-51",
-    "implementation_prompt": "Evaluate Uiverse form — fat-kangaroo-51 by Mr-Roy-alt. Inspect components/uiverse/Forms/Mr-Roy-alt_fat-kangaroo-51.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse form — fat-kangaroo-51 by Mr-Roy-alt. Inspect components/uiverse/Forms/Mr-Roy-alt_fat-kangaroo-51.html at its pinned source. Use the visual pattern only. Bind labels, validation and submissions to the host. Never use sample authentication or payment handling. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS, input markup. Upstream design cues: form, sign-up.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-inputs-anniekoop_nasty-impala-89",
     "name": "Uiverse input — nasty-impala-89",
     "category": "uiverse/inputs",
-    "description": "Pinned Inputs source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS, input markup. Upstream tags: login, email, 3d, action, form, active, input, box-shadow.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/anniekoop_nasty-impala-89.html",
       "repository": "uiverse-io/galaxy",
@@ -2617,22 +2625,23 @@
     },
     "attribution": "anniekoop (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/anniekoop/nasty-impala-89",
-    "implementation_prompt": "Evaluate Uiverse input — nasty-impala-89 by anniekoop. Inspect components/uiverse/Inputs/anniekoop_nasty-impala-89.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse input — nasty-impala-89 by anniekoop. Inspect components/uiverse/Inputs/anniekoop_nasty-impala-89.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS, input markup. Upstream design cues: login, email, 3d, action, form, active, input, box-shadow.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-inputs-denswastaken_stupid-jellyfish-26",
     "name": "Uiverse input — stupid-jellyfish-26",
     "category": "uiverse/inputs",
-    "description": "Pinned Inputs source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS, input markup. Upstream tags: input, add.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/denswastaken_stupid-jellyfish-26.html",
       "repository": "uiverse-io/galaxy",
@@ -2656,22 +2665,23 @@
     },
     "attribution": "denswastaken (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/denswastaken/stupid-jellyfish-26",
-    "implementation_prompt": "Evaluate Uiverse input — stupid-jellyfish-26 by denswastaken. Inspect components/uiverse/Inputs/denswastaken_stupid-jellyfish-26.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse input — stupid-jellyfish-26 by denswastaken. Inspect components/uiverse/Inputs/denswastaken_stupid-jellyfish-26.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS, input markup. Upstream design cues: input, add.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-inputs-ayman-ashine_plastic-parrot-88",
     "name": "Uiverse input — plastic-parrot-88",
     "category": "uiverse/inputs",
-    "description": "Pinned Inputs source; individual behavior not yet qualified.",
+    "description": "Observed source: input markup. Upstream tags: input, tailwind, tailwindcss.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/ayman-ashine_plastic-parrot-88.html",
       "repository": "uiverse-io/galaxy",
@@ -2695,22 +2705,23 @@
     },
     "attribution": "ayman-ashine (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/ayman-ashine/plastic-parrot-88",
-    "implementation_prompt": "Evaluate Uiverse input — plastic-parrot-88 by ayman-ashine. Inspect components/uiverse/Inputs/ayman-ashine_plastic-parrot-88.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse input — plastic-parrot-88 by ayman-ashine. Inspect components/uiverse/Inputs/ayman-ashine_plastic-parrot-88.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: input markup. Upstream design cues: input, tailwind, tailwindcss.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-inputs-mrcool7_white-wombat-51",
     "name": "Uiverse input — white-wombat-51",
     "category": "uiverse/inputs",
-    "description": "Pinned Inputs source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, embedded CSS, input markup. Upstream tags: flashy, minimalist, gradient, input, search, glow, border, hover effect.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/mRcOol7_white-wombat-51.html",
       "repository": "uiverse-io/galaxy",
@@ -2734,22 +2745,23 @@
     },
     "attribution": "mRcOol7 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/mRcOol7/white-wombat-51",
-    "implementation_prompt": "Evaluate Uiverse input — white-wombat-51 by mRcOol7. Inspect components/uiverse/Inputs/mRcOol7_white-wombat-51.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse input — white-wombat-51 by mRcOol7. Inspect components/uiverse/Inputs/mRcOol7_white-wombat-51.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, embedded CSS, input markup. Upstream design cues: flashy, minimalist, gradient, input, search, glow, border, hover effect. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-inputs-clawhack1_honest-fox-62",
     "name": "Uiverse input — honest-fox-62",
     "category": "uiverse/inputs",
-    "description": "Pinned Inputs source; individual behavior not yet qualified.",
+    "description": "Observed source: embedded CSS, input markup. Upstream tags: input.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/ClawHack1_honest-fox-62.html",
       "repository": "uiverse-io/galaxy",
@@ -2773,22 +2785,23 @@
     },
     "attribution": "ClawHack1 (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/ClawHack1/honest-fox-62",
-    "implementation_prompt": "Evaluate Uiverse input — honest-fox-62 by ClawHack1. Inspect components/uiverse/Inputs/ClawHack1_honest-fox-62.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse input — honest-fox-62 by ClawHack1. Inspect components/uiverse/Inputs/ClawHack1_honest-fox-62.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: embedded CSS, input markup. Upstream design cues: input.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-inputs-galahhad_lovely-termite-57",
     "name": "Uiverse input — lovely-termite-57",
     "category": "uiverse/inputs",
-    "description": "Pinned Inputs source; individual behavior not yet qualified.",
+    "description": "Observed source: inline SVG, embedded CSS, input markup. Upstream tags: input.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/Galahhad_lovely-termite-57.html",
       "repository": "uiverse-io/galaxy",
@@ -2812,22 +2825,23 @@
     },
     "attribution": "Galahhad (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/Galahhad/lovely-termite-57",
-    "implementation_prompt": "Evaluate Uiverse input — lovely-termite-57 by Galahhad. Inspect components/uiverse/Inputs/Galahhad_lovely-termite-57.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse input — lovely-termite-57 by Galahhad. Inspect components/uiverse/Inputs/Galahhad_lovely-termite-57.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: inline SVG, embedded CSS, input markup. Upstream design cues: input.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
     "id": "uiverse-inputs-g4b413l_mean-stingray-9",
     "name": "Uiverse input — mean-stingray-9",
     "category": "uiverse/inputs",
-    "description": "Pinned Inputs source; individual behavior not yet qualified.",
+    "description": "Observed source: CSS motion, embedded CSS, input markup. Upstream tags: input.",
     "source": {
       "canonical_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/G4b413l_mean-stingray-9.html",
       "repository": "uiverse-io/galaxy",
@@ -2851,15 +2865,16 @@
     },
     "attribution": "G4b413l (filename-derived), Uiverse.io; retain original attribution and license.",
     "preview_url": "https://uiverse.io/G4b413l/mean-stingray-9",
-    "implementation_prompt": "Evaluate Uiverse input — mean-stingray-9 by G4b413l. Inspect components/uiverse/Inputs/G4b413l_mean-stingray-9.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests.",
-    "status": "checkout_ready",
-    "evidence_confidence": "source_locator_verified",
-    "acquired_at": null,
+    "implementation_prompt": "Evaluate Uiverse input — mean-stingray-9 by G4b413l. Inspect components/uiverse/Inputs/G4b413l_mean-stingray-9.html at its pinned source. Bind host input state and validation; add accessible labels, focus and errors. Preserve author and MIT notice; scope CSS, map host tokens, inspect scripts, links, assets and dependencies before use, respect reduced motion, test keyboard, contrast, 390px and desktop layout, and run host build and interaction tests. Source features: CSS motion, embedded CSS, input markup. Upstream design cues: input. Ensure a reduced-motion fallback.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-30",
     "test_record": null,
     "qualification": {
-      "state": "pinned_checkout_pending",
+      "state": "source_only",
       "runtime_tested": false,
-      "source_content_reviewed": false
+      "source_content_reviewed": true,
+      "screening": "basic static screen only; no security or dependency audit"
     }
   },
   {
