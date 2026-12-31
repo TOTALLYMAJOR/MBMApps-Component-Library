@@ -1,0 +1,1652 @@
+[
+  {
+    "id": "smoothui-file-tree",
+    "name": "file tree",
+    "category": "smoothui/business-controls",
+    "description": "SmoothUI file tree; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/file-tree/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/file-tree/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/file-tree/index.tsx",
+      "upstream_blob_sha": "bb7cc03f48b60e17d436e80826a79d90272e7ae5",
+      "library_path": "components/smoothui/packages/smoothui/components/file-tree/index.tsx",
+      "bytes": 14310
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate file tree from components/smoothui/packages/smoothui/components/file-tree/index.tsx against the approved objective. Connect host state, permissions and validation; cover loading, empty, disabled, error and recovery states. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-float-input",
+    "name": "float input",
+    "category": "smoothui/business-controls",
+    "description": "SmoothUI float input; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/float-input/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/float-input/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/float-input/index.tsx",
+      "upstream_blob_sha": "8ae213a7647b7f1aa67578ede3ee071fb019bfb2",
+      "library_path": "components/smoothui/packages/smoothui/components/float-input/index.tsx",
+      "bytes": 2844
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate float input from components/smoothui/packages/smoothui/components/float-input/index.tsx against the approved objective. Connect host state, permissions and validation; cover loading, empty, disabled, error and recovery states. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-floating-navbar",
+    "name": "floating navbar",
+    "category": "smoothui/motion-and-layout",
+    "description": "SmoothUI floating navbar; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/floating-navbar/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/floating-navbar/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/floating-navbar/index.tsx",
+      "upstream_blob_sha": "780d466d4a8c74d4ab1d78a9dcc8f5742ec7d0c0",
+      "library_path": "components/smoothui/packages/smoothui/components/floating-navbar/index.tsx",
+      "bytes": 6329
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate floating navbar from components/smoothui/packages/smoothui/components/floating-navbar/index.tsx against the approved objective. Use only for a justified interaction or visual hierarchy. Verify touch, keyboard, reduced motion and animation cleanup. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-flow-chart",
+    "name": "flow chart",
+    "category": "smoothui/data-visualization",
+    "description": "SmoothUI flow chart; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/flow-chart/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/flow-chart/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/flow-chart/index.tsx",
+      "upstream_blob_sha": "d21d3cbaa85f2b0f85a0cf30c75d0de76c2bd344",
+      "library_path": "components/smoothui/packages/smoothui/components/flow-chart/index.tsx",
+      "bytes": 594
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate flow chart from components/smoothui/packages/smoothui/components/flow-chart/index.tsx against the approved objective. Bind typed real data and verify plotted values, units, labels, empty states and accessible summaries against fixtures. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-form",
+    "name": "form",
+    "category": "smoothui/business-controls",
+    "description": "SmoothUI form; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/form/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/form/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/form/index.tsx",
+      "upstream_blob_sha": "f172d3d45007bf51dc60b84348c8253b568418ad",
+      "library_path": "components/smoothui/packages/smoothui/components/form/index.tsx",
+      "bytes": 11319
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate form from components/smoothui/packages/smoothui/components/form/index.tsx against the approved objective. Connect host state, permissions and validation; cover loading, empty, disabled, error and recovery states. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-funnel-chart",
+    "name": "funnel chart",
+    "category": "smoothui/data-visualization",
+    "description": "SmoothUI funnel chart; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/funnel-chart/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/funnel-chart/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/funnel-chart/index.tsx",
+      "upstream_blob_sha": "3bd7ccd41795c37911ff489244193d2c1c934000",
+      "library_path": "components/smoothui/packages/smoothui/components/funnel-chart/index.tsx",
+      "bytes": 24657
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate funnel chart from components/smoothui/packages/smoothui/components/funnel-chart/index.tsx against the approved objective. Bind typed real data and verify plotted values, units, labels, empty states and accessible summaries against fixtures. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-gantt-chart",
+    "name": "gantt chart",
+    "category": "smoothui/data-visualization",
+    "description": "SmoothUI gantt chart; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/gantt-chart/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/gantt-chart/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/gantt-chart/index.tsx",
+      "upstream_blob_sha": "9d9a77eb94a1c2269cfac596bdad03bf47d98d62",
+      "library_path": "components/smoothui/packages/smoothui/components/gantt-chart/index.tsx",
+      "bytes": 2170
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate gantt chart from components/smoothui/packages/smoothui/components/gantt-chart/index.tsx against the approved objective. Bind typed real data and verify plotted values, units, labels, empty states and accessible summaries against fixtures. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-gauge",
+    "name": "gauge",
+    "category": "smoothui/data-visualization",
+    "description": "SmoothUI gauge; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/gauge/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/gauge/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/gauge/index.tsx",
+      "upstream_blob_sha": "acc484e718c86eaacb74e9943e2df6ba11204f63",
+      "library_path": "components/smoothui/packages/smoothui/components/gauge/index.tsx",
+      "bytes": 323
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate gauge from components/smoothui/packages/smoothui/components/gauge/index.tsx against the approved objective. Bind typed real data and verify plotted values, units, labels, empty states and accessible summaries against fixtures. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-glass-card",
+    "name": "glass card",
+    "category": "smoothui/motion-and-layout",
+    "description": "SmoothUI glass card; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/glass-card/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/glass-card/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/glass-card/index.tsx",
+      "upstream_blob_sha": "c70ad2d46468de901ec3dada771876932ad51a8d",
+      "library_path": "components/smoothui/packages/smoothui/components/glass-card/index.tsx",
+      "bytes": 10954
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate glass card from components/smoothui/packages/smoothui/components/glass-card/index.tsx against the approved objective. Use only for a justified interaction or visual hierarchy. Verify touch, keyboard, reduced motion and animation cleanup. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-glow-hover-card",
+    "name": "glow hover card",
+    "category": "smoothui/motion-and-layout",
+    "description": "SmoothUI glow hover card; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/glow-hover-card/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/glow-hover-card/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/glow-hover-card/index.tsx",
+      "upstream_blob_sha": "5a962462fabfcda10c4cd6b3ec069bcec7f6d909",
+      "library_path": "components/smoothui/packages/smoothui/components/glow-hover-card/index.tsx",
+      "bytes": 5972
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate glow hover card from components/smoothui/packages/smoothui/components/glow-hover-card/index.tsx against the approved objective. Use only for a justified interaction or visual hierarchy. Verify touch, keyboard, reduced motion and animation cleanup. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-gravity-letters",
+    "name": "gravity letters",
+    "category": "smoothui/typography",
+    "description": "SmoothUI gravity letters; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/gravity-letters/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/gravity-letters/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/gravity-letters/index.tsx",
+      "upstream_blob_sha": "0f6100f305f80c4e70473a45907f9d03e3c06a3d",
+      "library_path": "components/smoothui/packages/smoothui/components/gravity-letters/index.tsx",
+      "bytes": 12766
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate gravity letters from components/smoothui/packages/smoothui/components/gravity-letters/index.tsx against the approved objective. Apply approved copy; preserve semantic headings, readable fallback and reduced motion. Verify no layout shift. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-heatmap-chart",
+    "name": "heatmap chart",
+    "category": "smoothui/data-visualization",
+    "description": "SmoothUI heatmap chart; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/heatmap-chart/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/heatmap-chart/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/heatmap-chart/index.tsx",
+      "upstream_blob_sha": "532e715588d26b2698826cf3c1770aa35a4677ed",
+      "library_path": "components/smoothui/packages/smoothui/components/heatmap-chart/index.tsx",
+      "bytes": 810
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate heatmap chart from components/smoothui/packages/smoothui/components/heatmap-chart/index.tsx against the approved objective. Bind typed real data and verify plotted values, units, labels, empty states and accessible summaries against fixtures. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-input-group",
+    "name": "input group",
+    "category": "smoothui/business-controls",
+    "description": "SmoothUI input group; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/input-group/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/input-group/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/input-group/index.tsx",
+      "upstream_blob_sha": "4ad6a13092db7730e5eeeb957bfa028b615a0088",
+      "library_path": "components/smoothui/packages/smoothui/components/input-group/index.tsx",
+      "bytes": 2289
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate input group from components/smoothui/packages/smoothui/components/input-group/index.tsx against the approved objective. Connect host state, permissions and validation; cover loading, empty, disabled, error and recovery states. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-kinetic-type-scroll",
+    "name": "kinetic type scroll",
+    "category": "smoothui/typography",
+    "description": "SmoothUI kinetic type scroll; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/kinetic-type-scroll/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/kinetic-type-scroll/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/kinetic-type-scroll/index.tsx",
+      "upstream_blob_sha": "1bc898185b951cf5b0d7729b26fdbd2fb9aa62ed",
+      "library_path": "components/smoothui/packages/smoothui/components/kinetic-type-scroll/index.tsx",
+      "bytes": 7774
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate kinetic type scroll from components/smoothui/packages/smoothui/components/kinetic-type-scroll/index.tsx against the approved objective. Apply approved copy; preserve semantic headings, readable fallback and reduced motion. Verify no layout shift. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-line-by-line-slide",
+    "name": "line by line slide",
+    "category": "smoothui/typography",
+    "description": "SmoothUI line by line slide; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/line-by-line-slide/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/line-by-line-slide/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/line-by-line-slide/index.tsx",
+      "upstream_blob_sha": "c702d52904991fdd702b6c2e9a2b05dfbd417c28",
+      "library_path": "components/smoothui/packages/smoothui/components/line-by-line-slide/index.tsx",
+      "bytes": 2415
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate line by line slide from components/smoothui/packages/smoothui/components/line-by-line-slide/index.tsx against the approved objective. Apply approved copy; preserve semantic headings, readable fallback and reduced motion. Verify no layout shift. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-line-chart",
+    "name": "line chart",
+    "category": "smoothui/data-visualization",
+    "description": "SmoothUI line chart; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/line-chart/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/line-chart/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/line-chart/index.tsx",
+      "upstream_blob_sha": "ea0d2e5dc26171e02d5edb84cfef93d31df98d1a",
+      "library_path": "components/smoothui/packages/smoothui/components/line-chart/index.tsx",
+      "bytes": 8509
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate line chart from components/smoothui/packages/smoothui/components/line-chart/index.tsx against the approved objective. Bind typed real data and verify plotted values, units, labels, empty states and accessible summaries against fixtures. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-live-line-chart",
+    "name": "live line chart",
+    "category": "smoothui/data-visualization",
+    "description": "SmoothUI live line chart; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/live-line-chart/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/live-line-chart/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/live-line-chart/index.tsx",
+      "upstream_blob_sha": "84ffbbc5619e98fea3f257563ad23a11e8baa6cc",
+      "library_path": "components/smoothui/packages/smoothui/components/live-line-chart/index.tsx",
+      "bytes": 16002
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate live line chart from components/smoothui/packages/smoothui/components/live-line-chart/index.tsx against the approved objective. Bind typed real data and verify plotted values, units, labels, empty states and accessible summaries against fixtures. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-magnetic-button",
+    "name": "magnetic button",
+    "category": "smoothui/motion-and-layout",
+    "description": "SmoothUI magnetic button; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/magnetic-button/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/magnetic-button/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/magnetic-button/index.tsx",
+      "upstream_blob_sha": "630f26a4f3b2ad167f32dfd5b8fdbf913ac4f33a",
+      "library_path": "components/smoothui/packages/smoothui/components/magnetic-button/index.tsx",
+      "bytes": 5038
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate magnetic button from components/smoothui/packages/smoothui/components/magnetic-button/index.tsx against the approved objective. Use only for a justified interaction or visual hierarchy. Verify touch, keyboard, reduced motion and animation cleanup. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-mask-reveal-up",
+    "name": "mask reveal up",
+    "category": "smoothui/typography",
+    "description": "SmoothUI mask reveal up; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/mask-reveal-up/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/mask-reveal-up/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/mask-reveal-up/index.tsx",
+      "upstream_blob_sha": "960e8103640d582842a10e48800678b8f089c522",
+      "library_path": "components/smoothui/packages/smoothui/components/mask-reveal-up/index.tsx",
+      "bytes": 2634
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate mask reveal up from components/smoothui/packages/smoothui/components/mask-reveal-up/index.tsx against the approved objective. Apply approved copy; preserve semantic headings, readable fallback and reduced motion. Verify no layout shift. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-number-field",
+    "name": "number field",
+    "category": "smoothui/business-controls",
+    "description": "SmoothUI number field; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/number-field/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/number-field/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/number-field/index.tsx",
+      "upstream_blob_sha": "5bb7977e2e020dc79eb924b82b88dfc4a5538fef",
+      "library_path": "components/smoothui/packages/smoothui/components/number-field/index.tsx",
+      "bytes": 421
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate number field from components/smoothui/packages/smoothui/components/number-field/index.tsx against the approved objective. Connect host state, permissions and validation; cover loading, empty, disabled, error and recovery states. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-orbital-image-wheel",
+    "name": "orbital image wheel",
+    "category": "smoothui/motion-and-layout",
+    "description": "SmoothUI orbital image wheel; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/orbital-image-wheel/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/orbital-image-wheel/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/orbital-image-wheel/index.tsx",
+      "upstream_blob_sha": "20daa130839624677ef7e4baf05bd42309039f38",
+      "library_path": "components/smoothui/packages/smoothui/components/orbital-image-wheel/index.tsx",
+      "bytes": 14317
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate orbital image wheel from components/smoothui/packages/smoothui/components/orbital-image-wheel/index.tsx against the approved objective. Use only for a justified interaction or visual hierarchy. Verify touch, keyboard, reduced motion and animation cleanup. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-otp-field",
+    "name": "otp field",
+    "category": "smoothui/business-controls",
+    "description": "SmoothUI otp field; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/otp-field/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/otp-field/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/otp-field/index.tsx",
+      "upstream_blob_sha": "f471552a8c6aab836c894a9a73c280f03905834c",
+      "library_path": "components/smoothui/packages/smoothui/components/otp-field/index.tsx",
+      "bytes": 189
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate otp field from components/smoothui/packages/smoothui/components/otp-field/index.tsx against the approved objective. Connect host state, permissions and validation; cover loading, empty, disabled, error and recovery states. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-pagination",
+    "name": "pagination",
+    "category": "smoothui/business-controls",
+    "description": "SmoothUI pagination; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/pagination/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/pagination/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/pagination/index.tsx",
+      "upstream_blob_sha": "bb69a15e5fd551a7c21bdee9028f4b20c496f11d",
+      "library_path": "components/smoothui/packages/smoothui/components/pagination/index.tsx",
+      "bytes": 6960
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate pagination from components/smoothui/packages/smoothui/components/pagination/index.tsx against the approved objective. Connect host state, permissions and validation; cover loading, empty, disabled, error and recovery states. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-parallax-layers",
+    "name": "parallax layers",
+    "category": "smoothui/motion-and-layout",
+    "description": "SmoothUI parallax layers; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/parallax-layers/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/parallax-layers/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/parallax-layers/index.tsx",
+      "upstream_blob_sha": "f6183f86d8047c04df7df6c637921d2a30ff8888",
+      "library_path": "components/smoothui/packages/smoothui/components/parallax-layers/index.tsx",
+      "bytes": 5759
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate parallax layers from components/smoothui/packages/smoothui/components/parallax-layers/index.tsx against the approved objective. Use only for a justified interaction or visual hierarchy. Verify touch, keyboard, reduced motion and animation cleanup. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-per-character-rise",
+    "name": "per character rise",
+    "category": "smoothui/typography",
+    "description": "SmoothUI per character rise; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/per-character-rise/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/per-character-rise/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/per-character-rise/index.tsx",
+      "upstream_blob_sha": "69f296908d42710bfcad2c18883297d4c79d1f10",
+      "library_path": "components/smoothui/packages/smoothui/components/per-character-rise/index.tsx",
+      "bytes": 2498
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate per character rise from components/smoothui/packages/smoothui/components/per-character-rise/index.tsx against the approved objective. Apply approved copy; preserve semantic headings, readable fallback and reduced motion. Verify no layout shift. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-per-word-crossfade",
+    "name": "per word crossfade",
+    "category": "smoothui/typography",
+    "description": "SmoothUI per word crossfade; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/per-word-crossfade/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/per-word-crossfade/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/per-word-crossfade/index.tsx",
+      "upstream_blob_sha": "c5b4dfd88aac7308131010526d45cfeee4e54a2c",
+      "library_path": "components/smoothui/packages/smoothui/components/per-word-crossfade/index.tsx",
+      "bytes": 2387
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate per word crossfade from components/smoothui/packages/smoothui/components/per-word-crossfade/index.tsx against the approved objective. Apply approved copy; preserve semantic headings, readable fallback and reduced motion. Verify no layout shift. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-perspective-text-3d",
+    "name": "perspective text 3d",
+    "category": "smoothui/typography",
+    "description": "SmoothUI perspective text 3d; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/perspective-text-3d/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/perspective-text-3d/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/perspective-text-3d/index.tsx",
+      "upstream_blob_sha": "be0bb5114bceea45b7d5a76721d7b9004e8599f1",
+      "library_path": "components/smoothui/packages/smoothui/components/perspective-text-3d/index.tsx",
+      "bytes": 5765
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate perspective text 3d from components/smoothui/packages/smoothui/components/perspective-text-3d/index.tsx against the approved objective. Apply approved copy; preserve semantic headings, readable fallback and reduced motion. Verify no layout shift. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-photo-stack",
+    "name": "photo stack",
+    "category": "smoothui/motion-and-layout",
+    "description": "SmoothUI photo stack; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/photo-stack/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/photo-stack/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/photo-stack/index.tsx",
+      "upstream_blob_sha": "fedaa7efc09d36c3547e720528808e07a87b9d23",
+      "library_path": "components/smoothui/packages/smoothui/components/photo-stack/index.tsx",
+      "bytes": 7880
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate photo stack from components/smoothui/packages/smoothui/components/photo-stack/index.tsx against the approved objective. Use only for a justified interaction or visual hierarchy. Verify touch, keyboard, reduced motion and animation cleanup. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-pie-chart",
+    "name": "pie chart",
+    "category": "smoothui/data-visualization",
+    "description": "SmoothUI pie chart; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/pie-chart/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/pie-chart/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/pie-chart/index.tsx",
+      "upstream_blob_sha": "fa37d554b3887676af7d78b0b84b6788853b9f65",
+      "library_path": "components/smoothui/packages/smoothui/components/pie-chart/index.tsx",
+      "bytes": 310
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate pie chart from components/smoothui/packages/smoothui/components/pie-chart/index.tsx against the approved objective. Bind typed real data and verify plotted values, units, labels, empty states and accessible summaries against fixtures. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-progressive-blur",
+    "name": "progressive blur",
+    "category": "smoothui/motion-and-layout",
+    "description": "SmoothUI progressive blur; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/progressive-blur/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/progressive-blur/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/progressive-blur/index.tsx",
+      "upstream_blob_sha": "7f53062f14ed5301f06a2bec45072fb9c29e1ee7",
+      "library_path": "components/smoothui/packages/smoothui/components/progressive-blur/index.tsx",
+      "bytes": 5874
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate progressive blur from components/smoothui/packages/smoothui/components/progressive-blur/index.tsx against the approved objective. Use only for a justified interaction or visual hierarchy. Verify touch, keyboard, reduced motion and animation cleanup. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-radar-chart",
+    "name": "radar chart",
+    "category": "smoothui/data-visualization",
+    "description": "SmoothUI radar chart; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/radar-chart/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/radar-chart/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/radar-chart/index.tsx",
+      "upstream_blob_sha": "298262c84e2fd9ba454ad88e405329af522c4304",
+      "library_path": "components/smoothui/packages/smoothui/components/radar-chart/index.tsx",
+      "bytes": 320
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate radar chart from components/smoothui/packages/smoothui/components/radar-chart/index.tsx against the approved objective. Bind typed real data and verify plotted values, units, labels, empty states and accessible summaries against fixtures. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-reveal-text",
+    "name": "reveal text",
+    "category": "smoothui/typography",
+    "description": "SmoothUI reveal text; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/reveal-text/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/reveal-text/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/reveal-text/index.tsx",
+      "upstream_blob_sha": "9d44f5fcf0b4381e7cf3e99083b0241c24e49aee",
+      "library_path": "components/smoothui/packages/smoothui/components/reveal-text/index.tsx",
+      "bytes": 1738
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate reveal text from components/smoothui/packages/smoothui/components/reveal-text/index.tsx against the approved objective. Apply approved copy; preserve semantic headings, readable fallback and reduced motion. Verify no layout shift. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-rolling-text",
+    "name": "rolling text",
+    "category": "smoothui/typography",
+    "description": "SmoothUI rolling text; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/rolling-text/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/rolling-text/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/rolling-text/index.tsx",
+      "upstream_blob_sha": "201f323cdad5d38754c9e3923d12e4489bbbe83f",
+      "library_path": "components/smoothui/packages/smoothui/components/rolling-text/index.tsx",
+      "bytes": 8007
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate rolling text from components/smoothui/packages/smoothui/components/rolling-text/index.tsx against the approved objective. Apply approved copy; preserve semantic headings, readable fallback and reduced motion. Verify no layout shift. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-sankey-chart",
+    "name": "sankey chart",
+    "category": "smoothui/data-visualization",
+    "description": "SmoothUI sankey chart; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/sankey-chart/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/sankey-chart/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/sankey-chart/index.tsx",
+      "upstream_blob_sha": "64bc4ab2909767d7505144010e67a9e57534b8a3",
+      "library_path": "components/smoothui/packages/smoothui/components/sankey-chart/index.tsx",
+      "bytes": 32508
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate sankey chart from components/smoothui/packages/smoothui/components/sankey-chart/index.tsx against the approved objective. Bind typed real data and verify plotted values, units, labels, empty states and accessible summaries against fixtures. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-scatter-chart",
+    "name": "scatter chart",
+    "category": "smoothui/data-visualization",
+    "description": "SmoothUI scatter chart; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/scatter-chart/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/scatter-chart/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/scatter-chart/index.tsx",
+      "upstream_blob_sha": "b1e3ed9ae9be9e3564c02884e8c10a858f4541e2",
+      "library_path": "components/smoothui/packages/smoothui/components/scatter-chart/index.tsx",
+      "bytes": 11034
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate scatter chart from components/smoothui/packages/smoothui/components/scatter-chart/index.tsx against the approved objective. Bind typed real data and verify plotted values, units, labels, empty states and accessible summaries against fixtures. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-scramble-hover",
+    "name": "scramble hover",
+    "category": "smoothui/typography",
+    "description": "SmoothUI scramble hover; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/scramble-hover/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/scramble-hover/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/scramble-hover/index.tsx",
+      "upstream_blob_sha": "37d951bebbe95728cbc8a164802ae678a299133f",
+      "library_path": "components/smoothui/packages/smoothui/components/scramble-hover/index.tsx",
+      "bytes": 3227
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate scramble hover from components/smoothui/packages/smoothui/components/scramble-hover/index.tsx against the approved objective. Apply approved copy; preserve semantic headings, readable fallback and reduced motion. Verify no layout shift. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-scroll-image-reveal",
+    "name": "scroll image reveal",
+    "category": "smoothui/motion-and-layout",
+    "description": "SmoothUI scroll image reveal; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/scroll-image-reveal/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/scroll-image-reveal/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/scroll-image-reveal/index.tsx",
+      "upstream_blob_sha": "0e336eb1c26ed75057836ee3884da4a4a064d768",
+      "library_path": "components/smoothui/packages/smoothui/components/scroll-image-reveal/index.tsx",
+      "bytes": 6644
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate scroll image reveal from components/smoothui/packages/smoothui/components/scroll-image-reveal/index.tsx against the approved objective. Use only for a justified interaction or visual hierarchy. Verify touch, keyboard, reduced motion and animation cleanup. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-scroll-reveal-paragraph",
+    "name": "scroll reveal paragraph",
+    "category": "smoothui/typography",
+    "description": "SmoothUI scroll reveal paragraph; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/scroll-reveal-paragraph/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/scroll-reveal-paragraph/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/scroll-reveal-paragraph/index.tsx",
+      "upstream_blob_sha": "7235dfa890e6fc8107f989b9a7d673fc829f52a2",
+      "library_path": "components/smoothui/packages/smoothui/components/scroll-reveal-paragraph/index.tsx",
+      "bytes": 2153
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate scroll reveal paragraph from components/smoothui/packages/smoothui/components/scroll-reveal-paragraph/index.tsx against the approved objective. Apply approved copy; preserve semantic headings, readable fallback and reduced motion. Verify no layout shift. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-shine-text",
+    "name": "shine text",
+    "category": "smoothui/typography",
+    "description": "SmoothUI shine text; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/shine-text/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/shine-text/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/shine-text/index.tsx",
+      "upstream_blob_sha": "d91ce2f6ab34810677974f04d72a0e61992cd390",
+      "library_path": "components/smoothui/packages/smoothui/components/shine-text/index.tsx",
+      "bytes": 2116
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate shine text from components/smoothui/packages/smoothui/components/shine-text/index.tsx against the approved objective. Apply approved copy; preserve semantic headings, readable fallback and reduced motion. Verify no layout shift. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-sidebar",
+    "name": "sidebar",
+    "category": "smoothui/business-controls",
+    "description": "SmoothUI sidebar; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/sidebar/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/sidebar/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/sidebar/index.tsx",
+      "upstream_blob_sha": "52a05358f34e7514c1652f1b5d6ef49199122dea",
+      "library_path": "components/smoothui/packages/smoothui/components/sidebar/index.tsx",
+      "bytes": 10803
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate sidebar from components/smoothui/packages/smoothui/components/sidebar/index.tsx against the approved objective. Connect host state, permissions and validation; cover loading, empty, disabled, error and recovery states. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-sparkline",
+    "name": "sparkline",
+    "category": "smoothui/data-visualization",
+    "description": "SmoothUI sparkline; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/sparkline/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/sparkline/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/sparkline/index.tsx",
+      "upstream_blob_sha": "f11c8883c8c7a5278eb31dcbd3d24f12914c1b74",
+      "library_path": "components/smoothui/packages/smoothui/components/sparkline/index.tsx",
+      "bytes": 20042
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate sparkline from components/smoothui/packages/smoothui/components/sparkline/index.tsx against the approved objective. Bind typed real data and verify plotted values, units, labels, empty states and accessible summaries against fixtures. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-tabs",
+    "name": "tabs",
+    "category": "smoothui/business-controls",
+    "description": "SmoothUI tabs; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/tabs/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/tabs/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/tabs/index.tsx",
+      "upstream_blob_sha": "b7bb8cc557898f50332f686daa91cf1b6751e531",
+      "library_path": "components/smoothui/packages/smoothui/components/tabs/index.tsx",
+      "bytes": 276
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate tabs from components/smoothui/packages/smoothui/components/tabs/index.tsx against the approved objective. Connect host state, permissions and validation; cover loading, empty, disabled, error and recovery states. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-text-morph",
+    "name": "text morph",
+    "category": "smoothui/typography",
+    "description": "SmoothUI text morph; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/text-morph/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/text-morph/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/text-morph/index.tsx",
+      "upstream_blob_sha": "d67c05341fb5bad0eab42507331e691f5224ac4f",
+      "library_path": "components/smoothui/packages/smoothui/components/text-morph/index.tsx",
+      "bytes": 5146
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate text morph from components/smoothui/packages/smoothui/components/text-morph/index.tsx against the approved objective. Apply approved copy; preserve semantic headings, readable fallback and reduced motion. Verify no layout shift. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-tilt-card",
+    "name": "tilt card",
+    "category": "smoothui/motion-and-layout",
+    "description": "SmoothUI tilt card; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/tilt-card/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/tilt-card/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/tilt-card/index.tsx",
+      "upstream_blob_sha": "becb4b03e6190160ff42c68882dd3a0aa3933abd",
+      "library_path": "components/smoothui/packages/smoothui/components/tilt-card/index.tsx",
+      "bytes": 6650
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate tilt card from components/smoothui/packages/smoothui/components/tilt-card/index.tsx against the approved objective. Use only for a justified interaction or visual hierarchy. Verify touch, keyboard, reduced motion and animation cleanup. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-toolbar",
+    "name": "toolbar",
+    "category": "smoothui/business-controls",
+    "description": "SmoothUI toolbar; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/toolbar/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/toolbar/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/toolbar/index.tsx",
+      "upstream_blob_sha": "1f468aec56c3a60003144f43a939f4248b2f162f",
+      "library_path": "components/smoothui/packages/smoothui/components/toolbar/index.tsx",
+      "bytes": 365
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate toolbar from components/smoothui/packages/smoothui/components/toolbar/index.tsx against the approved objective. Connect host state, permissions and validation; cover loading, empty, disabled, error and recovery states. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-top-down-letters",
+    "name": "top down letters",
+    "category": "smoothui/typography",
+    "description": "SmoothUI top down letters; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/top-down-letters/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/top-down-letters/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/top-down-letters/index.tsx",
+      "upstream_blob_sha": "e1dd75174fdd58ec3722a56cf0209d53438676c3",
+      "library_path": "components/smoothui/packages/smoothui/components/top-down-letters/index.tsx",
+      "bytes": 2210
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate top down letters from components/smoothui/packages/smoothui/components/top-down-letters/index.tsx against the approved objective. Apply approved copy; preserve semantic headings, readable fallback and reduced motion. Verify no layout shift. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-typewriter-text",
+    "name": "typewriter text",
+    "category": "smoothui/typography",
+    "description": "SmoothUI typewriter text; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/typewriter-text/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/typewriter-text/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/typewriter-text/index.tsx",
+      "upstream_blob_sha": "d2a3b3055e90bd5255ff2c7cbd0142d5f2f46e80",
+      "library_path": "components/smoothui/packages/smoothui/components/typewriter-text/index.tsx",
+      "bytes": 2075
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate typewriter text from components/smoothui/packages/smoothui/components/typewriter-text/index.tsx against the approved objective. Apply approved copy; preserve semantic headings, readable fallback and reduced motion. Verify no layout shift. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-undo-row",
+    "name": "undo row",
+    "category": "smoothui/business-controls",
+    "description": "SmoothUI undo row; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/undo-row/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/undo-row/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/undo-row/index.tsx",
+      "upstream_blob_sha": "a93f9b593017f68030de5ff4b79af25a2fd1912f",
+      "library_path": "components/smoothui/packages/smoothui/components/undo-row/index.tsx",
+      "bytes": 10330
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate undo row from components/smoothui/packages/smoothui/components/undo-row/index.tsx against the approved objective. Connect host state, permissions and validation; cover loading, empty, disabled, error and recovery states. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-waterfall-chart",
+    "name": "waterfall chart",
+    "category": "smoothui/data-visualization",
+    "description": "SmoothUI waterfall chart; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/waterfall-chart/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/waterfall-chart/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/waterfall-chart/index.tsx",
+      "upstream_blob_sha": "a56fff895b564e50bda603cde0809f2546fdc1f2",
+      "library_path": "components/smoothui/packages/smoothui/components/waterfall-chart/index.tsx",
+      "bytes": 4333
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate waterfall chart from components/smoothui/packages/smoothui/components/waterfall-chart/index.tsx against the approved objective. Bind typed real data and verify plotted values, units, labels, empty states and accessible summaries against fixtures. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  },
+  {
+    "id": "smoothui-wave-text",
+    "name": "wave text",
+    "category": "smoothui/typography",
+    "description": "SmoothUI wave text; primary implementation.",
+    "source": {
+      "canonical_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/wave-text/index.tsx",
+      "repository": "educlopez/smoothui",
+      "path": "packages/smoothui/components/wave-text/index.tsx",
+      "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+      "source_code_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/packages/smoothui/components/wave-text/index.tsx",
+      "upstream_blob_sha": "355bf63bef3b5b5e259b0b4ab9aef4e9897f3328",
+      "library_path": "components/smoothui/packages/smoothui/components/wave-text/index.tsx",
+      "bytes": 3027
+    },
+    "framework": [
+      "React",
+      "TypeScript"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/educlopez/smoothui/blob/2f7b56c5d749af664ce10171988a7a4b0e2dfc5b/LICENSE",
+      "notes": "Pinned original license retained; dependencies and asset rights require review.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Eduardo Calvo and SmoothUI contributors",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate wave text from components/smoothui/packages/smoothui/components/wave-text/index.tsx against the approved objective. Apply approved copy; preserve semantic headings, readable fallback and reduced motion. Verify no layout shift. Resolve imports and sibling files from the pinned checkout, preserve MIT attribution and host tokens, test 390px and desktop, keyboard and reduced motion, typecheck and build. Compare reuse against existing host components.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2026-12-31",
+    "test_record": null
+  }
+]

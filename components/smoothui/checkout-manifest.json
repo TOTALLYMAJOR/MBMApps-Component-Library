@@ -1,0 +1,2040 @@
+{
+  "repository": "educlopez/smoothui",
+  "revision": "2f7b56c5d749af664ce10171988a7a4b0e2dfc5b",
+  "license": "LICENSE",
+  "note": "Sibling files are references, not acquired; further imports may be necessary.",
+  "records": [
+    {
+      "id": "smoothui-agent-avatar",
+      "primary": {
+        "path": "packages/smoothui/components/agent-avatar/index.tsx",
+        "sha": "2e9b727d5a7ebdd167923647a0ffb3c4243c8cf8"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/agent-avatar/package.json",
+          "sha": "2bc1e2e3810e3caea652a0f010a6ca5afda55592"
+        },
+        {
+          "path": "packages/smoothui/components/agent-avatar/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-ai-approval",
+      "primary": {
+        "path": "packages/smoothui/components/ai-approval/index.tsx",
+        "sha": "860cd0a08c4323b42a9c21ed3b1a04c1ea155bca"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/ai-approval/package.json",
+          "sha": "6683af94125e9d7718f60534ca1f8fa8718aaa6e"
+        },
+        {
+          "path": "packages/smoothui/components/ai-approval/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-ai-artifact",
+      "primary": {
+        "path": "packages/smoothui/components/ai-artifact/index.tsx",
+        "sha": "3a0a1c06e7171a3315e0c6c5aa72d8edbb5729c5"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/ai-artifact/package.json",
+          "sha": "3931c7e69bd1d6ab312474cdddea04cc8684f0e0"
+        },
+        {
+          "path": "packages/smoothui/components/ai-artifact/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-ai-branch",
+      "primary": {
+        "path": "packages/smoothui/components/ai-branch/index.tsx",
+        "sha": "87bdb36750f7d8f451dc6ec3c38789f190c9ed1a"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/ai-branch/package.json",
+          "sha": "2c1632d4ad66f1994ccd4a1cadd98a0b363ac61b"
+        },
+        {
+          "path": "packages/smoothui/components/ai-branch/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-ai-citation",
+      "primary": {
+        "path": "packages/smoothui/components/ai-citation/index.tsx",
+        "sha": "6a3de19aec5a0c308f295cc35e9b6c64a7773c94"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/ai-citation/package.json",
+          "sha": "d3de0aca6229524d1515192c9850a64fd28f51d7"
+        },
+        {
+          "path": "packages/smoothui/components/ai-citation/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-ai-context-meter",
+      "primary": {
+        "path": "packages/smoothui/components/ai-context-meter/index.tsx",
+        "sha": "4bb138937957ec7c6244e5ad78e73f099805b9e0"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/ai-context-meter/package.json",
+          "sha": "ab791ee9174f8fecd18777c37dd0c5e6916e2b3c"
+        },
+        {
+          "path": "packages/smoothui/components/ai-context-meter/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-ai-conversation",
+      "primary": {
+        "path": "packages/smoothui/components/ai-conversation/index.tsx",
+        "sha": "ec368b018d094dde770e6be1c2cf0fd037186559"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/ai-conversation/package.json",
+          "sha": "f3532a40aa78ca98cec0a8283d64f18f3cf0ce65"
+        },
+        {
+          "path": "packages/smoothui/components/ai-conversation/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-ai-diff",
+      "primary": {
+        "path": "packages/smoothui/components/ai-diff/index.tsx",
+        "sha": "ebfaf48e46c1a82db08633fc9de9ab277f40abb4"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/ai-diff/package.json",
+          "sha": "1173a38e2ccd9ea656fbec47a070caff694903bf"
+        },
+        {
+          "path": "packages/smoothui/components/ai-diff/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-ai-input",
+      "primary": {
+        "path": "packages/smoothui/components/ai-input/index.tsx",
+        "sha": "017ac5ec5e38435a02d9c94d265edcfb9f1d1e33"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/ai-input/package.json",
+          "sha": "c8314fce91e1850ea1d67adea9feb978c0d6c331"
+        },
+        {
+          "path": "packages/smoothui/components/ai-input/tsconfig.json",
+          "sha": "252fdb8d6d3ca32bf2de50bb8ce4501c6adc0205"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-ai-loader",
+      "primary": {
+        "path": "packages/smoothui/components/ai-loader/index.tsx",
+        "sha": "ea8d79859413bf6ea7be6bf8062d2dd6698a68f7"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/ai-loader/package.json",
+          "sha": "1b74b16bbdc4c6cc7048ad48968908473fddb018"
+        },
+        {
+          "path": "packages/smoothui/components/ai-loader/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-ai-prompt-input",
+      "primary": {
+        "path": "packages/smoothui/components/ai-prompt-input/index.tsx",
+        "sha": "e735ef3208d1484f68ebaa233637ba44f26c0495"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/ai-prompt-input/package.json",
+          "sha": "5738ee82e396cdfcb1e79ed55d5da80830f0bb83"
+        },
+        {
+          "path": "packages/smoothui/components/ai-prompt-input/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-ai-reasoning",
+      "primary": {
+        "path": "packages/smoothui/components/ai-reasoning/index.tsx",
+        "sha": "ee1c7609b1f3754b083527bd20ed5945185e1705"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/ai-reasoning/package.json",
+          "sha": "3c53f774d4adceac5ea8188f0c474de7c353e1f9"
+        },
+        {
+          "path": "packages/smoothui/components/ai-reasoning/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-ai-response",
+      "primary": {
+        "path": "packages/smoothui/components/ai-response/index.tsx",
+        "sha": "93442451a4d10d3ae81246acf26953c56bcdd1a5"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/ai-response/package.json",
+          "sha": "5ff9d320d8175a7079ad1e6499f031ce90fb00c6"
+        },
+        {
+          "path": "packages/smoothui/components/ai-response/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-ai-sources",
+      "primary": {
+        "path": "packages/smoothui/components/ai-sources/index.tsx",
+        "sha": "06a204f05f76dbf3d156237b0e388e90864943de"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/ai-sources/package.json",
+          "sha": "30b94b7931015a295ecd93f514cf9764bfba2db5"
+        },
+        {
+          "path": "packages/smoothui/components/ai-sources/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-ai-suggestions",
+      "primary": {
+        "path": "packages/smoothui/components/ai-suggestions/index.tsx",
+        "sha": "9f1ef285982ffd573069208446286386b35c6cd5"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/ai-suggestions/package.json",
+          "sha": "485e5f089d7428a00510da4f584c70431c2829ab"
+        },
+        {
+          "path": "packages/smoothui/components/ai-suggestions/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-ai-task-list",
+      "primary": {
+        "path": "packages/smoothui/components/ai-task-list/index.tsx",
+        "sha": "659acf3a4a39f8a427f3a258a32547e1c36c08bd"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/ai-task-list/package.json",
+          "sha": "e3a26dc9964366813939ff91cd2b93d43b5dceed"
+        },
+        {
+          "path": "packages/smoothui/components/ai-task-list/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-ai-tool-call",
+      "primary": {
+        "path": "packages/smoothui/components/ai-tool-call/index.tsx",
+        "sha": "c35c5dcf16b5ff85a57f085f35dbda2f6cd2ace8"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/ai-tool-call/package.json",
+          "sha": "1fa700cb8a97f676725e69e7fbcb798e932ccaa8"
+        },
+        {
+          "path": "packages/smoothui/components/ai-tool-call/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-animated-avatar-group",
+      "primary": {
+        "path": "packages/smoothui/components/animated-avatar-group/index.tsx",
+        "sha": "b33b5362827e52626263f4307b851e668a720baf"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/animated-avatar-group/package.json",
+          "sha": "c5eafac2dbe2a7b6455c02bffcee93a5539147c3"
+        },
+        {
+          "path": "packages/smoothui/components/animated-avatar-group/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-animated-file-upload",
+      "primary": {
+        "path": "packages/smoothui/components/animated-file-upload/index.tsx",
+        "sha": "d8cbd786bca2aa2c2d0865d22dc7618b46dff8d8"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/animated-file-upload/package.json",
+          "sha": "f428edb560f2e3aa46648e9c009da7a1165f35d3"
+        },
+        {
+          "path": "packages/smoothui/components/animated-file-upload/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-animated-list",
+      "primary": {
+        "path": "packages/smoothui/components/animated-list/index.tsx",
+        "sha": "e3001965009df2fb9b4f004e2d72f8a2b2696376"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/animated-list/package.json",
+          "sha": "076499ccbc6c6a10ff8091039fa8ac8b88f083b5"
+        },
+        {
+          "path": "packages/smoothui/components/animated-list/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-animated-stepper",
+      "primary": {
+        "path": "packages/smoothui/components/animated-stepper/index.tsx",
+        "sha": "f48bca713241c056f9c3f8a627162f7871eec9c4"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/animated-stepper/package.json",
+          "sha": "3c670b9f45a63f6d67ec7078a58259f16a2b39d3"
+        },
+        {
+          "path": "packages/smoothui/components/animated-stepper/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-animated-tags",
+      "primary": {
+        "path": "packages/smoothui/components/animated-tags/index.tsx",
+        "sha": "f4658298c1a39cbda743c67e6b73bdc2c1519ca3"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/animated-tags/package.json",
+          "sha": "36d51ab49671a7ef8376b507126651a679ed4c8e"
+        },
+        {
+          "path": "packages/smoothui/components/animated-tags/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-aperture-blur-transition",
+      "primary": {
+        "path": "packages/smoothui/components/aperture-blur-transition/index.tsx",
+        "sha": "993d1ad2db83cffee0646d88c2ed0b2b29b98c45"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/aperture-blur-transition/package.json",
+          "sha": "c80b1c5e70b37d8efdc2fafaabb4c33bf9e61d7b"
+        },
+        {
+          "path": "packages/smoothui/components/aperture-blur-transition/tsconfig.json",
+          "sha": "ced98cfef77428ffc1c7596484f3aa59c977d85c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-area-chart",
+      "primary": {
+        "path": "packages/smoothui/components/area-chart/index.tsx",
+        "sha": "c50ffbc327377eed4546c20954b76dc8d616c927"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/area-chart/package.json",
+          "sha": "256ec7979c315cf9b50168e97c05e4c4e0a175fe"
+        },
+        {
+          "path": "packages/smoothui/components/area-chart/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-aurora-curtain",
+      "primary": {
+        "path": "packages/smoothui/components/aurora-curtain/index.tsx",
+        "sha": "b4ee77b536511c00c1a5625ed5b9c8c84aebd89c"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/aurora-curtain/package.json",
+          "sha": "a8f74c5d81711ee5814021414507d64495f04f6c"
+        },
+        {
+          "path": "packages/smoothui/components/aurora-curtain/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-auth-form",
+      "primary": {
+        "path": "packages/smoothui/components/auth-form/index.tsx",
+        "sha": "42985d67304dc2f102e53184a961db71b8581020"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/auth-form/package.json",
+          "sha": "03334da47e53ed00e431885803473abf74ed4b4b"
+        },
+        {
+          "path": "packages/smoothui/components/auth-form/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-bar-chart",
+      "primary": {
+        "path": "packages/smoothui/components/bar-chart/index.tsx",
+        "sha": "04aefb6634b38a64443b376a120fbb4ac73bf2f6"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/bar-chart/bar-axes.tsx",
+          "sha": "ab765b330de5d6cbc8d145ad95785b456d7f5322"
+        },
+        {
+          "path": "packages/smoothui/components/bar-chart/bar-context.tsx",
+          "sha": "69f92fe2af8a6755eb6dbcb34ba961f6ab8ba4eb"
+        },
+        {
+          "path": "packages/smoothui/components/bar-chart/bar-depth.tsx",
+          "sha": "3b088ba196db8edfc8dbaaafd5ca542455e33f10"
+        },
+        {
+          "path": "packages/smoothui/components/bar-chart/bar-geometry.ts",
+          "sha": "aeed9336b75de1d3c64e17d6be36765be53d2982"
+        },
+        {
+          "path": "packages/smoothui/components/bar-chart/bar-lollipop.tsx",
+          "sha": "62d1d638e38d1b142fa8e9c8b8f616599d10f793"
+        },
+        {
+          "path": "packages/smoothui/components/bar-chart/bar-messages.ts",
+          "sha": "5f09e627af76f3bf96713842455a0730af94a854"
+        },
+        {
+          "path": "packages/smoothui/components/bar-chart/bar-squares.tsx",
+          "sha": "dd82d3b256f6b547be02be5a8c98d9e623587836"
+        },
+        {
+          "path": "packages/smoothui/components/bar-chart/bar-whisker.tsx",
+          "sha": "04a15a82a36cbd54f0662706397bd16949ac73be"
+        },
+        {
+          "path": "packages/smoothui/components/bar-chart/bar.tsx",
+          "sha": "67217601ae22aec5cdaa90c26782737096a1a9ce"
+        },
+        {
+          "path": "packages/smoothui/components/bar-chart/package.json",
+          "sha": "7df07fac01c407b1251ef45b2df839114ba8e919"
+        },
+        {
+          "path": "packages/smoothui/components/bar-chart/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-border-beam",
+      "primary": {
+        "path": "packages/smoothui/components/border-beam/index.tsx",
+        "sha": "2e2068183ff422ebecbb8163208ce470b047d8f6"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/border-beam/package.json",
+          "sha": "2a35b77f9221460f26c611efda87c01405609d6e"
+        },
+        {
+          "path": "packages/smoothui/components/border-beam/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-bottom-up-letters",
+      "primary": {
+        "path": "packages/smoothui/components/bottom-up-letters/index.tsx",
+        "sha": "f78437722fe80eed300c7256e885916b1ccbb53a"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/bottom-up-letters/package.json",
+          "sha": "29ddd43dbce7aaa8786fb600077178b6e57b1f1e"
+        },
+        {
+          "path": "packages/smoothui/components/bottom-up-letters/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-box-plot-chart",
+      "primary": {
+        "path": "packages/smoothui/components/box-plot-chart/index.tsx",
+        "sha": "236d88b3cc3cc13fade9837a8c8741422c7bdcd1"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/box-plot-chart/box-plot-data.ts",
+          "sha": "4dac8c907d39d1de1b86f8fb55a6fb376de27346"
+        },
+        {
+          "path": "packages/smoothui/components/box-plot-chart/package.json",
+          "sha": "50415af10a25d0d81f1a61d803dcbd7d82bbab80"
+        },
+        {
+          "path": "packages/smoothui/components/box-plot-chart/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-button-copy",
+      "primary": {
+        "path": "packages/smoothui/components/button-copy/index.tsx",
+        "sha": "38d0ae24e3bc9f3543c236fdefd772439af0d742"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/button-copy/package.json",
+          "sha": "3b05c7d2b7fed6283c293bc1ca3bddf7a20dc64b"
+        },
+        {
+          "path": "packages/smoothui/components/button-copy/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-calendar",
+      "primary": {
+        "path": "packages/smoothui/components/calendar/index.tsx",
+        "sha": "5787cf68d9681a4989296278ace4e68622ddddb1"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/calendar/calendar.ui-sdk.tsx",
+          "sha": "933c40099c373b31eee75084779e415ec0bdca42"
+        },
+        {
+          "path": "packages/smoothui/components/calendar/package.json",
+          "sha": "f4fd07f7671183cbab363aff6aa0f8e1bca7c222"
+        },
+        {
+          "path": "packages/smoothui/components/calendar/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-candlestick-chart",
+      "primary": {
+        "path": "packages/smoothui/components/candlestick-chart/index.tsx",
+        "sha": "dfd17031c0bdb7ee1801719a4c64a5bdac82ac3d"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/candlestick-chart/package.json",
+          "sha": "0b46f5091235fa05fef1de58397e7b9d44850185"
+        },
+        {
+          "path": "packages/smoothui/components/candlestick-chart/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-card-swipe-deck",
+      "primary": {
+        "path": "packages/smoothui/components/card-swipe-deck/index.tsx",
+        "sha": "e39e4dedf16b0954b480e0cd338ff6a6ada11f1c"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/card-swipe-deck/package.json",
+          "sha": "76a8044abcb00c8f57dfe3277fbbbc4b377c3832"
+        },
+        {
+          "path": "packages/smoothui/components/card-swipe-deck/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-checkbox-group",
+      "primary": {
+        "path": "packages/smoothui/components/checkbox-group/index.tsx",
+        "sha": "31aa6e782452200c161efa0e9f79f5e79014a302"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/checkbox-group/checkbox-group.base.tsx",
+          "sha": "ea0261d6f3697b8fc3bf98a2b6832415979fb37a"
+        },
+        {
+          "path": "packages/smoothui/components/checkbox-group/checkbox-group.radix.tsx",
+          "sha": "8c730d2d3550dbb61aa0cb0df65bb04daa1518e2"
+        },
+        {
+          "path": "packages/smoothui/components/checkbox-group/checkbox-group.ui-sdk.tsx",
+          "sha": "0e49242cb3f69daae097ca9b9af1c19531213601"
+        },
+        {
+          "path": "packages/smoothui/components/checkbox-group/package.json",
+          "sha": "4b429747d34371e9a9e7384fc852385c6506edb3"
+        },
+        {
+          "path": "packages/smoothui/components/checkbox-group/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-combobox",
+      "primary": {
+        "path": "packages/smoothui/components/combobox/index.tsx",
+        "sha": "f1b759b4fc76fd6a7a0f4c3b910571059aa9f6b8"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/combobox/combobox.ui-sdk.tsx",
+          "sha": "0e9c788ee172f246c21dfc479aab7eb4df74256f"
+        },
+        {
+          "path": "packages/smoothui/components/combobox/package.json",
+          "sha": "6d9a30b214664f3aec3ed6f4c19b40b2f1b4555e"
+        },
+        {
+          "path": "packages/smoothui/components/combobox/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-command",
+      "primary": {
+        "path": "packages/smoothui/components/command/index.tsx",
+        "sha": "85eb9c23da39bc9dc91b973fdf4eb17de0bef0ee"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/command/command.ui-sdk.tsx",
+          "sha": "0755b66e3931519ca0d8175bf865d652081a39b1"
+        },
+        {
+          "path": "packages/smoothui/components/command/package.json",
+          "sha": "4fff35ec4228ce1a83a63e0b5805a54ea4ac890e"
+        },
+        {
+          "path": "packages/smoothui/components/command/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-composed-chart",
+      "primary": {
+        "path": "packages/smoothui/components/composed-chart/index.tsx",
+        "sha": "57b1668672d5f16187ba2fe5a48590f105e91603"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/composed-chart/composed-bar.tsx",
+          "sha": "12371ad2817e33632e3f9f43e4a8e38fca65001e"
+        },
+        {
+          "path": "packages/smoothui/components/composed-chart/package.json",
+          "sha": "7a4a2b1a8c048f97d01fa41929dbc5bf32880aac"
+        },
+        {
+          "path": "packages/smoothui/components/composed-chart/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-content-skeleton",
+      "primary": {
+        "path": "packages/smoothui/components/content-skeleton/index.tsx",
+        "sha": "d41b764dc3e344ad4b3905203fd4458947a02d4c"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/content-skeleton/package.json",
+          "sha": "eccd0d77fb8b510de8bb096a9f19be7808aa4e9d"
+        },
+        {
+          "path": "packages/smoothui/components/content-skeleton/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-context-menu",
+      "primary": {
+        "path": "packages/smoothui/components/context-menu/index.tsx",
+        "sha": "827f8c086c43f8364049b205c5dcdbdeb777d799"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/context-menu/context-menu.ui-sdk.tsx",
+          "sha": "7d19c936347ae6e923b79419aa6cf68f4f492ebc"
+        },
+        {
+          "path": "packages/smoothui/components/context-menu/package.json",
+          "sha": "7e31f76e39869b7326cfe5d54d717e84421e2adb"
+        },
+        {
+          "path": "packages/smoothui/components/context-menu/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-country-picker",
+      "primary": {
+        "path": "packages/smoothui/components/country-picker/index.tsx",
+        "sha": "7613dadfbcbab866703adf280a402f53716588cf"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/country-picker/package.json",
+          "sha": "bf5dd35c8cb00102b50d2e01626678fecb15eef9"
+        },
+        {
+          "path": "packages/smoothui/components/country-picker/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-coverflow-carousel",
+      "primary": {
+        "path": "packages/smoothui/components/coverflow-carousel/index.tsx",
+        "sha": "d44c4b2a8ca2337cd9721e149df9219866744119"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/coverflow-carousel/package.json",
+          "sha": "4337d3f39e5388f2954d0096236d5fa5d195a6b9"
+        },
+        {
+          "path": "packages/smoothui/components/coverflow-carousel/rail.ts",
+          "sha": "4194e4f8bb3d0aa09ca42c73e732dc9f5bd5b047"
+        },
+        {
+          "path": "packages/smoothui/components/coverflow-carousel/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-depth-parallax-words",
+      "primary": {
+        "path": "packages/smoothui/components/depth-parallax-words/index.tsx",
+        "sha": "7941bdba600b45c437c4412fee26e9b64d3af7ee"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/depth-parallax-words/package.json",
+          "sha": "0691d38fa0dc8535d3453b825ca084ef3a499d99"
+        },
+        {
+          "path": "packages/smoothui/components/depth-parallax-words/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-dialog",
+      "primary": {
+        "path": "packages/smoothui/components/dialog/index.tsx",
+        "sha": "54759d2062e2171df4f7d96702c4a2b96d04848f"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/dialog/dialog.base.tsx",
+          "sha": "bfaa49bf7f036780aac3ec5b12109d8f8fc9269e"
+        },
+        {
+          "path": "packages/smoothui/components/dialog/dialog.radix.tsx",
+          "sha": "cba3f0f18a2fa5798fc31ca21d75e117075f129e"
+        },
+        {
+          "path": "packages/smoothui/components/dialog/dialog.ui-sdk.tsx",
+          "sha": "5c0f7bacd93407a8cb67c2736632337598f2244c"
+        },
+        {
+          "path": "packages/smoothui/components/dialog/package.json",
+          "sha": "e8982cec3529dbb7607e91f1fd28eff20630f9a4"
+        },
+        {
+          "path": "packages/smoothui/components/dialog/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-digit-roll",
+      "primary": {
+        "path": "packages/smoothui/components/digit-roll/index.tsx",
+        "sha": "c8dafee56ace527abefde64fea971f394afed15d"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/digit-roll/package.json",
+          "sha": "cccc533ce723e2fe4563f4957fa6225ea5056f4d"
+        },
+        {
+          "path": "packages/smoothui/components/digit-roll/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-drawer",
+      "primary": {
+        "path": "packages/smoothui/components/drawer/index.tsx",
+        "sha": "217f7c09d3f07ced36cc0fe976cfaa26f8ce7524"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/drawer/drawer.ui-sdk.tsx",
+          "sha": "7c2f58705664709fb8ce228367e585096452573a"
+        },
+        {
+          "path": "packages/smoothui/components/drawer/package.json",
+          "sha": "0de0f451462e4a3a86fb600174cb9ebaba87b602"
+        },
+        {
+          "path": "packages/smoothui/components/drawer/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-duration-picker",
+      "primary": {
+        "path": "packages/smoothui/components/duration-picker/index.tsx",
+        "sha": "cc16a544213aa3c6e81aaecc69808764458af6d3"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/duration-picker/package.json",
+          "sha": "b0cd7cf60e6913273a82cbe847fb55ffd287b32c"
+        },
+        {
+          "path": "packages/smoothui/components/duration-picker/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-dynamic-island",
+      "primary": {
+        "path": "packages/smoothui/components/dynamic-island/index.tsx",
+        "sha": "9cdcce6a9bc691d402f15a0bca160c693ba37ec7"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/dynamic-island/island-surface.tsx",
+          "sha": "964cc6116eb2436e68d02f6a892bb5fc3ac6f28c"
+        },
+        {
+          "path": "packages/smoothui/components/dynamic-island/package.json",
+          "sha": "ddd0f92639c854ecd0d84ce6d345429f62a74c52"
+        },
+        {
+          "path": "packages/smoothui/components/dynamic-island/press-glow.tsx",
+          "sha": "f5f6c5c98dcd7f7d862720fcb0dfca9f823da678"
+        },
+        {
+          "path": "packages/smoothui/components/dynamic-island/split-activity.tsx",
+          "sha": "86055b7bb14bf0605ef6470e69ebbb351416d325"
+        },
+        {
+          "path": "packages/smoothui/components/dynamic-island/status-island.tsx",
+          "sha": "e67d5335a597c378213b7a924a1f2ebc76836a62"
+        },
+        {
+          "path": "packages/smoothui/components/dynamic-island/timer-ruler.tsx",
+          "sha": "733e5be493ad3ae6da3bae9def8aa0406fa704d2"
+        },
+        {
+          "path": "packages/smoothui/components/dynamic-island/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-expandable-cards",
+      "primary": {
+        "path": "packages/smoothui/components/expandable-cards/index.tsx",
+        "sha": "a33e6a8cc2705ce6650a8e6e4c5110c9ced571a2"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/expandable-cards/package.json",
+          "sha": "d437835bbe594128b081567d648fb226afeacc16"
+        },
+        {
+          "path": "packages/smoothui/components/expandable-cards/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-expandable-navbar",
+      "primary": {
+        "path": "packages/smoothui/components/expandable-navbar/index.tsx",
+        "sha": "84d5df2acb065cf25ae47d227a9c67dd2f2b587b"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/expandable-navbar/package.json",
+          "sha": "8fd1852e81fc15b0d095f459c1d8692d1532ef28"
+        },
+        {
+          "path": "packages/smoothui/components/expandable-navbar/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-file-tree",
+      "primary": {
+        "path": "packages/smoothui/components/file-tree/index.tsx",
+        "sha": "bb7cc03f48b60e17d436e80826a79d90272e7ae5"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/file-tree/package.json",
+          "sha": "803574a5d2d76f89137ae4f078d473c0b8c319d0"
+        },
+        {
+          "path": "packages/smoothui/components/file-tree/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-float-input",
+      "primary": {
+        "path": "packages/smoothui/components/float-input/index.tsx",
+        "sha": "8ae213a7647b7f1aa67578ede3ee071fb019bfb2"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/float-input/package.json",
+          "sha": "646ffc01fdfac2b0d0db6dd0f6f53372bf1242b3"
+        },
+        {
+          "path": "packages/smoothui/components/float-input/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-floating-navbar",
+      "primary": {
+        "path": "packages/smoothui/components/floating-navbar/index.tsx",
+        "sha": "780d466d4a8c74d4ab1d78a9dcc8f5742ec7d0c0"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/floating-navbar/package.json",
+          "sha": "12905cf9d87ebb557d717da214c6b9bfbe30860e"
+        },
+        {
+          "path": "packages/smoothui/components/floating-navbar/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-flow-chart",
+      "primary": {
+        "path": "packages/smoothui/components/flow-chart/index.tsx",
+        "sha": "d21d3cbaa85f2b0f85a0cf30c75d0de76c2bd344"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/flow-chart/flow-chart-frame.tsx",
+          "sha": "4dd426233eca284d140724f43436c6ea101c324e"
+        },
+        {
+          "path": "packages/smoothui/components/flow-chart/flow-chart-messages.ts",
+          "sha": "25ae018922912983991e48c07f579fd69c3c1626"
+        },
+        {
+          "path": "packages/smoothui/components/flow-chart/package.json",
+          "sha": "610fe9a8c164be3b80440cf03efd9f50bb9b1e49"
+        },
+        {
+          "path": "packages/smoothui/components/flow-chart/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-form",
+      "primary": {
+        "path": "packages/smoothui/components/form/index.tsx",
+        "sha": "f172d3d45007bf51dc60b84348c8253b568418ad"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/form/package.json",
+          "sha": "c8e4264b9fcf1f327c78f016b95d8f06f85b5db4"
+        },
+        {
+          "path": "packages/smoothui/components/form/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-funnel-chart",
+      "primary": {
+        "path": "packages/smoothui/components/funnel-chart/index.tsx",
+        "sha": "3bd7ccd41795c37911ff489244193d2c1c934000"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/funnel-chart/package.json",
+          "sha": "607195f7dfc8a92667799a0a7b7d5653334b1982"
+        },
+        {
+          "path": "packages/smoothui/components/funnel-chart/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-gantt-chart",
+      "primary": {
+        "path": "packages/smoothui/components/gantt-chart/index.tsx",
+        "sha": "9d9a77eb94a1c2269cfac596bdad03bf47d98d62"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/gantt-chart/gantt-axis.tsx",
+          "sha": "d1b610cd20901203483f0c2386b4828506af3da0"
+        },
+        {
+          "path": "packages/smoothui/components/gantt-chart/gantt-bars.tsx",
+          "sha": "39b4034e953eff3fb1e6da82361b3e0b09a71d12"
+        },
+        {
+          "path": "packages/smoothui/components/gantt-chart/gantt-chart.tsx",
+          "sha": "456d05d4a70fe494a89e79de171ddb20b8f33998"
+        },
+        {
+          "path": "packages/smoothui/components/gantt-chart/gantt-context.tsx",
+          "sha": "fd0839e05697ab65bf95f7c0b1448b753976c0f6"
+        },
+        {
+          "path": "packages/smoothui/components/gantt-chart/gantt-controls.tsx",
+          "sha": "377cae0e054eaa5035d4d81a7048addbb0b923e2"
+        },
+        {
+          "path": "packages/smoothui/components/gantt-chart/gantt-dependencies.tsx",
+          "sha": "2e70579d0d64596f04c603896ea760e1eb8df572"
+        },
+        {
+          "path": "packages/smoothui/components/gantt-chart/gantt-fill.tsx",
+          "sha": "ecc67474fd0c85f8acead4bdaf530c6925e56b7b"
+        },
+        {
+          "path": "packages/smoothui/components/gantt-chart/gantt-grid.tsx",
+          "sha": "e185aa6f67413f0a4efe8ede0663202164050a0c"
+        },
+        {
+          "path": "packages/smoothui/components/gantt-chart/gantt-locale.ts",
+          "sha": "d6a37d6ea62ebf10817b3eb2aae792d96f2c6b30"
+        },
+        {
+          "path": "packages/smoothui/components/gantt-chart/gantt-messages.ts",
+          "sha": "c1ca04adcbe18d2357119f1a6fdf7513b73ca9b8"
+        },
+        {
+          "path": "packages/smoothui/components/gantt-chart/gantt-scale.ts",
+          "sha": "26d3ccb14c0a056aa6bad92d4cd3914a90fe8244"
+        },
+        {
+          "path": "packages/smoothui/components/gantt-chart/gantt-today.tsx",
+          "sha": "2d44d13d24951de0614a7e96b55aae4013bb309a"
+        },
+        {
+          "path": "packages/smoothui/components/gantt-chart/gantt-tooltip.tsx",
+          "sha": "dfdc1ca998348865e2323115112a771521bd7d9e"
+        },
+        {
+          "path": "packages/smoothui/components/gantt-chart/package.json",
+          "sha": "7ef5aead4ecccb57ad946f3612bb208d72040e2e"
+        },
+        {
+          "path": "packages/smoothui/components/gantt-chart/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        },
+        {
+          "path": "packages/smoothui/components/gantt-chart/use-auto-play-limit.ts",
+          "sha": "f3b2bf7eae53962135ecb44dd7f4bc12bbd1565b"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-gauge",
+      "primary": {
+        "path": "packages/smoothui/components/gauge/index.tsx",
+        "sha": "acc484e718c86eaacb74e9943e2df6ba11204f63"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/gauge/gauge-dial.tsx",
+          "sha": "4c519ee8a42cfbf56059115d31276c577541ad71"
+        },
+        {
+          "path": "packages/smoothui/components/gauge/gauge.tsx",
+          "sha": "78321033723f3f23efeec6f92825fe9e651973df"
+        },
+        {
+          "path": "packages/smoothui/components/gauge/package.json",
+          "sha": "ac2938e3bb986d3f85bc5dbb7f0e687ba84a77fd"
+        },
+        {
+          "path": "packages/smoothui/components/gauge/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-glass-card",
+      "primary": {
+        "path": "packages/smoothui/components/glass-card/index.tsx",
+        "sha": "c70ad2d46468de901ec3dada771876932ad51a8d"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/glass-card/package.json",
+          "sha": "a4006c5a8688ae7f2f34783244fb0ae7076c77d6"
+        },
+        {
+          "path": "packages/smoothui/components/glass-card/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-glow-hover-card",
+      "primary": {
+        "path": "packages/smoothui/components/glow-hover-card/index.tsx",
+        "sha": "5a962462fabfcda10c4cd6b3ec069bcec7f6d909"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/glow-hover-card/package.json",
+          "sha": "883e4fe8def0ab1b90ff8a124027f96a8503c87f"
+        },
+        {
+          "path": "packages/smoothui/components/glow-hover-card/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-gravity-letters",
+      "primary": {
+        "path": "packages/smoothui/components/gravity-letters/index.tsx",
+        "sha": "0f6100f305f80c4e70473a45907f9d03e3c06a3d"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/gravity-letters/package.json",
+          "sha": "df59bee31fb7057736c05963bd8e52ecdb9862dc"
+        },
+        {
+          "path": "packages/smoothui/components/gravity-letters/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-heatmap-chart",
+      "primary": {
+        "path": "packages/smoothui/components/heatmap-chart/index.tsx",
+        "sha": "532e715588d26b2698826cf3c1770aa35a4677ed"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/heatmap-chart/heatmap-calendar.ts",
+          "sha": "24d72f4ac49731322ae92623ff543e8c5f00d7a3"
+        },
+        {
+          "path": "packages/smoothui/components/heatmap-chart/heatmap-chart.tsx",
+          "sha": "38cc54d2d9c00b21ff410ba7627cd5b3a44f81ae"
+        },
+        {
+          "path": "packages/smoothui/components/heatmap-chart/heatmap-parts.tsx",
+          "sha": "0820b799d2064262cfe421bb789125b838671f06"
+        },
+        {
+          "path": "packages/smoothui/components/heatmap-chart/package.json",
+          "sha": "66a7fe780e843582d6e815e3040b0ee9db1259c5"
+        },
+        {
+          "path": "packages/smoothui/components/heatmap-chart/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-input-group",
+      "primary": {
+        "path": "packages/smoothui/components/input-group/index.tsx",
+        "sha": "4ad6a13092db7730e5eeeb957bfa028b615a0088"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/input-group/package.json",
+          "sha": "a37a5e2a33e6727ee3d13999d5b6615a2bec0cf9"
+        },
+        {
+          "path": "packages/smoothui/components/input-group/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-kinetic-type-scroll",
+      "primary": {
+        "path": "packages/smoothui/components/kinetic-type-scroll/index.tsx",
+        "sha": "1bc898185b951cf5b0d7729b26fdbd2fb9aa62ed"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/kinetic-type-scroll/package.json",
+          "sha": "b2984012614e1fd2304c25b355bd0ac2cce1933a"
+        },
+        {
+          "path": "packages/smoothui/components/kinetic-type-scroll/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-line-by-line-slide",
+      "primary": {
+        "path": "packages/smoothui/components/line-by-line-slide/index.tsx",
+        "sha": "c702d52904991fdd702b6c2e9a2b05dfbd417c28"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/line-by-line-slide/package.json",
+          "sha": "0406c103933a78b31366d31e0d739881173556dc"
+        },
+        {
+          "path": "packages/smoothui/components/line-by-line-slide/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-line-chart",
+      "primary": {
+        "path": "packages/smoothui/components/line-chart/index.tsx",
+        "sha": "ea0d2e5dc26171e02d5edb84cfef93d31df98d1a"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/line-chart/package.json",
+          "sha": "5fd48b4592835e7230630f57fa041cac28c234f9"
+        },
+        {
+          "path": "packages/smoothui/components/line-chart/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-live-line-chart",
+      "primary": {
+        "path": "packages/smoothui/components/live-line-chart/index.tsx",
+        "sha": "84ffbbc5619e98fea3f257563ad23a11e8baa6cc"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/live-line-chart/live-line-context.ts",
+          "sha": "e07b513666594a25cf844fe31c80951455ab4a3d"
+        },
+        {
+          "path": "packages/smoothui/components/live-line-chart/live-line-parts.tsx",
+          "sha": "48185c938d1957617e8c23db5fb9710f65c42f1e"
+        },
+        {
+          "path": "packages/smoothui/components/live-line-chart/package.json",
+          "sha": "ba7f50271bb3ec072cae43c928d7af46dad3e523"
+        },
+        {
+          "path": "packages/smoothui/components/live-line-chart/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-magnetic-button",
+      "primary": {
+        "path": "packages/smoothui/components/magnetic-button/index.tsx",
+        "sha": "630f26a4f3b2ad167f32dfd5b8fdbf913ac4f33a"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/magnetic-button/magnetic-button.ui-sdk.tsx",
+          "sha": "3c7cab7fd4d1f903c8b975da9e9d04ad1e8d44c1"
+        },
+        {
+          "path": "packages/smoothui/components/magnetic-button/package.json",
+          "sha": "7180e67ef2642cc46e125945bd515c95bcf57268"
+        },
+        {
+          "path": "packages/smoothui/components/magnetic-button/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-mask-reveal-up",
+      "primary": {
+        "path": "packages/smoothui/components/mask-reveal-up/index.tsx",
+        "sha": "960e8103640d582842a10e48800678b8f089c522"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/mask-reveal-up/package.json",
+          "sha": "14ef13154e75fd3379b47e0c37cb29c0d0b94a85"
+        },
+        {
+          "path": "packages/smoothui/components/mask-reveal-up/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-number-field",
+      "primary": {
+        "path": "packages/smoothui/components/number-field/index.tsx",
+        "sha": "5bb7977e2e020dc79eb924b82b88dfc4a5538fef"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/number-field/number-field.base.tsx",
+          "sha": "75c794f584cba3194d124d0de7b63dfdf99774dc"
+        },
+        {
+          "path": "packages/smoothui/components/number-field/number-field.radix.tsx",
+          "sha": "aeb12bf73a1dfe572d8c41def9bd4d769d4824fb"
+        },
+        {
+          "path": "packages/smoothui/components/number-field/number-field.ui-sdk.tsx",
+          "sha": "c1ed0149785634f3f92e8b152632fba6e8907cd1"
+        },
+        {
+          "path": "packages/smoothui/components/number-field/package.json",
+          "sha": "822cfb8a3a4613973fd4838350ddc94867ce8108"
+        },
+        {
+          "path": "packages/smoothui/components/number-field/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-orbital-image-wheel",
+      "primary": {
+        "path": "packages/smoothui/components/orbital-image-wheel/index.tsx",
+        "sha": "20daa130839624677ef7e4baf05bd42309039f38"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/orbital-image-wheel/package.json",
+          "sha": "3f2a40a62bc3a5ceaa38ce3e9c20f5d25a1352cd"
+        },
+        {
+          "path": "packages/smoothui/components/orbital-image-wheel/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-otp-field",
+      "primary": {
+        "path": "packages/smoothui/components/otp-field/index.tsx",
+        "sha": "f471552a8c6aab836c894a9a73c280f03905834c"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/otp-field/otp-field.base.tsx",
+          "sha": "0bb08722c5fcc2ae41007804f8434af02ac04fbe"
+        },
+        {
+          "path": "packages/smoothui/components/otp-field/otp-field.radix.tsx",
+          "sha": "59c7a333dc28e29b71d2f58aea106e5b9d68ee79"
+        },
+        {
+          "path": "packages/smoothui/components/otp-field/otp-field.ui-sdk.tsx",
+          "sha": "7bb10bc3593b45403fc5d6448a9edc75eeadf18e"
+        },
+        {
+          "path": "packages/smoothui/components/otp-field/package.json",
+          "sha": "25bc172df4f08c9ea0e75741e41c395a3fec2efd"
+        },
+        {
+          "path": "packages/smoothui/components/otp-field/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-pagination",
+      "primary": {
+        "path": "packages/smoothui/components/pagination/index.tsx",
+        "sha": "bb69a15e5fd551a7c21bdee9028f4b20c496f11d"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/pagination/package.json",
+          "sha": "0b1c5ab985329367cbe6204b2fa13900e3256571"
+        },
+        {
+          "path": "packages/smoothui/components/pagination/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-parallax-layers",
+      "primary": {
+        "path": "packages/smoothui/components/parallax-layers/index.tsx",
+        "sha": "f6183f86d8047c04df7df6c637921d2a30ff8888"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/parallax-layers/package.json",
+          "sha": "0090c55f88c53daa668f21badb2e2232c5af551f"
+        },
+        {
+          "path": "packages/smoothui/components/parallax-layers/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-per-character-rise",
+      "primary": {
+        "path": "packages/smoothui/components/per-character-rise/index.tsx",
+        "sha": "69f296908d42710bfcad2c18883297d4c79d1f10"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/per-character-rise/package.json",
+          "sha": "789513c6a9409b1041402ea8ad13f0d57be56a57"
+        },
+        {
+          "path": "packages/smoothui/components/per-character-rise/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-per-word-crossfade",
+      "primary": {
+        "path": "packages/smoothui/components/per-word-crossfade/index.tsx",
+        "sha": "c5b4dfd88aac7308131010526d45cfeee4e54a2c"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/per-word-crossfade/package.json",
+          "sha": "c4bc772ea3468e2ef85af6552a302fa234b9aae9"
+        },
+        {
+          "path": "packages/smoothui/components/per-word-crossfade/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-perspective-text-3d",
+      "primary": {
+        "path": "packages/smoothui/components/perspective-text-3d/index.tsx",
+        "sha": "be0bb5114bceea45b7d5a76721d7b9004e8599f1"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/perspective-text-3d/package.json",
+          "sha": "ab81e6118ad59c23c48ca39cc924ba40ccbf42a7"
+        },
+        {
+          "path": "packages/smoothui/components/perspective-text-3d/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-photo-stack",
+      "primary": {
+        "path": "packages/smoothui/components/photo-stack/index.tsx",
+        "sha": "fedaa7efc09d36c3547e720528808e07a87b9d23"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/photo-stack/package.json",
+          "sha": "00ba31f8594f976c421730045cfa8ecc0053ce31"
+        },
+        {
+          "path": "packages/smoothui/components/photo-stack/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-pie-chart",
+      "primary": {
+        "path": "packages/smoothui/components/pie-chart/index.tsx",
+        "sha": "fa37d554b3887676af7d78b0b84b6788853b9f65"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/pie-chart/package.json",
+          "sha": "e6bb94a4afaa0ba0a302361bfd373db19b338a9a"
+        },
+        {
+          "path": "packages/smoothui/components/pie-chart/pie-center.tsx",
+          "sha": "efb2ccbe2ec0c6db6b9d4cba50dd8f7183fdf343"
+        },
+        {
+          "path": "packages/smoothui/components/pie-chart/pie-chart.tsx",
+          "sha": "5a778c6f514e030b207ac0e0e981735a65a929b3"
+        },
+        {
+          "path": "packages/smoothui/components/pie-chart/pie-context.tsx",
+          "sha": "a8965eaf43f482a4aa0efdd784ce5f7970518ab5"
+        },
+        {
+          "path": "packages/smoothui/components/pie-chart/pie-slice.tsx",
+          "sha": "f50d012bd122bfdf41bf84fc77344f90fb88ca76"
+        },
+        {
+          "path": "packages/smoothui/components/pie-chart/pie-ticks.tsx",
+          "sha": "5396f0db6400aa985f97663360fecd26194f37c1"
+        },
+        {
+          "path": "packages/smoothui/components/pie-chart/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-progressive-blur",
+      "primary": {
+        "path": "packages/smoothui/components/progressive-blur/index.tsx",
+        "sha": "7f53062f14ed5301f06a2bec45072fb9c29e1ee7"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/progressive-blur/package.json",
+          "sha": "54ae9ddfa9ce548e55ecc1d9386160610a2d75db"
+        },
+        {
+          "path": "packages/smoothui/components/progressive-blur/scroll-edges.ts",
+          "sha": "ce2d7c7cc7c24aad276718f0aceb925abde06b7f"
+        },
+        {
+          "path": "packages/smoothui/components/progressive-blur/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-radar-chart",
+      "primary": {
+        "path": "packages/smoothui/components/radar-chart/index.tsx",
+        "sha": "298262c84e2fd9ba454ad88e405329af522c4304"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/radar-chart/package.json",
+          "sha": "57cbaccfe1d96ac1eae3be8c34f5a66d506ac0c9"
+        },
+        {
+          "path": "packages/smoothui/components/radar-chart/radar-area.tsx",
+          "sha": "f80bbff0aaa0a2c5fe80a86aee4e2ad49b375ef2"
+        },
+        {
+          "path": "packages/smoothui/components/radar-chart/radar-axis.tsx",
+          "sha": "e1be54f9c00051c59569834299071687dcafbe0c"
+        },
+        {
+          "path": "packages/smoothui/components/radar-chart/radar-chart.tsx",
+          "sha": "00757984c920ed349eaa9fa9932006f14ccdff07"
+        },
+        {
+          "path": "packages/smoothui/components/radar-chart/radar-context.tsx",
+          "sha": "c393c18f044bf5767341a9bd16ce6651b8d2384c"
+        },
+        {
+          "path": "packages/smoothui/components/radar-chart/radar-grid.tsx",
+          "sha": "30342d625aa1b49db21ba10a338261e51735c60d"
+        },
+        {
+          "path": "packages/smoothui/components/radar-chart/radar-labels.tsx",
+          "sha": "89fc9c37fcd56a24df970a71e3e591d2257adf43"
+        },
+        {
+          "path": "packages/smoothui/components/radar-chart/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-reveal-text",
+      "primary": {
+        "path": "packages/smoothui/components/reveal-text/index.tsx",
+        "sha": "9d44f5fcf0b4381e7cf3e99083b0241c24e49aee"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/reveal-text/package.json",
+          "sha": "851ebaa9341a9357cf8ca05a0d0322915c626ac2"
+        },
+        {
+          "path": "packages/smoothui/components/reveal-text/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-rolling-text",
+      "primary": {
+        "path": "packages/smoothui/components/rolling-text/index.tsx",
+        "sha": "201f323cdad5d38754c9e3923d12e4489bbbe83f"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/rolling-text/package.json",
+          "sha": "b51cb50361be452a0cbb60bfef2b3bb23b9d3191"
+        },
+        {
+          "path": "packages/smoothui/components/rolling-text/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-sankey-chart",
+      "primary": {
+        "path": "packages/smoothui/components/sankey-chart/index.tsx",
+        "sha": "64bc4ab2909767d7505144010e67a9e57534b8a3"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/sankey-chart/package.json",
+          "sha": "4fe7bb91711345b2a8bd62fc8626b9c7c742a2f9"
+        },
+        {
+          "path": "packages/smoothui/components/sankey-chart/sankey-layout.ts",
+          "sha": "0ca9504348b35b3c017abc968a3a62ed25b0dccd"
+        },
+        {
+          "path": "packages/smoothui/components/sankey-chart/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-scatter-chart",
+      "primary": {
+        "path": "packages/smoothui/components/scatter-chart/index.tsx",
+        "sha": "b1e3ed9ae9be9e3564c02884e8c10a858f4541e2"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/scatter-chart/package.json",
+          "sha": "3f699238bcabd48a18b800e9ea23702bf044b3bf"
+        },
+        {
+          "path": "packages/smoothui/components/scatter-chart/scatter-family-messages.ts",
+          "sha": "8949fdb14e667da8d27eca213f430cd4f12716dd"
+        },
+        {
+          "path": "packages/smoothui/components/scatter-chart/scatter-series-normalize.ts",
+          "sha": "4e69a93545a00529f6d09cfedf89f154ea8567c1"
+        },
+        {
+          "path": "packages/smoothui/components/scatter-chart/scatter-x-inset.ts",
+          "sha": "9f23834c7249641a0529ed425995e5e849286708"
+        },
+        {
+          "path": "packages/smoothui/components/scatter-chart/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-scramble-hover",
+      "primary": {
+        "path": "packages/smoothui/components/scramble-hover/index.tsx",
+        "sha": "37d951bebbe95728cbc8a164802ae678a299133f"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/scramble-hover/package.json",
+          "sha": "27a9946ee87dfaca035ac264e6d544bcfbd9497e"
+        },
+        {
+          "path": "packages/smoothui/components/scramble-hover/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-scroll-image-reveal",
+      "primary": {
+        "path": "packages/smoothui/components/scroll-image-reveal/index.tsx",
+        "sha": "0e336eb1c26ed75057836ee3884da4a4a064d768"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/scroll-image-reveal/package.json",
+          "sha": "1a565d36e480fa1d4c31c9943dd7917b1f37d637"
+        },
+        {
+          "path": "packages/smoothui/components/scroll-image-reveal/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-scroll-reveal-paragraph",
+      "primary": {
+        "path": "packages/smoothui/components/scroll-reveal-paragraph/index.tsx",
+        "sha": "7235dfa890e6fc8107f989b9a7d673fc829f52a2"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/scroll-reveal-paragraph/package.json",
+          "sha": "178e9ad0f3500fab4ba4e4c71f57495b3f55274e"
+        },
+        {
+          "path": "packages/smoothui/components/scroll-reveal-paragraph/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-shine-text",
+      "primary": {
+        "path": "packages/smoothui/components/shine-text/index.tsx",
+        "sha": "d91ce2f6ab34810677974f04d72a0e61992cd390"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/shine-text/package.json",
+          "sha": "99b304e56d1baa6f7b966777a4be238e9e71ab5f"
+        },
+        {
+          "path": "packages/smoothui/components/shine-text/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-sidebar",
+      "primary": {
+        "path": "packages/smoothui/components/sidebar/index.tsx",
+        "sha": "52a05358f34e7514c1652f1b5d6ef49199122dea"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/sidebar/package.json",
+          "sha": "6d93ab69da3a40e26c6985d39fa4a8d9fb48c264"
+        },
+        {
+          "path": "packages/smoothui/components/sidebar/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-sparkline",
+      "primary": {
+        "path": "packages/smoothui/components/sparkline/index.tsx",
+        "sha": "f11c8883c8c7a5278eb31dcbd3d24f12914c1b74"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/sparkline/package.json",
+          "sha": "dc31a0a212a5b4e57f007fdf198d73af78c554cf"
+        },
+        {
+          "path": "packages/smoothui/components/sparkline/sparkline-resize.ts",
+          "sha": "d2a9bc1532313d09c9d3e3baba70cdd324df3bbe"
+        },
+        {
+          "path": "packages/smoothui/components/sparkline/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-tabs",
+      "primary": {
+        "path": "packages/smoothui/components/tabs/index.tsx",
+        "sha": "b7bb8cc557898f50332f686daa91cf1b6751e531"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/tabs/package.json",
+          "sha": "e92779f829d03e11dbc639caf430b0b664e5293c"
+        },
+        {
+          "path": "packages/smoothui/components/tabs/tabs.base.tsx",
+          "sha": "b5243d6d476d917b0021db7c5ace3f64a07b79b2"
+        },
+        {
+          "path": "packages/smoothui/components/tabs/tabs.radix.tsx",
+          "sha": "83f299b78b0c372e7225cb5635a9d80c2d57552e"
+        },
+        {
+          "path": "packages/smoothui/components/tabs/tabs.ui-sdk.tsx",
+          "sha": "0d01e91a1341b41978fe66172d137fffbba0a86b"
+        },
+        {
+          "path": "packages/smoothui/components/tabs/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        },
+        {
+          "path": "packages/smoothui/components/tabs/use-active-tab-indicator.ts",
+          "sha": "62cdbeb57e10461d9feb93d465d362b4162b9819"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-text-morph",
+      "primary": {
+        "path": "packages/smoothui/components/text-morph/index.tsx",
+        "sha": "d67c05341fb5bad0eab42507331e691f5224ac4f"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/text-morph/package.json",
+          "sha": "0ece74e83b2d64eacd32e5d5cb5c9c53121ea45a"
+        },
+        {
+          "path": "packages/smoothui/components/text-morph/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-tilt-card",
+      "primary": {
+        "path": "packages/smoothui/components/tilt-card/index.tsx",
+        "sha": "becb4b03e6190160ff42c68882dd3a0aa3933abd"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/tilt-card/package.json",
+          "sha": "b229266ff3b1f0c66276df1e9ae75017d8369110"
+        },
+        {
+          "path": "packages/smoothui/components/tilt-card/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-toolbar",
+      "primary": {
+        "path": "packages/smoothui/components/toolbar/index.tsx",
+        "sha": "1f468aec56c3a60003144f43a939f4248b2f162f"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/toolbar/package.json",
+          "sha": "45bde8c57f9732232f1797c0722b87d9e9703b6c"
+        },
+        {
+          "path": "packages/smoothui/components/toolbar/toolbar.base.tsx",
+          "sha": "6a61f9f10c85dc2a8dae6f0abc9272d0426bd106"
+        },
+        {
+          "path": "packages/smoothui/components/toolbar/toolbar.radix.tsx",
+          "sha": "4a4d7b87cf8c9f3930aa72fbeb594a1d372d7bf8"
+        },
+        {
+          "path": "packages/smoothui/components/toolbar/toolbar.ui-sdk.tsx",
+          "sha": "1e04209d6f5f1b794740adabb90d495f63f45960"
+        },
+        {
+          "path": "packages/smoothui/components/toolbar/tsconfig.json",
+          "sha": "4c8ee954f6de39e0c78ef97c4728a43e03c04958"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-top-down-letters",
+      "primary": {
+        "path": "packages/smoothui/components/top-down-letters/index.tsx",
+        "sha": "e1dd75174fdd58ec3722a56cf0209d53438676c3"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/top-down-letters/package.json",
+          "sha": "274ce153dfb4cdb5fcb403efa819d61e0a122aa3"
+        },
+        {
+          "path": "packages/smoothui/components/top-down-letters/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-typewriter-text",
+      "primary": {
+        "path": "packages/smoothui/components/typewriter-text/index.tsx",
+        "sha": "d2a3b3055e90bd5255ff2c7cbd0142d5f2f46e80"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/typewriter-text/package.json",
+          "sha": "6d94d102f85920c2e533062060fab05fb774d18e"
+        },
+        {
+          "path": "packages/smoothui/components/typewriter-text/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-undo-row",
+      "primary": {
+        "path": "packages/smoothui/components/undo-row/index.tsx",
+        "sha": "a93f9b593017f68030de5ff4b79af25a2fd1912f"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/undo-row/package.json",
+          "sha": "844832b6238677a3311c595ccbc858901893dd9b"
+        },
+        {
+          "path": "packages/smoothui/components/undo-row/tsconfig.json",
+          "sha": "9660b2a7017a1da0dc3bd6c75844a1da198eb525"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-waterfall-chart",
+      "primary": {
+        "path": "packages/smoothui/components/waterfall-chart/index.tsx",
+        "sha": "a56fff895b564e50bda603cde0809f2546fdc1f2"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/waterfall-chart/package.json",
+          "sha": "d9f01d9485b4d195bc0bb6fcc79037dbf229b376"
+        },
+        {
+          "path": "packages/smoothui/components/waterfall-chart/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        },
+        {
+          "path": "packages/smoothui/components/waterfall-chart/waterfall-data.ts",
+          "sha": "84a4f451a2648be501106d6f0d5f85c251c5b470"
+        }
+      ]
+    },
+    {
+      "id": "smoothui-wave-text",
+      "primary": {
+        "path": "packages/smoothui/components/wave-text/index.tsx",
+        "sha": "355bf63bef3b5b5e259b0b4ab9aef4e9897f3328"
+      },
+      "related": [
+        {
+          "path": "packages/smoothui/components/wave-text/package.json",
+          "sha": "82e056207e98a7e8dd2151673f46a367622a3893"
+        },
+        {
+          "path": "packages/smoothui/components/wave-text/tsconfig.json",
+          "sha": "af2575241374a52a86d4f431e3d50d9a1a6ec64c"
+        }
+      ]
+    }
+  ]
+}
