@@ -1,0 +1,966 @@
+[
+  {
+    "id": "wunderui-widget",
+    "name": "widget",
+    "category": "wunderui/data-and-status",
+    "description": "WunderUI widget source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/widget.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/widget.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/widget.tsx",
+      "upstream_blob_sha": "4a75d36eec444fac170841b5ae095ed2b6d891a1",
+      "library_path": "components/wunderui/components/wunderui/widget.tsx",
+      "bytes": 951,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate widget (components/wunderui/components/wunderui/widget.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-code-line",
+    "name": "code line",
+    "category": "jalco/engineering-observability",
+    "description": "Compact single-line code snippet with syntax highlighting and an inline copy button. Ideal for imports, CLI commands, env vars, and config values.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/code-line/code-line.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/code-line/code-line.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/code-line/code-line.tsx",
+      "upstream_blob_sha": "2f93827deca7ea12fd54e923bd5ec6e6a450784d",
+      "library_path": "components/jalco/apps/docs/registry/code-line/code-line.tsx",
+      "bytes": 2563,
+      "related_paths": [
+        "apps/docs/registry/code-line/code-line-copy-button.tsx"
+      ]
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "shiki",
+      "lucide-react",
+      "https://svgl.app/r/shiki.json"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate code-line (components/jalco/apps/docs/registry/code-line/code-line.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-api-ref-table",
+    "name": "api ref table",
+    "category": "jalco/engineering-observability",
+    "description": "Expandable prop reference table with color-coded types, optional descriptions, and full-type details. Designed for component documentation pages.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/api-ref-table/api-ref-table.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/api-ref-table/api-ref-table.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/api-ref-table/api-ref-table.tsx",
+      "upstream_blob_sha": "17fb8c7ac2daaaf6394bae13756d29e2ec58e96b",
+      "library_path": "components/jalco/apps/docs/registry/api-ref-table/api-ref-table.tsx",
+      "bytes": 4452,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate api-ref-table (components/jalco/apps/docs/registry/api-ref-table/api-ref-table.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-code-block",
+    "name": "code block",
+    "category": "jalco/engineering-observability",
+    "description": "Syntax-highlighted code block with bundled language icon, copy button, and optional scrollable or collapsible overflow. Server component powered by shiki.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/code-block/code-block.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/code-block/code-block.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/code-block/code-block.tsx",
+      "upstream_blob_sha": "ef3caab8e3c086cfee2d49ecd2b6e8e12fcda2a3",
+      "library_path": "components/jalco/apps/docs/registry/code-block/code-block.tsx",
+      "bytes": 29450,
+      "related_paths": [
+        "apps/docs/registry/code-block/code-block-client.tsx",
+        "apps/docs/registry/code-block/lib/highlight-code.ts"
+      ]
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "shiki",
+      "lucide-react"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate code-block (components/jalco/apps/docs/registry/code-block/code-block.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-code-block-command",
+    "name": "code block command",
+    "category": "jalco/engineering-observability",
+    "description": "Tabbed CLI command block with package manager switching (pnpm, yarn, npm, bun, shadcn), bundled SVG icons, copy button, and localStorage persistence.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/code-block-command/code-block-command.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/code-block-command/code-block-command.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/code-block-command/code-block-command.tsx",
+      "upstream_blob_sha": "6697d6840a55732135a65a8302042e6823fb8cf0",
+      "library_path": "components/jalco/apps/docs/registry/code-block-command/code-block-command.tsx",
+      "bytes": 13803,
+      "related_paths": [
+        "apps/docs/registry/code-block-command/lib/convert-npm-command.ts"
+      ]
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "lucide-react"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate code-block-command (components/jalco/apps/docs/registry/code-block-command/code-block-command.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-request-viewer",
+    "name": "request viewer",
+    "category": "jalco/engineering-observability",
+    "description": "Network request inspector showing headers, response body, and timing waterfall. Designed for dev dashboards, API documentation, and debugging tools.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/request-viewer/request-viewer.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/request-viewer/request-viewer.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/request-viewer/request-viewer.tsx",
+      "upstream_blob_sha": "4082a6258e3e1e1da7a8113b4225bc6c7a800a5d",
+      "library_path": "components/jalco/apps/docs/registry/request-viewer/request-viewer.tsx",
+      "bytes": 14398,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "lucide-react"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate request-viewer (components/jalco/apps/docs/registry/request-viewer/request-viewer.tsx) against the approved user objective and existing host components. Use only authorized, redacted synthetic or host-provided data. Never expose keys, headers, tokens, customer information or raw production logs. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-activity-graph",
+    "name": "activity graph",
+    "category": "jalco/engineering-observability",
+    "description": "GitHub-style activity heatmap that visualizes daily counts as a color-intensity grid with month labels, day labels, and a Less/More legend. Includes a helper to fetch real GitHub contribution data by username.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/activity-graph/activity-graph.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/activity-graph/activity-graph.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/activity-graph/activity-graph.tsx",
+      "upstream_blob_sha": "ccdc88d32ee1ddacd5a00bf826875abc8566f8db",
+      "library_path": "components/jalco/apps/docs/registry/activity-graph/activity-graph.tsx",
+      "bytes": 10031,
+      "related_paths": [
+        "apps/docs/registry/activity-graph/lib/github.ts"
+      ]
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "radix-ui"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate activity-graph (components/jalco/apps/docs/registry/activity-graph/activity-graph.tsx) against the approved user objective and existing host components. Replace example network data with authorized server-side data or fixtures; do not expose credentials or infer current state from a stale cache. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-cron-schedule",
+    "name": "cron schedule",
+    "category": "jalco/engineering-observability",
+    "description": "Visual cron expression display with field breakdown, human-readable summary, and optional next-run preview. Designed for dashboards, serverless function docs, and scheduling UIs.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/cron-schedule/cron-schedule.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/cron-schedule/cron-schedule.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/cron-schedule/cron-schedule.tsx",
+      "upstream_blob_sha": "150fa8d9b062558d1e36b89d7fcb873f9cd24abe",
+      "library_path": "components/jalco/apps/docs/registry/cron-schedule/cron-schedule.tsx",
+      "bytes": 10381,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate cron-schedule (components/jalco/apps/docs/registry/cron-schedule/cron-schedule.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-json-viewer",
+    "name": "json viewer",
+    "category": "jalco/engineering-observability",
+    "description": "Collapsible, syntax-colored JSON tree with path copying, search, expand/collapse controls, and 65 editor color themes. Designed for dev dashboards, API documentation, and debugging tools.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/json-viewer/json-viewer.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/json-viewer/json-viewer.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/json-viewer/json-viewer.tsx",
+      "upstream_blob_sha": "92e8660b4733d41b460b129ea93ca8e0a5e37207",
+      "library_path": "components/jalco/apps/docs/registry/json-viewer/json-viewer.tsx",
+      "bytes": 21320,
+      "related_paths": [
+        "apps/docs/registry/json-viewer/lib/themes.ts"
+      ]
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "lucide-react"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate json-viewer (components/jalco/apps/docs/registry/json-viewer/json-viewer.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-env-table",
+    "name": "env table",
+    "category": "jalco/engineering-observability",
+    "description": "Read-only environment variable table with masked values, click-to-reveal, per-row copy, and bulk copy as .env. Designed for settings pages, deploy previews, and documentation.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/env-table/env-table.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/env-table/env-table.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/env-table/env-table.tsx",
+      "upstream_blob_sha": "fa1052a5f755a3ea886791d08f79e84a364aa9bb",
+      "library_path": "components/jalco/apps/docs/registry/env-table/env-table.tsx",
+      "bytes": 9363,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "lucide-react"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate env-table (components/jalco/apps/docs/registry/env-table/env-table.tsx) against the approved user objective and existing host components. Use only authorized, redacted synthetic or host-provided data. Never expose keys, headers, tokens, customer information or raw production logs. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-log-viewer",
+    "name": "log viewer",
+    "category": "jalco/engineering-observability",
+    "description": "Scrollable log output component for displaying streaming logs or CLI-style output in web apps. Three variants: terminal (full CLI-style with toolbar, line numbers, search), minimal (compact scrolling lines), and filterable (level filtering with counts). Supports colored log levels, timestamps, auto-scrolling, copy, and export.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/log-viewer/log-viewer.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/log-viewer/log-viewer.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/log-viewer/log-viewer.tsx",
+      "upstream_blob_sha": "197eb06d658dd1a1ce395fea707083cb45c42012",
+      "library_path": "components/jalco/apps/docs/registry/log-viewer/log-viewer.tsx",
+      "bytes": 25490,
+      "related_paths": [
+        "apps/docs/registry/log-viewer/lib/sample-logs.ts"
+      ]
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "lucide-react"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate log-viewer (components/jalco/apps/docs/registry/log-viewer/log-viewer.tsx) against the approved user objective and existing host components. Use only authorized, redacted synthetic or host-provided data. Never expose keys, headers, tokens, customer information or raw production logs. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-stepper",
+    "name": "stepper",
+    "category": "jalco/engineering-observability",
+    "description": "Numbered step-by-step layout with vertical connector lines, auto-incrementing step numbers, and status indicators. Designed for installation guides, tutorials, onboarding flows, and multi-step documentation. Composable — nest any content inside each step.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/stepper/stepper.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/stepper/stepper.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/stepper/stepper.tsx",
+      "upstream_blob_sha": "89fa796c035f305ddc78358ec87b4e21a1d600db",
+      "library_path": "components/jalco/apps/docs/registry/stepper/stepper.tsx",
+      "bytes": 9043,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate stepper (components/jalco/apps/docs/registry/stepper/stepper.tsx) against the approved user objective and existing host components. Preserve controlled values and validation, label errors and disabled states; no client-side authority. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-file-tree",
+    "name": "file tree",
+    "category": "jalco/engineering-observability",
+    "description": "Collapsible file and folder tree with file-type icons, highlights, and configurable expand state. Designed for project structure docs, README displays, and dev-tool file explorers.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/file-tree/file-tree.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/file-tree/file-tree.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/file-tree/file-tree.tsx",
+      "upstream_blob_sha": "85e13fdf5f2eae5187375432810b86776f5ab71c",
+      "library_path": "components/jalco/apps/docs/registry/file-tree/file-tree.tsx",
+      "bytes": 12164,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate file-tree (components/jalco/apps/docs/registry/file-tree/file-tree.tsx) against the approved user objective and existing host components. Bind exact repository and receipt data; keep visual status distinct from actual verification or approval. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-diff-viewer",
+    "name": "diff viewer",
+    "category": "jalco/engineering-observability",
+    "description": "Code diff viewer with line numbers and add/remove coloring. Supports unified and split layouts.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/diff-viewer/diff-viewer.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/diff-viewer/diff-viewer.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/diff-viewer/diff-viewer.tsx",
+      "upstream_blob_sha": "4f72d131c78a9f741092372c96bfdef906320977",
+      "library_path": "components/jalco/apps/docs/registry/diff-viewer/diff-viewer.tsx",
+      "bytes": 10737,
+      "related_paths": [
+        "apps/docs/registry/diff-viewer/diff-viewer-client.tsx"
+      ]
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "diff",
+      "lucide-react"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate diff-viewer (components/jalco/apps/docs/registry/diff-viewer/diff-viewer.tsx) against the approved user objective and existing host components. Bind exact repository and receipt data; keep visual status distinct from actual verification or approval. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-kbd",
+    "name": "kbd",
+    "category": "jalco/engineering-observability",
+    "description": "Keyboard shortcut key rendered as a styled keycap. Three visual profiles: flat, raised, and sculpted.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/kbd/kbd.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/kbd/kbd.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/kbd/kbd.tsx",
+      "upstream_blob_sha": "a346fd8335a58b8803241de017f9d23faac2cc1d",
+      "library_path": "components/jalco/apps/docs/registry/kbd/kbd.tsx",
+      "bytes": 5658,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "class-variance-authority"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate kbd (components/jalco/apps/docs/registry/kbd/kbd.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-status-indicator",
+    "name": "status indicator",
+    "category": "jalco/engineering-observability",
+    "description": "Operational status badge with colored dot and label for dashboards, status pages, and header bars.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/status-indicator/status-indicator.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/status-indicator/status-indicator.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/status-indicator/status-indicator.tsx",
+      "upstream_blob_sha": "a791ee1d7fcc782d67854b3097c68151d5539a70",
+      "library_path": "components/jalco/apps/docs/registry/status-indicator/status-indicator.tsx",
+      "bytes": 3402,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "class-variance-authority"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate status-indicator (components/jalco/apps/docs/registry/status-indicator/status-indicator.tsx) against the approved user objective and existing host components. Bind exact repository and receipt data; keep visual status distinct from actual verification or approval. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-commit-graph",
+    "name": "commit graph",
+    "category": "jalco/engineering-observability",
+    "description": "Git commit history as a vertical timeline with hashes, messages, author avatars, and branch/tag labels.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/commit-graph/commit-graph.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/commit-graph/commit-graph.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/commit-graph/commit-graph.tsx",
+      "upstream_blob_sha": "798c00ce036d3dab522317fe65d1f65269bf9810",
+      "library_path": "components/jalco/apps/docs/registry/commit-graph/commit-graph.tsx",
+      "bytes": 17992,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "radix-ui"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate commit-graph (components/jalco/apps/docs/registry/commit-graph/commit-graph.tsx) against the approved user objective and existing host components. Bind exact repository and receipt data; keep visual status distinct from actual verification or approval. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-testimonial",
+    "name": "testimonial",
+    "category": "jalco/layout-and-communication",
+    "description": "Customer testimonial display with standalone card, responsive grid, and infinite-scroll marquee layouts.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/testimonial/testimonial.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/testimonial/testimonial.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/testimonial/testimonial.tsx",
+      "upstream_blob_sha": "9277f1b950d2f4d6fe1630e860a5b757e9bc01e6",
+      "library_path": "components/jalco/apps/docs/registry/testimonial/testimonial.tsx",
+      "bytes": 7385,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate testimonial (components/jalco/apps/docs/registry/testimonial/testimonial.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-license-badge",
+    "name": "license badge",
+    "category": "jalco/engineering-observability",
+    "description": "Software license badge with SPDX identifier, category color-coding, and OSI-approved indicator. Three layouts: inline pill, segmented row, and expanded card. Accepts a license string directly or fetches from the GitHub API.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/license-badge/license-badge.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/license-badge/license-badge.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/license-badge/license-badge.tsx",
+      "upstream_blob_sha": "8d1c6309fa83ac4767c0f581ae509192a32e5ab2",
+      "library_path": "components/jalco/apps/docs/registry/license-badge/license-badge.tsx",
+      "bytes": 15588,
+      "related_paths": [
+        "apps/docs/registry/license-badge/lib/licenses.ts"
+      ]
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "class-variance-authority"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate license-badge (components/jalco/apps/docs/registry/license-badge/license-badge.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-repo-card",
+    "name": "repo card",
+    "category": "jalco/engineering-observability",
+    "description": "GitHub repository preview card with description, language dot, star and fork counts, license, and topic tags. Async server component — fetches data at build time with ISR.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/repo-card/repo-card.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/repo-card/repo-card.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/repo-card/repo-card.tsx",
+      "upstream_blob_sha": "9f7743e8a5afed660b1987bb5044da39333d1d3a",
+      "library_path": "components/jalco/apps/docs/registry/repo-card/repo-card.tsx",
+      "bytes": 10389,
+      "related_paths": [
+        "apps/docs/registry/repo-card/lib/github.ts"
+      ]
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "class-variance-authority"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate repo-card (components/jalco/apps/docs/registry/repo-card/repo-card.tsx) against the approved user objective and existing host components. Replace example network data with authorized server-side data or fixtures; do not expose credentials or infer current state from a stale cache. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-color-palette",
+    "name": "color palette",
+    "category": "jalco/engineering-observability",
+    "description": "Color swatch display with name, hex/hsl/rgb values, and click-to-copy. Grid and horizontal scale strip layouts for design system documentation.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/color-palette/color-palette.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/color-palette/color-palette.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/color-palette/color-palette.tsx",
+      "upstream_blob_sha": "ac15354518efa1e84a552f18b3a488c8bcbb8a8a",
+      "library_path": "components/jalco/apps/docs/registry/color-palette/color-palette.tsx",
+      "bytes": 9054,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "lucide-react"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate color-palette (components/jalco/apps/docs/registry/color-palette/color-palette.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-chat-bubble",
+    "name": "chat bubble",
+    "category": "jalco/layout-and-communication",
+    "description": "Message bubble with Pretext shrinkwrap that finds the tightest width for the same line count, eliminating dead space CSS fit-content leaves behind.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/chat-bubble/chat-bubble.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/chat-bubble/chat-bubble.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/chat-bubble/chat-bubble.tsx",
+      "upstream_blob_sha": "49fdee6968064bd16dc449d77a7263414b63918b",
+      "library_path": "components/jalco/apps/docs/registry/chat-bubble/chat-bubble.tsx",
+      "bytes": 4109,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "@chenglou/pretext",
+      "pretext"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate chat-bubble (components/jalco/apps/docs/registry/chat-bubble/chat-bubble.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-balanced-text",
+    "name": "balanced text",
+    "category": "jalco/layout-and-communication",
+    "description": "Text wrapper that uses Pretext to balance line widths so all lines are roughly equal length. Deterministic and cross-browser consistent.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/balanced-text/balanced-text.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/balanced-text/balanced-text.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/balanced-text/balanced-text.tsx",
+      "upstream_blob_sha": "92de8852d6affefa1db7dd4cd31653cb6df11f32",
+      "library_path": "components/jalco/apps/docs/registry/balanced-text/balanced-text.tsx",
+      "bytes": 1746,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "@chenglou/pretext",
+      "pretext"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate balanced-text (components/jalco/apps/docs/registry/balanced-text/balanced-text.tsx) against the approved user objective and existing host components. Preserve readable content, reduced motion, touch and viewport behavior. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-masonry-grid",
+    "name": "masonry grid",
+    "category": "jalco/layout-and-communication",
+    "description": "Text-aware masonry layout where card heights are predicted by Pretext without DOM measurement. Zero layout shift.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/masonry-grid/masonry-grid.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/masonry-grid/masonry-grid.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/masonry-grid/masonry-grid.tsx",
+      "upstream_blob_sha": "0d605b1ce22a62637a4577a3acf390e22e018008",
+      "library_path": "components/jalco/apps/docs/registry/masonry-grid/masonry-grid.tsx",
+      "bytes": 4707,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [
+      "@chenglou/pretext"
+    ],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate masonry-grid (components/jalco/apps/docs/registry/masonry-grid/masonry-grid.tsx) against the approved user objective and existing host components. Preserve readable content, reduced motion, touch and viewport behavior. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "jalco-download-sparkline",
+    "name": "download sparkline",
+    "category": "jalco/engineering-observability",
+    "description": "Tiny inline SVG sparkline showing npm download trends over time. Three chart types, trend indicator, date range, and average baseline. Pure SVG, zero charting dependencies. Async server component — fetches data at build time with ISR.",
+    "source": {
+      "canonical_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/download-sparkline/download-sparkline.tsx",
+      "repository": "jal-co/ui",
+      "path": "apps/docs/registry/download-sparkline/download-sparkline.tsx",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "source_code_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/apps/docs/registry/download-sparkline/download-sparkline.tsx",
+      "upstream_blob_sha": "647c1d8053686911e2851b2b9db1176c01455284",
+      "library_path": "components/jalco/apps/docs/registry/download-sparkline/download-sparkline.tsx",
+      "bytes": 13658,
+      "related_paths": [
+        "apps/docs/registry/download-sparkline/lib/npm.ts"
+      ]
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/jal-co/ui/blob/b335f93a390a118f99ffd4ba7db5065d9f3515ec/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "Justin Levine",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate download-sparkline (components/jalco/apps/docs/registry/download-sparkline/download-sparkline.tsx) against the approved user objective and existing host components. Replace example network data with authorized server-side data or fixtures; do not expose credentials or infer current state from a stale cache. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  }
+]

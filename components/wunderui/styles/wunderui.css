@@ -1,0 +1,1851 @@
+/*
+ * WunderUI design tokens, theme and base styles (Free, MIT).
+ *
+ * In your Tailwind v4 entry file, after Tailwind:
+ *
+ *   @import "tailwindcss";
+ *   @import "./styles/wunderui.css";
+ *   @source "./components";
+ *
+ * Adjust both paths to where you copied the folders. The @source line lets
+ * Tailwind see the utility classes the copied components use.
+ */
+
+@import "tw-animate-css";
+
+/* `.light` re-applies the light token set inside a dark document (used by block
+   previews), and `.dark` the dark set inside a light one (dark landing sections,
+   previews). The dark variant follows the nearest of the two: it applies on and
+   under a .dark element unless a .light element sits between, so a dark section
+   on a light page gets its dark: utilities too (before, any .light ancestor —
+   including a light <html> — switched them off). */
+@custom-variant dark (&:is(.dark, .dark *):not(:is(.dark .light, .dark .light *)));
+
+/* Base UI marks orientation as data-orientation="horizontal|vertical"; Tabs and
+   Separator style it with data-horizontal: / data-vertical:. Without these two
+   variants Tailwind reads them as [data-horizontal] attributes, which nothing
+   sets — the docs only worked because they also load shadcn/tailwind.css. */
+@custom-variant data-horizontal (&:where([data-orientation="horizontal"]));
+@custom-variant data-vertical (&:where([data-orientation="vertical"]));
+
+@theme inline {
+  --font-heading: var(--font-sans);
+  --font-sans: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-code-border: var(--code-border);
+  --color-border: var(--border);
+  --color-border-control: var(--border-control);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  /* Figma Label/Small — dense rows in menus. */
+  --text-label-sm: 0.8125rem;
+  --text-label-sm--line-height: 1.25rem;
+  /* Figma Micro — badges on media tiles, timestamps in dense chips. */
+  --text-micro: 0.6875rem;
+  --text-micro--line-height: 1rem;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-tertiary: var(--text-tertiary);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-primary-foreground: var(--brand-primary-foreground);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-secondary-foreground: var(--brand-secondary-foreground);
+  --color-brand-tertiary: var(--brand-tertiary);
+  --color-brand-tertiary-foreground: var(--brand-tertiary-foreground);
+  --color-brand-quaternary: var(--brand-quaternary);
+  --color-brand-quaternary-foreground: var(--brand-quaternary-foreground);
+  --color-text-link: var(--text-link);
+  --color-text-link-hover: var(--text-link-hover);
+  --color-text-link-pressed: var(--text-link-pressed);
+  --color-text-success: var(--text-success);
+  --color-text-error: var(--text-error);
+  --color-text-error-inverse: var(--text-error-inverse);
+  --color-text-warning: var(--text-warning);
+  --color-text-inverse: var(--text-inverse);
+  --color-inverse: var(--inverse);
+  --color-subtle: var(--subtle);
+  --color-tint-indigo: var(--tint-indigo);
+  --color-tint-blue: var(--tint-blue);
+  --color-tint-purple: var(--tint-purple);
+  --color-tint-pink: var(--tint-pink);
+  --color-tint-red: var(--tint-red);
+  --color-tint-orange: var(--tint-orange);
+  --color-tint-yellow: var(--tint-yellow);
+  --color-tint-green: var(--tint-green);
+  --color-tint-alternative: var(--tint-alternative);
+  --color-tint-text-indigo: var(--tint-text-indigo);
+  --color-tint-text-blue: var(--tint-text-blue);
+  --color-tint-text-purple: var(--tint-text-purple);
+  --color-tint-text-pink: var(--tint-text-pink);
+  --color-tint-text-red: var(--tint-text-red);
+  --color-tint-text-orange: var(--tint-text-orange);
+  --color-tint-text-yellow: var(--tint-text-yellow);
+  --color-tint-text-green: var(--tint-text-green);
+  --color-tint-text-alternative: var(--tint-text-alternative);
+  /* Figma-named aliases for the semantic tokens above (bg-page = the tinted page canvas,
+     bg-surface = card, text-primary = foreground, error = destructive). */
+  --color-bg-page: var(--bg-page);
+  --color-bg-surface: var(--card);
+  --color-bg-subtle: var(--subtle);
+  --color-bg-inverse: var(--inverse);
+  --color-bg-tooltip: var(--bg-tooltip);
+  --color-bg-tooltip-key: var(--bg-tooltip-key);
+  --color-text-primary: var(--foreground);
+  --color-text-muted: var(--muted-foreground);
+  --color-error: var(--destructive);
+  --color-brand-quinary: var(--brand-quinary);
+  --color-brand-senary: var(--brand-senary);
+  --color-brand-septenary: var(--brand-septenary);
+  --color-brand-octonary: var(--brand-octonary);
+  /* Primitives collection (mode-independent): dark/light/blue/indigo/purple/pink/
+     red/orange/yellow/green/alternative 100–1000 and the neutral set. They replace
+     Tailwind's palette for those names, so `bg-indigo-600` is the Figma indigo/600. */
+  --color-dark-100: var(--dark-100);
+  --color-dark-200: var(--dark-200);
+  --color-dark-300: var(--dark-300);
+  --color-dark-400: var(--dark-400);
+  --color-dark-500: var(--dark-500);
+  --color-dark-600: var(--dark-600);
+  --color-dark-700: var(--dark-700);
+  --color-dark-800: var(--dark-800);
+  --color-dark-900: var(--dark-900);
+  --color-dark-1000: var(--dark-1000);
+  --color-light-100: var(--light-100);
+  --color-light-200: var(--light-200);
+  --color-light-300: var(--light-300);
+  --color-light-400: var(--light-400);
+  --color-light-500: var(--light-500);
+  --color-light-600: var(--light-600);
+  --color-light-700: var(--light-700);
+  --color-light-800: var(--light-800);
+  --color-light-900: var(--light-900);
+  --color-light-1000: var(--light-1000);
+  --color-blue-100: var(--blue-100);
+  --color-blue-200: var(--blue-200);
+  --color-blue-300: var(--blue-300);
+  --color-blue-400: var(--blue-400);
+  --color-blue-500: var(--blue-500);
+  --color-blue-600: var(--blue-600);
+  --color-blue-700: var(--blue-700);
+  --color-blue-800: var(--blue-800);
+  --color-blue-900: var(--blue-900);
+  --color-blue-1000: var(--blue-1000);
+  --color-indigo-100: var(--indigo-100);
+  --color-indigo-200: var(--indigo-200);
+  --color-indigo-300: var(--indigo-300);
+  --color-indigo-400: var(--indigo-400);
+  --color-indigo-500: var(--indigo-500);
+  --color-indigo-600: var(--indigo-600);
+  --color-indigo-700: var(--indigo-700);
+  --color-indigo-800: var(--indigo-800);
+  --color-indigo-900: var(--indigo-900);
+  --color-indigo-1000: var(--indigo-1000);
+  --color-purple-100: var(--purple-100);
+  --color-purple-200: var(--purple-200);
+  --color-purple-300: var(--purple-300);
+  --color-purple-400: var(--purple-400);
+  --color-purple-500: var(--purple-500);
+  --color-purple-600: var(--purple-600);
+  --color-purple-700: var(--purple-700);
+  --color-purple-800: var(--purple-800);
+  --color-purple-900: var(--purple-900);
+  --color-purple-1000: var(--purple-1000);
+  --color-pink-100: var(--pink-100);
+  --color-pink-200: var(--pink-200);
+  --color-pink-300: var(--pink-300);
+  --color-pink-400: var(--pink-400);
+  --color-pink-500: var(--pink-500);
+  --color-pink-600: var(--pink-600);
+  --color-pink-700: var(--pink-700);
+  --color-pink-800: var(--pink-800);
+  --color-pink-900: var(--pink-900);
+  --color-pink-1000: var(--pink-1000);
+  --color-red-100: var(--red-100);
+  --color-red-200: var(--red-200);
+  --color-red-300: var(--red-300);
+  --color-red-400: var(--red-400);
+  --color-red-500: var(--red-500);
+  --color-red-600: var(--red-600);
+  --color-red-700: var(--red-700);
+  --color-red-800: var(--red-800);
+  --color-red-900: var(--red-900);
+  --color-red-1000: var(--red-1000);
+  --color-orange-100: var(--orange-100);
+  --color-orange-200: var(--orange-200);
+  --color-orange-300: var(--orange-300);
+  --color-orange-400: var(--orange-400);
+  --color-orange-500: var(--orange-500);
+  --color-orange-600: var(--orange-600);
+  --color-orange-700: var(--orange-700);
+  --color-orange-800: var(--orange-800);
+  --color-orange-900: var(--orange-900);
+  --color-orange-1000: var(--orange-1000);
+  --color-yellow-100: var(--yellow-100);
+  --color-yellow-200: var(--yellow-200);
+  --color-yellow-300: var(--yellow-300);
+  --color-yellow-400: var(--yellow-400);
+  --color-yellow-500: var(--yellow-500);
+  --color-yellow-600: var(--yellow-600);
+  --color-yellow-700: var(--yellow-700);
+  --color-yellow-800: var(--yellow-800);
+  --color-yellow-900: var(--yellow-900);
+  --color-yellow-1000: var(--yellow-1000);
+  --color-green-100: var(--green-100);
+  --color-green-200: var(--green-200);
+  --color-green-300: var(--green-300);
+  --color-green-400: var(--green-400);
+  --color-green-500: var(--green-500);
+  --color-green-600: var(--green-600);
+  --color-green-700: var(--green-700);
+  --color-green-800: var(--green-800);
+  --color-green-900: var(--green-900);
+  --color-green-1000: var(--green-1000);
+  --color-alternative-100: var(--alternative-100);
+  --color-alternative-200: var(--alternative-200);
+  --color-alternative-300: var(--alternative-300);
+  --color-alternative-400: var(--alternative-400);
+  --color-alternative-500: var(--alternative-500);
+  --color-alternative-600: var(--alternative-600);
+  --color-alternative-700: var(--alternative-700);
+  --color-alternative-800: var(--alternative-800);
+  --color-alternative-900: var(--alternative-900);
+  --color-alternative-1000: var(--alternative-1000);
+  --color-neutral-black: var(--neutral-black);
+  --color-neutral-white: var(--neutral-white);
+  --color-neutral-dark-secondary: var(--neutral-dark-secondary);
+  --color-neutral-dark-content: var(--neutral-dark-content);
+  --color-neutral-dark-borders: var(--neutral-dark-borders);
+  --color-neutral-dark-grey: var(--neutral-dark-grey);
+  --color-neutral-light-background: var(--neutral-light-background);
+  --color-neutral-alternative-secondary: var(--neutral-alternative-secondary);
+  --color-neutral-error-base: var(--neutral-error-base);
+  --color-neutral-dark-muted: var(--neutral-dark-muted);
+  /* Effect styles (Figma Shadow/Small … XLarge) mapped onto the shadow scale. */
+  --shadow-xs: 0 1px 2px 0 var(--effect-shadow-3);
+  --shadow-sm: 0 2px 4px 0 var(--effect-shadow);
+  --shadow-md: 0 4px 8px 0 rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 8px 16px 0 rgb(0 0 0 / 0.12);
+  --shadow-xl: 0 16px 32px -4px rgb(0 0 0 / 0.16);
+  /* Gradient paint styles (Figma Gradient/<Hue>) → `bg-gradient-<hue>`, plus the
+     three gradients built from the gradient/* variables. */
+  --background-image-gradient-blue: linear-gradient(135deg, #12D0FF 0%, #10A8E0 100%);
+  --background-image-gradient-yellow: linear-gradient(135deg, #FFD44A 0%, #F5A623 100%);
+  --background-image-gradient-red: linear-gradient(135deg, #FF6EB0 0%, #F0366A 100%);
+  --background-image-gradient-indigo: linear-gradient(135deg, #999DF8 0%, #555CF3 100%);
+  --background-image-gradient-purple: linear-gradient(135deg, #C9B5F8 0%, #A584F3 100%);
+  --background-image-gradient-pink: linear-gradient(135deg, #FEA6D6 0%, #FE6BBA 100%);
+  --background-image-gradient-orange: linear-gradient(135deg, #F8A392 0%, #F3654A 100%);
+  --background-image-gradient-green: linear-gradient(135deg, #76E6C1 0%, #1AD598 100%);
+  --background-image-gradient-alternative: linear-gradient(135deg, #A8A7B6 0%, #6E6D86 100%);
+  /* Gradient Ramp/<Hue> (Figma, Oct 31 2026) → `bg-gradient-ramp-<hue>`: four stops hue-300 at 0 %,
+     400 at 40 %, 500 at 65 %, 600 at 100 %, dark at the top, light at the bottom. Primitives only. */
+  --background-image-gradient-ramp-blue: linear-gradient(to top, var(--blue-300) 0%, var(--blue-400) 40%, var(--blue-500) 65%, var(--blue-600) 100%);
+  --background-image-gradient-ramp-indigo: linear-gradient(to top, var(--indigo-300) 0%, var(--indigo-400) 40%, var(--indigo-500) 65%, var(--indigo-600) 100%);
+  --background-image-gradient-ramp-purple: linear-gradient(to top, var(--purple-300) 0%, var(--purple-400) 40%, var(--purple-500) 65%, var(--purple-600) 100%);
+  --background-image-gradient-ramp-pink: linear-gradient(to top, var(--pink-300) 0%, var(--pink-400) 40%, var(--pink-500) 65%, var(--pink-600) 100%);
+  --background-image-gradient-ramp-red: linear-gradient(to top, var(--red-300) 0%, var(--red-400) 40%, var(--red-500) 65%, var(--red-600) 100%);
+  --background-image-gradient-ramp-orange: linear-gradient(to top, var(--orange-300) 0%, var(--orange-400) 40%, var(--orange-500) 65%, var(--orange-600) 100%);
+  --background-image-gradient-ramp-yellow: linear-gradient(to top, var(--yellow-300) 0%, var(--yellow-400) 40%, var(--yellow-500) 65%, var(--yellow-600) 100%);
+  --background-image-gradient-ramp-green: linear-gradient(to top, var(--green-300) 0%, var(--green-400) 40%, var(--green-500) 65%, var(--green-600) 100%);
+  --background-image-gradient-ramp-alternative: linear-gradient(to top, var(--alternative-300) 0%, var(--alternative-400) 40%, var(--alternative-500) 65%, var(--alternative-600) 100%);
+  --background-image-gradient-dark: linear-gradient(135deg, var(--gradient-start) 0%, var(--gradient-end) 100%);
+  --background-image-gradient-slate: linear-gradient(135deg, var(--gradient-start-2) 0%, var(--gradient-end-2) 100%);
+  --background-image-gradient-primary: linear-gradient(180deg, var(--gradient-start-3) 0%, var(--brand-primary) 100%);
+
+}
+
+/* Motion — easing curves. `ease-*` is a real Tailwind v4 namespace, so these
+   become the utilities `ease-entrance`, `ease-exit`, `ease-move`,
+   `ease-overshoot` and `ease-spring`. Deliberately NOT ease-in-out: a symmetric curve reads as
+   mechanical, and it is the default every generator reaches for.
+
+   This block is plain `@theme`, not `@theme inline`, on purpose: the non-inline
+   form makes each utility emit `var(--ease-…)` instead of the literal curve, so
+   redefining the variable on any wrapper element retimes everything inside it.
+   That is what the motion playground at /foundations/motion uses, and what lets
+   a consumer give one section its own feel without forking the components. */
+@theme {
+  --ease-entrance: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --ease-move: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-overshoot: cubic-bezier(0.34, 1.35, 0.64, 1);
+  /* A spring sampled into linear(): one soft overshoot (to 1.1), then it
+     settles. For things that should feel physical — a thumb landing, an
+     arrow settling, a sheet let go. Never on a data value. Same curve as
+     @wunderui/motion's wm-spring-standard. */
+  --ease-spring: linear(0, 0.35 9%, 0.78 19%, 1.04 27%, 1.1 32%, 1.03 41%, 0.98 50%, 1.01 62%, 1);
+}
+
+/* Generated from the Figma "Color" variable collection — every value here
+   traces back 1:1 to a Figma variable; change the token in Figma first,
+   then mirror the value here. */
+:root,
+.light {
+  /* Tells the browser which palette its own UI should use: native scrollbars,
+     form controls, select and date popups, caret and spellcheck underlines,
+     and anything written with light-dark(). Without it the .dark class below
+     repaints the page but leaves all of that in light mode. */
+  color-scheme: light;
+
+  --background: #FFFFFF;
+  /* Figma bg-page: the tinted canvas behind cards (neutral/light-background). */
+  --bg-page: #F9FBFC;
+  --foreground: #000000;
+  --card: #FFFFFF;
+  --card-foreground: #000000;
+  --popover: #FFFFFF;
+  --popover-foreground: #000000;
+  --primary: var(--brand-600);
+  --primary-foreground: #FFFFFF;
+  --brand-primary: var(--brand-600);
+  --brand-primary-foreground: #FFFFFF;
+  --brand-secondary: #12AFF0;
+  --brand-secondary-foreground: #25272A;
+  --brand-tertiary: #F47690;
+  --brand-tertiary-foreground: #25272A;
+  --brand-quaternary: #FACA4A;
+  --brand-quaternary-foreground: #25272A;
+  --secondary: #FFFFFF;
+  --secondary-foreground: #000000;
+  --muted: #F1F5F7;
+  --muted-foreground: #5A7383;
+  --accent: #F1F5F7;
+  --accent-foreground: #000000;
+  --destructive: #D42A2D;
+  --destructive-foreground: #FFFFFF;
+  --border: #F1F5F7;
+  --input: var(--border-control); /* field rim: the same light grey as the button rim (#D9E1E7). It was #7694AD (a blue-grey, 3:1 for WCAG 1.4.11); the style asks for the lighter, neutral grey. */
+  /* Code boxes: border and muted are the same grey, so a code box needs its own edge. */
+  --code-border: var(--light-300);
+  /* Rim of plain controls (plain button, icon button, white badge, avatar ring).
+     Figma border-control: light/300 in light, the dark border grey in dark. */
+  --border-control: var(--light-300);
+  /* Focus: a single 1 px line in the link indigo (Figma text-link), 4.99:1 on white. */
+  --ring: var(--brand-600);
+  --text-secondary: #454648;
+  --text-tertiary: #6E6E70;
+  --success: #1AD598;
+  --success-foreground: #FFFFFF;
+  /* Chart spectrum: indigo leads, cool neighbours follow,
+     grey last — no orange/yellow next to indigo. All from the badge palette. */
+  --chart-1: var(--brand-600);
+  /* Fills take the softer 500 step (owner, Nov 12 2026): bars and areas were too
+     loud at 600. Lines and points keep their own, stronger step (--chart-line-*). */
+  --chart-2: var(--blue-500);
+  --chart-3: var(--purple-500);
+  --chart-4: var(--green-500);
+  --chart-5: #A2A3A3;
+  --chart-pink: var(--pink-500);
+  --chart-orange: var(--orange-500);
+  --chart-yellow: var(--yellow-500);
+  /* Chart chrome: grid, axis labels and crosshair have their own tokens, so a
+     theme can quiet the plot without touching borders or body text. */
+  --chart-grid: var(--border-control);
+  --chart-label: var(--text-tertiary);
+  --chart-crosshair: color-mix(in oklab, var(--text-tertiary) 45%, transparent);
+  /* One hover model: the active mark stays, the rest dims; a series switched
+     off in the legend goes to --chart-hidden. */
+  /* Bars: 4 px corners, growing with the bar's thickness up to 8 px. */
+  --chart-bar-radius: 4px;
+  --chart-bar-radius-max: 8px;
+  --chart-dim: 0.4;
+  --chart-dim-area: 0.6;
+  --chart-hidden: 0.25;
+  /* Value tiers of the segmented bar, bottom to top (dark → light). Every tier
+     keeps at least 3:1 against the card: 800 / 600 / 500 on white (9.99, 4.99,
+     3.48), 600 / 400 / 200 on the dark card (3.38, 6.85, 12.79). */
+  --chart-tier-1: var(--brand-800);
+  --chart-tier-2: var(--brand-600);
+  --chart-tier-3: var(--brand-500);
+  /* New data moves the marks to their new values in this time (--ease-move). */
+  --chart-morph: 500ms;
+  --radius: 0.75rem;
+  --sidebar: #F9FBFC;
+  --sidebar-foreground: #000000;
+  --sidebar-primary: var(--brand-600);
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #F1F5F7;
+  --sidebar-accent-foreground: #000000;
+  --sidebar-border: #F1F5F7;
+    --sidebar-ring: var(--brand-600);
+  /* Semantic text/surface tokens added with the Sep 2026 WCAG AA pass — mirror
+     Figma "Color" collection: text-link, text-success, text-error, text-warning,
+     bg-inverse, text-inverse, bg-subtle, tint/<hue>, tint-text/<hue>. */
+  --text-link: var(--brand-600);
+  --text-link-hover: var(--brand-700);
+  --text-link-pressed: var(--brand-800);
+  --text-success: #0C7E5A; /* 4.5:1 also on muted/subtle; green-800 was 4.49 */
+  --text-error: #D42A2D;
+  --text-warning: #64511E;
+  --inverse: #000000;
+  --bg-tooltip: var(--neutral-dark-content);
+  --bg-tooltip-key: var(--neutral-dark-borders);
+  --text-error-inverse: #F8ADBC;
+  --text-inverse: #FFFFFF;
+  --subtle: #F1F5F7;
+  --tint-indigo: var(--brand-50);
+  --tint-blue: #E7F7FE;
+  --tint-purple: #F6F3FE;
+  --tint-pink: #FFF0F8;
+  --tint-red: #FEF1F4;
+  --tint-orange: #FEF0ED;
+  --tint-yellow: #FFFAED;
+  --tint-green: #E8FBF5;
+  --tint-alternative: #F1F0F3;
+  --tint-text-indigo: var(--brand-800);
+  --tint-text-blue: #0B6990;
+  --tint-text-purple: #634F92;
+  --tint-text-pink: #984070;
+  --tint-text-red: #924756;
+  --tint-text-orange: #923D2C;
+  --tint-text-yellow: #64511E;
+  --tint-text-green: #10805B;
+  --tint-text-alternative: #424150;
+  /* Brand accents 5–8 (purple, pink, orange, slate) — same value in both modes. */
+  --brand-quinary: #A584F3;
+  --brand-senary: #FE6BBA;
+  --brand-septenary: #F3654A;
+  --brand-octonary: #6E6D86;
+  /* Effect colours (Figma effect/shadow*) and gradient stops (gradient/*). */
+  --effect-shadow: rgb(0 0 0 / 0.08);
+  --effect-shadow-2: rgb(16 24 40 / 0.05);
+  --effect-shadow-3: rgb(0 0 0 / 0.05);
+  --gradient-start: #494F60;
+  --gradient-end: #0B0C33;
+  --gradient-start-2: #777FA1;
+  --gradient-end-2: #1F2059;
+  --gradient-start-3: #6F74F5;
+  /* Primitives (Figma "Primitives" collection, identical in light and dark). */
+  --dark-100: #E8E8E8;
+  --dark-200: #D1D1D1;
+  --dark-300: #A2A3A3;
+  --dark-400: #6E6E70;
+  --dark-500: #454648;
+  --dark-600: #17181A;
+  --dark-700: #121315;
+  --dark-800: #0E0E10;
+  --dark-900: #090A0A;
+  --dark-1000: #050505;
+  --light-100: #FFFFFF;
+  --light-200: #F1F5F7;
+  --light-300: #D9E1E7;
+  --light-400: #B3C5D4;
+  --light-500: #99B2C6;
+  --light-600: #809FB8;
+  --light-700: #5A7383;
+  --light-800: #4D5F6E;
+  --light-900: #33404A;
+  --light-1000: #1A2025;
+  --blue-100: #E7F7FE;
+  --blue-200: #D0EFFC;
+  --blue-300: #A0DFF9;
+  --blue-400: #71CFF6;
+  --blue-500: #41BFF3;
+  --blue-600: #12AFF0;
+  --blue-700: #0E8CC0;
+  --blue-800: #0B6990;
+  --blue-900: #074660;
+  --blue-1000: #042330;
+  --indigo-100: #EEEFFE;
+  --indigo-200: #DDDEFD;
+  --indigo-300: #BBBEFA;
+  --indigo-400: #999DF8;
+  --indigo-500: #777DF5;
+  --indigo-600: #555CF3;
+  --indigo-700: #444AC2;
+  --indigo-800: #333792;
+  --indigo-900: #222561;
+  --indigo-1000: #111231;
+
+  /* Brand scale. The semantic brand tokens (primary, ring, text-link, chart-1,
+     the indigo tint pair) read from here, not from indigo-* directly, so a
+     customer theme overrides these eleven values and the whole library
+     follows. For WunderUI itself brand = indigo, so nothing changes. */
+  --brand-50: #F4F5FF;
+  --brand-100: var(--indigo-100);
+  --brand-200: var(--indigo-200);
+  --brand-300: var(--indigo-300);
+  --brand-400: var(--indigo-400);
+  --brand-500: var(--indigo-500);
+  --brand-600: var(--indigo-600);
+  --brand-700: var(--indigo-700);
+  --brand-800: var(--indigo-800);
+  --brand-900: var(--indigo-900);
+  --brand-1000: var(--indigo-1000);
+  --purple-100: #F6F3FE;
+  --purple-200: #EDE6FD;
+  --purple-300: #DBCEFA;
+  --purple-400: #C9B5F8;
+  --purple-500: #B79DF5;
+  --purple-600: #A584F3;
+  --purple-700: #846AC2;
+  --purple-800: #634F92;
+  --purple-900: #423561;
+  --purple-1000: #211A31;
+  --pink-100: #FFF0F8;
+  --pink-200: #FFE1F1;
+  --pink-300: #FFC4E3;
+  --pink-400: #FEA6D6;
+  --pink-500: #FE89C8;
+  --pink-600: #FE6BBA;
+  --pink-700: #CB5695;
+  --pink-800: #984070;
+  --pink-900: #662B4A;
+  --pink-1000: #331525;
+  --red-100: #FEF1F4;
+  --red-200: #FDE4E9;
+  --red-300: #FBC8D3;
+  --red-400: #F8ADBC;
+  --red-500: #F691A6;
+  --red-600: #F47690;
+  --red-700: #C35E73;
+  --red-800: #924756;
+  --red-900: #622F3A;
+  --red-1000: #31181D;
+  --orange-100: #FEF0ED;
+  --orange-200: #FDE0DB;
+  --orange-300: #FAC1B7;
+  --orange-400: #F8A392;
+  --orange-500: #F5846E;
+  --orange-600: #F3654A;
+  --orange-700: #C2513B;
+  --orange-800: #923D2C;
+  --orange-900: #61281E;
+  --orange-1000: #31140F;
+  --yellow-100: #FFFAED;
+  --yellow-200: #FEF4DB;
+  --yellow-300: #FDEAB7;
+  --yellow-400: #FCDF92;
+  --yellow-500: #FBD56E;
+  --yellow-600: #FACA4A;
+  --yellow-700: #C8A23B;
+  --yellow-800: #96792C;
+  --yellow-900: #64511E;
+  --yellow-1000: #32280F;
+  --green-100: #E8FBF5;
+  --green-200: #D1F7EA;
+  --green-300: #A3EED6;
+  --green-400: #76E6C1;
+  --green-500: #48DDAD;
+  --green-600: #1AD598;
+  --green-700: #15AA7A;
+  --green-800: #10805B;
+  --green-900: #0A553D;
+  --green-1000: #052B1E;
+  --alternative-100: #F1F0F3;
+  --alternative-200: #E2E2E7;
+  --alternative-300: #C5C5CF;
+  --alternative-400: #A8A7B6;
+  --alternative-500: #8B8A9E;
+  --alternative-600: #6E6D86;
+  --alternative-700: #58576B;
+  --alternative-800: #424150;
+  --alternative-900: #2C2C36;
+  --alternative-1000: #16161B;
+  --neutral-black: #000000;
+  --neutral-white: #FFFFFF;
+  --neutral-dark-secondary: #1C1D20;
+  --neutral-dark-content: #25272A;
+  --neutral-dark-borders: #323438;
+  --neutral-dark-grey: #384455;
+  --neutral-light-background: #F9FBFC;
+  --neutral-alternative-secondary: #ACB3C7;
+  --neutral-error-base: #D42A2D;
+  --neutral-dark-muted: #949EAD;
+}
+
+.dark {
+  color-scheme: dark;
+
+  --background: #17181A;
+  --bg-page: #17181A;
+  --foreground: #FFFFFF;
+  --card: #1C1D20;
+  --card-foreground: #FFFFFF;
+  --popover: #1C1D20;
+  --popover-foreground: #FFFFFF;
+  --primary: var(--brand-600);
+  --primary-foreground: #FFFFFF;
+  --brand-primary: var(--brand-600);
+  --brand-primary-foreground: #FFFFFF;
+  --brand-secondary: #12AFF0;
+  --brand-secondary-foreground: #25272A;
+  --brand-tertiary: #F47690;
+  --brand-tertiary-foreground: #25272A;
+  --brand-quaternary: #FACA4A;
+  --brand-quaternary-foreground: #25272A;
+  --secondary: #1C1D20;
+  --secondary-foreground: #FFFFFF;
+  --muted: #323438;
+  --muted-foreground: #949EAD; /* 4.5:1 on muted; #8791A0 was 3.91 */
+  --accent: #323438;
+  --accent-foreground: #FFFFFF;
+  --destructive: #D42A2D;
+  --destructive-foreground: #FFFFFF;
+  --border: #323438;
+  --input: #6E6E70; /* dark/400: 3:1 on background and card */
+  --code-border: color-mix(in srgb, var(--foreground) 14%, var(--muted));
+  --border-control: #323438;
+  --ring: var(--brand-400);
+  --text-secondary: #D1D1D1;
+  --text-tertiary: #A2A3A3;
+  --success: #1AD598;
+  --success-foreground: #FFFFFF;
+  --chart-1: var(--brand-600);
+  --chart-2: #3CC2F5;
+  --chart-3: #B79CF6;
+  --chart-4: #3DDBA6;
+  --chart-5: #6E7078;
+  --chart-pink: var(--pink-500);
+  --chart-orange: var(--orange-500);
+  --chart-yellow: var(--yellow-500);
+  --chart-grid: var(--border);
+  /* on the dark card a dimmed mark may go further back and still read */
+  --chart-dim: 0.3;
+  --chart-tier-1: var(--brand-600);
+  --chart-tier-2: var(--brand-400);
+  --chart-tier-3: var(--brand-200);
+  --sidebar: #17181A;
+  --sidebar-foreground: #FFFFFF;
+  --sidebar-primary: var(--brand-600);
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #323438;
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: #323438;
+    --sidebar-ring: var(--brand-400);
+  --text-link: var(--brand-400);
+  --text-link-hover: var(--brand-300);
+  --text-link-pressed: var(--brand-200);
+  --text-success: #76E6C1;
+  --text-error: #F8ADBC;
+  --text-warning: #FCDF92;
+  --inverse: #FFFFFF;
+  --bg-tooltip: var(--dark-400);
+  --bg-tooltip-key: var(--dark-500);
+  --text-error-inverse: #D42A2D;
+  --text-inverse: #000000;
+  --subtle: #25272A;
+  --tint-indigo: var(--brand-900);
+  --tint-blue: #074660;
+  --tint-purple: #423561;
+  --tint-pink: #662B4A;
+  --tint-red: #622F3A;
+  --tint-orange: #61281E;
+  --tint-yellow: #64511E;
+  --tint-green: #0A553D;
+  --tint-alternative: #2C2C36;
+  --tint-text-indigo: var(--brand-300);
+  --tint-text-blue: #A0DFF9;
+  --tint-text-purple: #DBCEFA;
+  --tint-text-pink: #FFC4E3;
+  --tint-text-red: #FBC8D3;
+  --tint-text-orange: #FAC1B7;
+  --tint-text-yellow: #FDEAB7;
+  --tint-text-green: #A3EED6;
+  --tint-text-alternative: #C5C5CF;
+}
+
+/* ---------------------------------------------------------------- motion
+   Mode-independent: motion does not change between light and dark.
+
+   Calibrated for interface work, not for demos. A micro-interaction at 300ms
+   reads as sluggish; 150ms reads as responsive. Exits are shorter than
+   entrances because a thing leaving has already been decided on. Every value
+   below is one an existing WunderUI component was already using — the tokens
+   consolidate the scale, they do not re-time the library. */
+/* A nested .light or .dark section re-resolves --surface against its own
+   background — declared only on :root it would keep the page's colour, and a
+   dark card on a light page would ring its avatars in white. */
+.light,
+.dark {
+  --surface: var(--background);
+}
+
+:root {
+  /* The colour of whatever an element sits on. Containers override it with
+     their own fill (cards, popovers, dialogs, sheets), so a ring or cut-out
+     can match its surroundings instead of the page. */
+  --surface: var(--background);
+
+  --duration-instant: 80ms;      /* tooltip dismiss, press release */
+  --duration-fast: 150ms;        /* the default exit; hover, focus, checkbox */
+  --duration-base: 250ms;        /* dropdown, popover, tab, backdrop, collapse */
+  --duration-slow: 350ms;        /* dialog, toast, switch — a surface arriving */
+  --duration-deliberate: 450ms;  /* sheet, full-width panel, orchestrated beats */
+  --duration-ambient: 700ms;     /* progress and meter fills — data, not chrome */
+  --duration-loop: 1800ms;       /* one cycle of an endless ambient loop (skeleton shimmer, pulse) — never a transition */
+
+  /* Travel distances. Restraint is the point: a menu that slides 20px looks
+     like it fell in. Anything anchored to a trigger barely moves at all. */
+  --travel-xs: 2px;   /* tooltip — stays glued to its anchor */
+  --travel-sm: 4px;   /* popover, dropdown, context menu */
+  --travel-md: 8px;   /* dialog, toast, inline panel */
+  --travel-lg: 16px;  /* section reveal on scroll */
+
+  --scale-press: 0.97;   /* pressed button */
+  --scale-enter: 0.96;   /* dialog arriving */
+  --scale-hover: 1.05;   /* image zoom inside a hovered card, never the card itself */
+
+  /* Stagger: the delay between neighbouring items entering one after another. A delay, not a
+     duration, so it has no utility: transition-delay: calc(var(--duration-stagger) * i).
+     At most five staggered items; exits leave together, without a stagger. */
+  --duration-stagger: 40ms;       /* menu entries, links, list rows */
+  --duration-stagger-grid: 50ms;  /* grid cells, chart bars */
+}
+
+/* ---------------------------------------------------------------- density
+   Every size that sets how dense the components are lives here, once.
+   Components read these tokens (`h-(--control-md)`, `py-(--row-py)` …); page
+   layout — the consumer's own paddings, gaps and widths — never does, so a
+   density change resizes controls, rows and surfaces but not the page grid.
+
+   Compact (default since Oct 2026): one scale for buttons and fields,
+   sm 32 · md 36 · lg 40 · xl 44 · 2xl 48.
+   Comfortable (the sizes before Oct 2026, Figma 1:1): set
+   `data-density="comfortable"` on <html> or any wrapper; `data-density="compact"`
+   switches a subtree back. To make comfortable the default again, move
+   `:root,` from the first selector list to the second — nothing else changes.
+
+   Values are plain lengths on purpose: a token built from another token with
+   calc() would be computed once at :root and would not follow a nested
+   data-density. Components do the arithmetic where they use a token. */
+:root,
+[data-density="compact"] {
+  /* Control heights — Button, Tabs, Segment, Pagination, table head, search
+     triggers, Command input. */
+  --control-sm: 2rem;      /* 32 */
+  --control-md: 2.25rem;   /* 36 */
+  --control-lg: 2.5rem;    /* 40 */
+  --control-xl: 2.75rem;   /* 44 */
+  --control-2xl: 3rem;     /* 48 */
+  /* Button inline padding per size (the icon side takes 2 px less, 2xl 4 px). */
+  --control-px-sm: 0.75rem;    /* 12 */
+  --control-px-md: 0.875rem;   /* 14 */
+  --control-px-lg: 1rem;       /* 16 */
+  --control-px-xl: 1.125rem;   /* 18 */
+  --control-px-2xl: 1.25rem;   /* 20 */
+  /* Field heights — Input, InputGroup, NativeSelect, Combobox, Autocomplete,
+     TextField. Same steps as the controls, so a field and a button of the
+     same size line up. */
+  --field-sm: 2rem;        /* 32 */
+  --field-md: 2.25rem;     /* 36 */
+  --field-lg: 2.5rem;      /* 40 */
+  /* Textarea minimum heights. */
+  --textarea-sm: 4.5rem;   /* 72 */
+  --textarea-md: 6rem;     /* 96 */
+  --textarea-lg: 8rem;     /* 128 */
+  /* Rows: table cells (row ≈ 33 px with one line of text-sm), list rows,
+     menu items (32), sidebar and nav items (36). */
+  --row-py: 0.375rem;      /* 6 */
+  --list-row-py: 0.5rem;   /* 8 */
+  --menu-item-py: 0.375rem; /* 6 */
+  --nav-item-py: 0.5rem;   /* 8 */
+  /* Surfaces: Card (default size) and Sheet padding. */
+  --card-padding: 1rem;    /* 16 */
+}
+[data-density="comfortable"] {
+  --control-sm: 2.25rem;   /* 36 */
+  --control-md: 2.5rem;    /* 40 */
+  --control-lg: 2.75rem;   /* 44 */
+  --control-xl: 3rem;      /* 48 */
+  --control-2xl: 3.5rem;   /* 56 */
+  --control-px-sm: 0.875rem;   /* 14 */
+  --control-px-md: 1rem;       /* 16 */
+  --control-px-lg: 1.125rem;   /* 18 */
+  --control-px-xl: 1.25rem;    /* 20 */
+  --control-px-2xl: 1.5rem;    /* 24 */
+  --field-sm: 2.25rem;     /* 36 */
+  --field-md: 2.75rem;     /* 44 */
+  --field-lg: 3.25rem;     /* 52 */
+  --textarea-sm: 5rem;     /* 80 */
+  --textarea-md: 7rem;     /* 112 */
+  --textarea-lg: 9rem;     /* 144 */
+  --row-py: 0.625rem;      /* 10 */
+  --list-row-py: 0.75rem;  /* 12 */
+  --menu-item-py: 0.5rem;  /* 8 */
+  --nav-item-py: 0.625rem; /* 10 */
+  --card-padding: 1.25rem; /* 20 */
+}
+
+/* Borders default to the theme border colour. Tailwind v4's preflight uses
+   currentColor, so without this a plain `border` on a table row, card or
+   divider draws in the text colour (black). Utilities still override it. */
+@layer base {
+  *,
+  ::before,
+  ::after,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--border);
+  }
+}
+
+/* Icon stroke weight (owner rule, 13 Nov 2026). WunderIcons carry 1.5 as an attribute, Lucide icons 2; CSS outranks
+   it, so the rules below pick by value and never touch a weight a component sets on purpose (check marks at 3, 1.75):
+   - icons of the library: 1.5 (a 16 px icon then draws a 1 px line);
+   - icons on a button face (Button, IconButton, split button): 2, because a 1 px line on a dark fill looks thin and
+     soft; this also lifts an explicit 1.5 there;
+   - icons of 12 px and smaller keep 2 (or are lifted from 1.5 to 2): 1.5 is too thin at that size.
+   A WunderIcon with `absoluteStrokeWidth` has its line in pixels already, so the rules leave it alone.
+   Utilities such as `stroke-[…]` still win (they sit in the utilities layer). */
+@layer base {
+  [data-slot] :is(svg.wunder-icon:not([data-absolute-stroke]), svg.lucide)[stroke-width="2"]:where(:not(.size-3,.size-2\.5,.size-2,.size-\[10px\],.size-\[11px\],.size-\[12px\])) {
+    stroke-width: 1.5;
+  }
+  :is(svg.wunder-icon:not([data-absolute-stroke]), svg.lucide):is(.size-3,.size-2\.5,.size-2,.size-\[10px\],.size-\[11px\],.size-\[12px\])[stroke-width="1.5"] {
+    stroke-width: 2;
+  }
+  :is([data-slot="button"], [data-slot="icon-button"], [data-slot="split-button-action"], [data-slot="split-button-menu"]) :is(svg.wunder-icon:not([data-absolute-stroke]), svg.lucide):is([stroke-width="1.5"], [stroke-width="2"]) {
+    stroke-width: 2;
+  }
+}
+
+/* Optical centring (owner rule, 10 Nov 2026): a number, initial or glyph inside a circle or badge is centred
+   on its cap height, not on the line box. The line box adds space above and below the digits that the font
+   metrics do not split evenly, so the figure sits a half pixel high or low. Put the class on an inner
+   `<span>` of the centred container (trimming does not apply to the flex container itself). Browsers
+   without `text-box` keep the plain line-height:1 box, which is within half a pixel. */
+@utility optical-center {
+  display: block;
+  line-height: 1;
+  @supports (text-box: trim-both cap alphabetic) {
+    text-box: trim-both cap alphabetic;
+  }
+}
+
+/* Focus (owner rule, 31 Oct 2026): the focused border turns indigo and a 2 px ring in the light (300) tone of
+   the border colour sits directly on it, with no gap. `focus-ring` is the default, `focus-ring-error` keeps
+   the red hue for invalid controls. The outline follows the border radius, so the ring hugs the border.
+   Solid buttons (no visible border) use the same pair: their border is the fill colour. */
+/* `:focus-visible:hover` is listed as well: a hover border (`hover:border-text-muted` on fields) has the same
+   specificity as `:focus-visible`, so while the pointer rests on a focused field the grey hover border would win
+   over the indigo focus border. The extra pseudo-class makes the focus border win. */
+@utility focus-ring {
+  &:focus-visible,
+  &:focus-visible:hover {
+    outline: 2px solid var(--indigo-300);
+    outline-offset: 0;
+    border-color: var(--primary);
+  }
+  /* Fields draw the same 2 px ring as a box-shadow, which grows smoothly from 0 (an outline width snaps to whole
+     pixels) and fades back out on blur. See "Focus ring transition for fields" below. */
+  &:is(input, textarea, select, [role="combobox"], [contenteditable="true"]):focus-visible,
+  &:is(input, textarea, select, [role="combobox"], [contenteditable="true"]):focus-visible:hover {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--indigo-300);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    &:is(input, textarea, select, [role="combobox"], [contenteditable="true"]) {
+      transition-property: color, background-color, border-color, box-shadow;
+      transition-duration: var(--duration-base);
+      transition-timing-function: var(--ease-entrance);
+    }
+  }
+}
+@utility focus-ring-error {
+  &:focus-visible,
+  &:focus-visible:hover {
+    outline: 2px solid var(--red-300);
+    outline-offset: 0;
+    border-color: var(--destructive);
+  }
+  &:is(input, textarea, select, [role="combobox"], [contenteditable="true"]):focus-visible,
+  &:is(input, textarea, select, [role="combobox"], [contenteditable="true"]):focus-visible:hover {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--red-300);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    &:is(input, textarea, select, [role="combobox"], [contenteditable="true"]) {
+      transition-property: color, background-color, border-color, box-shadow;
+      transition-duration: var(--duration-base);
+      transition-timing-function: var(--ease-entrance);
+    }
+  }
+}
+
+/* Focus ring transition for fields (owner, Nov 20 2026, like Jakub Krehel's better-accessibility demo): on fields
+   and field wrappers the ring is a box-shadow that grows from 0 to 2 px while the border eases to indigo, and both
+   ease back on blur (duration-base, ease-entrance). Documented exception to "animate only transform and opacity":
+   a field cannot carry a pseudo-element ring; box-shadow is paint only (no layout). Reduced motion: instant. */
+
+/* The same pair without the `:focus-visible` condition, to be combined with a variant that decides when it
+   applies, e.g. `has-[[data-stretch]:focus-visible]:focus-ring-on` on a card whose stretched link is focused. */
+/* The outline style is `!important` because controls normally carry `outline-none` (outline-style: none), which
+   would otherwise win and hide a ring that was forced on explicitly. */
+@utility focus-ring-on {
+  outline: 2px solid var(--indigo-300);
+  outline-style: solid !important;
+  outline-offset: 0;
+  border-color: var(--primary);
+}
+@utility focus-ring-on-error {
+  outline: 2px solid var(--red-300);
+  outline-style: solid !important;
+  outline-offset: 0;
+  border-color: var(--destructive);
+}
+
+/* Same pair for a wrapper whose inner control holds the focus (input groups, number fields): the wrapper
+   draws the border and the ring. */
+@utility focus-ring-within {
+  &:has(:is(input, textarea):focus-visible),
+  &:has(:is(input, textarea):focus-visible):hover {
+    outline: 2px solid var(--indigo-300);
+    outline-offset: 0;
+    border-color: var(--primary);
+  }
+  /* The wrapper of a field (input group, number field, prompt input) grows its ring like a field. */
+  &:has(:is(input, textarea):focus-visible),
+  &:has(:is(input, textarea):focus-visible):hover {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--indigo-300);
+  }
+  /* The element selector lifts the specificity above a wrapper's own `transition-colors` class. */
+  @media (prefers-reduced-motion: no-preference) {
+    &:is(div, label, span, fieldset) {
+      transition-property: color, background-color, border-color, box-shadow;
+      transition-duration: var(--duration-base);
+      transition-timing-function: var(--ease-entrance);
+    }
+  }
+  /* The wrapper alone shows the focus: the inner control (which may carry `focus-ring` itself, as `Input` does)
+     draws no rectangle of its own inside the field. */
+  /* `:hover` too: the inner control's own `focus-ring` has a `:focus-visible:hover` rule that otherwise wins while the
+     pointer rests on the field and draws two lines beside the icon (owner, Nov 14 2026). */
+  /* `!important` (owner, Nov 28 2026): the field ring of `focus-ring` is a box-shadow behind `:is(input, …,
+     [role="combobox"])`, which outweighs this selector, and a variant such as `aria-invalid:focus-ring-error` adds
+     more weight still, so the two lines came back. Inside a wrapper that draws the focus, the control never draws
+     its own, whatever classes it carries. */
+  & :is(input, textarea):focus-visible,
+  & :is(input, textarea):focus-visible:hover {
+    outline: none !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+  }
+}
+@utility focus-ring-within-error {
+  &:has(:is(input, textarea):focus-visible),
+  &:has(:is(input, textarea):focus-visible):hover {
+    outline: 2px solid var(--red-300);
+    outline-offset: 0;
+    border-color: var(--destructive);
+  }
+  &:has(:is(input, textarea):focus-visible),
+  &:has(:is(input, textarea):focus-visible):hover {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--red-300);
+  }
+  /* The element selector lifts the specificity above a wrapper's own `transition-colors` class. */
+  @media (prefers-reduced-motion: no-preference) {
+    &:is(div, label, span, fieldset) {
+      transition-property: color, background-color, border-color, box-shadow;
+      transition-duration: var(--duration-base);
+      transition-timing-function: var(--ease-entrance);
+    }
+  }
+  /* `:hover` too: the inner control's own `focus-ring` has a `:focus-visible:hover` rule that otherwise wins while the
+     pointer rests on the field and draws two lines beside the icon (owner, Nov 14 2026). `!important` for the same
+     reason as in `focus-ring-within` (owner, Nov 28 2026). */
+  & :is(input, textarea):focus-visible,
+  & :is(input, textarea):focus-visible:hover {
+    outline: none !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+  }
+}
+
+/* Tailwind v4 has no `--duration-*` theme namespace, so the scale is exposed
+   as named utilities instead of `duration-[var(--duration-base)]`. Each one
+   sets --tw-duration as well, which is what tw-animate-css reads for
+   `animate-in` / `animate-out`, so `data-open:duration-base` works. */
+@utility duration-instant {
+  --tw-duration: var(--duration-instant);
+  transition-duration: var(--duration-instant);
+  animation-duration: var(--duration-instant);
+}
+@utility duration-fast {
+  --tw-duration: var(--duration-fast);
+  transition-duration: var(--duration-fast);
+  animation-duration: var(--duration-fast);
+}
+@utility duration-base {
+  --tw-duration: var(--duration-base);
+  transition-duration: var(--duration-base);
+  animation-duration: var(--duration-base);
+}
+@utility duration-slow {
+  --tw-duration: var(--duration-slow);
+  transition-duration: var(--duration-slow);
+  animation-duration: var(--duration-slow);
+}
+@utility duration-deliberate {
+  --tw-duration: var(--duration-deliberate);
+  transition-duration: var(--duration-deliberate);
+  animation-duration: var(--duration-deliberate);
+}
+@utility duration-ambient {
+  --tw-duration: var(--duration-ambient);
+  transition-duration: var(--duration-ambient);
+  animation-duration: var(--duration-ambient);
+}
+
+/* `delay-instant` is the `--duration-instant` step used as a delay (the
+   tooltip's hover intent). It also sets --tw-animation-delay, which
+   tw-animate-css reads for `animate-in`, so `data-open:delay-instant` works. */
+@utility delay-instant {
+  --tw-animation-delay: var(--duration-instant);
+  transition-delay: var(--duration-instant);
+  animation-delay: var(--duration-instant);
+}
+
+/* The looping sweep shared by Skeleton and ChartSkeleton, used on their
+   ::before as `before:animate-shimmer`. */
+@utility animate-shimmer {
+  animation: wunderui-shimmer var(--duration-loop) var(--ease-move) infinite;
+}
+
+@keyframes wunderui-copied-ring {
+  0% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--success) 60%, transparent); }
+  100% { box-shadow: 0 0 0 8px transparent; }
+}
+
+@keyframes wunderui-shimmer {
+  100% { translate: 100% 0; }
+}
+
+@keyframes wunderui-text-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Logo loader: the three strokes of the mark drift apart and click back in.
+   Offsets come from --logo-dx/--logo-dy (travel tokens, set per stroke);
+   the small pass through centre at 26% is the settle. Timing per segment is
+   the element's --ease-move; the segments approximate deliberate (gather),
+   slow (hold), slow (release), base (rest) of one --logo-cycle. */
+@keyframes wunderui-logo-assemble {
+  0%, 100% { translate: var(--logo-dx, 0px) var(--logo-dy, 0px); }
+  26% { translate: calc(var(--logo-dx, 0px) * -0.2) calc(var(--logo-dy, 0px) * -0.2); }
+  34%, 60% { translate: 0 0; }
+  84% { translate: var(--logo-dx, 0px) var(--logo-dy, 0px); }
+}
+
+/* Chart appear (useInViewAppear in chart.tsx): Line, Area and Candlestick
+   charts and Sparkline wait until a quarter of them is on screen, then the
+   box fades and rises in while the series arrive — lines draw left to right
+   (recharts, or the stroke-dashoffset below for Sparkline), area fills fade
+   and rise in just after, candles and volume bars grow from their baseline
+   with a short stagger (--chart-stagger 0…1, set per candle). The attribute
+   is "hidden" before, "in" for the sequence, then "done"/"static" — the
+   animations only exist while it is "in", so later re-renders, resizes and
+   tooltips never replay them. Transforms only: nothing shifts the layout. */
+[data-chart-appear="hidden"] {
+  opacity: 0;
+  transform: translateY(var(--travel-md));
+}
+[data-chart-appear="in"] {
+  animation: wunderui-chart-rise var(--duration-slow) var(--ease-entrance) both;
+  /* inside a dashboard load sequence: when the chart's card has landed */
+  animation-delay: var(--load-content-delay, 0ms);
+}
+/* Area fills are not faded here: recharts already reveals them left to right with
+   the line, and swaps the path element when its animation ends — a CSS fade on it
+   would restart then and make the fill blink (Oct 8 2026). */
+[data-chart-appear="in"] [data-chart-fade] {
+  animation: wunderui-chart-fade var(--duration-deliberate) var(--ease-entrance) var(--duration-base) both;
+}
+[data-chart-appear="in"] [data-chart-grow] {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: wunderui-chart-grow var(--duration-slow) var(--ease-entrance) both;
+  animation-delay: calc(var(--chart-stagger, 0) * var(--duration-base));
+}
+[data-chart-appear="in"] [data-chart-draw] {
+  stroke-dasharray: 1;
+  animation: wunderui-chart-draw var(--duration-ambient) var(--ease-entrance) both;
+}
+@keyframes wunderui-chart-rise {
+  from { opacity: 0; transform: translateY(var(--travel-md)); }
+}
+@keyframes wunderui-chart-fade {
+  from { opacity: 0; transform: translateY(var(--travel-sm)); }
+}
+@keyframes wunderui-chart-grow {
+  from { transform: scaleY(0); }
+}
+@keyframes wunderui-chart-draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+/* Chart system v2 (@wunderui/react/charts): the enter sequence. The marks
+   layer carries data-chart-enter and is remounted on first view, after
+   loading, on new data (period switch) and on reload, so it plays every time
+   the data arrives. Lines draw along their path, dashed lines and areas wipe
+   in left to right (clip-path, M21), bars grow from the zero line, labels
+   and markers fade in at the end; series and bars are staggered by
+   --enter-i. A draw is a movement along the data, so it runs on
+   --ease-move over --chart-enter (1.1 s, 0.8 s in dashboards) — slower than
+   chrome on purpose. Opt-in motion only (M7). */
+/* Rule (owner, Nov 12 2026): a chart enters in 1.1 s; inside a dashboard —
+   several charts landing at once — in 0.8 s. Bars spread their start over
+   40 % of that (--chart-enter-stagger), so a chart with 4 bars and one with 90
+   finish at the same time. Set data-chart-motion="dense" on any wrapper for
+   the short form; the dashboard load sequence ([data-load]) has it already. */
+:root {
+  --chart-enter: 1100ms;
+  --chart-enter-stagger: calc(var(--chart-enter) * 0.4);
+}
+[data-chart-motion="dense"],
+[data-load] {
+  --chart-enter: 800ms;
+  --chart-enter-stagger: calc(var(--chart-enter) * 0.4);
+}
+/* Bullet charts (owner, Oct 22 2026): the measure is a brand-600 fill in light
+   (3.86:1 against the grey-200 band, 4.35:1 against the 55 % band, 4.99:1 against
+   the card), brand-300 in dark (5.64:1 against the dark band). The target is a
+   foreground bar with a 2 px card-coloured halo: light 4.21:1 against the
+   measure and ≥ 16:1 against the bands; dark the halo keeps it apart from the
+   light measure (white on the card halo 16.85:1). */
+:root {
+  --chart-bullet-target: var(--foreground);
+  --chart-bullet-measure: var(--brand-600);
+  --chart-bullet-band: var(--alternative-200);
+}
+.dark {
+  --chart-bullet-measure: var(--brand-300);
+  --chart-bullet-band: var(--alternative-800);
+}
+/* Waterfall (owner, Oct 22 2026): one indigo scale instead of green / red.
+   Totals the strongest step, increases a medium step, decreases a light
+   fill with a 1 px edge in the medium step — the edge carries the 3:1
+   against the card; the +/− sign in labels and tooltip carries the meaning
+   too. Dark: the same roles mirrored (strongest = lightest on the dark card). */
+:root {
+  --chart-waterfall-total: var(--brand-700);
+  --chart-waterfall-increase: var(--brand-500);
+  --chart-waterfall-decrease: var(--brand-300);
+  --chart-waterfall-edge: var(--brand-500);
+}
+.dark {
+  --chart-waterfall-total: var(--brand-300);
+  --chart-waterfall-increase: var(--brand-500);
+  --chart-waterfall-decrease: var(--brand-700);
+  --chart-waterfall-edge: var(--brand-500);
+}
+/* Hover colour of a series (owner, Oct 22 2026): two steps lighter on its
+   own scale; hoverColor() in charts/chart-utils.ts maps a series colour here.
+   Dark: also two steps lighter than the dark series colour, away from the
+   dark card, so the hovered mark keeps (and gains) contrast. */
+:root {
+  --chart-hover-indigo: var(--brand-400);
+  --chart-hover-blue: var(--blue-300);
+  --chart-hover-purple: var(--purple-300);
+  --chart-hover-green: var(--green-300);
+  --chart-hover-grey: var(--dark-100);
+  --chart-hover-orange: var(--orange-300);
+  --chart-hover-pink: var(--pink-300);
+  --chart-hover-yellow: var(--yellow-300);
+}
+.dark {
+  --chart-hover-indigo: var(--brand-400);
+  --chart-hover-blue: var(--blue-300);
+  --chart-hover-purple: var(--purple-300);
+  --chart-hover-green: var(--green-300);
+  --chart-hover-grey: var(--dark-200);
+  --chart-hover-orange: var(--orange-300);
+  --chart-hover-pink: var(--pink-300);
+  --chart-hover-yellow: var(--yellow-300);
+}
+/* Lines, points and thin strokes of a series (owner, steps set Nov 1 2026):
+   purple, blue and pink keep the 600 step in light, green and yellow take 700,
+   grey stays dark/400, orange and red are 600 in both modes. Fills, areas and
+   bars keep the fill step. lineColor() in charts/chart-utils.ts maps a series
+   colour to these. Dark: the fill colours again. */
+:root {
+  --chart-line-blue: var(--blue-600);
+  --chart-line-purple: var(--purple-600);
+  --chart-line-green: var(--green-700);
+  --chart-line-grey: var(--dark-400);
+  --chart-line-pink: var(--pink-600);
+  --chart-line-yellow: var(--yellow-700);
+  --chart-line-orange: var(--orange-600);
+  --chart-line-red: var(--red-600);
+}
+.dark {
+  --chart-line-blue: var(--chart-2);
+  --chart-line-purple: var(--chart-3);
+  --chart-line-green: var(--chart-4);
+  --chart-line-grey: var(--chart-5);
+  --chart-line-pink: var(--pink-600);
+  --chart-line-yellow: var(--yellow-600);
+  --chart-line-orange: var(--orange-600);
+  --chart-line-red: var(--red-600);
+}
+/* Text on chart fills (generated by the chart system, Oct 21 2026): for each
+   series colour and fill opacity (100 … 25 %) the text token — white or
+   near-black — with the higher contrast over the card. labelOn() in
+   charts/chart-utils.ts picks the variable. Every pair is ≥ 4.5:1 at these steps
+   (lowest 4.59:1, chart-4 at 55 % in dark). */
+:root {
+  --chart-on-chart-1-100: var(--light-100);
+  --chart-on-chart-1-85: var(--light-100);
+  --chart-on-chart-1-70: var(--tint-text-indigo);
+  --chart-on-chart-1-55: var(--tint-text-indigo);
+  --chart-on-chart-1-40: var(--tint-text-indigo);
+  --chart-on-chart-1-25: var(--tint-text-indigo);
+  --chart-on-chart-2-100: var(--dark-1000);
+  --chart-on-chart-2-85: var(--dark-1000);
+  --chart-on-chart-2-70: var(--dark-1000);
+  --chart-on-chart-2-55: var(--dark-1000);
+  --chart-on-chart-2-40: var(--dark-1000);
+  --chart-on-chart-2-25: var(--dark-1000);
+  --chart-on-chart-3-100: var(--dark-1000);
+  --chart-on-chart-3-85: var(--dark-1000);
+  --chart-on-chart-3-70: var(--dark-1000);
+  --chart-on-chart-3-55: var(--dark-1000);
+  --chart-on-chart-3-40: var(--dark-1000);
+  --chart-on-chart-3-25: var(--dark-1000);
+  --chart-on-chart-4-100: var(--dark-1000);
+  --chart-on-chart-4-85: var(--dark-1000);
+  --chart-on-chart-4-70: var(--dark-1000);
+  --chart-on-chart-4-55: var(--dark-1000);
+  --chart-on-chart-4-40: var(--dark-1000);
+  --chart-on-chart-4-25: var(--dark-1000);
+  --chart-on-chart-5-100: var(--dark-1000);
+  --chart-on-chart-5-85: var(--dark-1000);
+  --chart-on-chart-5-70: var(--dark-1000);
+  --chart-on-chart-5-55: var(--dark-1000);
+  --chart-on-chart-5-40: var(--dark-1000);
+  --chart-on-chart-5-25: var(--dark-1000);
+  --chart-on-blue-600-100: var(--dark-1000);
+  --chart-on-blue-600-85: var(--dark-1000);
+  --chart-on-blue-600-70: var(--dark-1000);
+  --chart-on-blue-600-55: var(--dark-1000);
+  --chart-on-blue-600-40: var(--dark-1000);
+  --chart-on-blue-600-25: var(--dark-1000);
+  --chart-on-indigo-600-100: var(--light-100);
+  --chart-on-indigo-600-85: var(--light-100);
+  --chart-on-indigo-600-70: var(--tint-text-indigo);
+  --chart-on-indigo-600-55: var(--tint-text-indigo);
+  --chart-on-indigo-600-40: var(--tint-text-indigo);
+  --chart-on-indigo-600-25: var(--tint-text-indigo);
+  --chart-on-purple-600-100: var(--dark-1000);
+  --chart-on-purple-600-85: var(--dark-1000);
+  --chart-on-purple-600-70: var(--dark-1000);
+  --chart-on-purple-600-55: var(--dark-1000);
+  --chart-on-purple-600-40: var(--dark-1000);
+  --chart-on-purple-600-25: var(--dark-1000);
+  --chart-on-green-600-100: var(--dark-1000);
+  --chart-on-green-600-85: var(--dark-1000);
+  --chart-on-green-600-70: var(--dark-1000);
+  --chart-on-green-600-55: var(--dark-1000);
+  --chart-on-green-600-40: var(--dark-1000);
+  --chart-on-green-600-25: var(--dark-1000);
+  --chart-on-orange-600-100: var(--dark-1000);
+  --chart-on-orange-600-85: var(--dark-1000);
+  --chart-on-orange-600-70: var(--dark-1000);
+  --chart-on-orange-600-55: var(--dark-1000);
+  --chart-on-orange-600-40: var(--dark-1000);
+  --chart-on-orange-600-25: var(--dark-1000);
+  --chart-on-pink-600-100: var(--dark-1000);
+  --chart-on-pink-600-85: var(--dark-1000);
+  --chart-on-pink-600-70: var(--dark-1000);
+  --chart-on-pink-600-55: var(--dark-1000);
+  --chart-on-pink-600-40: var(--dark-1000);
+  --chart-on-pink-600-25: var(--dark-1000);
+  --chart-on-yellow-600-100: var(--dark-1000);
+  --chart-on-yellow-600-85: var(--dark-1000);
+  --chart-on-yellow-600-70: var(--dark-1000);
+  --chart-on-yellow-600-55: var(--dark-1000);
+  --chart-on-yellow-600-40: var(--dark-1000);
+  --chart-on-yellow-600-25: var(--dark-1000);
+  --chart-on-destructive-100: var(--light-100);
+  --chart-on-destructive-85: var(--dark-1000);
+  --chart-on-destructive-70: var(--dark-1000);
+  --chart-on-destructive-55: var(--dark-1000);
+  --chart-on-destructive-40: var(--dark-1000);
+  --chart-on-destructive-25: var(--dark-1000);
+  --chart-on-chart-pink-100: var(--dark-1000);
+  --chart-on-chart-pink-85: var(--dark-1000);
+  --chart-on-chart-pink-70: var(--dark-1000);
+  --chart-on-chart-pink-55: var(--dark-1000);
+  --chart-on-chart-pink-40: var(--dark-1000);
+  --chart-on-chart-pink-25: var(--dark-1000);
+  --chart-on-chart-orange-100: var(--dark-1000);
+  --chart-on-chart-orange-85: var(--dark-1000);
+  --chart-on-chart-orange-70: var(--dark-1000);
+  --chart-on-chart-orange-55: var(--dark-1000);
+  --chart-on-chart-orange-40: var(--dark-1000);
+  --chart-on-chart-orange-25: var(--dark-1000);
+  --chart-on-chart-yellow-100: var(--dark-1000);
+  --chart-on-chart-yellow-85: var(--dark-1000);
+  --chart-on-chart-yellow-70: var(--dark-1000);
+  --chart-on-chart-yellow-55: var(--dark-1000);
+  --chart-on-chart-yellow-40: var(--dark-1000);
+  --chart-on-chart-yellow-25: var(--dark-1000);
+}
+.dark {
+  --chart-on-chart-1-100: var(--light-100);
+  --chart-on-chart-1-85: var(--light-100);
+  --chart-on-chart-1-70: var(--light-100);
+  --chart-on-chart-1-55: var(--light-100);
+  --chart-on-chart-1-40: var(--light-100);
+  --chart-on-chart-1-25: var(--light-100);
+  --chart-on-chart-2-100: var(--dark-1000);
+  --chart-on-chart-2-85: var(--dark-1000);
+  --chart-on-chart-2-70: var(--dark-1000);
+  --chart-on-chart-2-55: var(--light-100);
+  --chart-on-chart-2-40: var(--light-100);
+  --chart-on-chart-2-25: var(--light-100);
+  --chart-on-chart-3-100: var(--dark-1000);
+  --chart-on-chart-3-85: var(--dark-1000);
+  --chart-on-chart-3-70: var(--dark-1000);
+  --chart-on-chart-3-55: var(--light-100);
+  --chart-on-chart-3-40: var(--light-100);
+  --chart-on-chart-3-25: var(--light-100);
+  --chart-on-chart-4-100: var(--dark-1000);
+  --chart-on-chart-4-85: var(--dark-1000);
+  --chart-on-chart-4-70: var(--dark-1000);
+  --chart-on-chart-4-55: var(--dark-1000);
+  --chart-on-chart-4-40: var(--light-100);
+  --chart-on-chart-4-25: var(--light-100);
+  --chart-on-chart-5-100: var(--light-100);
+  --chart-on-chart-5-85: var(--light-100);
+  --chart-on-chart-5-70: var(--light-100);
+  --chart-on-chart-5-55: var(--light-100);
+  --chart-on-chart-5-40: var(--light-100);
+  --chart-on-chart-5-25: var(--light-100);
+  --chart-on-blue-600-100: var(--dark-1000);
+  --chart-on-blue-600-85: var(--dark-1000);
+  --chart-on-blue-600-70: var(--dark-1000);
+  --chart-on-blue-600-55: var(--light-100);
+  --chart-on-blue-600-40: var(--light-100);
+  --chart-on-blue-600-25: var(--light-100);
+  --chart-on-indigo-600-100: var(--light-100);
+  --chart-on-indigo-600-85: var(--light-100);
+  --chart-on-indigo-600-70: var(--light-100);
+  --chart-on-indigo-600-55: var(--light-100);
+  --chart-on-indigo-600-40: var(--light-100);
+  --chart-on-indigo-600-25: var(--light-100);
+  --chart-on-purple-600-100: var(--dark-1000);
+  --chart-on-purple-600-85: var(--dark-1000);
+  --chart-on-purple-600-70: var(--light-100);
+  --chart-on-purple-600-55: var(--light-100);
+  --chart-on-purple-600-40: var(--light-100);
+  --chart-on-purple-600-25: var(--light-100);
+  --chart-on-green-600-100: var(--dark-1000);
+  --chart-on-green-600-85: var(--dark-1000);
+  --chart-on-green-600-70: var(--dark-1000);
+  --chart-on-green-600-55: var(--light-100);
+  --chart-on-green-600-40: var(--light-100);
+  --chart-on-green-600-25: var(--light-100);
+  --chart-on-orange-600-100: var(--dark-1000);
+  --chart-on-orange-600-85: var(--dark-1000);
+  --chart-on-orange-600-70: var(--light-100);
+  --chart-on-orange-600-55: var(--light-100);
+  --chart-on-orange-600-40: var(--light-100);
+  --chart-on-orange-600-25: var(--light-100);
+  --chart-on-pink-600-100: var(--dark-1000);
+  --chart-on-pink-600-85: var(--dark-1000);
+  --chart-on-pink-600-70: var(--dark-1000);
+  --chart-on-pink-600-55: var(--light-100);
+  --chart-on-pink-600-40: var(--light-100);
+  --chart-on-pink-600-25: var(--light-100);
+  --chart-on-yellow-600-100: var(--dark-1000);
+  --chart-on-yellow-600-85: var(--dark-1000);
+  --chart-on-yellow-600-70: var(--dark-1000);
+  --chart-on-yellow-600-55: var(--dark-1000);
+  --chart-on-yellow-600-40: var(--light-100);
+  --chart-on-yellow-600-25: var(--light-100);
+  --chart-on-destructive-100: var(--light-100);
+  --chart-on-destructive-85: var(--light-100);
+  --chart-on-destructive-70: var(--light-100);
+  --chart-on-destructive-55: var(--light-100);
+  --chart-on-destructive-40: var(--light-100);
+  --chart-on-destructive-25: var(--light-100);
+  --chart-on-chart-pink-100: var(--dark-1000);
+  --chart-on-chart-pink-85: var(--dark-1000);
+  --chart-on-chart-pink-70: var(--dark-1000);
+  --chart-on-chart-pink-55: var(--light-100);
+  --chart-on-chart-pink-40: var(--light-100);
+  --chart-on-chart-pink-25: var(--light-100);
+  --chart-on-chart-orange-100: var(--dark-1000);
+  --chart-on-chart-orange-85: var(--dark-1000);
+  --chart-on-chart-orange-70: var(--dark-1000);
+  --chart-on-chart-orange-55: var(--light-100);
+  --chart-on-chart-orange-40: var(--light-100);
+  --chart-on-chart-orange-25: var(--light-100);
+  --chart-on-chart-yellow-100: var(--dark-1000);
+  --chart-on-chart-yellow-85: var(--dark-1000);
+  --chart-on-chart-yellow-70: var(--dark-1000);
+  --chart-on-chart-yellow-55: var(--dark-1000);
+  --chart-on-chart-yellow-40: var(--light-100);
+  --chart-on-chart-yellow-25: var(--light-100);
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-chart-enter] [data-enter="draw"] {
+    stroke-dasharray: 1;
+    animation: wunderui-chart-enter-draw var(--chart-enter) var(--ease-move) both;
+    animation-delay: calc(var(--load-content-delay, 0ms) + var(--enter-i, 0) * var(--duration-base));
+  }
+  [data-chart-enter] [data-enter="wipe"] {
+    animation: wunderui-chart-enter-wipe var(--chart-enter) var(--ease-move) both;
+    animation-delay: calc(var(--load-content-delay, 0ms) + var(--enter-i, 0) * var(--duration-base));
+  }
+  [data-chart-enter] [data-enter="fade"] {
+    animation: wunderui-chart-enter-fade var(--duration-slow) var(--ease-entrance) both;
+    animation-delay: calc(var(--load-content-delay, 0ms) + var(--chart-enter) * 0.7 + var(--enter-i, 0) * var(--duration-base));
+  }
+  [data-chart-enter] [data-enter^="grow"] {
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+    animation: wunderui-chart-enter-grow calc(var(--chart-enter) * 0.75) var(--ease-entrance) both;
+    animation-delay: calc(var(--load-content-delay, 0ms) + var(--enter-i, 0) * var(--chart-enter-stagger));
+  }
+  [data-chart-enter] [data-enter="grow-down"] {
+    transform-origin: 50% 0%;
+  }
+  /* candles open up from their middle */
+  [data-chart-enter] [data-enter="grow-mid"] {
+    transform-origin: 50% 50%;
+  }
+  /* scatter dots scale up from their centre */
+  [data-chart-enter] [data-enter="dot"] {
+    transform-box: fill-box;
+    transform-origin: 50% 50%;
+    animation: wunderui-chart-enter-dot var(--duration-slow) var(--ease-overshoot) both;
+    animation-delay: calc(var(--load-content-delay, 0ms) + var(--enter-i, 0) * var(--duration-base));
+  }
+  [data-chart-enter] [data-enter="grow-x"],
+  [data-chart-enter] [data-enter="grow-x-rev"] {
+    transform-origin: 0% 50%;
+    animation-name: wunderui-chart-enter-grow-x;
+  }
+  [data-chart-enter] [data-enter="grow-x-rev"] {
+    transform-origin: 100% 50%;
+  }
+  /* radial charts: wedges unfold from the centre (origin set inline to the
+     chart's centre), rings are drawn with the draw rule above */
+  [data-chart-enter] [data-enter="pop"] {
+    transform-box: view-box;
+    animation: wunderui-chart-enter-pop var(--duration-ambient) var(--ease-entrance) both;
+    animation-delay: calc(var(--load-content-delay, 0ms) + var(--enter-i, 0) * var(--duration-fast));
+  }
+  /* marks that wait for their line or their bar (points on a line, the dots
+     of a dumbbell, outliers, strip points): they scale up from their centre
+     at the moment --enter-i (a share of --chart-enter, 0 … 1; wipeAt() gives
+     it for a point on a wiping line), plus the series delay --enter-series
+     (in --duration-base steps, inherited from the series group). */
+  [data-chart-enter] [data-enter="follow"] {
+    transform-box: fill-box;
+    transform-origin: 50% 50%;
+    animation: wunderui-chart-enter-dot var(--duration-slow) var(--ease-entrance) both;
+    animation-delay: calc(var(--load-content-delay, 0ms) + var(--enter-series, 0) * var(--duration-base) + var(--enter-i, 0) * var(--chart-enter));
+  }
+  /* a chain (waterfall): step i of n starts when step i − 1 has landed and
+     the whole chain takes --chart-enter. Set --enter-i to i / n and --enter-n
+     to n; works with any data-enter. */
+  [data-chart-enter] [data-enter-seq] {
+    animation-duration: calc(var(--chart-enter) / var(--enter-n, 1));
+    animation-delay: calc(var(--load-content-delay, 0ms) + var(--enter-i, 0) * var(--chart-enter));
+  }
+}
+/* Annotations (charts/chart-annotations.tsx, Nov 2026): the structure — a
+   highlighted range, the forecast divider, event lines — fades in first, as
+   the marks start their wipe; labels and event buttons use "fade" and come
+   after the marks. Reduced motion: everything is simply there. */
+@media (prefers-reduced-motion: no-preference) {
+  [data-chart-enter] [data-enter="structure"] {
+    animation: wunderui-chart-enter-fade var(--duration-slow) var(--ease-entrance) both;
+    animation-delay: var(--load-content-delay, 0ms);
+  }
+}
+/* Polar family (audit phase 4, Nov 2026). One choreography for Pie, Radial,
+   Gauge, Radar and Sunburst: structure first, then the values, then the
+   labels. Tracks bloom out of the ring ("bloom", --duration-slow), radar rings
+   and spokes grow out of the centre one after another ("radiate", 80 ms /
+   50 ms apart through --enter-i), polygons unfold from the centre without a
+   turn ("unfold"); value arcs of a two-phase ring wait for their track
+   (data-enter-phase="value", --polar-value-after). Wedges sweep in through a
+   mask ring that uses the draw rule above. The origin is the chart's centre,
+   set inline. Reduced motion: nothing moves, the marks are simply there. */
+:root {
+  --polar-value-after: calc(var(--duration-slow) + var(--duration-base));
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-chart-enter] [data-enter="bloom"],
+  [data-chart-enter] [data-enter="radiate"] {
+    transform-box: view-box;
+    animation: wunderui-chart-enter-bloom var(--duration-slow) var(--ease-entrance) both;
+    animation-delay: calc(var(--load-content-delay, 0ms) + var(--enter-i, 0) * var(--duration-base));
+  }
+  [data-chart-enter] [data-enter="radiate"] {
+    animation-name: wunderui-chart-enter-radiate;
+  }
+  [data-chart-enter] [data-enter="unfold"] {
+    transform-box: view-box;
+    animation: wunderui-chart-enter-unfold var(--duration-ambient) var(--ease-entrance) both;
+    animation-delay: calc(var(--load-content-delay, 0ms) + var(--enter-i, 0) * var(--duration-base));
+  }
+  /* the sweep ring of pies and sunbursts: dash = its own length (--sweep-len, set inline) */
+  [data-chart-enter] [data-enter="sweep"] {
+    stroke-dasharray: var(--sweep-len);
+    animation: wunderui-chart-enter-sweep var(--chart-enter) var(--ease-move) both;
+    animation-delay: calc(var(--load-content-delay, 0ms) + var(--enter-i, 0) * var(--duration-base));
+  }
+  [data-chart-enter] [data-enter-phase="value"] {
+    animation-delay: calc(var(--load-content-delay, 0ms) + var(--polar-value-after) + var(--enter-i, 0) * var(--duration-base));
+  }
+}
+/* Special types, part B (audit phase 5, Nov 2026): treemap tiles settle into
+   place from their own centre (scale 0.92 and fade) at --enter-i, a share of
+   --chart-enter, so the tiles arrive as one diagonal wave instead of the late
+   fade. Heatmap and status cells use "follow" (a column wave). Reduced motion:
+   the tiles are simply there. */
+@media (prefers-reduced-motion: no-preference) {
+  [data-chart-enter] [data-enter="settle"] {
+    transform-box: fill-box;
+    transform-origin: 50% 50%;
+    animation: wunderui-chart-enter-settle var(--duration-slow) var(--ease-entrance) both;
+    animation-delay: calc(var(--load-content-delay, 0ms) + var(--enter-i, 0) * var(--chart-enter));
+  }
+}
+@keyframes wunderui-chart-enter-settle {
+  from { opacity: 0; transform: scale(0.92); }
+}
+/* Hero effects (audit 2026-11-12, P3 #20; owner decision 5: only as named
+   hero variants, never a default): glow-line and glow-area give their line a
+   soft halo in its own colour (--chart-glow, set per series). A filter is not
+   motion, but the glow is decoration that blurs: reduced motion turns it off,
+   with the other blur effects. The 3D blocks and square bars need no CSS. */
+[data-chart-glow] {
+  filter: drop-shadow(0 0 3px color-mix(in oklab, var(--chart-glow, var(--chart-1)) 70%, transparent))
+    drop-shadow(0 0 10px color-mix(in oklab, var(--chart-glow, var(--chart-1)) 50%, transparent));
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-chart-glow] {
+    filter: none;
+  }
+}
+@keyframes wunderui-chart-enter-sweep {
+  from { stroke-dashoffset: var(--sweep-len); }
+  to { stroke-dashoffset: 0; }
+}
+@keyframes wunderui-chart-enter-bloom {
+  from { opacity: 0; transform: scale(0.85); }
+}
+@keyframes wunderui-chart-enter-radiate {
+  from { opacity: 0; transform: scale(0); }
+}
+@keyframes wunderui-chart-enter-unfold {
+  from { opacity: 0; transform: scale(0.2); }
+}
+@keyframes wunderui-chart-enter-dot {
+  from { opacity: 0; transform: scale(0); }
+}
+@keyframes wunderui-chart-enter-pop {
+  from { opacity: 0; transform: scale(0.6) rotate(-12deg); }
+}
+@keyframes wunderui-chart-enter-draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+@keyframes wunderui-chart-enter-wipe {
+  from { clip-path: inset(-24px 100% -24px -24px); }
+  to { clip-path: inset(-24px -24px -24px -24px); }
+}
+@keyframes wunderui-chart-enter-fade {
+  from { opacity: 0; }
+}
+@keyframes wunderui-chart-enter-grow {
+  from { transform: scaleY(0); }
+}
+@keyframes wunderui-chart-enter-grow-x {
+  from { transform: scaleX(0); }
+}
+
+/* Resizable charts (ChartCard resizable, audit part C6). While the grip moves
+   the layout redraws every frame, so nothing may glide behind it: no
+   transitions and no enter sequence inside the card. When a resize changes
+   the set of x labels, the new ones fade in (--duration-fast); with reduced
+   motion they simply appear. */
+[data-resizing],
+[data-resizing] * {
+  transition: none !important;
+  animation: none !important;
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-slot="chart-axis-x"] > text[data-tick] {
+    animation: wunderui-chart-enter-fade var(--duration-fast) var(--ease-entrance) backwards;
+  }
+}
+
+/* Dashboard load sequence (load-sequence.tsx, owner Oct 22 2026). The root
+   carries data-load="pending" → ["loading" →] "play" → "done", its page area
+   data-load-main. The shell stays visible the whole time; only the page's
+   content waits. Nothing flies in: a card (data-load-item) just appears in
+   place at its --load-delay — opacity only, --duration-fast — top to bottom
+   in reading order, the page built within about half a second. What is inside
+   starts at --load-content-delay, once its card is there: charts (the enter
+   sequence above), fills (data-load-fill, grow from the start edge, 60 ms
+   apart) and NumberRoll digits (60 ms apart, one full turn plus their value,
+   a 2 px blur only while they move, --duration-ambient + --duration-base).
+   While "loading" (data later than LOAD_SKELETON_DELAY) the content stays
+   hidden under its skeletons (data-load-skeleton), which fade out at their
+   card's --load-delay when it plays. Reduced motion: no animation at all —
+   nothing is held back while pending, cards and numbers are simply there. */
+@media (prefers-reduced-motion: no-preference) {
+  [data-load="pending"] [data-load-main] > :not([data-load-layer]) {
+    opacity: 0;
+  }
+}
+[data-load="loading"] [data-load-main] > :not([data-load-layer]) {
+  opacity: 0;
+}
+[data-roll-col] {
+  position: relative;
+  display: inline-block;
+  /* clips the rolling strip to one line without moving the baseline (overflow would) */
+  clip-path: inset(0 -0.25em);
+}
+[data-roll-strip] {
+  position: relative;
+  display: block;
+}
+[data-roll-above] {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+[data-load-fill] {
+  transform-origin: left center;
+}
+[dir="rtl"] [data-load-fill] {
+  transform-origin: right center;
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-load="play"] [data-load-item] {
+    animation: wunderui-load-item var(--duration-fast) var(--ease-entrance) both;
+    animation-delay: var(--load-delay, 0ms);
+  }
+  [data-load="play"] [data-load-skeleton] {
+    animation: wunderui-load-skeleton-out var(--duration-fast) var(--ease-exit)
+      both;
+    animation-delay: var(--load-delay, 0ms);
+  }
+  [data-load="play"] [data-load-fill] {
+    animation: wunderui-load-fill var(--duration-ambient) var(--ease-entrance)
+      both;
+    animation-delay: calc(
+      var(--load-content-delay, 0ms) + var(--load-fill-i, 0) *
+        var(--duration-instant) * 0.75
+    );
+  }
+  [data-roll-strip] {
+    animation:
+      wunderui-roll calc(var(--duration-ambient) + var(--duration-base))
+        var(--ease-entrance) both,
+      /* sharp while it waits for its turn, blurred only while it moves */
+        wunderui-roll-blur calc(var(--duration-ambient) + var(--duration-base))
+        var(--ease-entrance) forwards;
+    animation-delay: calc(
+      var(--load-content-delay, 0ms) + var(--roll-delay, 0ms) +
+        var(--roll-i, 0) * var(--duration-instant) * 0.75
+    );
+  }
+}
+/* opacity only: a card appears where it is, it never moves */
+@keyframes wunderui-load-item {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes wunderui-load-skeleton-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes wunderui-load-fill {
+  from {
+    scale: 0 1;
+  }
+}
+@keyframes wunderui-roll {
+  from {
+    transform: translateY(calc(var(--roll-n, 10) * 100%));
+  }
+}
+@keyframes wunderui-roll-blur {
+  from,
+  30% {
+    filter: blur(2px);
+  }
+  to {
+    filter: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* useInViewAppear already skips the sequence; this covers the moment
+     before hydration, when the server-rendered box is still "hidden". */
+  [data-chart-appear] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  [data-chart-appear],
+  [data-chart-appear] * {
+    animation: none !important;
+  }
+  /* A transition is motion too, and until now only animations were covered.
+     This drops the moving properties out of every transition while keeping the
+     ones that are not motion, so hover and focus states still feel alive:
+     the switch thumb stops sliding, the accordion and collapsible panels stop
+     animating their height, and the six disclosure chevrons stop rotating,
+     without anyone having to remember a motion-reduce: utility on each one.
+
+     Consumers who want a specific transform transition back can re-declare
+     transition-property with !important on that element. Verified by the
+     reduced-motion sweep in /scripts — see MOTION-SOURCES.md. */
+  *,
+  *::before,
+  *::after {
+    transition-property: color, background-color, border-color, outline-color,
+      text-decoration-color, fill, stroke, opacity, box-shadow, filter,
+      backdrop-filter !important;
+  }
+
+  /* M15: tw-animate-css (every animate-in / animate-out: dropdowns, dialogs,
+     popovers, tooltips, sheets, badges) ships no reduced-motion guard. Instead of
+     cutting the animation to 0.01ms — which also removed the fade — the movement
+     is zeroed: no zoom, no slide, no spin, no blur. The opacity fade stays, so
+     things still arrive and leave visibly, just without moving. */
+  *,
+  *::before,
+  *::after {
+    --tw-enter-scale: 1 !important;
+    --tw-enter-rotate: 0 !important;
+    --tw-enter-translate-x: 0 !important;
+    --tw-enter-translate-y: 0 !important;
+    --tw-enter-blur: 0 !important;
+    --tw-exit-scale: 1 !important;
+    --tw-exit-rotate: 0 !important;
+    --tw-exit-translate-x: 0 !important;
+    --tw-exit-translate-y: 0 !important;
+    --tw-exit-blur: 0 !important;
+  }
+  [data-open], [data-closed] {
+    animation-delay: 0s !important;
+  }
+}
+
+/* Touch targets (WCAG 2.5.8 / Apple and Material guidance: 44 px). On touch
+   screens every WunderUI control gets an invisible hit area of at least
+   44 × 44 px, centred on it — the visible size stays the same, so dense
+   toolbars, tables and sidebars keep their layout. In @layer base on purpose:
+   `position: relative` must lose to an `absolute` / `fixed` utility on the
+   same element (a dialog's close button), and the pseudo-element only exists
+   where a component does not draw its own ::after. Controls that already
+   extend their hit area (checkbox, switch, radio) are not listed. Tooltip triggers count when they are
+   buttons (icon-only toolbar and copy buttons). */
+@layer base {
+  @media (pointer: coarse) {
+    :where([data-slot="button"], [data-slot="icon-button"], [data-slot="tabs-trigger"], [data-slot="toggle"], [data-slot="toggle-button"], [data-slot="segment"] button, button[data-slot="tooltip-trigger"], [data-slot="input-group-addon"] button, [data-hit]) {
+      position: relative;
+    }
+    :where([data-slot="button"], [data-slot="icon-button"], [data-slot="toggle"], [data-slot="toggle-button"], [data-slot="segment"] button, button[data-slot="tooltip-trigger"], [data-slot="input-group-addon"] button, [data-hit])::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: max(100%, 44px);
+      height: max(100%, 44px);
+      transform: translate(-50%, -50%);
+    }
+    /* Tabs: the line variant draws its underline with ::after, so its larger touch area is a ::before and
+       the underline stays at the bottom of the tab. The other tabs take the ::after like the buttons do. */
+    :where([data-slot="tabs-list"]:not([data-variant="line"]) [data-slot="tabs-trigger"])::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: max(100%, 44px);
+      height: max(100%, 44px);
+      transform: translate(-50%, -50%);
+    }
+    :where([data-slot="tabs-list"][data-variant="line"] [data-slot="tabs-trigger"])::before {
+      content: "";
+      position: absolute;
+      inset-block: -6px;
+      inset-inline: 0;
+    }
+  }
+}
+
+/* Text fields at 16 px on phones and touch screens: Safari on iOS zooms the
+   whole page when a field under 16 px gets focus. Unlayered on purpose so it
+   outranks `text-sm` on the field; the code-entry cells keep their own size. */
+@media (pointer: coarse), (max-width: 639.98px) {
+  input:not([type="checkbox"], [type="radio"], [type="range"], [type="color"], [type="file"], [type="button"], [type="submit"], [data-slot="otp-field-input"]),
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}
+
+/* A chart is not a control. Clicking it moves the focus to one of its SVG layers, and the
+   browser draws its default focus ring around that layer (a box around the plot). That ring
+   is hidden for a mouse click; a keyboard focus (:focus-visible) keeps its ring. */
+.recharts-wrapper:focus:not(:focus-visible),
+.recharts-wrapper *:focus:not(:focus-visible) {
+  outline: none;
+}
+/* The keyboard ring of a chart layer follows the focus rule: 2 px in the light 300 tone, offset 0. */
+.recharts-wrapper:focus-visible,
+.recharts-wrapper *:focus-visible {
+  outline: 2px solid var(--indigo-300);
+  outline-offset: 0;
+}

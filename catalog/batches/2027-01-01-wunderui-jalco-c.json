@@ -1,0 +1,927 @@
+[
+  {
+    "id": "wunderui-action-bar",
+    "name": "action bar",
+    "category": "wunderui/core-controls",
+    "description": "WunderUI action bar source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/action-bar.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/action-bar.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/action-bar.tsx",
+      "upstream_blob_sha": "2e3be2839eee31090f28b0196e1fccac5e47e471",
+      "library_path": "components/wunderui/components/wunderui/action-bar.tsx",
+      "bytes": 878,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate action-bar (components/wunderui/components/wunderui/action-bar.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-agenda",
+    "name": "agenda",
+    "category": "wunderui/scheduling-and-timeline",
+    "description": "WunderUI agenda source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/agenda.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/agenda.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/agenda.tsx",
+      "upstream_blob_sha": "0048fab9330f132548a29119e6264b0f9e744c24",
+      "library_path": "components/wunderui/components/wunderui/agenda.tsx",
+      "bytes": 1255,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate agenda (components/wunderui/components/wunderui/agenda.tsx) against the approved user objective and existing host components. Test timezone, locale, disabled dates, empty state and keyboard navigation. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-calendar",
+    "name": "calendar",
+    "category": "wunderui/scheduling-and-timeline",
+    "description": "WunderUI calendar source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/calendar.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/calendar.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/calendar.tsx",
+      "upstream_blob_sha": "b8d9e41a60ce19dc5ddfe8e6402e9b6bbb5e4d99",
+      "library_path": "components/wunderui/components/wunderui/calendar.tsx",
+      "bytes": 29243,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate calendar (components/wunderui/components/wunderui/calendar.tsx) against the approved user objective and existing host components. Test timezone, locale, disabled dates, empty state and keyboard navigation. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-carousel",
+    "name": "carousel",
+    "category": "wunderui/motion-and-layout",
+    "description": "WunderUI carousel source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/carousel.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/carousel.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/carousel.tsx",
+      "upstream_blob_sha": "5d8b2c9ae4a7130c566a6d10decffe6dac7f959c",
+      "library_path": "components/wunderui/components/wunderui/carousel.tsx",
+      "bytes": 16087,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate carousel (components/wunderui/components/wunderui/carousel.tsx) against the approved user objective and existing host components. Preserve readable content, reduced motion, touch and viewport behavior. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-color-picker",
+    "name": "color picker",
+    "category": "wunderui/forms-and-input",
+    "description": "WunderUI color picker source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/color-picker.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/color-picker.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/color-picker.tsx",
+      "upstream_blob_sha": "e37ab1d68279440589f3abb035bc02bfa71c78ec",
+      "library_path": "components/wunderui/components/wunderui/color-picker.tsx",
+      "bytes": 25861,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate color-picker (components/wunderui/components/wunderui/color-picker.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-date-picker",
+    "name": "date picker",
+    "category": "wunderui/scheduling-and-timeline",
+    "description": "WunderUI date picker source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/date-picker.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/date-picker.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/date-picker.tsx",
+      "upstream_blob_sha": "ccaf7e5efab0fff41eee4af2d132110ee7f5f4e5",
+      "library_path": "components/wunderui/components/wunderui/date-picker.tsx",
+      "bytes": 38812,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate date-picker (components/wunderui/components/wunderui/date-picker.tsx) against the approved user objective and existing host components. Test timezone, locale, disabled dates, empty state and keyboard navigation. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-divider-label",
+    "name": "divider label",
+    "category": "wunderui/core-controls",
+    "description": "WunderUI divider label source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/divider-label.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/divider-label.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/divider-label.tsx",
+      "upstream_blob_sha": "3d5f879a6b2e5e870685aaac38ebf79cca3c9de3",
+      "library_path": "components/wunderui/components/wunderui/divider-label.tsx",
+      "bytes": 1454,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate divider-label (components/wunderui/components/wunderui/divider-label.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-drop-zone",
+    "name": "drop zone",
+    "category": "wunderui/forms-and-input",
+    "description": "WunderUI drop zone source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/drop-zone.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/drop-zone.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/drop-zone.tsx",
+      "upstream_blob_sha": "479523bfa3463d236b222f862fecbde0ff81d621",
+      "library_path": "components/wunderui/components/wunderui/drop-zone.tsx",
+      "bytes": 3181,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate drop-zone (components/wunderui/components/wunderui/drop-zone.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-emoji-picker",
+    "name": "emoji picker",
+    "category": "wunderui/core-controls",
+    "description": "WunderUI emoji picker source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/emoji-picker.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/emoji-picker.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/emoji-picker.tsx",
+      "upstream_blob_sha": "93eb9d2d32c5e352b0365597a39848ff2628e244",
+      "library_path": "components/wunderui/components/wunderui/emoji-picker.tsx",
+      "bytes": 1114,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate emoji-picker (components/wunderui/components/wunderui/emoji-picker.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-emoji-reaction-button",
+    "name": "emoji reaction button",
+    "category": "wunderui/core-controls",
+    "description": "WunderUI emoji reaction button source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/emoji-reaction-button.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/emoji-reaction-button.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/emoji-reaction-button.tsx",
+      "upstream_blob_sha": "6268a6cd3dbd7e5e4094540760159c8305e5d761",
+      "library_path": "components/wunderui/components/wunderui/emoji-reaction-button.tsx",
+      "bytes": 1887,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate emoji-reaction-button (components/wunderui/components/wunderui/emoji-reaction-button.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-file-tree",
+    "name": "file tree",
+    "category": "wunderui/data-and-status",
+    "description": "WunderUI file tree source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/file-tree.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/file-tree.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/file-tree.tsx",
+      "upstream_blob_sha": "16dca33ad6d0fe3d8039eba63b0790524922aac6",
+      "library_path": "components/wunderui/components/wunderui/file-tree.tsx",
+      "bytes": 8884,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate file-tree (components/wunderui/components/wunderui/file-tree.tsx) against the approved user objective and existing host components. Bind exact repository and receipt data; keep visual status distinct from actual verification or approval. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-floating-toc",
+    "name": "floating toc",
+    "category": "wunderui/motion-and-layout",
+    "description": "WunderUI floating toc source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/floating-toc.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/floating-toc.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/floating-toc.tsx",
+      "upstream_blob_sha": "97d2dae8ae0cea86d5a123cc1d2b489862ac7575",
+      "library_path": "components/wunderui/components/wunderui/floating-toc.tsx",
+      "bytes": 7182,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate floating-toc (components/wunderui/components/wunderui/floating-toc.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-holo-card",
+    "name": "holo card",
+    "category": "wunderui/motion-and-layout",
+    "description": "WunderUI holo card source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/holo-card.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/holo-card.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/holo-card.tsx",
+      "upstream_blob_sha": "e21f217089dd36febea6325ab12cb60000b5dd12",
+      "library_path": "components/wunderui/components/wunderui/holo-card.tsx",
+      "bytes": 1365,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate holo-card (components/wunderui/components/wunderui/holo-card.tsx) against the approved user objective and existing host components. Preserve readable content, reduced motion, touch and viewport behavior. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-icon-tile",
+    "name": "icon tile",
+    "category": "wunderui/core-controls",
+    "description": "WunderUI icon tile source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/icon-tile.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/icon-tile.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/icon-tile.tsx",
+      "upstream_blob_sha": "9333c59f54927a8ad95a7f2d153c404b83bf0a27",
+      "library_path": "components/wunderui/components/wunderui/icon-tile.tsx",
+      "bytes": 4572,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate icon-tile (components/wunderui/components/wunderui/icon-tile.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-item-card",
+    "name": "item card",
+    "category": "wunderui/core-controls",
+    "description": "WunderUI item card source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/item-card.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/item-card.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/item-card.tsx",
+      "upstream_blob_sha": "15b03d33eb019f6b94edceea45fa919e8f2d3a5a",
+      "library_path": "components/wunderui/components/wunderui/item-card.tsx",
+      "bytes": 6799,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate item-card (components/wunderui/components/wunderui/item-card.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-pressable-feedback",
+    "name": "pressable feedback",
+    "category": "wunderui/motion-and-layout",
+    "description": "WunderUI pressable feedback source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/pressable-feedback.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/pressable-feedback.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/pressable-feedback.tsx",
+      "upstream_blob_sha": "51e0313dbf63ff448e16c187f8782bcafd21b1cc",
+      "library_path": "components/wunderui/components/wunderui/pressable-feedback.tsx",
+      "bytes": 2129,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate pressable-feedback (components/wunderui/components/wunderui/pressable-feedback.tsx) against the approved user objective and existing host components. Preserve readable content, reduced motion, touch and viewport behavior. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-pull-to-refresh",
+    "name": "pull to refresh",
+    "category": "wunderui/motion-and-layout",
+    "description": "WunderUI pull to refresh source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/pull-to-refresh.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/pull-to-refresh.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/pull-to-refresh.tsx",
+      "upstream_blob_sha": "2b2a4b28524763a8779123f8b6934dbca99428a8",
+      "library_path": "components/wunderui/components/wunderui/pull-to-refresh.tsx",
+      "bytes": 7445,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate pull-to-refresh (components/wunderui/components/wunderui/pull-to-refresh.tsx) against the approved user objective and existing host components. Preserve readable content, reduced motion, touch and viewport behavior. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-rating",
+    "name": "rating",
+    "category": "wunderui/core-controls",
+    "description": "WunderUI rating source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/rating.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/rating.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/rating.tsx",
+      "upstream_blob_sha": "0d206e685766fcc8a585877c5c91b62c9c54b16d",
+      "library_path": "components/wunderui/components/wunderui/rating.tsx",
+      "bytes": 10874,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate rating (components/wunderui/components/wunderui/rating.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-rich-text-editor",
+    "name": "rich text editor",
+    "category": "wunderui/core-controls",
+    "description": "WunderUI rich text editor source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/rich-text-editor.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/rich-text-editor.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/rich-text-editor.tsx",
+      "upstream_blob_sha": "4d297b7ed2e039658e01b1d4ef97e546a31a1603",
+      "library_path": "components/wunderui/components/wunderui/rich-text-editor.tsx",
+      "bytes": 2443,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate rich-text-editor (components/wunderui/components/wunderui/rich-text-editor.tsx) against the approved user objective and existing host components. Preserve readable content, reduced motion, touch and viewport behavior. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-selector-item",
+    "name": "selector item",
+    "category": "wunderui/forms-and-input",
+    "description": "WunderUI selector item source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/selector-item.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/selector-item.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/selector-item.tsx",
+      "upstream_blob_sha": "3ec5ac677c87caf2f3ed5a0b28f5d6c1829e3587",
+      "library_path": "components/wunderui/components/wunderui/selector-item.tsx",
+      "bytes": 18433,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate selector-item (components/wunderui/components/wunderui/selector-item.tsx) against the approved user objective and existing host components. Preserve controlled values and validation, label errors and disabled states; no client-side authority. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-star-button",
+    "name": "star button",
+    "category": "wunderui/core-controls",
+    "description": "WunderUI star button source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/star-button.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/star-button.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/star-button.tsx",
+      "upstream_blob_sha": "d9e6c9359bf6c27fba1760c129a488236aae9ec3",
+      "library_path": "components/wunderui/components/wunderui/star-button.tsx",
+      "bytes": 2072,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate star-button (components/wunderui/components/wunderui/star-button.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-stat-card",
+    "name": "stat card",
+    "category": "wunderui/data-and-status",
+    "description": "WunderUI stat card source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/stat-card.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/stat-card.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/stat-card.tsx",
+      "upstream_blob_sha": "b9a76f0bcce890660b5e452c0ddf87d9c716a8a8",
+      "library_path": "components/wunderui/components/wunderui/stat-card.tsx",
+      "bytes": 1340,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate stat-card (components/wunderui/components/wunderui/stat-card.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-table-cells",
+    "name": "table cells",
+    "category": "wunderui/data-and-status",
+    "description": "WunderUI table cells source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/table-cells.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/table-cells.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/table-cells.tsx",
+      "upstream_blob_sha": "98b443d39246124f5d90430937dc8257221a207d",
+      "library_path": "components/wunderui/components/wunderui/table-cells.tsx",
+      "bytes": 14854,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate table-cells (components/wunderui/components/wunderui/table-cells.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-timeline",
+    "name": "timeline",
+    "category": "wunderui/scheduling-and-timeline",
+    "description": "WunderUI timeline source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/timeline.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/timeline.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/timeline.tsx",
+      "upstream_blob_sha": "0cb4e79d77fa655e4fe5718890ddab37a89b6ea7",
+      "library_path": "components/wunderui/components/wunderui/timeline.tsx",
+      "bytes": 7192,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate timeline (components/wunderui/components/wunderui/timeline.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  },
+  {
+    "id": "wunderui-trend-chip",
+    "name": "trend chip",
+    "category": "wunderui/data-and-status",
+    "description": "WunderUI trend chip source implementation.",
+    "source": {
+      "canonical_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/trend-chip.tsx",
+      "repository": "wunder-ui/wunderui",
+      "path": "components/wunderui/trend-chip.tsx",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "source_code_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/components/wunderui/trend-chip.tsx",
+      "upstream_blob_sha": "0bbb2ce5a4f03f35eee236534c60186bfd184b28",
+      "library_path": "components/wunderui/components/wunderui/trend-chip.tsx",
+      "bytes": 6355,
+      "related_paths": []
+    },
+    "framework": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Base UI"
+    ],
+    "dependencies": [],
+    "license": {
+      "spdx": "MIT",
+      "evidence_url": "https://github.com/wunder-ui/wunderui/blob/885ed2b285f1a96695510ac0ef369d61ce0f79fd/LICENSE",
+      "notes": "Pinned MIT license retained; third-party dependencies/assets and runtime behavior are not qualified.",
+      "redistribution_allowed": true
+    },
+    "attribution": "WunderUI",
+    "preview_url": null,
+    "implementation_prompt": "Evaluate trend-chip (components/wunderui/components/wunderui/trend-chip.tsx) against the approved user objective and existing host components. Bind host state; test empty, loading, disabled and error behavior where applicable. Resolve actual imports against the pinned checkout; retain host tokens, permissions and business logic; preserve license notice. Test mobile and desktop, keyboard, typecheck and build. Compare adaptation cost with host reuse or building from scratch.",
+    "status": "acquired",
+    "evidence_confidence": "high",
+    "acquired_at": "2027-01-01",
+    "test_record": null
+  }
+]

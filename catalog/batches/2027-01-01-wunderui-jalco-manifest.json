@@ -1,0 +1,49 @@
+{
+  "date": "2027-01-01",
+  "base_catalog": "catalog/components.json",
+  "previous_shards": [
+    "catalog/batches/2026-12-27-particleui.json",
+    "catalog/batches/2026-12-28-motiq-devclub.json",
+    "catalog/batches/2026-12-29-cottoncandy.json",
+    "catalog/batches/2026-12-30-uiverse.json",
+    "catalog/batches/2026-12-31-smoothui-a.json",
+    "catalog/batches/2026-12-31-smoothui-b.json"
+  ],
+  "shards": [
+    "catalog/batches/2027-01-01-wunderui-jalco-a.json",
+    "catalog/batches/2027-01-01-wunderui-jalco-b.json",
+    "catalog/batches/2027-01-01-wunderui-jalco-c.json",
+    "catalog/batches/2027-01-01-wunderui-jalco-d.json"
+  ],
+  "previous_records": 2149,
+  "new_records": 100,
+  "combined_records": 2249,
+  "combined_unique_ids": 2249,
+  "combined_distinct_recorded_blob_hashes": 2016,
+  "category_counts": {
+    "wunderui/core-controls": 30,
+    "wunderui/feedback-and-overlays": 9,
+    "wunderui/forms-and-input": 20,
+    "wunderui/data-and-status": 8,
+    "wunderui/scheduling-and-timeline": 4,
+    "wunderui/motion-and-layout": 5,
+    "jalco/engineering-observability": 20,
+    "jalco/layout-and-communication": 4
+  },
+  "source_repositories": [
+    {
+      "repository": "wunder-ui/wunderui",
+      "revision": "885ed2b285f1a96695510ac0ef369d61ce0f79fd",
+      "license": "MIT",
+      "records": 76
+    },
+    {
+      "repository": "jal-co/ui",
+      "revision": "b335f93a390a118f99ffd4ba7db5065d9f3515ec",
+      "license": "MIT",
+      "records": 24
+    }
+  ],
+  "primary_source_bytes": 855576,
+  "qualification": "Source acquisition only; no security audit, dependency closure, build, accessibility or runtime qualification."
+}

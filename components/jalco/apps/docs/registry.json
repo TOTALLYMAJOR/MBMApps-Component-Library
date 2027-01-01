@@ -1,0 +1,773 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "jalco-ui",
+  "homepage": "https://ui.justinlevine.me",
+  "items": [
+    {
+      "name": "pretext",
+      "type": "registry:lib",
+      "title": "Pretext Hooks",
+      "description": "React hooks for DOM-free text measurement using @chenglou/pretext. Provides prepare/layout lifecycle, shrinkwrap search, and balanced-width computation.",
+      "dependencies": [
+        "@chenglou/pretext"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "layout",
+        "typography"
+      ],
+      "files": [
+        {
+          "path": "registry/pretext/use-pretext.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "code-line",
+      "type": "registry:component",
+      "title": "Code Line",
+      "description": "Compact single-line code snippet with syntax highlighting and an inline copy button. Ideal for imports, CLI commands, env vars, and config values.",
+      "dependencies": [
+        "shiki",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://svgl.app/r/shiki.json"
+      ],
+      "categories": [
+        "docs",
+        "code"
+      ],
+      "files": [
+        {
+          "path": "registry/code-line/code-line.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/code-line/code-line-copy-button.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "api-ref-table",
+      "type": "registry:component",
+      "title": "API Reference Table",
+      "description": "Expandable prop reference table with color-coded types, optional descriptions, and full-type details. Designed for component documentation pages.",
+      "categories": [
+        "docs"
+      ],
+      "files": [
+        {
+          "path": "registry/api-ref-table/api-ref-table.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "code-block",
+      "type": "registry:component",
+      "title": "Code Block",
+      "description": "Syntax-highlighted code block with bundled language icon, copy button, and optional scrollable or collapsible overflow. Server component powered by shiki.",
+      "dependencies": [
+        "shiki",
+        "lucide-react"
+      ],
+      "categories": [
+        "docs",
+        "code"
+      ],
+      "files": [
+        {
+          "path": "registry/code-block/code-block.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/code-block/code-block-client.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/code-block/lib/highlight-code.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "code-block-command",
+      "type": "registry:component",
+      "title": "Code Block Command",
+      "description": "Tabbed CLI command block with package manager switching (pnpm, yarn, npm, bun, shadcn), bundled SVG icons, copy button, and localStorage persistence.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "categories": [
+        "docs",
+        "code"
+      ],
+      "files": [
+        {
+          "path": "registry/code-block-command/code-block-command.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/code-block-command/lib/convert-npm-command.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "ai-copy-button",
+      "type": "registry:component",
+      "title": "AI Copy Button",
+      "description": "Split button with a primary copy action and a dropdown of AI destinations. Copy content, view as markdown, or open in v0, ChatGPT, Claude, or Gemini.",
+      "dependencies": [
+        "radix-ui",
+        "lucide-react",
+        "class-variance-authority"
+      ],
+      "categories": [
+        "docs",
+        "ai"
+      ],
+      "files": [
+        {
+          "path": "registry/ai-copy-button/ai-copy-button.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "request-viewer",
+      "type": "registry:component",
+      "title": "Request Viewer",
+      "description": "Network request inspector showing headers, response body, and timing waterfall. Designed for dev dashboards, API documentation, and debugging tools.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "categories": [
+        "dev-tools",
+        "dashboard"
+      ],
+      "files": [
+        {
+          "path": "registry/request-viewer/request-viewer.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "github-stars-button",
+      "type": "registry:component",
+      "title": "GitHub Stars Button",
+      "description": "Link button showing a GitHub repo's star count with the octocat icon. Async server component \u2014 fetches data at build time with ISR.",
+      "categories": [
+        "github",
+        "marketing"
+      ],
+      "files": [
+        {
+          "path": "registry/github-stars-button/github-stars-button.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/github-stars-button/lib/github.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "github-button-group",
+      "type": "registry:component",
+      "title": "GitHub Button Group",
+      "description": "Segmented button group displaying multiple GitHub repo metrics with per-segment links. Async server component \u2014 fetches data at build time with ISR.",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "categories": [
+        "github",
+        "marketing"
+      ],
+      "files": [
+        {
+          "path": "registry/github-button-group/github-button-group.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/github-button-group/lib/github.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "activity-graph",
+      "type": "registry:component",
+      "title": "Activity Graph",
+      "description": "GitHub-style activity heatmap that visualizes daily counts as a color-intensity grid with month labels, day labels, and a Less/More legend. Includes a helper to fetch real GitHub contribution data by username.",
+      "categories": [
+        "github"
+      ],
+      "dependencies": [
+        "radix-ui"
+      ],
+      "files": [
+        {
+          "path": "registry/activity-graph/activity-graph.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/activity-graph/lib/github.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "tip-jar",
+      "type": "registry:component",
+      "title": "Crypto + Tip Jar",
+      "description": "Donation and tipping component with QR code, wallet address or handle display, and copy-to-clipboard. Supports crypto chains (Ethereum, Bitcoin, Solana, and more) and platforms (PayPal, Ko-fi, Patreon). Six layout variants for different contexts.",
+      "dependencies": [
+        "uqr",
+        "lucide-react"
+      ],
+      "categories": [
+        "marketing",
+        "web3",
+        "payments"
+      ],
+      "files": [
+        {
+          "path": "registry/tip-jar/tip-jar.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/tip-jar/lib/chains.ts",
+          "type": "registry:lib"
+        },
+        {
+          "path": "registry/tip-jar/icons/provider-icons.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "cron-schedule",
+      "type": "registry:component",
+      "title": "Cron Schedule",
+      "description": "Visual cron expression display with field breakdown, human-readable summary, and optional next-run preview. Designed for dashboards, serverless function docs, and scheduling UIs.",
+      "categories": [
+        "dev-tools",
+        "dashboard"
+      ],
+      "files": [
+        {
+          "path": "registry/cron-schedule/cron-schedule.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "json-viewer",
+      "type": "registry:component",
+      "title": "JSON Viewer",
+      "description": "Collapsible, syntax-colored JSON tree with path copying, search, expand/collapse controls, and 65 editor color themes. Designed for dev dashboards, API documentation, and debugging tools.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "categories": [
+        "dev-tools",
+        "dashboard"
+      ],
+      "files": [
+        {
+          "path": "registry/json-viewer/json-viewer.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/json-viewer/lib/themes.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "env-table",
+      "type": "registry:component",
+      "title": "Env Table",
+      "description": "Read-only environment variable table with masked values, click-to-reveal, per-row copy, and bulk copy as .env. Designed for settings pages, deploy previews, and documentation.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "categories": [
+        "dev-tools",
+        "dashboard"
+      ],
+      "files": [
+        {
+          "path": "registry/env-table/env-table.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "log-viewer",
+      "type": "registry:component",
+      "title": "Log Viewer",
+      "description": "Scrollable log output component for displaying streaming logs or CLI-style output in web apps. Three variants: terminal (full CLI-style with toolbar, line numbers, search), minimal (compact scrolling lines), and filterable (level filtering with counts). Supports colored log levels, timestamps, auto-scrolling, copy, and export.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "categories": [
+        "dev-tools",
+        "dashboard"
+      ],
+      "files": [
+        {
+          "path": "registry/log-viewer/log-viewer.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/log-viewer/lib/sample-logs.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "stepper",
+      "type": "registry:component",
+      "title": "Stepper",
+      "description": "Numbered step-by-step layout with vertical connector lines, auto-incrementing step numbers, and status indicators. Designed for installation guides, tutorials, onboarding flows, and multi-step documentation. Composable \u2014 nest any content inside each step.",
+      "categories": [
+        "docs",
+        "navigation"
+      ],
+      "files": [
+        {
+          "path": "registry/stepper/stepper.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "producthunt-button",
+      "type": "registry:component",
+      "title": "Product Hunt Button",
+      "description": "Link button showing a Product Hunt post's upvote count with the PH cat icon. Two layouts: inline button and expanded card. Async server component \u2014 fetches data at build time with ISR.",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "categories": [
+        "marketing",
+        "launch"
+      ],
+      "files": [
+        {
+          "path": "registry/producthunt-button/producthunt-button.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/producthunt-button/lib/producthunt.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "file-tree",
+      "type": "registry:component",
+      "title": "File Tree",
+      "description": "Collapsible file and folder tree with file-type icons, highlights, and configurable expand state. Designed for project structure docs, README displays, and dev-tool file explorers.",
+      "categories": [
+        "docs",
+        "dev-tools"
+      ],
+      "files": [
+        {
+          "path": "registry/file-tree/file-tree.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "npm-badge",
+      "type": "registry:component",
+      "title": "npm Badge",
+      "description": "Live npm package badge showing version, weekly downloads, license, and last publish date. Three layouts: inline pill, horizontal row, and expanded card. Async server component \u2014 fetches data at build time with ISR.",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "categories": [
+        "open-source",
+        "marketing"
+      ],
+      "files": [
+        {
+          "path": "registry/npm-badge/npm-badge.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/npm-badge/lib/npm.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "diff-viewer",
+      "type": "registry:component",
+      "title": "Diff Viewer",
+      "description": "Code diff viewer with line numbers and add/remove coloring. Supports unified and split layouts.",
+      "dependencies": [
+        "diff",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "code",
+        "dev-tools"
+      ],
+      "files": [
+        {
+          "path": "registry/diff-viewer/diff-viewer.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/diff-viewer/diff-viewer-client.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "kbd",
+      "type": "registry:component",
+      "title": "Kbd",
+      "description": "Keyboard shortcut key rendered as a styled keycap. Three visual profiles: flat, raised, and sculpted.",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "docs"
+      ],
+      "files": [
+        {
+          "path": "registry/kbd/kbd.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "status-indicator",
+      "type": "registry:component",
+      "title": "Status Indicator",
+      "description": "Operational status badge with colored dot and label for dashboards, status pages, and header bars.",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "infrastructure"
+      ],
+      "files": [
+        {
+          "path": "registry/status-indicator/status-indicator.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "contributor-grid",
+      "type": "registry:component",
+      "title": "Contributor Grid",
+      "description": "GitHub contributor display with avatar grid and detailed list layouts. Async server component with ISR caching.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "registryDependencies": [
+        "tooltip"
+      ],
+      "categories": [
+        "open-source"
+      ],
+      "files": [
+        {
+          "path": "registry/contributor-grid/contributor-grid.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/contributor-grid/lib/github.ts",
+          "type": "registry:lib"
+        },
+        {
+          "path": "registry/contributor-grid/contributor-grid-client.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "commit-graph",
+      "type": "registry:component",
+      "title": "Commit Graph",
+      "description": "Git commit history as a vertical timeline with hashes, messages, author avatars, and branch/tag labels.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "open-source",
+        "code"
+      ],
+      "files": [
+        {
+          "path": "registry/commit-graph/commit-graph.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "logo-cloud",
+      "type": "registry:component",
+      "title": "Logo Cloud",
+      "description": "\"Trusted by\" logo display with static grid and infinite-scroll marquee layouts. Grayscale by default, color on hover.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "categories": [
+        "marketing"
+      ],
+      "files": [
+        {
+          "path": "registry/logo-cloud/logo-cloud.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "testimonial",
+      "type": "registry:component",
+      "title": "Testimonial",
+      "description": "Customer testimonial display with standalone card, responsive grid, and infinite-scroll marquee layouts.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "categories": [
+        "marketing"
+      ],
+      "files": [
+        {
+          "path": "registry/testimonial/testimonial.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "license-badge",
+      "type": "registry:component",
+      "title": "License Badge",
+      "description": "Software license badge with SPDX identifier, category color-coding, and OSI-approved indicator. Three layouts: inline pill, segmented row, and expanded card. Accepts a license string directly or fetches from the GitHub API.",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "categories": [
+        "open-source"
+      ],
+      "files": [
+        {
+          "path": "registry/license-badge/license-badge.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/license-badge/lib/licenses.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "repo-card",
+      "type": "registry:component",
+      "title": "Repo Card",
+      "description": "GitHub repository preview card with description, language dot, star and fork counts, license, and topic tags. Async server component \u2014 fetches data at build time with ISR.",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "categories": [
+        "github",
+        "open-source"
+      ],
+      "files": [
+        {
+          "path": "registry/repo-card/repo-card.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/repo-card/lib/github.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "color-palette",
+      "type": "registry:component",
+      "title": "Color Palette",
+      "description": "Color swatch display with name, hex/hsl/rgb values, and click-to-copy. Grid and horizontal scale strip layouts for design system documentation.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "categories": [
+        "docs",
+        "design-system"
+      ],
+      "files": [
+        {
+          "path": "registry/color-palette/color-palette.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "chat-bubble",
+      "type": "registry:component",
+      "title": "Pretext Chat Bubble",
+      "description": "Message bubble with Pretext shrinkwrap that finds the tightest width for the same line count, eliminating dead space CSS fit-content leaves behind.",
+      "dependencies": [
+        "@chenglou/pretext"
+      ],
+      "registryDependencies": [
+        "pretext"
+      ],
+      "categories": [
+        "communication",
+        "pretext"
+      ],
+      "files": [
+        {
+          "path": "registry/chat-bubble/chat-bubble.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "balanced-text",
+      "type": "registry:component",
+      "title": "Pretext Balanced Text",
+      "description": "Text wrapper that uses Pretext to balance line widths so all lines are roughly equal length. Deterministic and cross-browser consistent.",
+      "dependencies": [
+        "@chenglou/pretext"
+      ],
+      "registryDependencies": [
+        "pretext"
+      ],
+      "categories": [
+        "typography",
+        "pretext"
+      ],
+      "files": [
+        {
+          "path": "registry/balanced-text/balanced-text.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "masonry-grid",
+      "type": "registry:component",
+      "title": "Pretext Masonry Grid",
+      "description": "Text-aware masonry layout where card heights are predicted by Pretext without DOM measurement. Zero layout shift.",
+      "dependencies": [
+        "@chenglou/pretext"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "layout",
+        "pretext"
+      ],
+      "files": [
+        {
+          "path": "registry/masonry-grid/masonry-grid.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "release-badge",
+      "type": "registry:component",
+      "title": "Release Badge",
+      "description": "Live GitHub release badge showing latest tag, publish date, and pre-release indicator. Three layouts: inline pill, horizontal row, and expanded card. Async server component — fetches data at build time with ISR.",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "categories": [
+        "github",
+        "open-source"
+      ],
+      "files": [
+        {
+          "path": "registry/release-badge/release-badge.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/release-badge/lib/github.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "discord-badge",
+      "type": "registry:component",
+      "title": "Discord Badge",
+      "description": "Live Discord server badge showing server name and online count with the Discord icon. Two layouts: inline pill and expanded card. Async server component — fetches data at build time with ISR via the public widget API.",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "categories": [
+        "community",
+        "open-source"
+      ],
+      "files": [
+        {
+          "path": "registry/discord-badge/discord-badge.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/discord-badge/lib/discord.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "download-sparkline",
+      "type": "registry:component",
+      "title": "Download Sparkline",
+      "description": "Tiny inline SVG sparkline showing npm download trends over time. Three chart types, trend indicator, date range, and average baseline. Pure SVG, zero charting dependencies. Async server component — fetches data at build time with ISR.",
+      "categories": [
+        "open-source",
+        "code"
+      ],
+      "files": [
+        {
+          "path": "registry/download-sparkline/download-sparkline.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/download-sparkline/lib/npm.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "ci-badge",
+      "type": "registry:component",
+      "title": "CI Badge",
+      "description": "GitHub Actions CI status badge showing passing, failing, pending, or cancelled state with colored status dot and optional duration. Two layouts: inline pill and expanded card. Async server component — fetches data at build time with ISR.",
+      "categories": [
+        "github",
+        "open-source"
+      ],
+      "files": [
+        {
+          "path": "registry/ci-badge/ci-badge.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "registry/ci-badge/lib/github.ts",
+          "type": "registry:lib"
+        }
+      ]
+    }
+  ]
+}
